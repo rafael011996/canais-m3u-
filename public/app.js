@@ -585,7 +585,11 @@ async function loadAllData(force = false) {
     ]);
     if (catRes.ok) {
       const cat = await catRes.json();
-      state.vod = cat.items || [];
+      const baseItems = cat.items || [];
+      const extraSeries = cat.series || [];
+      const seenKeys = new Set(baseItems.map(x => `${x.type}:${x.title}`));
+      extraSeries.forEach(s => { if (!seenKeys.has(`${s.type}:${s.title}`)) baseItems.push(s); });
+      state.vod = baseItems;
       state.channels = cat.channels || [];
     }
     if (jogRes.ok) {

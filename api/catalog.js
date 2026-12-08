@@ -44,6 +44,20 @@ function normSearchText(str) {
     .trim();
 }
 
+function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
+  const t = String(tipoRaw || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .trim();
+  if (['s', 'serie', 'series', 'tv', 'sr', '2', 'novela', 'anime', 'dorama'].includes(t)) {
+    return true;
+  }
+  if (/^s[eé]rie|tv\s*show/i.test(t)) return true;
+  if (/\b(temporada|epis[oó]dio|s\d{1,2}e\d{1,2})\b/i.test(titulo)) return true;
+  return false;
+}
+
 // Lê fichas.txt no formato TSV real do gerar_generos.py:
 // tipo \t título \t id \t pôster \t gêneros
 function loadFichas() {
@@ -68,7 +82,7 @@ function loadFichas() {
     const parts = raw.split('\t');
     if (parts.length < 2) continue;
 
-    const tipoRaw = (parts[0] || '').trim().toLowerCase();
+    const tipoRaw = (parts[0] || '').trim();
     const titulo = (parts[1] || '').trim();
     const tmdbId = (parts[2] || '').trim();
     const posterPath = (parts[3] || '').trim();
@@ -76,7 +90,7 @@ function loadFichas() {
 
     if (!titulo) continue;
 
-    const type = (tipoRaw === 's' || tipoRaw === 'serie') ? 'serie' : 'filme';
+    const type = detectIsSerie(tipoRaw, generosStr, titulo) ? 'serie' : 'filme';
     const yearMatch = titulo.match(/\((19\d{2}|20\d{2})\)/);
     const year = yearMatch ? yearMatch[1] : '2026';
     const cleanTitle = titulo.replace(/\((19\d{2}|20\d{2})\)/g, '').trim() || titulo;
@@ -88,7 +102,7 @@ function loadFichas() {
       : ['Catálogo'];
 
     const item = {
-      id: tmdbId || normKey(titulo),
+      id: tmdbId ? `${type}-${tmdbId}` : normKey(`${type}-${titulo}`),
       tmdbId: tmdbId || '',
       title: titulo,
       cleanTitle,
@@ -108,8 +122,10 @@ function loadFichas() {
     };
 
     const key = normKey(titulo);
-    if (!map.has(key)) {
-      map.set(key, item);
+    const typedKey = `${type}:${key}`;
+    if (!map.has(typedKey)) {
+      map.set(typedKey, item);
+      if (!map.has(key)) map.set(key, item);
       list.push(item);
       if (tmdbId) {
         const idKey = `${type}:${tmdbId}`;
@@ -131,17 +147,23 @@ function attachVodStreams(fichasMap, fichasList) {
       const files = fs.readdirSync(vodDir);
       for (const f of files) {
         if (f.endsWith('.m3u') || f.endsWith('.m3u8') || f.endsWith('.txt')) {
-          m3uFiles.push(path.join(vodDir, f));
+          m3uFiles.push({
+            filePath: path.join(vodDir, f),
+            fileName: f.toLowerCase()
+          });
         }
       }
     } catch (_) {}
   }
 
   const rootFilmes = findFile('filmes.m3u');
-  if (rootFilmes) m3uFiles.push(rootFilmes);
+  if (rootFilmes) m3uFiles.push({ filePath: rootFilmes, fileName: 'filmes.m3u' });
+
+  const rootSeries = findFile('series.m3u');
+  if (rootSeries) m3uFiles.push({ filePath: rootSeries, fileName: 'series.m3u' });
 
   let parsedStreams = 0;
-  for (const filePath of m3uFiles) {
+  for (const { filePath, fileName } of m3uFiles) {
     let content = '';
     try {
       content = fs.readFileSync(filePath, 'utf8');
@@ -149,6 +171,7 @@ function attachVodStreams(fichasMap, fichasList) {
       continue;
     }
 
+    const fileIsSerieHint = /serie|series|novela|anime|dorama|temporada/i.test(fileName);
     const lines = content.split(/\r?\n/);
     let currentName = '';
     let currentLogo = '';
@@ -170,27 +193,36 @@ function attachVodStreams(fichasMap, fichasList) {
         parsedStreams++;
 
         const isLeg = /\[L\]|\bLEG\b|LEGENDADO/i.test(currentName);
-        const epMatch = currentName.match(/S(\d{1,2})\s*E(\d{1,2})|(\d{1,2})x(\d{1,2})/i);
+        const epMatch = currentName.match(/S(\d{1,2})\s*E(\d{1,2})|(\d{1,2})x(\d{1,2})|T(\d{1,2})\s*E(\d{1,2})|Ep\.?\s*(\d{1,3})/i);
+        const isSerieStream = Boolean(
+          epMatch ||
+          fileIsSerieHint ||
+          /s[eé]rie|series|novela|anime|dorama|temporada/i.test(currentGroup)
+        );
+
         const baseName = currentName
-          .replace(/S\d{1,2}\s*E(\d{1,2}).*$/i, '')
+          .replace(/S\d{1,2}\s*E\d{1,2}.*$/i, '')
+          .replace(/T\d{1,2}\s*E\d{1,2}.*$/i, '')
           .replace(/\d{1,2}x\d{1,2}.*$/i, '')
+          .replace(/Ep\.?\s*\d{1,3}.*$/i, '')
           .replace(/\[.*?\]/g, '')
           .trim();
 
         const key = normKey(baseName);
-        let item = fichasMap.get(key);
+        const targetType = isSerieStream ? 'serie' : 'filme';
+        let item = fichasMap.get(`${targetType}:${key}`) || fichasMap.get(key);
 
         if (!item) {
           item = {
-            id: key || `vod-${parsedStreams}`,
+            id: `${targetType}-${key || parsedStreams}`,
             tmdbId: '',
             title: baseName || currentName,
             cleanTitle: baseName || currentName,
             searchNorm: normSearchText(`${baseName || currentName} ${currentGroup}`),
-            type: epMatch || /s[eé]rie/i.test(currentGroup) ? 'serie' : 'filme',
+            type: targetType,
             year: '2026',
-            category: currentGroup || 'VOD',
-            genres: currentGroup ? [currentGroup] : ['VOD'],
+            category: currentGroup || (isSerieStream ? 'Séries' : 'Filmes'),
+            genres: currentGroup ? [currentGroup] : [isSerieStream ? 'Séries' : 'Filmes'],
             poster: currentLogo || '',
             rating: '7.5',
             popularity: 0,
@@ -200,16 +232,21 @@ function attachVodStreams(fichasMap, fichasList) {
             url_leg: '',
             episodes: []
           };
-          if (key) fichasMap.set(key, item);
+          if (key) {
+            fichasMap.set(`${targetType}:${key}`, item);
+            if (!fichasMap.has(key)) fichasMap.set(key, item);
+          }
           fichasList.push(item);
         }
 
         if (item) {
+          if (isSerieStream) item.type = 'serie';
           if (!item.poster && currentLogo) item.poster = currentLogo;
+
           if (epMatch) {
             item.type = 'serie';
-            const s = epMatch[1] || epMatch[3] || '1';
-            const e = epMatch[2] || epMatch[4] || '1';
+            const s = epMatch[1] || epMatch[3] || epMatch[5] || '1';
+            const e = epMatch[2] || epMatch[4] || epMatch[6] || epMatch[7] || '1';
             const epLabel = `T${String(s).padStart(2, '0')}E${String(e).padStart(2, '0')}`;
             if (!item.episodes.some(x => x.code === epLabel)) {
               item.episodes.push({
@@ -269,11 +306,11 @@ async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
           const titlesToCheck = [r.title, r.name, r.original_title, r.original_name].filter(Boolean);
           for (const t of titlesToCheck) {
             const k = normKey(t);
-            if (k && fichasMap.has(k)) {
-              const found = fichasMap.get(k);
-              if (found.type === ep.type && !candidates.includes(found)) {
-                candidates.push(found);
-              }
+            if (!k) continue;
+            const foundTyped = fichasMap.get(`${ep.type}:${k}`) || fichasMap.get(k);
+            if (foundTyped && !candidates.includes(foundTyped)) {
+              if (ep.type === 'serie') foundTyped.type = 'serie';
+              candidates.push(foundTyped);
             }
           }
 
@@ -430,7 +467,7 @@ async function getFullCatalog() {
   const tmdbRanked = await enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList);
   const channels = loadLiveChannels();
 
-  const sortedVod = [...fichasList].sort((a, b) => {
+  const sortFn = (a, b) => {
     const aHasStream = (a.url_dub || a.url_leg) ? 1 : 0;
     const bHasStream = (b.url_dub || b.url_leg) ? 1 : 0;
     if (aHasStream !== bHasStream) return bHasStream - aHasStream;
@@ -439,16 +476,23 @@ async function getFullCatalog() {
     if (b.popularity !== a.popularity) return b.popularity - a.popularity;
 
     return Number(b.year || 0) - Number(a.year || 0);
-  });
+  };
 
+  const sortedVod = [...fichasList].sort(sortFn);
+  const sortedFilmes = sortedVod.filter(i => i.type === 'filme');
+  const sortedSeries = sortedVod.filter(i => i.type === 'serie');
   const withStreamCount = sortedVod.filter(i => i.url_dub || i.url_leg).length;
 
   cachedCatalog = {
     tmdbRanked,
     totalVod: fichasList.length,
+    totalFilmes: sortedFilmes.length,
+    totalSeries: sortedSeries.length,
     totalStreams: withStreamCount,
     totalChannels: channels.length,
     allItems: sortedVod,
+    allFilmes: sortedFilmes,
+    allSeries: sortedSeries,
     channels
   };
   cacheTime = now;
@@ -462,15 +506,15 @@ module.exports = async (req, res) => {
   const rawQuery = (req.query && req.query.q) ? String(req.query.q) : '';
   const qNorm = normSearchText(rawQuery);
 
-  // Modo de busca direta no catálogo completo (varre 100% dos filmes e séries sem limite de 1.200)
   if (qNorm) {
     const tokens = qNorm.split(' ').filter(Boolean);
-    const matchedItems = catalog.allItems
-      .filter(item => {
-        const hay = item.searchNorm || normSearchText(`${item.title} ${item.category}`);
-        return tokens.every(tok => hay.includes(tok));
-      })
-      .slice(0, 200);
+    const matchFn = item => {
+      const hay = item.searchNorm || normSearchText(`${item.title} ${item.category}`);
+      return tokens.every(tok => hay.includes(tok));
+    };
+
+    const matchedFilmes = catalog.allFilmes.filter(matchFn).slice(0, 150);
+    const matchedSeries = catalog.allSeries.filter(matchFn).slice(0, 150);
 
     const matchedChannels = catalog.channels
       .filter(ch => {
@@ -481,7 +525,7 @@ module.exports = async (req, res) => {
 
     return res.status(200).json({
       query: rawQuery,
-      items: matchedItems,
+      items: [...matchedFilmes, ...matchedSeries],
       channels: matchedChannels
     });
   }
@@ -490,9 +534,12 @@ module.exports = async (req, res) => {
   return res.status(200).json({
     tmdbRanked: catalog.tmdbRanked,
     totalVod: catalog.totalVod,
+    totalFilmes: catalog.totalFilmes,
+    totalSeries: catalog.totalSeries,
     totalStreams: catalog.totalStreams,
     totalChannels: catalog.totalChannels,
-    items: catalog.allItems.slice(0, 2500),
+    items: catalog.allFilmes.slice(0, 1500),
+    series: catalog.allSeries.slice(0, 1500),
     channels: catalog.channels
   });
 };
