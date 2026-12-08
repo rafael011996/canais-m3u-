@@ -12,6 +12,9 @@ let state = {
   search: '',
   favorites: JSON.parse(localStorage.getItem('tvcampao_favs') || '[]'),
   currentMedia: null,
+  currentEpisode: null,
+  selectedSeason: 1,
+  audioMode: 'dub',
   currentUrl: '',
   altUrls: [],
   altIndex: 0,
@@ -419,38 +422,128 @@ function playSportsBroadcast(ev, broadcast) {
   }
 }
 
-function openMediaPlayer(item) {
-  state.currentMedia = item;
-  const hasBoth = Boolean(item.url_dub && item.url_leg);
-  document.getElementById('playerAudioSwitch').classList.toggle('hidden', !hasBoth);
+function parseEpisodeMeta(ep, idx) {
+  const m = String(ep.code || '').match(/T(\d+)E(\d+)/i);
+  const season = m ? parseInt(m[1], 10) : 1;
+  const episode = m ? parseInt(m[2], 10) : idx + 1;
+  return {
+    ...ep,
+    season,
+    episode,
+    code: ep.code || `T${String(season).padStart(2, '0')}E${String(episode).padStart(2, '0')}`
+  };
+}
 
+function updateAudioButtonsForSource(srcObj) {
+  const switchRow = document.getElementById('playerAudioSwitch');
+  if (!srcObj) {
+    switchRow.classList.add('hidden');
+    return;
+  }
+  const hasDub = Boolean(srcObj.url_dub || (srcObj.url && !srcObj.url_leg));
+  const hasLeg = Boolean(srcObj.url_leg);
+  switchRow.classList.toggle('hidden', !(hasDub && hasLeg));
+
+  if (!hasDub && hasLeg) state.audioMode = 'leg';
+  if (hasDub && !hasLeg) state.audioMode = 'dub';
+
+  document.getElementById('btnDub').classList.toggle('active', state.audioMode === 'dub');
+  document.getElementById('btnLeg').classList.toggle('active', state.audioMode === 'leg');
+}
+
+function playSeriesEpisode(item, epMeta) {
+  state.currentEpisode = epMeta;
+  state.selectedSeason = epMeta.season;
+  updateAudioButtonsForSource(epMeta);
+
+  const chosenUrl =
+    state.audioMode === 'leg'
+      ? (epMeta.url_leg || epMeta.url_dub || epMeta.url)
+      : (epMeta.url_dub || epMeta.url || epMeta.url_leg);
+
+  renderSeasonSelector(item);
+  startStream({
+    id: item.id,
+    title: `${item.cleanTitle} — T${String(epMeta.season).padStart(2, '0')}E${String(epMeta.episode).padStart(2, '0')}`,
+    subtitle: `Temporada ${epMeta.season} • Episódio ${epMeta.episode} (${state.audioMode === 'leg' ? 'Legendado' : 'Dublado'})`,
+    url: chosenUrl,
+    altUrls: epMeta.alt_urls || []
+  });
+}
+
+function renderSeasonSelector(item) {
   const epSec = document.getElementById('episodesSection');
-  const epGrid = document.getElementById('episodesGrid');
-  if (item.episodes && item.episodes.length > 0) {
-    epSec.classList.remove('hidden');
-    epGrid.innerHTML = '';
-    item.episodes.forEach((ep, idx) => {
-      const b = document.createElement('button');
-      b.className = `ep-btn ${idx === 0 ? 'active' : ''}`;
-      b.textContent = ep.code;
-      b.onclick = () => {
-        document.querySelectorAll('.ep-btn').forEach(x => x.classList.remove('active'));
-        b.classList.add('active');
-        const epUrl = ep.url_dub || ep.url || ep.url_leg;
-        startStream({
-          id: item.id,
-          title: `${item.cleanTitle} — ${ep.code}`,
-          subtitle: ep.title,
-          url: epUrl,
-          altUrls: ep.alt_urls || []
-        });
-      };
-      epGrid.appendChild(b);
-    });
-  } else {
+  const seasonTabs = document.getElementById('seasonTabs');
+  const epList = document.getElementById('episodesGrid');
+  const countLabel = document.getElementById('seasonTotalLabel');
+
+  const rawEps = item.episodes || [];
+  if (!rawEps.length) {
     epSec.classList.add('hidden');
+    return;
   }
 
+  epSec.classList.remove('hidden');
+  const parsedEps = rawEps.map((ep, idx) => parseEpisodeMeta(ep, idx));
+
+  const seasonsMap = new Map();
+  parsedEps.forEach(ep => {
+    if (!seasonsMap.has(ep.season)) seasonsMap.set(ep.season, []);
+    seasonsMap.get(ep.season).push(ep);
+  });
+
+  const seasonNumbers = Array.from(seasonsMap.keys()).sort((a, b) => a - b);
+  if (!seasonsMap.has(state.selectedSeason)) {
+    state.selectedSeason = seasonNumbers[0];
+  }
+
+  const currentSeasonEps = seasonsMap.get(state.selectedSeason) || [];
+  if (countLabel) {
+    countLabel.textContent = `${seasonNumbers.length} ${seasonNumbers.length === 1 ? 'temporada' : 'temporadas'} • ${currentSeasonEps.length} eps`;
+  }
+
+  seasonTabs.innerHTML = '';
+  seasonNumbers.forEach(sNum => {
+    const btn = document.createElement('button');
+    btn.className = `season-tab-btn ${sNum === state.selectedSeason ? 'active' : ''}`;
+    btn.textContent = `Temporada ${sNum}`;
+    btn.onclick = () => {
+      state.selectedSeason = sNum;
+      renderSeasonSelector(item);
+    };
+    seasonTabs.appendChild(btn);
+  });
+
+  epList.innerHTML = '';
+  currentSeasonEps.forEach(ep => {
+    const isPlaying =
+      state.currentEpisode &&
+      state.currentEpisode.season === ep.season &&
+      state.currentEpisode.episode === ep.episode;
+
+    const tags = [];
+    if (ep.url_dub || ep.url) tags.push('DUB');
+    if (ep.url_leg) tags.push('LEG');
+
+    const row = document.createElement('button');
+    row.className = `ep-row-card ${isPlaying ? 'active' : ''}`;
+    row.innerHTML = `
+      <div class="ep-num-badge">${ep.episode}</div>
+      <div class="ep-row-info">
+        <div class="ep-row-title">Episódio ${ep.episode}</div>
+        <div class="ep-row-sub">
+          <span>Temp. ${ep.season} • ${ep.code}</span>
+          ${tags.map(t => `<span class="ep-audio-tag">${t}</span>`).join('')}
+        </div>
+      </div>
+      <div class="ep-play-icon">${isPlaying ? '❚❚' : '▶'}</div>
+    `;
+    row.onclick = () => playSeriesEpisode(item, ep);
+    epList.appendChild(row);
+  });
+}
+
+function openMediaPlayer(item) {
   let targetItem = item;
   let streamUrl = targetItem.url_dub || targetItem.url_leg || (targetItem.episodes && targetItem.episodes[0] && targetItem.episodes[0].url) || '';
 
@@ -472,27 +565,52 @@ function openMediaPlayer(item) {
     return;
   }
 
-  const firstEp = targetItem.episodes && targetItem.episodes[0];
+  state.currentMedia = targetItem;
+  state.audioMode = 'dub';
+
+  if (targetItem.episodes && targetItem.episodes.length > 0) {
+    const firstEp = parseEpisodeMeta(targetItem.episodes[0], 0);
+    state.selectedSeason = firstEp.season;
+    playSeriesEpisode(targetItem, firstEp);
+    return;
+  }
+
+  state.currentEpisode = null;
+  document.getElementById('episodesSection').classList.add('hidden');
+  updateAudioButtonsForSource(targetItem);
+
+  const chosenUrl = state.audioMode === 'leg'
+    ? (targetItem.url_leg || targetItem.url_dub)
+    : (targetItem.url_dub || targetItem.url_leg);
+
   startStream({
     id: targetItem.id,
     title: targetItem.title,
-    subtitle: firstEp ? `${targetItem.year} • ${firstEp.code}` : `${targetItem.year} • ${targetItem.category}`,
-    url: streamUrl,
-    altUrls: (firstEp && firstEp.alt_urls) || targetItem.alt_urls || []
+    subtitle: `${targetItem.year} • ${targetItem.category}`,
+    url: chosenUrl,
+    altUrls: targetItem.alt_urls || []
   });
 }
 
 function switchAudioTrack(mode) {
   if (!state.currentMedia) return;
+  state.audioMode = mode;
   document.getElementById('btnDub').classList.toggle('active', mode === 'dub');
   document.getElementById('btnLeg').classList.toggle('active', mode === 'leg');
+
+  if (state.currentEpisode) {
+    playSeriesEpisode(state.currentMedia, state.currentEpisode);
+    return;
+  }
+
   const url = mode === 'leg' ? state.currentMedia.url_leg : state.currentMedia.url_dub;
   if (url) {
     startStream({
       id: state.currentMedia.id,
       title: state.currentMedia.title,
       subtitle: mode === 'leg' ? 'Áudio Original • Legendado' : 'Áudio Dublado',
-      url
+      url,
+      altUrls: state.currentMedia.alt_urls || []
     });
   }
 }
