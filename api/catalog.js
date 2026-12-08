@@ -65,18 +65,27 @@ function normSearchText(str) {
     .trim();
 }
 
-function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
+function detectMediaType(tipoRaw, generosStr = '', titulo = '') {
   const t = String(tipoRaw || '')
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .trim();
-  if (['s', 'serie', 'series', 'tv', 'sr', '2', 'novela', 'anime', 'dorama'].includes(t)) {
-    return true;
+  const combined = `${t} ${String(generosStr || '').toLowerCase()} ${String(titulo || '').toLowerCase()}`;
+  if (t === 'anime' || t === 'animes' || /\banime(s)?\b/i.test(combined)) {
+    return 'anime';
   }
-  if (/^s[eé]rie|tv\s*show/i.test(t)) return true;
-  if (/\b(temporada|epis[oó]dio|s\d{1,2}e\d{1,2})\b/i.test(titulo)) return true;
-  return false;
+  if (['s', 'serie', 'series', 'tv', 'sr', '2', 'novela', 'dorama'].includes(t)) {
+    return 'serie';
+  }
+  if (/^s[eé]rie|tv\s*show/i.test(t)) return 'serie';
+  if (/\b(temporada|epis[oó]dio|s\d{1,2}e\d{1,2})\b/i.test(titulo)) return 'serie';
+  return 'filme';
+}
+
+function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
+  const kind = detectMediaType(tipoRaw, generosStr, titulo);
+  return kind === 'serie' || kind === 'anime';
 }
 
 // Lê fichas.txt: tipo \t título \t id \t pôster \t gêneros
@@ -110,7 +119,7 @@ function loadFichas() {
 
     if (!titulo) continue;
 
-    const type = detectIsSerie(tipoRaw, generosStr, titulo) ? 'serie' : 'filme';
+    const type = detectMediaType(tipoRaw, generosStr, titulo);
     const yearMatch = titulo.match(/\((19\d{2}|20\d{2})\)/);
     const year = yearMatch ? yearMatch[1] : '2026';
     const cleanTitle = titulo.replace(/\((19\d{2}|20\d{2})\)/g, '').trim() || titulo;
@@ -477,6 +486,64 @@ async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
   return tmdbOnline;
 }
 
+function parseChannelQualityAndBase(rawName) {
+  let base = String(rawName || '').trim();
+  let quality = 'HD';
+  if (/\b4K\b|\bUHD\b/i.test(base)) quality = '4K';
+  else if (/\bFHD\b|1080P/i.test(base)) quality = 'FHD';
+  else if (/\bHD\b|720P/i.test(base)) quality = 'HD';
+  else if (/\bSD\b|480P/i.test(base)) quality = 'SD';
+
+  const isAlt = /\b(ALT|ALTERNATIVO|BACKUP|BKP|OP[CÇ][AÃ]O\s*2|2)\b/i.test(base);
+  if (isAlt && (quality === 'FHD' || quality === 'HD')) {
+    quality = `${quality} ALT`;
+  }
+
+  base = base
+    .replace(/\[(.*?)\]|\((.*?)\)/g, ' ')
+    .replace(/\b(4K|UHD|FHD|HD|SD|1080P|720P|480P|H265|HEVC|ALT|ALTERNATIVO|BACKUP|BKP)\b/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  return { baseName: base || rawName, quality };
+}
+
+function formatMsTime(unixSec) {
+  if (!unixSec) return '';
+  const d = new Date((Number(unixSec) - 4 * 3600) * 1000);
+  const hh = String(d.getUTCHours()).padStart(2, '0');
+  const mm = String(d.getUTCMinutes()).padStart(2, '0');
+  return `${hh}:${mm}`;
+}
+
+function parseGuiaTxtFallback() {
+  const guiaPath = findFile('guia.txt');
+  const map = {};
+  if (!guiaPath) return map;
+  try {
+    const lines = fs.readFileSync(guiaPath, 'utf8').split(/\r?\n/);
+    let curKey = '';
+    for (const raw of lines) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (line.startsWith('@') || line.startsWith('#')) {
+        curKey = normKey(line.slice(1));
+        if (curKey && !map[curKey]) map[curKey] = [];
+        continue;
+      }
+      const parts = raw.split('\t');
+      if (curKey && parts.length >= 3) {
+        map[curKey].push({
+          start: Number(parts[0]) || 0,
+          stop: Number(parts[1]) || 0,
+          title: (parts[2] || '').trim()
+        });
+      }
+    }
+  } catch (_) {}
+  return map;
+}
+
 function loadLiveChannels() {
   const m3uPath = findFile('aovivo.m3u') || findFile('canais.m3u') || findFile('catalogo.txt');
   const epgPath = findFile('epg-leve.json') || findFile('epg.json');
@@ -488,9 +555,12 @@ function loadLiveChannels() {
       epgData = JSON.parse(fs.readFileSync(epgPath, 'utf8'));
     } catch (_) {}
   }
+  if (!epgData || Object.keys(epgData).length === 0) {
+    epgData = parseGuiaTxtFallback();
+  }
 
-  const channels = [];
-  if (!m3uPath) return channels;
+  const rawChannels = [];
+  if (!m3uPath) return rawChannels;
 
   const lines = fs.readFileSync(m3uPath, 'utf8').split(/\r?\n/);
   let currentName = '';
@@ -521,7 +591,9 @@ function loadLiveChannels() {
         continue;
       }
 
-      const key = normKey(currentName);
+      const { baseName, quality } = parseChannelQualityAndBase(currentName);
+      const key = normKey(baseName) || normKey(currentName);
+
       let logoUrl = currentLogo;
       if (!logoUrl && logosDir && key) {
         const pngCandidate = path.join(logosDir, `${key}.png`);
@@ -531,48 +603,130 @@ function loadLiveChannels() {
       }
 
       let programTitle = currentGroup || 'Programação ao vivo';
-      let programEnd = '';
-      let progress = 45;
+      let programStartStr = '';
+      let programEndStr = '';
+      let nextProgramTitle = '';
+      let nextProgramStartStr = '';
+      let progress = 42;
+      let schedule = [];
 
-      const epgList = epgData[currentId] || epgData[currentName] || epgData[key];
-      if (Array.isArray(epgList)) {
-        const activeProg = epgList.find(p => {
-          const st = Number(p.start || p.start_timestamp || 0);
-          const en = Number(p.stop || p.end || p.stop_timestamp || 0);
-          return st <= nowSec && en >= nowSec;
-        });
-        if (activeProg) {
-          programTitle = activeProg.title || activeProg.name || programTitle;
-          const st = Number(activeProg.start || activeProg.start_timestamp || 0);
-          const en = Number(activeProg.stop || activeProg.end || activeProg.stop_timestamp || 0);
-          if (en > st) {
-            progress = Math.min(100, Math.max(5, Math.round(((nowSec - st) / (en - st)) * 100)));
-            const endDate = new Date(en * 1000);
-            const hh = String(endDate.getUTCHours() === 0 ? 20 : (endDate.getUTCHours() - 4 + 24) % 24).padStart(2, '0');
-            const mm = String(endDate.getUTCMinutes()).padStart(2, '0');
-            programEnd = `até ${hh}:${mm}`;
+      const epgList = epgData[currentId] || epgData[currentName] || epgData[baseName] || epgData[key];
+      if (Array.isArray(epgList) && epgList.length > 0) {
+        const normalizedProgs = epgList
+          .map(p => ({
+            start: Number(p.start || p.start_timestamp || 0),
+            stop: Number(p.stop || p.end || p.stop_timestamp || 0),
+            title: String(p.title || p.name || '').trim()
+          }))
+          .filter(p => p.title && p.start > 0)
+          .sort((a, b) => a.start - b.start);
+
+        const activeIdx = normalizedProgs.findIndex(p => p.start <= nowSec && p.stop >= nowSec);
+        if (activeIdx >= 0) {
+          const activeProg = normalizedProgs[activeIdx];
+          programTitle = activeProg.title;
+          programStartStr = formatMsTime(activeProg.start);
+          programEndStr = formatMsTime(activeProg.stop);
+          if (activeProg.stop > activeProg.start) {
+            progress = Math.min(100, Math.max(5, Math.round(((nowSec - activeProg.start) / (activeProg.stop - activeProg.start)) * 100)));
           }
+          if (normalizedProgs[activeIdx + 1]) {
+            nextProgramTitle = normalizedProgs[activeIdx + 1].title;
+            nextProgramStartStr = formatMsTime(normalizedProgs[activeIdx + 1].start);
+          }
+          schedule = normalizedProgs
+            .slice(Math.max(0, activeIdx - 1), activeIdx + 8)
+            .map(p => ({
+              startStr: formatMsTime(p.start),
+              stopStr: formatMsTime(p.stop),
+              title: p.title,
+              isNow: p.start <= nowSec && p.stop >= nowSec
+            }));
+        } else {
+          const futureIdx = normalizedProgs.findIndex(p => p.start > nowSec);
+          const sliceStart = futureIdx >= 0 ? futureIdx : Math.max(0, normalizedProgs.length - 6);
+          if (normalizedProgs[sliceStart]) {
+            nextProgramTitle = normalizedProgs[sliceStart].title;
+            nextProgramStartStr = formatMsTime(normalizedProgs[sliceStart].start);
+          }
+          schedule = normalizedProgs.slice(sliceStart, sliceStart + 8).map(p => ({
+            startStr: formatMsTime(p.start),
+            stopStr: formatMsTime(p.stop),
+            title: p.title,
+            isNow: false
+          }));
         }
       }
 
-      channels.push({
-        id: `ch-${channels.length + 1}`,
+      rawChannels.push({
+        id: `ch-${rawChannels.length + 1}`,
         name: currentName,
-        searchNorm: normSearchText(`${currentName} ${currentGroup} ${programTitle}`),
+        baseName,
+        quality,
+        searchNorm: normSearchText(`${currentName} ${baseName} ${currentGroup} ${programTitle} ${nextProgramTitle}`),
         key,
         group: currentGroup || 'TV Ao Vivo',
         logo: logoUrl,
         url: line,
         program: programTitle,
-        programEnd,
-        progress
+        programStart: programStartStr,
+        programEnd: programEndStr,
+        nextProgram: nextProgramTitle,
+        nextProgramStart: nextProgramStartStr,
+        progress,
+        schedule
       });
 
       currentName = '';
     }
   }
 
-  return channels;
+  // Agrupa variantes (4K, FHD, FHD ALT, HD, HD ALT, SD) por canal base
+  const groupedMap = new Map();
+  for (const ch of rawChannels) {
+    const gKey = ch.key || normKey(ch.name);
+    if (!groupedMap.has(gKey)) {
+      groupedMap.set(gKey, {
+        ...ch,
+        qualities: [{ label: ch.quality, name: ch.name, url: ch.url }]
+      });
+    } else {
+      const existing = groupedMap.get(gKey);
+      let label = ch.quality;
+      if (existing.qualities.some(q => q.label === label)) {
+        if (!existing.qualities.some(q => q.label === `${label} ALT`)) {
+          label = `${label} ALT`;
+        } else {
+          label = `${label} ${existing.qualities.length + 1}`;
+        }
+      }
+      existing.qualities.push({ label, name: ch.name, url: ch.url });
+      if (!existing.logo && ch.logo) existing.logo = ch.logo;
+      if ((!existing.schedule || existing.schedule.length === 0) && ch.schedule && ch.schedule.length > 0) {
+        existing.program = ch.program;
+        existing.programStart = ch.programStart;
+        existing.programEnd = ch.programEnd;
+        existing.nextProgram = ch.nextProgram;
+        existing.nextProgramStart = ch.nextProgramStart;
+        existing.progress = ch.progress;
+        existing.schedule = ch.schedule;
+      }
+    }
+  }
+
+  const qualityRank = { '4K': 1, 'FHD': 2, 'FHD ALT': 3, 'HD': 4, 'HD ALT': 5, 'SD': 6 };
+  const finalChannels = Array.from(groupedMap.values()).map(ch => {
+    ch.qualities.sort((a, b) => (qualityRank[a.label] || 9) - (qualityRank[b.label] || 9));
+    // Define FHD como padrão se existir, igual à captura
+    const defaultQ = ch.qualities.find(q => q.label === 'FHD') || ch.qualities[0];
+    if (defaultQ) {
+      ch.url = defaultQ.url;
+      ch.activeQuality = defaultQ.label;
+    }
+    return ch;
+  });
+
+  return finalChannels;
 }
 
 let cachedCatalog = null;
@@ -719,9 +873,17 @@ async function getFullCatalog() {
     return Number(b.year || 0) - Number(a.year || 0);
   };
 
+  for (const it of effectiveList) {
+    const metaTxt = `${it.title} ${it.category} ${(it.genres || []).join(' ')}`;
+    if (it.type !== 'anime' && /\banime(s)?\b/i.test(metaTxt)) {
+      it.type = 'anime';
+    }
+  }
+
   const sortedVod = [...effectiveList].sort(sortFn);
   const sortedFilmes = sortedVod.filter(i => i.type === 'filme');
   const sortedSeries = sortedVod.filter(i => i.type === 'serie');
+  const sortedAnimes = sortedVod.filter(i => i.type === 'anime');
   const withStreamCount = sortedVod.filter(i => i.url_dub || i.url_leg || (i.episodes && i.episodes.length > 0)).length;
 
   cachedCatalog = {
@@ -729,6 +891,7 @@ async function getFullCatalog() {
     totalVod: fichasList.length,
     totalFilmes: sortedFilmes.length,
     totalSeries: sortedSeries.length,
+    totalAnimes: sortedAnimes.length,
     totalStreams: withStreamCount,
     totalChannels: channels.length,
     allItems: sortedVod,
@@ -759,6 +922,7 @@ module.exports = async (req, res) => {
 
     const matchedFilmes = catalog.allFilmes.filter(matchFn).slice(0, 150);
     const matchedSeries = catalog.allSeries.filter(matchFn).slice(0, 150);
+    const matchedAnimes = (catalog.allAnimes || []).filter(matchFn).slice(0, 150);
 
     const matchedChannels = catalog.channels
       .filter(ch => {
@@ -770,7 +934,7 @@ module.exports = async (req, res) => {
     return res.status(200).json({
       query: rawQuery,
       totalStreams: catalog.totalStreams,
-      items: [...matchedFilmes, ...matchedSeries],
+      items: [...matchedFilmes, ...matchedSeries, ...matchedAnimes],
       channels: matchedChannels
     });
   }
@@ -783,8 +947,9 @@ module.exports = async (req, res) => {
     totalSeries: catalog.totalSeries,
     totalStreams: catalog.totalStreams,
     totalChannels: catalog.totalChannels,
-    items: catalog.allFilmes.slice(0, 1500),
-    series: catalog.allSeries.slice(0, 1500),
+    items: catalog.allFilmes.slice(0, 3500),
+    series: catalog.allSeries.slice(0, 3500),
+    animes: (catalog.allAnimes || []).slice(0, 3500),
     channels: catalog.channels
   });
 };

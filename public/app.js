@@ -2,6 +2,7 @@ let state = {
   user: null,
   token: localStorage.getItem('tvcampao_token') || '',
   tab: 'inicio',
+  selectedCategory: null,
   vod: [],
   channels: [],
   searchResultsVod: null,
@@ -32,6 +33,7 @@ const TAB_TITLES = {
   inicio: 'TvCampão',
   series: 'Séries',
   filmes: 'Filmes',
+  animes: 'Animes',
   aovivo: 'Ao vivo',
   esportes: 'Esportes',
   favoritos: 'Favoritos'
@@ -476,6 +478,7 @@ function resumeFromContinueWatching(cwEntry) {
 
 function switchTab(tab) {
   state.tab = tab;
+  state.selectedCategory = null;
   document.getElementById('headerTitle').textContent = TAB_TITLES[tab] || 'TvCampão';
 
   document.querySelectorAll('.b-tab').forEach(b => {
@@ -485,7 +488,7 @@ function switchTab(tab) {
     b.classList.toggle('active', b.dataset.tab === tab);
   });
 
-  document.getElementById('vodView').classList.toggle('hidden', !['inicio', 'series', 'filmes', 'favoritos'].includes(tab));
+  document.getElementById('vodView').classList.toggle('hidden', !['inicio', 'series', 'filmes', 'animes', 'favoritos'].includes(tab));
   document.getElementById('liveTvView').classList.toggle('hidden', tab !== 'aovivo');
   document.getElementById('sportsView').classList.toggle('hidden', tab !== 'esportes');
 
@@ -495,7 +498,7 @@ function switchTab(tab) {
 
 function renderCurrentTab() {
   if (!state.user) return;
-  if (['inicio', 'series', 'filmes', 'favoritos'].includes(state.tab)) {
+  if (['inicio', 'series', 'filmes', 'animes', 'favoritos'].includes(state.tab)) {
     renderVodView();
   } else if (state.tab === 'aovivo') {
     renderLiveTvView();
@@ -627,6 +630,183 @@ function isItemPlayable(item) {
   );
 }
 
+
+const VOD_CATEGORY_DEFS = [
+  {
+    id: 'lancamentos',
+    label: 'Lançamentos',
+    subtitle: 'recém-chegados ao catálogo',
+    match: item => ['2026', '2025'].includes(String(item.year || ''))
+  },
+  {
+    id: 'legendados',
+    label: 'Legendados',
+    subtitle: 'áudio original com legenda',
+    match: item => Boolean(item.url_leg) || (Array.isArray(item.episodes) && item.episodes.some(e => e.url_leg))
+  },
+  {
+    id: '4k',
+    label: '4K',
+    subtitle: 'alta definição e HDR',
+    match: item => /\b(4k|uhd|hdr)\b/i.test(`${item.title} ${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'acao',
+    label: 'Ação e aventura',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /a[cç][aã]o|aventura|action|adventure/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'comedia',
+    label: 'Comédia',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /com[eé]dia|comedy/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'drama',
+    label: 'Drama',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /drama/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'terror',
+    label: 'Terror e suspense',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /terror|horror|suspense|thriller|mist[eé]rio/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'animacao',
+    label: 'Animação e infantil',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /anima[cç][aã]o|infantil|fam[ií]lia|kids|animation|family/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'ficcao',
+    label: 'Ficção e fantasia',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /fic[cç][aã]o|fantasia|sci-fi|science fiction|fantasy/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'romance',
+    label: 'Romance',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /romance/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'crime',
+    label: 'Crime e policial',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /crime|policial|m[aá]fia/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'documentario',
+    label: 'Documentários',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /document[aá]rio|documentary/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'guerra',
+    label: 'Guerra e história',
+    subtitle: 'os mais vistos do gênero',
+    match: item => /guerra|war|hist[oó]ria|history|faroeste|western/i.test(`${item.category} ${(item.genres || []).join(' ')}`)
+  },
+  {
+    id: 'nacionais',
+    label: 'Nacionais',
+    subtitle: 'produções brasileiras',
+    match: item => /nacional|nacionais|brasil|brazil/i.test(`${item.title} ${item.category} ${(item.genres || []).join(' ')}`)
+  }
+];
+
+function buildCategoryBuckets(pool) {
+  const buckets = [];
+  const usedIds = new Set();
+
+  VOD_CATEGORY_DEFS.forEach(def => {
+    const matched = pool.filter(def.match);
+    if (matched.length > 0) {
+      buckets.push({
+        id: def.id,
+        label: def.label,
+        subtitle: def.subtitle,
+        items: matched
+      });
+      usedIds.add(def.id);
+    }
+  });
+
+  // Adiciona também quaisquer outras categorias dinâmicas presentes em fichas.txt que tenham vários títulos
+  const extraMap = new Map();
+  pool.forEach(item => {
+    (item.genres || [item.category]).forEach(g => {
+      const cleanG = String(g || '').trim();
+      if (!cleanG || /^(cat[aá]logo|geral|filmes|s[eé]ries)$/i.test(cleanG)) return;
+      const alreadyCovered = buckets.some(b => normText(b.label).includes(normText(cleanG)) || normText(cleanG).includes(normText(b.label)));
+      if (alreadyCovered) return;
+      if (!extraMap.has(cleanG)) extraMap.set(cleanG, []);
+      extraMap.get(cleanG).push(item);
+    });
+  });
+
+  Array.from(extraMap.entries())
+    .filter(([, list]) => list.length >= 6)
+    .sort((a, b) => b[1].length - a[1].length)
+    .slice(0, 8)
+    .forEach(([genreName, list]) => {
+      buckets.push({
+        id: `dyn_${normText(genreName)}`,
+        label: genreName,
+        subtitle: 'os mais vistos do gênero',
+        items: list
+      });
+    });
+
+  return buckets;
+}
+
+function renderCategoryFoldersGrid(container, buckets, unitLabel) {
+  if (!buckets.length) return;
+  const sec = document.createElement('div');
+  sec.className = 'category-folders-section';
+  sec.innerHTML = `<div class="category-folders-grid"></div>`;
+  const grid = sec.querySelector('.category-folders-grid');
+
+  buckets.forEach(bucket => {
+    const posters = bucket.items.filter(i => i.poster).slice(0, 4);
+    const tilesHtml = [0, 1, 2, 3]
+      .map(idx => {
+        const p = posters[idx];
+        return p
+          ? `<img src="${p.poster}" alt="" loading="lazy" onerror="this.outerHTML='<div class=\'cf-tile-empty\'></div>'">`
+          : `<div class="cf-tile-empty"></div>`;
+      })
+      .join('');
+
+    const card = document.createElement('div');
+    card.className = 'cat-folder-card';
+    card.innerHTML = `
+      <div class="cat-folder-collage">${tilesHtml}</div>
+      <div class="cat-folder-gradient"></div>
+      <div class="cat-folder-info">
+        <div class="cat-folder-name">${bucket.label}</div>
+        <div class="cat-folder-count">${bucket.items.length.toLocaleString('pt-BR')} ${unitLabel}</div>
+      </div>
+    `;
+    card.onclick = () => {
+      state.selectedCategory = {
+        id: bucket.id,
+        label: bucket.label,
+        tab: state.tab
+      };
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      renderVodView();
+    };
+    grid.appendChild(card);
+  });
+
+  container.appendChild(sec);
+}
+
 function renderVodView() {
   const container = document.getElementById('vodRows');
   container.innerHTML = '';
@@ -658,11 +838,16 @@ function renderVodView() {
     );
   }
 
+  const isAnimeItem = i =>
+    i.type === 'anime' || /\banime(s)?\b/i.test(`${i.title} ${i.category} ${(i.genres || []).join(' ')}`);
+
   let pool = basePool;
   if (state.tab === 'series') {
-    pool = pool.filter(i => i.type === 'serie');
+    pool = pool.filter(i => i.type === 'serie' && !isAnimeItem(i));
   } else if (state.tab === 'filmes') {
-    pool = pool.filter(i => i.type === 'filme');
+    pool = pool.filter(i => i.type === 'filme' && !isAnimeItem(i));
+  } else if (state.tab === 'animes') {
+    pool = pool.filter(isAnimeItem);
   } else if (state.tab === 'favoritos') {
     pool = pool.filter(i => isFav(i.id));
   }
@@ -675,7 +860,7 @@ function renderVodView() {
       return;
     }
 
-    const label = state.tab === 'series' ? 'Séries encontradas' : state.tab === 'filmes' ? 'Filmes encontrados' : 'Resultados encontrados';
+    const label = state.tab === 'series' ? 'Séries encontradas' : state.tab === 'filmes' ? 'Filmes encontrados' : state.tab === 'animes' ? 'Animes encontrados' : 'Resultados encontrados';
     const sub = state.isSearchingServer ? 'buscando mais títulos...' : `${pool.length} títulos`;
     renderVodSearchGrid(container, label, sub, pool);
     return;
@@ -708,16 +893,50 @@ function renderVodView() {
     Object.entries(byCat).slice(0, 6).forEach(([cat, list]) => {
       renderVodRow(container, cat, 'seleção do catálogo', list, false);
     });
-  } else if (state.tab === 'series') {
-    const cwSeries = state.continueWatching.filter(x => x.type === 'serie');
-    renderContinueRow(container, cwSeries);
-    renderVodRow(container, 'Top 10 séries da semana', 'em alta na lista', pool, true);
-    renderVodRow(container, 'Séries novas', 'as últimas que entraram na lista', pool.slice(10), false);
-  } else if (state.tab === 'filmes') {
-    const cwFilmes = state.continueWatching.filter(x => x.type === 'filme');
-    renderContinueRow(container, cwFilmes);
-    renderVodRow(container, 'Top 10 filmes da semana', 'em alta no catálogo', pool, true);
-    renderVodRow(container, 'Adicionados recentemente', 'filmes disponíveis', pool.slice(10), false);
+  } else if (state.tab === 'series' || state.tab === 'filmes' || state.tab === 'animes') {
+    const isSeries = state.tab === 'series';
+    const isAnimes = state.tab === 'animes';
+    const unitLabel = isAnimes ? 'animes' : (isSeries ? 'séries' : 'filmes');
+    const prefixLabel = isAnimes ? 'Animes' : (isSeries ? 'Séries' : 'Filmes');
+    const buckets = buildCategoryBuckets(pool);
+
+    if (state.selectedCategory && state.selectedCategory.tab === state.tab) {
+      const activeBucket = buckets.find(b => b.id === state.selectedCategory.id);
+      const list = activeBucket ? activeBucket.items : pool;
+
+      const bar = document.createElement('div');
+      bar.className = 'folder-active-bar';
+      bar.innerHTML = `
+        <button type="button" class="folder-back-btn">← Todas as categorias</button>
+        <span class="folder-active-meta">${list.length.toLocaleString('pt-BR')} ${unitLabel}</span>
+      `;
+      bar.querySelector('.folder-back-btn').onclick = () => {
+        state.selectedCategory = null;
+        renderVodView();
+      };
+      container.appendChild(bar);
+
+      renderVodSearchGrid(container, state.selectedCategory.label, `${list.length.toLocaleString('pt-BR')} ${unitLabel}`, list);
+      return;
+    }
+
+    const cwFiltered = state.continueWatching.filter(x =>
+      isAnimes ? isAnimeItem(x) : (x.type === (isSeries ? 'serie' : 'filme') && !isAnimeItem(x))
+    );
+    renderContinueRow(container, cwFiltered);
+    renderVodRow(container, `Top 10 ${unitLabel} da semana`, 'os mais assistidos da lista', pool, true);
+
+    renderCategoryFoldersGrid(container, buckets, unitLabel);
+
+    buckets.forEach(bucket => {
+      renderVodRow(
+        container,
+        `${prefixLabel}: ${bucket.label}`,
+        `${bucket.items.length.toLocaleString('pt-BR')} ${unitLabel} • ${bucket.subtitle}`,
+        bucket.items,
+        false
+      );
+    });
   } else {
     renderVodRow(container, `Favoritos de ${state.user.displayName}`, 'salvos no seu perfil', pool, false);
   }
@@ -1096,7 +1315,9 @@ function openChannelPlayer(ch) {
   state.currentMedia = { ...ch, type: 'canal', cleanTitle: ch.name, year: 'Ao Vivo', poster: ch.logo || '' };
   document.getElementById('playerAudioSwitch').classList.add('hidden');
   document.getElementById('episodesSection').classList.add('hidden');
+  updateChannelDetailUI(state.currentMedia);
   recordRecentWatched(state.currentMedia);
+  window.scrollTo({ top: 0, behavior: 'smooth' });
   startStream({
     id: ch.id,
     title: ch.name,
@@ -1115,7 +1336,16 @@ function startStream({ id, title, subtitle, url, altUrls = [] }) {
 
   document.getElementById('playerTitle').textContent = title;
   document.getElementById('playerSubtitle').textContent = subtitle;
-  document.getElementById('playerFavBtn').textContent = isFav(id) ? '♥' : '♡';
+  document.getElementById('hudChannelTitle').textContent = title;
+  document.getElementById('hudChannelGroup').textContent = subtitle;
+  const favBtn = document.getElementById('playerFavBtn');
+  favBtn.textContent = isFav(id) ? '♥' : '♡';
+  favBtn.classList.toggle('is-fav', isFav(id));
+  if (state.currentMedia && state.currentMedia.type !== 'canal') {
+    updateChannelDetailUI(state.currentMedia);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  showPlayerHud(true);
 
   overlay.classList.remove('hidden');
   statusBanner.classList.remove('hidden');
@@ -1186,8 +1416,26 @@ function startStream({ id, title, subtitle, url, altUrls = [] }) {
   if (!video) return;
   let lastSavedSec = 0;
 
+  video.addEventListener('play', () => {
+    const btn = document.getElementById('hudCenterPlayBtn');
+    if (btn) btn.textContent = '❚❚';
+    showPlayerHud(true);
+  });
+  video.addEventListener('pause', () => {
+    const btn = document.getElementById('hudCenterPlayBtn');
+    if (btn) btn.textContent = '▶';
+    showPlayerHud(false);
+  });
   video.addEventListener('timeupdate', () => {
     const cur = Math.floor(video.currentTime || 0);
+    if (isFinite(video.duration) && video.duration > 0) {
+      const r = document.getElementById('hudVodRange');
+      const cEl = document.getElementById('hudVodCurTime');
+      const dEl = document.getElementById('hudVodDurTime');
+      if (r) r.value = Math.round((video.currentTime / video.duration) * 100);
+      if (cEl) cEl.textContent = formatSeconds(video.currentTime);
+      if (dEl) dEl.textContent = formatSeconds(video.duration);
+    }
     if (Math.abs(cur - lastSavedSec) >= 5) {
       lastSavedSec = cur;
       savePlaybackProgress(video.currentTime, video.duration);
@@ -1308,8 +1556,16 @@ async function loadAllData(force = false) {
       const cat = await catRes.json();
       const baseItems = cat.items || [];
       const extraSeries = cat.series || [];
+      const extraAnimes = cat.animes || [];
       const seenKeys = new Set(baseItems.map(x => `${x.type}:${x.title}`));
       extraSeries.forEach(s => { if (!seenKeys.has(`${s.type}:${s.title}`)) baseItems.push(s); });
+      extraAnimes.forEach(a => {
+        const animeObj = { ...a, type: 'anime' };
+        if (!seenKeys.has(`anime:${animeObj.title}`)) {
+          seenKeys.add(`anime:${animeObj.title}`);
+          baseItems.push(animeObj);
+        }
+      });
       state.vod = baseItems;
       state.channels = cat.channels || [];
       state.dataLoaded = true;
@@ -1422,3 +1678,219 @@ document.querySelectorAll('#sportFilterPills .filter-pill').forEach(btn => {
 });
 
 initAuth();
+
+
+let _hudHideTimer = null;
+
+function showPlayerHud(autoHide = true) {
+  const hud = document.getElementById('playerHudOverlay');
+  if (!hud) return;
+  hud.classList.remove('hud-hidden');
+  clearTimeout(_hudHideTimer);
+  const video = document.getElementById('videoPlayer');
+  if (autoHide && video && !video.paused) {
+    _hudHideTimer = setTimeout(() => {
+      hud.classList.add('hud-hidden');
+    }, 3600);
+  }
+}
+
+function togglePlayerHud() {
+  const hud = document.getElementById('playerHudOverlay');
+  if (!hud) return;
+  if (hud.classList.contains('hud-hidden')) {
+    showPlayerHud(true);
+  } else {
+    hud.classList.add('hud-hidden');
+  }
+}
+
+function togglePlayPauseVideo() {
+  const video = document.getElementById('videoPlayer');
+  const btn = document.getElementById('hudCenterPlayBtn');
+  if (!video) return;
+  if (video.paused) {
+    video.play().catch(() => {});
+    if (btn) btn.textContent = '❚❚';
+    showPlayerHud(true);
+  } else {
+    video.pause();
+    if (btn) btn.textContent = '▶';
+    showPlayerHud(false);
+  }
+}
+
+function toggleMuteVideo() {
+  const video = document.getElementById('videoPlayer');
+  const btn = document.getElementById('hudMuteBtn');
+  if (!video) return;
+  video.muted = !video.muted;
+  if (btn) btn.textContent = video.muted ? '🔇' : '🔊';
+  showPlayerHud(true);
+}
+
+function seekVodBySlider(pctVal) {
+  const video = document.getElementById('videoPlayer');
+  if (!video || !isFinite(video.duration)) return;
+  video.currentTime = (Number(pctVal) / 100) * video.duration;
+}
+
+function toggleFullPlayerMode() {
+  const dock = document.getElementById('playerOverlay');
+  if (!dock) return;
+  dock.classList.toggle('expanded-full');
+}
+
+function toggleNativeFullscreen() {
+  const video = document.getElementById('videoPlayer');
+  const wrap = document.getElementById('videoBoxWrap');
+  if (!video) return;
+  if (video.webkitEnterFullscreen) {
+    video.webkitEnterFullscreen();
+    return;
+  }
+  if (!document.fullscreenElement && wrap && wrap.requestFullscreen) {
+    wrap.requestFullscreen().catch(() => {});
+  } else if (document.fullscreenElement && document.exitFullscreen) {
+    document.exitFullscreen().catch(() => {});
+  }
+}
+
+function renderChannelQualities(ch) {
+  const row = document.getElementById('channelQualityPills');
+  if (!row) return;
+  row.innerHTML = '';
+  const list = Array.isArray(ch.qualities) ? ch.qualities : [];
+  if (!list.length) return;
+
+  list.forEach(q => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = `q-pill-btn ${q.url === state.currentUrl ? 'active' : ''}`;
+    btn.textContent = q.label;
+    btn.onclick = () => {
+      ch.activeQuality = q.label;
+      ch.name = q.name || ch.name;
+      updateChannelDetailUI(ch);
+      startStream({
+        id: ch.id,
+        title: q.name || ch.name,
+        subtitle: `${ch.group} • ${q.label}`,
+        url: q.url
+      });
+      renderChannelQualities(ch);
+    };
+    row.appendChild(btn);
+  });
+}
+
+function updateChannelDetailUI(ch) {
+  const isLiveChannel = ch && ch.type === 'canal';
+  const liveBadge = document.getElementById('cdcLiveBadge');
+  const epgNowRow = document.getElementById('cdcEpgNowRow');
+  const epgNextRow = document.getElementById('cdcEpgNextRow');
+  const qRow = document.getElementById('channelQualityPills');
+  const guideBtn = document.getElementById('cdcGuideBtn');
+  const hudLiveRow = document.getElementById('hudLiveProgressRow');
+  const hudVodRow = document.getElementById('hudVodSeekRow');
+  const hudLivePill = document.getElementById('hudLivePill');
+  const logoBox = document.getElementById('cdcLogoBox');
+
+  if (liveBadge) liveBadge.classList.toggle('hidden', !isLiveChannel);
+  if (epgNowRow) epgNowRow.classList.toggle('hidden', !isLiveChannel);
+  if (epgNextRow) epgNextRow.classList.toggle('hidden', !isLiveChannel);
+  if (qRow) qRow.classList.toggle('hidden', !isLiveChannel);
+  if (guideBtn) guideBtn.classList.toggle('hidden', !isLiveChannel);
+  if (hudLiveRow) hudLiveRow.classList.toggle('hidden', !isLiveChannel);
+  if (hudVodRow) hudVodRow.classList.toggle('hidden', isLiveChannel);
+  if (hudLivePill) hudLivePill.classList.toggle('hidden', !isLiveChannel);
+
+  const initials = (ch.baseName || ch.name || ch.title || 'TV').slice(0, 4).toUpperCase();
+  if (logoBox) {
+    logoBox.innerHTML = ch.logo || ch.poster
+      ? `<img src="${ch.logo || ch.poster}" alt="" onerror="this.outerHTML='<span class=\'epg-logo-initials\'>${initials}</span>'">`
+      : `<span class="epg-logo-initials">${initials}</span>`;
+  }
+
+  const displayName = ch.name || ch.title || 'Canal';
+  const groupText = `♦ ${ch.group || ch.category || 'TV Ao Vivo'}`;
+  document.getElementById('hudChannelTitle').textContent = displayName;
+  document.getElementById('hudChannelGroup').textContent = groupText;
+  document.getElementById('playerTitle').textContent = displayName;
+  document.getElementById('playerSubtitle').textContent = groupText;
+
+  if (isLiveChannel) {
+    const progName = ch.program || 'Programação ao vivo';
+    const hoursLabel = ch.programStart && ch.programEnd ? `${ch.programStart} - ${ch.programEnd.replace('até ', '')}` : (ch.programEnd || '');
+    const pct = ch.progress || 45;
+
+    document.getElementById('hudProgTitle').textContent = progName;
+    document.getElementById('hudProgHours').textContent = hoursLabel;
+    document.getElementById('hudProgFill').style.width = `${pct}%`;
+
+    document.getElementById('cdcNowHour').textContent = ch.programStart || 'Agora';
+    document.getElementById('cdcNowTitle').textContent = progName;
+    document.getElementById('cdcMiniFill').style.width = `${pct}%`;
+
+    if (ch.nextProgram) {
+      document.getElementById('cdcNextHour').textContent = ch.nextProgramStart || 'A seguir';
+      document.getElementById('cdcNextTitle').textContent = `A seguir: ${ch.nextProgram}`;
+    } else {
+      document.getElementById('cdcNextHour').textContent = '';
+      document.getElementById('cdcNextTitle').textContent = 'A seguir: Programação normal';
+    }
+    renderChannelQualities(ch);
+  }
+}
+
+function openEpgGuideModal(channelOverride = null) {
+  const targetCh = channelOverride || (state.currentMedia && state.currentMedia.type === 'canal' ? state.currentMedia : null);
+  const modal = document.getElementById('epgGuideModal');
+  const titleEl = document.getElementById('epgModalTitle');
+  const subEl = document.getElementById('epgModalSub');
+  const listEl = document.getElementById('epgGuideList');
+  if (!modal || !listEl) return;
+
+  listEl.innerHTML = '';
+
+  if (targetCh && Array.isArray(targetCh.schedule) && targetCh.schedule.length > 0) {
+    titleEl.textContent = targetCh.name || targetCh.baseName;
+    subEl.textContent = `${targetCh.group || 'Programação'} • Grade de hoje`;
+    targetCh.schedule.forEach(item => {
+      const row = document.createElement('div');
+      row.className = `epg-guide-item ${item.isNow ? 'is-now' : ''}`;
+      row.innerHTML = `
+        <span class="epg-gi-time">${item.startStr}${item.stopStr ? ` - ${item.stopStr}` : ''}</span>
+        <span class="epg-gi-title">${item.title}</span>
+        ${item.isNow ? '<span class="epg-gi-now-tag">AGORA</span>' : ''}
+      `;
+      listEl.appendChild(row);
+    });
+  } else {
+    // Se não houver grade detalhada para o canal, mostra o que está passando agora em todos os canais principais
+    titleEl.textContent = targetCh ? (targetCh.name || 'Guia de Programação') : 'Guia de Programação Ao Vivo';
+    subEl.textContent = 'Programação atual nos canais';
+    const sample = state.channels.slice(0, 40);
+    sample.forEach(ch => {
+      const row = document.createElement('div');
+      row.className = 'epg-guide-item';
+      row.style.cursor = 'pointer';
+      row.innerHTML = `
+        <span class="epg-gi-time">${ch.baseName || ch.name}</span>
+        <span class="epg-gi-title">${ch.program || 'Ao vivo'} ${ch.nextProgram ? `• A seguir: ${ch.nextProgram}` : ''}</span>
+      `;
+      row.onclick = () => {
+        closeEpgGuideModal();
+        openChannelPlayer(ch);
+      };
+      listEl.appendChild(row);
+    });
+  }
+
+  modal.classList.remove('hidden');
+}
+
+function closeEpgGuideModal() {
+  const modal = document.getElementById('epgGuideModal');
+  if (modal) modal.classList.add('hidden');
+}
