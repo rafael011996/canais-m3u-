@@ -1,0 +1,6 @@
+{
+  "name": "portal-streaming-vercel",
+  "version": "10.0.0",
+  "private": true,
+  "type": "module"
+}
