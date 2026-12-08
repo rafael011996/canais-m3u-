@@ -1,6 +1,6 @@
 {
-  "name": "portal-streaming-vercel",
-  "version": "10.0.0",
+  "name": "tvcampao-portal",
+  "version": "11.0.0",
   "private": true,
-  "type": "module"
+  "description": "TvCampao - Portal de TV ao vivo, Esportes e VOD"
 }
