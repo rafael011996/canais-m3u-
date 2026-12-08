@@ -578,6 +578,126 @@ function loadLiveChannels() {
 let cachedCatalog = null;
 let cacheTime = 0;
 
+function attachM3uVodFallback(fichasMap, fichasList) {
+  const m3uCandidates = [
+    { file: findFile('filmes.m3u'), forceType: 'filme' },
+    { file: findFile('series.m3u'), forceType: 'serie' }
+  ];
+
+  for (const { file, forceType } of m3uCandidates) {
+    if (!file) continue;
+    let content = '';
+    try {
+      content = fs.readFileSync(file, 'utf8');
+    } catch (_) {
+      continue;
+    }
+    const lines = content.split(/\r?\n/);
+    let curTitle = '';
+    let curLogo = '';
+    let curGroup = '';
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      if (!line) continue;
+      if (line.startsWith('#EXTINF')) {
+        const logoM = line.match(/tvg-logo="([^"]*)"/i);
+        const groupM = line.match(/group-title="([^"]*)"/i);
+        curLogo = logoM ? logoM[1] : '';
+        curGroup = groupM ? groupM[1] : (forceType === 'serie' ? 'Séries' : 'Filmes');
+        const idx = line.lastIndexOf(',');
+        curTitle = idx >= 0 ? line.slice(idx + 1).trim() : '';
+      } else if (line.startsWith('http://') || line.startsWith('https://')) {
+        if (!curTitle) continue;
+        const isLeg = /\b(legendado|leg)\b/i.test(curTitle);
+        const epMatch = curTitle.match(/\bS(\d{1,2})E(\d{1,2})\b/i) || curTitle.match(/\bT(\d{1,2})E(\d{1,2})\b/i);
+        const baseName = curTitle
+          .replace(/\b[ST]\d{1,2}E\d{1,2}\b.*$/i, '')
+          .replace(/\[.*?\]/g, '')
+          .trim();
+        const key = normKey(baseName);
+        const type = epMatch ? 'serie' : forceType;
+
+        let item = fichasMap.get(`${type}:${key}`) || fichasMap.get(key);
+        if (!item) {
+          const yearM = baseName.match(/\((19\d{2}|20\d{2})\)/);
+          item = {
+            id: `${type}-${key || fichasList.length}`,
+            tmdbId: '',
+            title: baseName,
+            cleanTitle: baseName.replace(/\((19\d{2}|20\d{2})\)/g, '').trim() || baseName,
+            normTitleKey: key,
+            searchNorm: normSearchText(`${baseName} ${curGroup}`),
+            type,
+            year: yearM ? yearM[1] : '2026',
+            category: curGroup || 'Catálogo',
+            genres: [curGroup || 'Catálogo'],
+            poster: curLogo || '',
+            rating: '7.5',
+            popularity: 0,
+            trendingRank: 9999,
+            synopsis: `${baseName} disponível no catálogo TvCampão.`,
+            url_dub: '',
+            url_leg: '',
+            alt_urls: [],
+            episodes: []
+          };
+          if (key) {
+            fichasMap.set(`${type}:${key}`, item);
+            if (!fichasMap.has(key)) fichasMap.set(key, item);
+          }
+          fichasList.push(item);
+        }
+
+        if (!item.poster && curLogo) item.poster = curLogo;
+
+        if (epMatch) {
+          item.type = 'serie';
+          const epCode = `T${String(epMatch[1]).padStart(2, '0')}E${String(epMatch[2]).padStart(2, '0')}`;
+          let epObj = item.episodes.find(e => e.code === epCode);
+          if (!epObj) {
+            epObj = {
+              code: epCode,
+              title: `${item.cleanTitle} - ${epCode}`,
+              url: line,
+              url_dub: isLeg ? '' : line,
+              url_leg: isLeg ? line : '',
+              alt_urls: [line]
+            };
+            item.episodes.push(epObj);
+          } else {
+            if (isLeg && !epObj.url_leg) epObj.url_leg = line;
+            if (!isLeg && !epObj.url_dub) {
+              epObj.url_dub = line;
+              epObj.url = line;
+            }
+            if (!epObj.alt_urls.includes(line)) epObj.alt_urls.push(line);
+          }
+          if (!item.url_dub) item.url_dub = line;
+        } else {
+          if (isLeg) {
+            if (!item.url_leg) item.url_leg = line;
+          } else {
+            if (!item.url_dub) item.url_dub = line;
+          }
+          if (!item.url_dub && item.url_leg) item.url_dub = item.url_leg;
+          if (!item.alt_urls.includes(line)) item.alt_urls.push(line);
+        }
+
+        curTitle = '';
+      }
+    }
+  }
+}
+
+function hasPlayableStream(item) {
+  return Boolean(
+    (item.url_dub && item.url_dub.startsWith('http')) ||
+    (item.url_leg && item.url_leg.startsWith('http')) ||
+    (Array.isArray(item.episodes) && item.episodes.length > 0)
+  );
+}
+
 async function getFullCatalog() {
   const now = Date.now();
   if (cachedCatalog && now - cacheTime < 15 * 60 * 1000) {
@@ -586,21 +706,20 @@ async function getFullCatalog() {
 
   const { map: fichasMap, byTmdbId, list: fichasList } = loadFichas();
   attachCompactVodCatalog(fichasMap, fichasList);
+  attachM3uVodFallback(fichasMap, fichasList);
   const tmdbRanked = await enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList);
   const channels = loadLiveChannels();
 
-  const sortFn = (a, b) => {
-    const aHasStream = (a.url_dub || a.url_leg || (a.episodes && a.episodes.length > 0)) ? 1 : 0;
-    const bHasStream = (b.url_dub || b.url_leg || (b.episodes && b.episodes.length > 0)) ? 1 : 0;
-    if (aHasStream !== bHasStream) return bHasStream - aHasStream;
+  const playableList = fichasList.filter(hasPlayableStream);
+  const effectiveList = playableList.length > 0 ? playableList : fichasList;
 
+  const sortFn = (a, b) => {
     if (a.trendingRank !== b.trendingRank) return a.trendingRank - b.trendingRank;
     if (b.popularity !== a.popularity) return b.popularity - a.popularity;
-
     return Number(b.year || 0) - Number(a.year || 0);
   };
 
-  const sortedVod = [...fichasList].sort(sortFn);
+  const sortedVod = [...effectiveList].sort(sortFn);
   const sortedFilmes = sortedVod.filter(i => i.type === 'filme');
   const sortedSeries = sortedVod.filter(i => i.type === 'serie');
   const withStreamCount = sortedVod.filter(i => i.url_dub || i.url_leg || (i.episodes && i.episodes.length > 0)).length;

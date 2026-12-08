@@ -533,6 +533,16 @@ function renderVodSearchGrid(container, title, subtitle, items) {
   container.appendChild(sec);
 }
 
+function isItemPlayable(item) {
+  if (!item) return false;
+  if (item.type === 'canal') return Boolean(item.url);
+  return Boolean(
+    (item.url_dub && item.url_dub.startsWith('http')) ||
+    (item.url_leg && item.url_leg.startsWith('http')) ||
+    (Array.isArray(item.episodes) && item.episodes.length > 0)
+  );
+}
+
 function renderVodView() {
   const container = document.getElementById('vodRows');
   container.innerHTML = '';
@@ -540,7 +550,7 @@ function renderVodView() {
   const rawQ = state.search.trim();
   const hasQuery = normText(rawQ).length > 0;
 
-  let basePool = state.vod;
+  let basePool = state.vod.filter(isItemPlayable);
   if (hasQuery && Array.isArray(state.searchResultsVod)) {
     const merged = new Map();
     state.vod.forEach(item => {
@@ -557,7 +567,7 @@ function renderVodView() {
         merged.set(k, item);
       }
     });
-    basePool = Array.from(merged.values());
+    basePool = Array.from(merged.values()).filter(isItemPlayable);
   } else if (hasQuery) {
     basePool = state.vod.filter(i =>
       matchesSearch(`${i.title} ${i.category} ${(i.genres || []).join(' ')}`, rawQ)
