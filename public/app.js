@@ -693,6 +693,12 @@ function startStream({ id, title, subtitle, url, altUrls = [] }) {
 
 function closePlayer() {
   const video = document.getElementById('videoPlayer');
+  if (document.pictureInPictureElement) {
+    document.exitPictureInPicture().catch(() => {});
+  }
+  if (video && video.webkitPresentationMode === 'picture-in-picture') {
+    video.webkitSetPresentationMode('inline');
+  }
   video.pause();
   video.removeAttribute('src');
   if (state.hls) {
@@ -713,6 +719,46 @@ function promptDirectUrl() {
     });
   }
 }
+
+function togglePictureInPicture() {
+  const video = document.getElementById('videoPlayer');
+  if (!video) return;
+
+  // 1) Safari iOS / macOS WebKit
+  if (typeof video.webkitSupportsPresentationMode === 'function' && video.webkitSupportsPresentationMode('picture-in-picture')) {
+    const nextMode = video.webkitPresentationMode === 'picture-in-picture' ? 'inline' : 'picture-in-picture';
+    video.webkitSetPresentationMode(nextMode);
+    return;
+  }
+
+  // 2) Padrão W3C (Chrome, Edge, Safari recente)
+  if (document.pictureInPictureEnabled && !video.disablePictureInPicture) {
+    if (document.pictureInPictureElement) {
+      document.exitPictureInPicture().catch(() => {});
+    } else {
+      video.requestPictureInPicture().catch(() => {
+        showToast('Inicie a reprodução do vídeo antes de ativar o Picture-in-Picture.');
+      });
+    }
+    return;
+  }
+
+  showToast('Seu navegador não suporta Picture-in-Picture neste vídeo.');
+}
+
+(function bindPipListeners() {
+  const video = document.getElementById('videoPlayer');
+  if (!video) return;
+  const syncPipState = active => {
+    const btn = document.getElementById('playerPipBtn');
+    if (btn) btn.classList.toggle('active', Boolean(active));
+  };
+  video.addEventListener('enterpictureinpicture', () => syncPipState(true));
+  video.addEventListener('leavepictureinpicture', () => syncPipState(false));
+  video.addEventListener('webkitpresentationmodechanged', () => {
+    syncPipState(video.webkitPresentationMode === 'picture-in-picture');
+  });
+})();
 
 function openCastModal() {
   document.getElementById('castModal').classList.remove('hidden');

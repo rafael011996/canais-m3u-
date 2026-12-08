@@ -970,18 +970,31 @@ html, body {
   color: #fff;
 }
 
+.pip-header-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pip-header-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
 .player-extra-actions {
+  display: flex;
+  gap: 10px;
   padding: 16px;
 }
 
 .cast-action-btn {
-  width: 100%;
+  flex: 1;
   background: var(--surface);
   border: 1px solid var(--border);
   color: var(--text);
-  padding: 12px;
+  padding: 12px 10px;
   border-radius: 12px;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 700;
   cursor: pointer;
 }

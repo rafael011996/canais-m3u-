@@ -123,6 +123,11 @@
         <div id="playerTitle" class="p-title">Carregando...</div>
         <div id="playerSubtitle" class="p-sub">TvCampão • Ao Vivo</div>
       </div>
+      <button id="playerPipBtn" class="fav-toggle-btn pip-header-btn" title="Picture-in-Picture" onclick="togglePictureInPicture()">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <rect x="2" y="3" width="20" height="14" rx="2"/><rect x="11" y="10" width="9" height="6" rx="1" fill="currentColor"/>
+        </svg>
+      </button>
       <button id="playerFavBtn" class="fav-toggle-btn" onclick="toggleCurrentFavorite()">♡</button>
     </div>
 
@@ -146,6 +151,7 @@
     </div>
 
     <div class="player-extra-actions">
+      <button class="cast-action-btn pip-action-btn" onclick="togglePictureInPicture()">🖼️ Janela Flutuante (PiP)</button>
       <button class="cast-action-btn" onclick="openCastModal()">📺 Mandar pra TV / Copiar Link</button>
     </div>
   </div>
