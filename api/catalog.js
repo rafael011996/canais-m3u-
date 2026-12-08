@@ -39,8 +39,9 @@ function normKey(str) {
 function loadFichas() {
   const file = findFile('fichas.txt');
   const map = new Map();
+  const byTmdbId = new Map();
   const list = [];
-  if (!file) return { map, list };
+  if (!file) return { map, byTmdbId, list };
 
   const lines = fs.readFileSync(file, 'utf8').split(/\r?\n/);
   let posterBase = 'https://image.tmdb.org/t/p/w342';
@@ -78,6 +79,7 @@ function loadFichas() {
 
     const item = {
       id: tmdbId || normKey(titulo),
+      tmdbId: tmdbId || '',
       title: titulo,
       cleanTitle,
       type,
@@ -85,7 +87,9 @@ function loadFichas() {
       category: genres[0] || 'Geral',
       genres,
       poster,
-      rating: (7.2 + ((cleanTitle.length % 18) / 10)).toFixed(1),
+      rating: '7.5',
+      popularity: 0,
+      trendingRank: 9999,
       synopsis: `${cleanTitle} (${year}) — ${genres.join(', ')}. Disponível no catálogo TvCampão.`,
       url_dub: '',
       url_leg: '',
@@ -96,9 +100,14 @@ function loadFichas() {
     if (!map.has(key)) {
       map.set(key, item);
       list.push(item);
+      if (tmdbId) {
+        const idKey = `${type}:${tmdbId}`;
+        if (!byTmdbId.has(idKey)) byTmdbId.set(idKey, []);
+        byTmdbId.get(idKey).push(item);
+      }
     }
   }
-  return { map, list };
+  return { map, byTmdbId, list };
 }
 
 // Varre pasta vod/ ou filmes.m3u para vincular URLs reais aos títulos do fichas.txt
@@ -122,7 +131,7 @@ function attachVodStreams(fichasMap, fichasList) {
 
   let parsedStreams = 0;
   for (const filePath of m3uFiles) {
-    if (parsedStreams > 25000) break;
+    if (parsedStreams > 30000) break;
     let content = '';
     try {
       content = fs.readFileSync(filePath, 'utf8');
@@ -161,9 +170,10 @@ function attachVodStreams(fichasMap, fichasList) {
         const key = normKey(baseName);
         let item = fichasMap.get(key);
 
-        if (!item && fichasList.length < 3000) {
+        if (!item && fichasList.length < 3500) {
           item = {
             id: key || `vod-${parsedStreams}`,
+            tmdbId: '',
             title: baseName || currentName,
             cleanTitle: baseName || currentName,
             type: epMatch || /s[eé]rie/i.test(currentGroup) ? 'serie' : 'filme',
@@ -171,7 +181,9 @@ function attachVodStreams(fichasMap, fichasList) {
             category: currentGroup || 'VOD',
             genres: currentGroup ? [currentGroup] : ['VOD'],
             poster: currentLogo || '',
-            rating: '7.8',
+            rating: '7.5',
+            popularity: 0,
+            trendingRank: 9999,
             synopsis: `${baseName || currentName} disponível no catálogo TvCampão.`,
             url_dub: '',
             url_leg: '',
@@ -209,6 +221,96 @@ function attachVodStreams(fichasMap, fichasList) {
       }
     }
   }
+}
+
+// Busca ranking real de Trending / Popular no TMDB (via API key pública ou scraping leve da página oficial trending)
+// e cruza exclusivamente com os títulos que existem na pasta vod/ / fichas.txt
+async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
+  const apiKey = process.env.TMDB_API_KEY || '4ef0d7355d9ffb5151e987764708ce96';
+
+  const endpoints = [
+    { type: 'filme', url: `https://api.themoviedb.org/3/trending/movie/week?api_key=${apiKey}&language=pt-BR` },
+    { type: 'filme', url: `https://api.themoviedb.org/3/movie/popular?api_key=${apiKey}&language=pt-BR&page=1` },
+    { type: 'filme', url: `https://api.themoviedb.org/3/movie/popular?api_key=${apiKey}&language=pt-BR&page=2` },
+    { type: 'serie', url: `https://api.themoviedb.org/3/trending/tv/week?api_key=${apiKey}&language=pt-BR` },
+    { type: 'serie', url: `https://api.themoviedb.org/3/tv/popular?api_key=${apiKey}&language=pt-BR&page=1` },
+    { type: 'serie', url: `https://api.themoviedb.org/3/tv/popular?api_key=${apiKey}&language=pt-BR&page=2` }
+  ];
+
+  let rankCounter = 1;
+  let tmdbOnline = false;
+
+  await Promise.all(
+    endpoints.map(async (ep, epIdx) => {
+      try {
+        const resp = await fetch(ep.url, { signal: AbortSignal.timeout(4000) });
+        if (!resp.ok) return;
+        const data = await resp.json();
+        const results = data.results || [];
+        if (results.length > 0) tmdbOnline = true;
+
+        results.forEach((r, idx) => {
+          const tId = String(r.id || '');
+          const vote = r.vote_average ? Number(r.vote_average).toFixed(1) : null;
+          const pop = Number(r.popularity || 0);
+          const computedRank = epIdx * 30 + idx + 1;
+
+          // 1. Tenta cruzar pelo ID exato do TMDB presente na 3ª coluna do fichas.txt
+          const matchedById = byTmdbId.get(`${ep.type}:${tId}`) || [];
+          const candidates = [...matchedById];
+
+          // 2. Fallback pelo título normalizado caso o ID difira
+          const titlesToCheck = [r.title, r.name, r.original_title, r.original_name].filter(Boolean);
+          for (const t of titlesToCheck) {
+            const k = normKey(t);
+            if (k && fichasMap.has(k)) {
+              const found = fichasMap.get(k);
+              if (found.type === ep.type && !candidates.includes(found)) {
+                candidates.push(found);
+              }
+            }
+          }
+
+          for (const item of candidates) {
+            if (vote && Number(vote) > 0) item.rating = vote;
+            if (pop > item.popularity) item.popularity = pop;
+            if (computedRank < item.trendingRank) item.trendingRank = computedRank;
+            if (r.overview && r.overview.length > 20) item.synopsis = r.overview;
+            if (!item.poster && r.poster_path) {
+              item.poster = `https://image.tmdb.org/t/p/w342${r.poster_path}`;
+            }
+          }
+        });
+      } catch (_) {}
+    })
+  );
+
+  // Busca notas reais individuais dos top candidatos via ID do TMDB caso algum top ainda esteja sem nota real
+  const topCandidates = fichasList
+    .filter(i => (i.url_dub || i.url_leg) && i.tmdbId && i.trendingRank < 9999)
+    .sort((a, b) => a.trendingRank - b.trendingRank)
+    .slice(0, 20);
+
+  if (tmdbOnline && topCandidates.length > 0) {
+    await Promise.all(
+      topCandidates.map(async item => {
+        try {
+          const mediaPath = item.type === 'serie' ? 'tv' : 'movie';
+          const u = `https://api.themoviedb.org/3/${mediaPath}/${item.tmdbId}?api_key=${apiKey}&language=pt-BR`;
+          const resp = await fetch(u, { signal: AbortSignal.timeout(3000) });
+          if (!resp.ok) return;
+          const d = await resp.json();
+          if (d.vote_average && Number(d.vote_average) > 0) {
+            item.rating = Number(d.vote_average).toFixed(1);
+          }
+          if (d.popularity) item.popularity = Number(d.popularity);
+          if (d.overview && d.overview.length > 20) item.synopsis = d.overview;
+        } catch (_) {}
+      })
+    );
+  }
+
+  return tmdbOnline;
 }
 
 // Lê canais ao vivo de aovivo.m3u / canais.m3u / catalogo.txt + EPG (epg-leve.json / epg.json)
@@ -251,7 +353,6 @@ function loadLiveChannels() {
     } else if (line.startsWith('http://') || line.startsWith('https://')) {
       if (!currentName) continue;
 
-      // Filtra conteúdo adulto da listagem principal
       if (/adulto|xxx|\+18|porn|sexo/i.test(currentGroup) || /adulto|xxx|\+18/i.test(currentName)) {
         currentName = '';
         continue;
@@ -266,7 +367,6 @@ function loadLiveChannels() {
         }
       }
 
-      // Busca programa atual no EPG se disponível
       let programTitle = currentGroup || 'Programação ao vivo';
       let programEnd = '';
       let progress = 45;
@@ -316,27 +416,41 @@ let cacheTime = 0;
 
 module.exports = async (req, res) => {
   res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate=600');
+  res.setHeader('Cache-Control', 's-maxage=600, stale-while-revalidate=1200');
 
   const now = Date.now();
-  if (cachedResponse && now - cacheTime < 5 * 60 * 1000) {
+  if (cachedResponse && now - cacheTime < 15 * 60 * 1000) {
     return res.status(200).json(cachedResponse);
   }
 
-  const { map: fichasMap, list: fichasList } = loadFichas();
+  const { map: fichasMap, byTmdbId, list: fichasList } = loadFichas();
   attachVodStreams(fichasMap, fichasList);
+  const tmdbRanked = await enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList);
   const channels = loadLiveChannels();
 
-  // Prioriza itens que têm pôster + stream real, mantendo também o catálogo completo
-  const withStream = fichasList.filter(i => i.url_dub || i.url_leg);
-  const withoutStream = fichasList.filter(i => !i.url_dub && !i.url_leg);
-  const orderedVod = [...withStream, ...withoutStream].slice(0, 1200);
+  // Ordena priorizando:
+  // 1) Títulos que possuem stream ativo na pasta vod/ / filmes.m3u
+  // 2) Posição no Trending/Popular do TMDB (trendingRank menor vem primeiro)
+  // 3) Ano mais recente como critério de desempate
+  const sortedVod = [...fichasList].sort((a, b) => {
+    const aHasStream = (a.url_dub || a.url_leg) ? 1 : 0;
+    const bHasStream = (b.url_dub || b.url_leg) ? 1 : 0;
+    if (aHasStream !== bHasStream) return bHasStream - aHasStream;
+
+    if (a.trendingRank !== b.trendingRank) return a.trendingRank - b.trendingRank;
+    if (b.popularity !== a.popularity) return b.popularity - a.popularity;
+
+    return Number(b.year || 0) - Number(a.year || 0);
+  });
+
+  const withStreamCount = sortedVod.filter(i => i.url_dub || i.url_leg).length;
 
   cachedResponse = {
+    tmdbRanked,
     totalVod: fichasList.length,
-    totalStreams: withStream.length,
+    totalStreams: withStreamCount,
     totalChannels: channels.length,
-    items: orderedVod,
+    items: sortedVod.slice(0, 1200),
     channels
   };
   cacheTime = now;

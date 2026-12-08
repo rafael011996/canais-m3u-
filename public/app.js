@@ -162,8 +162,8 @@ function renderVodView() {
   if (state.tab === 'inicio') {
     const filmes = pool.filter(i => i.type === 'filme');
     const series = pool.filter(i => i.type === 'serie');
-    renderVodRow(container, 'Top 10 filmes da semana', 'em alta no catálogo TvCampão', filmes, true);
-    renderVodRow(container, 'Top 10 séries da semana', 'as mais assistidas da lista', series.length ? series : filmes.slice(10), true);
+    renderVodRow(container, 'Top 10 filmes da semana', 'em alta no mundo, dos que a lista tem', filmes, true);
+    renderVodRow(container, 'Top 10 séries da semana', 'em alta no mundo, das que a lista tem', series.length ? series : filmes.slice(10), true);
 
     const byCat = {};
     pool.forEach(item => {
