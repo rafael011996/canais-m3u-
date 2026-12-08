@@ -11,6 +11,35 @@
   <script src="https://cdn.jsdelivr.net/npm/hls.js@1.5.15/dist/hls.min.js"></script>
 </head>
 <body>
+  <!-- TELA DE LOGIN -->
+  <div id="loginScreen" class="login-screen">
+    <div class="login-card">
+      <div class="login-brand">
+        <span class="login-play">▶</span>
+        <span class="login-title">TvCampão</span>
+      </div>
+      <p class="login-subtitle">Entre com seu perfil para sincronizar seu histórico, favoritos e continuar de onde parou.</p>
+
+      <form id="loginForm" class="login-form" onsubmit="submitLogin(event)">
+        <div class="login-field">
+          <label for="loginUsername">Usuário</label>
+          <input id="loginUsername" type="text" placeholder="Digite seu login" autocomplete="username" autocapitalize="none" required />
+        </div>
+
+        <div class="login-field">
+          <label for="loginPassword">Senha</label>
+          <input id="loginPassword" type="password" placeholder="Digite sua senha" autocomplete="current-password" required />
+        </div>
+
+        <div id="loginErrorMsg" class="login-error hidden"></div>
+
+        <button id="loginSubmitBtn" type="submit" class="login-submit-btn">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- APP SHELL (OCULTO ATÉ LOGAR) -->
+  <div id="appShell" class="hidden">
   <!-- TOP HEADER (Mobile & Desktop) -->
   <header class="app-header">
     <div class="header-top-row">
@@ -41,9 +70,20 @@
             <path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/>
           </svg>
         </button>
-        <div class="avatar-pill" title="Rafael">
-          <span class="avatar-letter">R</span>
-          <span class="avatar-chevron">⌄</span>
+        <div class="profile-menu-wrap">
+          <button id="avatarPillBtn" type="button" class="avatar-pill" onclick="toggleProfileMenu()">
+            <span id="avatarLetter" class="avatar-letter">R</span>
+            <span id="avatarName" class="avatar-name-label">Rafael</span>
+            <span class="avatar-chevron">⌄</span>
+          </button>
+          <div id="profileDropdown" class="profile-dropdown hidden">
+            <div class="pd-header">
+              <div id="pdUserTitle" class="pd-name">Rafael</div>
+              <div id="pdUserHandle" class="pd-handle">@rabarreto</div>
+            </div>
+            <button type="button" class="pd-item" onclick="clearUserHistoryPrompt()">🧹 Limpar histórico</button>
+            <button type="button" class="pd-item danger" onclick="logoutUser()">🚪 Sair da conta</button>
+          </div>
         </div>
       </div>
     </div>
@@ -56,6 +96,7 @@
         <input id="globalSearch" type="search" placeholder="Buscar filmes, séries e canais" autocomplete="off" />
         <button id="clearSearchBtn" class="clear-search-btn hidden" type="button" onclick="clearGlobalSearch()" aria-label="Limpar busca">✕</button>
       </div>
+      <div id="searchHistoryBar" class="search-history-bar hidden"></div>
     </div>
   </header>
 
@@ -197,6 +238,7 @@
     </button>
   </nav>
 
+  </div><!-- /#appShell -->
   <div id="toast" class="toast hidden"></div>
   <script src="/app.js"></script>
 </body>
