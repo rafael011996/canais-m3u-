@@ -13,6 +13,8 @@ let state = {
   favorites: JSON.parse(localStorage.getItem('tvcampao_favs') || '[]'),
   currentMedia: null,
   currentUrl: '',
+  altUrls: [],
+  altIndex: 0,
   hls: null
 };
 
@@ -434,11 +436,13 @@ function openMediaPlayer(item) {
       b.onclick = () => {
         document.querySelectorAll('.ep-btn').forEach(x => x.classList.remove('active'));
         b.classList.add('active');
+        const epUrl = ep.url_dub || ep.url || ep.url_leg;
         startStream({
           id: item.id,
           title: `${item.cleanTitle} — ${ep.code}`,
           subtitle: ep.title,
-          url: ep.url
+          url: epUrl,
+          altUrls: ep.alt_urls || []
         });
       };
       epGrid.appendChild(b);
@@ -468,11 +472,13 @@ function openMediaPlayer(item) {
     return;
   }
 
+  const firstEp = targetItem.episodes && targetItem.episodes[0];
   startStream({
-    id: item.id,
-    title: item.title,
-    subtitle: `${item.year} • ${item.category}`,
-    url: streamUrl
+    id: targetItem.id,
+    title: targetItem.title,
+    subtitle: firstEp ? `${targetItem.year} • ${firstEp.code}` : `${targetItem.year} • ${targetItem.category}`,
+    url: streamUrl,
+    altUrls: (firstEp && firstEp.alt_urls) || targetItem.alt_urls || []
   });
 }
 
@@ -503,8 +509,10 @@ function openChannelPlayer(ch) {
   });
 }
 
-function startStream({ id, title, subtitle, url }) {
+function startStream({ id, title, subtitle, url, altUrls = [] }) {
   state.currentUrl = url;
+  state.altUrls = Array.isArray(altUrls) ? altUrls : [];
+  state.altIndex = Math.max(0, state.altUrls.indexOf(url));
   const overlay = document.getElementById('playerOverlay');
   const video = document.getElementById('videoPlayer');
   const statusBanner = document.getElementById('playerStatusBanner');
@@ -541,6 +549,24 @@ function startStream({ id, title, subtitle, url }) {
     });
     state.hls = hls;
   } else {
+    video.onerror = () => {
+      const nextIdx = state.altIndex + 1;
+      if (state.altUrls && nextIdx < state.altUrls.length) {
+        state.altIndex = nextIdx;
+        const nextUrl = state.altUrls[nextIdx];
+        state.currentUrl = nextUrl;
+        statusBanner.classList.remove('hidden');
+        statusBanner.textContent = `Tentando servidor alternativo (${nextIdx + 1}/${state.altUrls.length})...`;
+        video.src = nextUrl;
+        video.play().catch(() => {});
+      } else {
+        statusBanner.classList.remove('hidden');
+        statusBanner.textContent = 'Não foi possível reproduzir este link no navegador (tente Copiar Link para VLC/Outplayer).';
+      }
+    };
+    video.onloadeddata = () => {
+      statusBanner.classList.add('hidden');
+    };
     video.src = url;
     video.play().catch(() => {});
     statusBanner.classList.add('hidden');

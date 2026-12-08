@@ -8,7 +8,7 @@ function findFile(filename) {
     path.join('/var/task', filename)
   ];
   for (const p of candidates) {
-    if (fs.existsSync(p)) return p;
+    if (fs.existsSync(p) && fs.statSync(p).isFile()) return p;
   }
   return null;
 }
@@ -25,23 +25,19 @@ function findDir(dirname) {
   return null;
 }
 
-// Varredura recursiva na pasta vod/ para ler também subpastas (vod/series/, vod/filmes/, etc.)
-function walkFilesRecursive(dirPath, acc = []) {
+function walkAllFilesRecursive(dirPath, acc = []) {
   try {
     const entries = fs.readdirSync(dirPath, { withFileTypes: true });
     for (const entry of entries) {
       const fullPath = path.join(dirPath, entry.name);
       if (entry.isDirectory()) {
-        walkFilesRecursive(fullPath, acc);
+        walkAllFilesRecursive(fullPath, acc);
       } else if (entry.isFile()) {
-        const lower = entry.name.toLowerCase();
-        if (lower.endsWith('.m3u') || lower.endsWith('.m3u8') || lower.endsWith('.txt')) {
-          acc.push({
-            filePath: fullPath,
-            fileName: lower,
-            relPath: fullPath.toLowerCase()
-          });
-        }
+        acc.push({
+          filePath: fullPath,
+          fileName: entry.name.toLowerCase(),
+          relPath: fullPath.toLowerCase()
+        });
       }
     }
   } catch (_) {}
@@ -69,25 +65,6 @@ function normSearchText(str) {
     .trim();
 }
 
-function extractBaseSeriesTitle(rawName) {
-  let s = String(rawName || '')
-    .replace(/\[.*?\]/g, ' ')
-    .replace(/\((19\d{2}|20\d{2})\)/g, ' ');
-
-  // Remove padrões de temporada/episódio mesmo quando precedidos de hífen, dois-pontos ou barra
-  s = s
-    .replace(/[-–—:|/]*\s*\bS\d{1,2}\s*[-–—:.]?\s*E\d{1,3}.*$/i, '')
-    .replace(/[-–—:|/]*\s*\bT\d{1,2}\s*[-–—:.]?\s*E\d{1,3}.*$/i, '')
-    .replace(/[-–—:|/]*\s*\b\d{1,2}\s*[xX]\s*\d{1,3}.*$/i, '')
-    .replace(/[-–—:|/]*\s*\b(?:Temporada|Season|Temp)\s*\d{1,2}.*$/i, '')
-    .replace(/[-–—:|/]*\s*\b(?:Epis[oó]dio|Episode|Ep\.?)\s*\d{1,3}.*$/i, '')
-    .replace(/[-–—:|/\s]+$/g, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-
-  return s || String(rawName || '').trim();
-}
-
 function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
   const t = String(tipoRaw || '')
     .toLowerCase()
@@ -102,7 +79,7 @@ function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
   return false;
 }
 
-// Lê fichas.txt no formato TSV real: tipo \t título \t id \t pôster \t gêneros
+// Lê fichas.txt: tipo \t título \t id \t pôster \t gêneros
 function loadFichas() {
   const file = findFile('fichas.txt');
   const map = new Map();
@@ -163,6 +140,7 @@ function loadFichas() {
       synopsis: `${cleanTitle} (${year}) — ${genres.join(', ')}. Disponível no catálogo TvCampão.`,
       url_dub: '',
       url_leg: '',
+      alt_urls: [],
       episodes: []
     };
 
@@ -181,19 +159,93 @@ function loadFichas() {
   return { map, byTmdbId, list };
 }
 
-// Varre pasta vod/ (recursivamente) e playlists raiz para vincular URLs reais aos títulos
-function attachVodStreams(fichasMap, fichasList) {
+// Lê o mapa de servidores (base: 19 https://nixplay.lat/series/saimo-vods/221097/)
+function loadServerBases(vodFiles) {
+  const bases = new Map();
+  const candidates = [
+    findFile('indice.txt'),
+    findFile('indice'),
+    findFile('_indice.txt'),
+    findFile('vod/indice.txt'),
+    findFile('vod/indice'),
+    findFile('vod/_indice.txt'),
+    ...vodFiles.map(f => f.filePath)
+  ].filter(Boolean);
+
+  const visited = new Set();
+  for (const fp of candidates) {
+    if (visited.has(fp)) continue;
+    visited.add(fp);
+    let content = '';
+    try {
+      content = fs.readFileSync(fp, 'utf8');
+    } catch (_) {
+      continue;
+    }
+    const lines = content.split(/\r?\n/);
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      const m = line.match(/^base:\s*(\d+)\s+(https?:\/\/\S+)/i);
+      if (m) {
+        const id = m[1];
+        let baseUrl = m[2].trim();
+        if (!baseUrl.endsWith('/')) baseUrl += '/';
+        bases.set(id, baseUrl);
+      }
+    }
+    if (bases.size > 0 && (fp.endsWith('indice') || fp.endsWith('indice.txt'))) {
+      break;
+    }
+  }
+  return bases;
+}
+
+// Converte "19:1100/1/1,23:355071,21:208429" em lista ordenada de URLs completas
+function resolveServerLinks(specStr, serverBases) {
+  if (!specStr) return [];
+  const pairs = String(specStr).split(',').map(s => s.trim()).filter(Boolean);
+  const resolved = [];
+
+  for (const pair of pairs) {
+    if (pair.startsWith('http://') || pair.startsWith('https://')) {
+      resolved.push({ url: pair, score: pair.startsWith('https://') ? 10 : 5 });
+      continue;
+    }
+    const colonIdx = pair.indexOf(':');
+    if (colonIdx <= 0) continue;
+    const srvId = pair.slice(0, colonIdx).trim();
+    let mediaPath = pair.slice(colonIdx + 1).trim();
+    const base = serverBases.get(srvId);
+    if (!base || !mediaPath) continue;
+    if (base.includes('desativado.invalid')) continue;
+
+    if (!/\.(mp4|m3u8|mkv|avi|ts)(\?.*)?$/i.test(mediaPath)) {
+      mediaPath += '.mp4';
+    }
+    const fullUrl = `${base}${mediaPath.replace(/^\//, '')}`;
+
+    // Prioriza servidores HTTPS / estáveis (ex: nixplay.lat, 4t75eg.cloud)
+    let score = 5;
+    if (fullUrl.startsWith('https://')) score += 4;
+    if (fullUrl.includes('nixplay.lat')) score += 3;
+    if (fullUrl.includes('4t75eg.cloud')) score += 2;
+    resolved.push({ url: fullUrl, score });
+  }
+
+  resolved.sort((a, b) => b.score - a.score);
+  return resolved.map(r => r.url);
+}
+
+// Lê os arquivos fatiados da pasta vod/ no formato @Título + linhas TSV
+function attachCompactVodCatalog(fichasMap, fichasList) {
   const vodDir = findDir('vod');
-  const m3uFiles = vodDir ? walkFilesRecursive(vodDir) : [];
+  const vodFiles = vodDir ? walkAllFilesRecursive(vodDir) : [];
+  const serverBases = loadServerBases(vodFiles);
 
-  const rootFilmes = findFile('filmes.m3u');
-  if (rootFilmes) m3uFiles.push({ filePath: rootFilmes, fileName: 'filmes.m3u', relPath: 'filmes.m3u' });
+  if (serverBases.size === 0 || vodFiles.length === 0) return;
 
-  const rootSeries = findFile('series.m3u');
-  if (rootSeries) m3uFiles.push({ filePath: rootSeries, fileName: 'series.m3u', relPath: 'series.m3u' });
-
-  let parsedStreams = 0;
-  for (const { filePath, fileName, relPath } of m3uFiles) {
+  for (const { filePath, fileName } of vodFiles) {
+    if (fileName === 'indice' || fileName === 'indice.txt' || fileName === '_indice.txt') continue;
     let content = '';
     try {
       content = fs.readFileSync(filePath, 'utf8');
@@ -201,59 +253,52 @@ function attachVodStreams(fichasMap, fichasList) {
       continue;
     }
 
-    const fileIsSerieHint = /serie|series|novela|anime|dorama|temporada/i.test(relPath || fileName);
     const lines = content.split(/\r?\n/);
-    let currentName = '';
-    let currentLogo = '';
-    let currentGroup = '';
+    let currentItem = null;
 
     for (let i = 0; i < lines.length; i++) {
-      const line = lines[i].trim();
-      if (!line) continue;
+      const raw = lines[i];
+      const line = raw.trim();
+      if (!line || line.startsWith('base:')) continue;
 
-      if (line.startsWith('#EXTINF')) {
-        const logoM = line.match(/tvg-logo="([^"]*)"/i);
-        const groupM = line.match(/group-title="([^"]*)"/i);
-        currentLogo = logoM ? logoM[1] : '';
-        currentGroup = groupM ? groupM[1] : '';
-        const commaIdx = line.lastIndexOf(',');
-        currentName = commaIdx >= 0 ? line.slice(commaIdx + 1).trim() : '';
-      } else if (line.startsWith('http://') || line.startsWith('https://')) {
-        if (!currentName) continue;
-        parsedStreams++;
+      // Cabeçalho de título: @Nome do Título 	 Ano [	 dub/leg 	 18:12345,...]
+      if (line.startsWith('@')) {
+        const parts = raw.slice(1).split('\t');
+        const title = (parts[0] || '').trim();
+        const year = (parts[1] || '').trim() || '2026';
+        const inlineAudio = (parts[2] || '').trim().toLowerCase();
+        const inlineLinks = (parts[3] || '').trim();
 
-        const isLeg = /\[L\]|\bLEG\b|LEGENDADO/i.test(currentName);
-        const epMatch = currentName.match(/S(\d{1,2})\s*[-–:.]?\s*E(\d{1,3})|(\d{1,2})\s*[xX]\s*(\d{1,3})|T(\d{1,2})\s*[-–:.]?\s*E(\d{1,3})|(?:Epis[oó]dio|Episode|Ep\.?)\s*(\d{1,3})/i);
-        const isSerieStream = Boolean(
-          epMatch ||
-          fileIsSerieHint ||
-          /s[eé]rie|series|novela|anime|dorama|temporada/i.test(currentGroup)
-        );
+        if (!title) {
+          currentItem = null;
+          continue;
+        }
 
-        const baseName = extractBaseSeriesTitle(currentName);
-        const key = normKey(baseName);
-        const targetType = isSerieStream ? 'serie' : 'filme';
+        const key = normKey(title);
+        const isInlineMovie = Boolean(inlineLinks);
+        const targetType = isInlineMovie ? 'filme' : 'serie';
+
         let item = fichasMap.get(`${targetType}:${key}`) || fichasMap.get(key);
-
         if (!item) {
           item = {
-            id: `${targetType}-${key || parsedStreams}`,
+            id: `${targetType}-${key || fichasList.length}`,
             tmdbId: '',
-            title: baseName || currentName,
-            cleanTitle: baseName || currentName,
+            title: year && !title.includes(year) ? `${title} (${year})` : title,
+            cleanTitle: title,
             normTitleKey: key,
-            searchNorm: normSearchText(`${baseName || currentName} ${currentGroup}`),
+            searchNorm: normSearchText(`${title} ${year}`),
             type: targetType,
-            year: '2026',
-            category: currentGroup || (isSerieStream ? 'Séries' : 'Filmes'),
-            genres: currentGroup ? [currentGroup] : [isSerieStream ? 'Séries' : 'Filmes'],
-            poster: currentLogo || '',
+            year,
+            category: isInlineMovie ? 'Filmes' : 'Séries',
+            genres: [isInlineMovie ? 'Filmes' : 'Séries'],
+            poster: '',
             rating: '7.5',
             popularity: 0,
             trendingRank: 9999,
-            synopsis: `${baseName || currentName} disponível no catálogo TvCampão.`,
+            synopsis: `${title} (${year}) disponível no catálogo TvCampão.`,
             url_dub: '',
             url_leg: '',
+            alt_urls: [],
             episodes: []
           };
           if (key) {
@@ -263,43 +308,86 @@ function attachVodStreams(fichasMap, fichasList) {
           fichasList.push(item);
         }
 
-        if (item) {
-          if (isSerieStream) item.type = 'serie';
-          if (!item.poster && currentLogo) item.poster = currentLogo;
+        if (year && item.year === '2026') item.year = year;
+        currentItem = item;
 
-          if (epMatch) {
-            item.type = 'serie';
-            const s = epMatch[1] || epMatch[3] || epMatch[5] || '1';
-            const e = epMatch[2] || epMatch[4] || epMatch[6] || epMatch[7] || '1';
-            const epLabel = `T${String(s).padStart(2, '0')}E${String(e).padStart(2, '0')}`;
-            if (!item.episodes.some(x => x.code === epLabel)) {
-              item.episodes.push({
-                code: epLabel,
-                title: currentName,
-                url: line
-              });
-            }
-            if (!item.url_dub) item.url_dub = line;
-          } else {
-            if (isLeg) {
-              if (!item.url_leg) item.url_leg = line;
+        if (inlineLinks) {
+          item.type = 'filme';
+          const urls = resolveServerLinks(inlineLinks, serverBases);
+          if (urls.length > 0) {
+            if (inlineAudio === 'leg') {
+              if (!item.url_leg) item.url_leg = urls[0];
             } else {
-              if (!item.url_dub) item.url_dub = line;
+              if (!item.url_dub) item.url_dub = urls[0];
             }
             if (!item.url_dub && item.url_leg) item.url_dub = item.url_leg;
+            item.alt_urls = Array.from(new Set([...(item.alt_urls || []), ...urls])).slice(0, 6);
           }
         }
-        currentName = '';
+        continue;
+      }
+
+      if (!currentItem) continue;
+
+      const parts = raw.split('\t');
+      // Linha de episódio: Temporada 	 Episódio 	 dub/leg 	 19:1100/1/1,23:355071...
+      if (parts.length >= 4 && /^\d+$/.test(parts[0].trim()) && /^\d+$/.test(parts[1].trim())) {
+        const season = parts[0].trim();
+        const episode = parts[1].trim();
+        const audio = (parts[2] || 'dub').trim().toLowerCase();
+        const linksSpec = (parts[3] || '').trim();
+        const urls = resolveServerLinks(linksSpec, serverBases);
+
+        if (urls.length > 0) {
+          currentItem.type = 'serie';
+          const epCode = `T${String(season).padStart(2, '0')}E${String(episode).padStart(2, '0')}`;
+          const existingEp = currentItem.episodes.find(e => e.code === epCode);
+
+          if (!existingEp) {
+            currentItem.episodes.push({
+              code: epCode,
+              title: `${currentItem.cleanTitle} - ${epCode} (${audio === 'leg' ? 'Legendado' : 'Dublado'})`,
+              url: urls[0],
+              url_dub: audio === 'leg' ? '' : urls[0],
+              url_leg: audio === 'leg' ? urls[0] : '',
+              alt_urls: urls.slice(0, 5)
+            });
+          } else {
+            if (audio === 'leg' && !existingEp.url_leg) existingEp.url_leg = urls[0];
+            if (audio !== 'leg' && !existingEp.url_dub) {
+              existingEp.url_dub = urls[0];
+              existingEp.url = urls[0];
+            }
+            existingEp.alt_urls = Array.from(new Set([...(existingEp.alt_urls || []), ...urls])).slice(0, 5);
+          }
+
+          if (!currentItem.url_dub) currentItem.url_dub = urls[0];
+        }
+      } else if (parts.length >= 2 && /^(dub|leg)$/i.test(parts[0].trim())) {
+        // Linha alternativa de filme abaixo do @Título: dub 	 18:12345,22:67890
+        const audio = parts[0].trim().toLowerCase();
+        const linksSpec = (parts[1] || '').trim();
+        const urls = resolveServerLinks(linksSpec, serverBases);
+        if (urls.length > 0) {
+          currentItem.type = 'filme';
+          if (audio === 'leg') {
+            if (!currentItem.url_leg) currentItem.url_leg = urls[0];
+          } else {
+            if (!currentItem.url_dub) currentItem.url_dub = urls[0];
+          }
+          if (!currentItem.url_dub && currentItem.url_leg) currentItem.url_dub = currentItem.url_leg;
+          currentItem.alt_urls = Array.from(new Set([...(currentItem.alt_urls || []), ...urls])).slice(0, 6);
+        }
       }
     }
   }
 
-  // Ordena episódios dentro de cada série (T01E01, T01E02...)
   for (const item of fichasList) {
     if (item.episodes && item.episodes.length > 1) {
       item.episodes.sort((a, b) => a.code.localeCompare(b.code));
-      if (!item.url_dub && item.episodes[0]) {
-        item.url_dub = item.episodes[0].url;
+      if (item.episodes[0]) {
+        item.url_dub = item.episodes[0].url_dub || item.episodes[0].url;
+        if (item.episodes[0].url_leg) item.url_leg = item.episodes[0].url_leg;
       }
     }
   }
@@ -363,7 +451,7 @@ async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
   );
 
   const topCandidates = fichasList
-    .filter(i => (i.url_dub || i.url_leg) && i.tmdbId && i.trendingRank < 9999)
+    .filter(i => (i.url_dub || i.url_leg || (i.episodes && i.episodes.length > 0)) && i.tmdbId && i.trendingRank < 9999)
     .sort((a, b) => a.trendingRank - b.trendingRank)
     .slice(0, 20);
 
@@ -497,7 +585,7 @@ async function getFullCatalog() {
   }
 
   const { map: fichasMap, byTmdbId, list: fichasList } = loadFichas();
-  attachVodStreams(fichasMap, fichasList);
+  attachCompactVodCatalog(fichasMap, fichasList);
   const tmdbRanked = await enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList);
   const channels = loadLiveChannels();
 
@@ -539,12 +627,15 @@ module.exports = async (req, res) => {
   const catalog = await getFullCatalog();
   const rawQuery = (req.query && req.query.q) ? String(req.query.q) : '';
   const qNorm = normSearchText(rawQuery);
+  const qCompact = normKey(rawQuery);
 
   if (qNorm) {
     const tokens = qNorm.split(' ').filter(Boolean);
     const matchFn = item => {
       const hay = item.searchNorm || normSearchText(`${item.title} ${item.category}`);
-      return tokens.every(tok => hay.includes(tok));
+      if (tokens.every(tok => hay.includes(tok))) return true;
+      if (qCompact && item.normTitleKey && item.normTitleKey.includes(qCompact)) return true;
+      return false;
     };
 
     const matchedFilmes = catalog.allFilmes.filter(matchFn).slice(0, 150);
@@ -559,6 +650,7 @@ module.exports = async (req, res) => {
 
     return res.status(200).json({
       query: rawQuery,
+      totalStreams: catalog.totalStreams,
       items: [...matchedFilmes, ...matchedSeries],
       channels: matchedChannels
     });
