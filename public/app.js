@@ -58,7 +58,88 @@ function loadUserProfileData() {
   }
 }
 
-function saveUserProfileData() {
+function detectDeviceLabel() {
+  const ua = navigator.userAgent || '';
+  if (/iPhone/i.test(ua)) return 'iPhone';
+  if (/iPad/i.test(ua)) return 'iPad';
+  if (/Android/i.test(ua)) return 'Android';
+  if (/Windows/i.test(ua)) return 'Windows PC';
+  if (/Mac/i.test(ua)) return 'Mac';
+  return 'Navegador';
+}
+
+let _cloudSyncTimer = null;
+let _pendingLogEntry = null;
+
+function pushProfileToCloud(payload, logEntry = null) {
+  if (!state.user || !state.token) return;
+  if (logEntry) _pendingLogEntry = logEntry;
+
+  clearTimeout(_cloudSyncTimer);
+  _cloudSyncTimer = setTimeout(async () => {
+    const bodyToSend = {
+      ...payload,
+      newLogEntry: _pendingLogEntry
+    };
+    _pendingLogEntry = null;
+    try {
+      await fetch('/api/profile', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${state.token}`
+        },
+        body: JSON.stringify(bodyToSend)
+      });
+    } catch (_) {}
+  }, 1500);
+}
+
+async function syncProfileFromCloud() {
+  if (!state.user || !state.token) return;
+  try {
+    const resp = await fetch('/api/profile', {
+      headers: { Authorization: `Bearer ${state.token}` }
+    });
+    if (!resp.ok) return;
+    const data = await resp.json();
+    if (!data.ok || !data.profile || data.storage === 'local_only') return;
+
+    const cloud = data.profile;
+    const localRaw = localStorage.getItem(getProfileStorageKey());
+    const localObj = localRaw ? JSON.parse(localRaw) : {};
+    const localUpdated = Number(localObj.updatedAt || 0);
+    const cloudUpdated = Number(cloud.updatedAt || 0);
+
+    // Se a nuvem tem dados mais recentes ou o aparelho local está vazio, aplica os dados da nuvem
+    const localIsEmpty = !(localObj.favorites && localObj.favorites.length) &&
+      !(localObj.continueWatching && localObj.continueWatching.length) &&
+      !(localObj.recentWatched && localObj.recentWatched.length);
+
+    if (cloudUpdated >= localUpdated || localIsEmpty) {
+      state.favorites = Array.isArray(cloud.favorites) ? cloud.favorites : state.favorites;
+      state.searchHistory = Array.isArray(cloud.searchHistory) ? cloud.searchHistory : state.searchHistory;
+      state.recentWatched = Array.isArray(cloud.recentWatched) ? cloud.recentWatched : state.recentWatched;
+      state.continueWatching = Array.isArray(cloud.continueWatching) ? cloud.continueWatching : state.continueWatching;
+
+      localStorage.setItem(getProfileStorageKey(), JSON.stringify({
+        favorites: state.favorites,
+        searchHistory: state.searchHistory,
+        recentWatched: state.recentWatched,
+        continueWatching: state.continueWatching,
+        updatedAt: cloudUpdated || Date.now()
+      }));
+
+      renderSearchHistoryBar();
+      renderCurrentTab();
+    } else if (localUpdated > cloudUpdated) {
+      // Se este aparelho tem progresso mais recente que ainda não subiu, envia para a nuvem
+      saveUserProfileData({ action: 'sync', detail: 'Sincronização automática de dispositivo' });
+    }
+  } catch (_) {}
+}
+
+function saveUserProfileData(logEntry = null) {
   if (!state.user) return;
   const payload = {
     favorites: state.favorites.slice(0, 300),
@@ -68,6 +149,8 @@ function saveUserProfileData() {
     updatedAt: Date.now()
   };
   localStorage.setItem(getProfileStorageKey(), JSON.stringify(payload));
+  const enrichedLog = logEntry ? { ...logEntry, device: detectDeviceLabel() } : null;
+  pushProfileToCloud(payload, enrichedLog);
 }
 
 function applyUserSession(user, token) {
@@ -86,6 +169,7 @@ function applyUserSession(user, token) {
 
   loadUserProfileData();
   renderSearchHistoryBar();
+  syncProfileFromCloud();
 
   document.getElementById('loginScreen').classList.add('hidden');
   document.getElementById('appShell').classList.remove('hidden');
@@ -232,7 +316,7 @@ function toggleFavorite(id) {
     state.favorites.push(key);
     showToast('Adicionado aos favoritos');
   }
-  saveUserProfileData();
+  saveUserProfileData({ action: 'favorito', detail: `Item ${key}` });
   renderCurrentTab();
 }
 
@@ -253,7 +337,7 @@ function recordSearchQuery(q) {
     clean,
     ...state.searchHistory.filter(x => normText(x) !== normText(clean))
   ].slice(0, 12);
-  saveUserProfileData();
+  saveUserProfileData({ action: 'busca', detail: clean });
   renderSearchHistoryBar();
 }
 
@@ -320,7 +404,7 @@ function recordRecentWatched(mediaObj) {
     entry,
     ...state.recentWatched.filter(x => String(x.id) !== entry.id)
   ].slice(0, 24);
-  saveUserProfileData();
+  saveUserProfileData({ action: 'assistiu', detail: `${entry.cleanTitle} (${entry.type})` });
 }
 
 function savePlaybackProgress(currentTime, duration) {
@@ -363,7 +447,7 @@ function savePlaybackProgress(currentTime, duration) {
     entry,
     ...state.continueWatching.filter(x => String(x.id) !== idKey)
   ].slice(0, 20);
-  saveUserProfileData();
+  saveUserProfileData({ action: 'progresso', detail: `${entry.cleanTitle} ${entry.epCode || ''} (${pct}%)` });
 }
 
 function removeContinueWatching(id, ev) {
