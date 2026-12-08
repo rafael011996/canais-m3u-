@@ -25,12 +25,37 @@ function findDir(dirname) {
   return null;
 }
 
+// Varredura recursiva na pasta vod/ para ler também subpastas (vod/series/, vod/filmes/, etc.)
+function walkFilesRecursive(dirPath, acc = []) {
+  try {
+    const entries = fs.readdirSync(dirPath, { withFileTypes: true });
+    for (const entry of entries) {
+      const fullPath = path.join(dirPath, entry.name);
+      if (entry.isDirectory()) {
+        walkFilesRecursive(fullPath, acc);
+      } else if (entry.isFile()) {
+        const lower = entry.name.toLowerCase();
+        if (lower.endsWith('.m3u') || lower.endsWith('.m3u8') || lower.endsWith('.txt')) {
+          acc.push({
+            filePath: fullPath,
+            fileName: lower,
+            relPath: fullPath.toLowerCase()
+          });
+        }
+      }
+    }
+  } catch (_) {}
+  return acc;
+}
+
 function normKey(str) {
   return String(str || '')
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
     .replace(/\[.*?\]|\(.*?\)/g, '')
+    .replace(/\b(19\d{2}|20\d{2})\b/g, '')
+    .replace(/\b(dublado|legendado|dub|leg|fhd|hd|4k|sd|uhd|dual|nacional)\b/gi, '')
     .replace(/[^a-z0-9]/g, '');
 }
 
@@ -42,6 +67,25 @@ function normSearchText(str) {
     .replace(/[^a-z0-9\s]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
+}
+
+function extractBaseSeriesTitle(rawName) {
+  let s = String(rawName || '')
+    .replace(/\[.*?\]/g, ' ')
+    .replace(/\((19\d{2}|20\d{2})\)/g, ' ');
+
+  // Remove padrões de temporada/episódio mesmo quando precedidos de hífen, dois-pontos ou barra
+  s = s
+    .replace(/[-–—:|/]*\s*\bS\d{1,2}\s*[-–—:.]?\s*E\d{1,3}.*$/i, '')
+    .replace(/[-–—:|/]*\s*\bT\d{1,2}\s*[-–—:.]?\s*E\d{1,3}.*$/i, '')
+    .replace(/[-–—:|/]*\s*\b\d{1,2}\s*[xX]\s*\d{1,3}.*$/i, '')
+    .replace(/[-–—:|/]*\s*\b(?:Temporada|Season|Temp)\s*\d{1,2}.*$/i, '')
+    .replace(/[-–—:|/]*\s*\b(?:Epis[oó]dio|Episode|Ep\.?)\s*\d{1,3}.*$/i, '')
+    .replace(/[-–—:|/\s]+$/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  return s || String(rawName || '').trim();
 }
 
 function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
@@ -58,8 +102,7 @@ function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
   return false;
 }
 
-// Lê fichas.txt no formato TSV real do gerar_generos.py:
-// tipo \t título \t id \t pôster \t gêneros
+// Lê fichas.txt no formato TSV real: tipo \t título \t id \t pôster \t gêneros
 function loadFichas() {
   const file = findFile('fichas.txt');
   const map = new Map();
@@ -101,11 +144,13 @@ function loadFichas() {
       ? generosStr.split(',').map(g => g.trim()).filter(Boolean)
       : ['Catálogo'];
 
+    const key = normKey(titulo);
     const item = {
-      id: tmdbId ? `${type}-${tmdbId}` : normKey(`${type}-${titulo}`),
+      id: tmdbId ? `${type}-${tmdbId}` : `${type}-${key || list.length}`,
       tmdbId: tmdbId || '',
       title: titulo,
       cleanTitle,
+      normTitleKey: key,
       searchNorm: normSearchText(`${titulo} ${genres.join(' ')}`),
       type,
       year,
@@ -121,7 +166,6 @@ function loadFichas() {
       episodes: []
     };
 
-    const key = normKey(titulo);
     const typedKey = `${type}:${key}`;
     if (!map.has(typedKey)) {
       map.set(typedKey, item);
@@ -137,33 +181,19 @@ function loadFichas() {
   return { map, byTmdbId, list };
 }
 
-// Varre pasta vod/ ou filmes.m3u completos para vincular URLs reais aos títulos
+// Varre pasta vod/ (recursivamente) e playlists raiz para vincular URLs reais aos títulos
 function attachVodStreams(fichasMap, fichasList) {
   const vodDir = findDir('vod');
-  const m3uFiles = [];
-
-  if (vodDir) {
-    try {
-      const files = fs.readdirSync(vodDir);
-      for (const f of files) {
-        if (f.endsWith('.m3u') || f.endsWith('.m3u8') || f.endsWith('.txt')) {
-          m3uFiles.push({
-            filePath: path.join(vodDir, f),
-            fileName: f.toLowerCase()
-          });
-        }
-      }
-    } catch (_) {}
-  }
+  const m3uFiles = vodDir ? walkFilesRecursive(vodDir) : [];
 
   const rootFilmes = findFile('filmes.m3u');
-  if (rootFilmes) m3uFiles.push({ filePath: rootFilmes, fileName: 'filmes.m3u' });
+  if (rootFilmes) m3uFiles.push({ filePath: rootFilmes, fileName: 'filmes.m3u', relPath: 'filmes.m3u' });
 
   const rootSeries = findFile('series.m3u');
-  if (rootSeries) m3uFiles.push({ filePath: rootSeries, fileName: 'series.m3u' });
+  if (rootSeries) m3uFiles.push({ filePath: rootSeries, fileName: 'series.m3u', relPath: 'series.m3u' });
 
   let parsedStreams = 0;
-  for (const { filePath, fileName } of m3uFiles) {
+  for (const { filePath, fileName, relPath } of m3uFiles) {
     let content = '';
     try {
       content = fs.readFileSync(filePath, 'utf8');
@@ -171,7 +201,7 @@ function attachVodStreams(fichasMap, fichasList) {
       continue;
     }
 
-    const fileIsSerieHint = /serie|series|novela|anime|dorama|temporada/i.test(fileName);
+    const fileIsSerieHint = /serie|series|novela|anime|dorama|temporada/i.test(relPath || fileName);
     const lines = content.split(/\r?\n/);
     let currentName = '';
     let currentLogo = '';
@@ -193,21 +223,14 @@ function attachVodStreams(fichasMap, fichasList) {
         parsedStreams++;
 
         const isLeg = /\[L\]|\bLEG\b|LEGENDADO/i.test(currentName);
-        const epMatch = currentName.match(/S(\d{1,2})\s*E(\d{1,2})|(\d{1,2})x(\d{1,2})|T(\d{1,2})\s*E(\d{1,2})|Ep\.?\s*(\d{1,3})/i);
+        const epMatch = currentName.match(/S(\d{1,2})\s*[-–:.]?\s*E(\d{1,3})|(\d{1,2})\s*[xX]\s*(\d{1,3})|T(\d{1,2})\s*[-–:.]?\s*E(\d{1,3})|(?:Epis[oó]dio|Episode|Ep\.?)\s*(\d{1,3})/i);
         const isSerieStream = Boolean(
           epMatch ||
           fileIsSerieHint ||
           /s[eé]rie|series|novela|anime|dorama|temporada/i.test(currentGroup)
         );
 
-        const baseName = currentName
-          .replace(/S\d{1,2}\s*E\d{1,2}.*$/i, '')
-          .replace(/T\d{1,2}\s*E\d{1,2}.*$/i, '')
-          .replace(/\d{1,2}x\d{1,2}.*$/i, '')
-          .replace(/Ep\.?\s*\d{1,3}.*$/i, '')
-          .replace(/\[.*?\]/g, '')
-          .trim();
-
+        const baseName = extractBaseSeriesTitle(currentName);
         const key = normKey(baseName);
         const targetType = isSerieStream ? 'serie' : 'filme';
         let item = fichasMap.get(`${targetType}:${key}`) || fichasMap.get(key);
@@ -218,6 +241,7 @@ function attachVodStreams(fichasMap, fichasList) {
             tmdbId: '',
             title: baseName || currentName,
             cleanTitle: baseName || currentName,
+            normTitleKey: key,
             searchNorm: normSearchText(`${baseName || currentName} ${currentGroup}`),
             type: targetType,
             year: '2026',
@@ -266,6 +290,16 @@ function attachVodStreams(fichasMap, fichasList) {
           }
         }
         currentName = '';
+      }
+    }
+  }
+
+  // Ordena episódios dentro de cada série (T01E01, T01E02...)
+  for (const item of fichasList) {
+    if (item.episodes && item.episodes.length > 1) {
+      item.episodes.sort((a, b) => a.code.localeCompare(b.code));
+      if (!item.url_dub && item.episodes[0]) {
+        item.url_dub = item.episodes[0].url;
       }
     }
   }
@@ -468,8 +502,8 @@ async function getFullCatalog() {
   const channels = loadLiveChannels();
 
   const sortFn = (a, b) => {
-    const aHasStream = (a.url_dub || a.url_leg) ? 1 : 0;
-    const bHasStream = (b.url_dub || b.url_leg) ? 1 : 0;
+    const aHasStream = (a.url_dub || a.url_leg || (a.episodes && a.episodes.length > 0)) ? 1 : 0;
+    const bHasStream = (b.url_dub || b.url_leg || (b.episodes && b.episodes.length > 0)) ? 1 : 0;
     if (aHasStream !== bHasStream) return bHasStream - aHasStream;
 
     if (a.trendingRank !== b.trendingRank) return a.trendingRank - b.trendingRank;
@@ -481,7 +515,7 @@ async function getFullCatalog() {
   const sortedVod = [...fichasList].sort(sortFn);
   const sortedFilmes = sortedVod.filter(i => i.type === 'filme');
   const sortedSeries = sortedVod.filter(i => i.type === 'serie');
-  const withStreamCount = sortedVod.filter(i => i.url_dub || i.url_leg).length;
+  const withStreamCount = sortedVod.filter(i => i.url_dub || i.url_leg || (i.episodes && i.episodes.length > 0)).length;
 
   cachedCatalog = {
     tmdbRanked,

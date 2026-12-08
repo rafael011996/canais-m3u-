@@ -189,7 +189,13 @@ function renderVodView() {
       }
     });
     state.searchResultsVod.forEach(item => {
-      merged.set(`${item.type}:${item.title}`, item);
+      const k = `${item.type}:${item.title}`;
+      const existing = merged.get(k);
+      const itemHasStream = Boolean(item.url_dub || item.url_leg || (item.episodes && item.episodes.length));
+      const existingHasStream = Boolean(existing && (existing.url_dub || existing.url_leg || (existing.episodes && existing.episodes.length)));
+      if (!existing || (itemHasStream && !existingHasStream)) {
+        merged.set(k, item);
+      }
     });
     basePool = Array.from(merged.values());
   } else if (hasQuery) {
@@ -441,9 +447,24 @@ function openMediaPlayer(item) {
     epSec.classList.add('hidden');
   }
 
-  const streamUrl = item.url_dub || item.url_leg || (item.episodes[0] && item.episodes[0].url) || '';
+  let targetItem = item;
+  let streamUrl = targetItem.url_dub || targetItem.url_leg || (targetItem.episodes && targetItem.episodes[0] && targetItem.episodes[0].url) || '';
+
   if (!streamUrl) {
-    showToast('Título no catálogo sem link de stream ativo na pasta vod/.');
+    const cleanKey = normText(targetItem.cleanTitle || targetItem.title);
+    const fallbackMatch = state.vod.find(x =>
+      x !== targetItem &&
+      normText(x.cleanTitle || x.title) === cleanKey &&
+      Boolean(x.url_dub || x.url_leg || (x.episodes && x.episodes.length))
+    );
+    if (fallbackMatch) {
+      targetItem = fallbackMatch;
+      streamUrl = targetItem.url_dub || targetItem.url_leg || (targetItem.episodes && targetItem.episodes[0] && targetItem.episodes[0].url) || '';
+    }
+  }
+
+  if (!streamUrl) {
+    showToast('Este título está no fichas.txt, mas não possui link ativo nas listas da pasta vod/.');
     return;
   }
 

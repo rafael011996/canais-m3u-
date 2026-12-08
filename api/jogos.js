@@ -21,7 +21,6 @@ function normKey(str) {
     .replace(/[^a-z0-9]/g, '');
 }
 
-// Lê canais reais do aovivo.m3u / canais.m3u / guia.txt para abrir ao clicar no jogo
 function loadChannelMap() {
   const map = new Map();
   const m3uFile = findFile('aovivo.m3u') || findFile('canais.m3u') || findFile('catalogo.txt');
@@ -88,12 +87,11 @@ async function fetchLeagueEvents(league, dateStr, channelMap) {
       const away = competitors.find(c => c.homeAway === 'away') || competitors[1] || {};
 
       const statusObj = (comp.status && comp.status.type) || {};
-      const state = statusObj.state || 'pre'; // pre | in | post
+      const state = statusObj.state || 'pre';
       const isLive = state === 'in';
       const isFinished = state === 'post';
 
       const dt = new Date(ev.date);
-      // Horário de Campo Grande / MS (UTC-4)
       const msTime = new Date(dt.getTime() - 4 * 3600 * 1000);
       const hh = String(msTime.getUTCHours()).padStart(2, '0');
       const mm = String(msTime.getUTCMinutes()).padStart(2, '0');
