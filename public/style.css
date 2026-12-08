@@ -981,3 +981,38 @@ html, body {
     max-height: 72vh;
   }
 }
+
+
+.clear-search-btn {
+  background: rgba(255, 255, 255, 0.14);
+  border: none;
+  color: var(--text);
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.search-results-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 10px;
+  padding: 0 16px;
+}
+
+.search-results-grid .regular-card {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .search-results-grid {
+    grid-template-columns: repeat(auto-fill, minmax(156px, 1fr));
+    gap: 18px 14px;
+  }
+}

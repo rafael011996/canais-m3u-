@@ -34,6 +34,16 @@ function normKey(str) {
     .replace(/[^a-z0-9]/g, '');
 }
 
+function normSearchText(str) {
+  return String(str || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 // Lê fichas.txt no formato TSV real do gerar_generos.py:
 // tipo \t título \t id \t pôster \t gêneros
 function loadFichas() {
@@ -82,6 +92,7 @@ function loadFichas() {
       tmdbId: tmdbId || '',
       title: titulo,
       cleanTitle,
+      searchNorm: normSearchText(`${titulo} ${genres.join(' ')}`),
       type,
       year,
       category: genres[0] || 'Geral',
@@ -110,7 +121,7 @@ function loadFichas() {
   return { map, byTmdbId, list };
 }
 
-// Varre pasta vod/ ou filmes.m3u para vincular URLs reais aos títulos do fichas.txt
+// Varre pasta vod/ ou filmes.m3u completos para vincular URLs reais aos títulos
 function attachVodStreams(fichasMap, fichasList) {
   const vodDir = findDir('vod');
   const m3uFiles = [];
@@ -131,7 +142,6 @@ function attachVodStreams(fichasMap, fichasList) {
 
   let parsedStreams = 0;
   for (const filePath of m3uFiles) {
-    if (parsedStreams > 30000) break;
     let content = '';
     try {
       content = fs.readFileSync(filePath, 'utf8');
@@ -162,7 +172,7 @@ function attachVodStreams(fichasMap, fichasList) {
         const isLeg = /\[L\]|\bLEG\b|LEGENDADO/i.test(currentName);
         const epMatch = currentName.match(/S(\d{1,2})\s*E(\d{1,2})|(\d{1,2})x(\d{1,2})/i);
         const baseName = currentName
-          .replace(/S\d{1,2}\s*E\d{1,2}.*$/i, '')
+          .replace(/S\d{1,2}\s*E(\d{1,2}).*$/i, '')
           .replace(/\d{1,2}x\d{1,2}.*$/i, '')
           .replace(/\[.*?\]/g, '')
           .trim();
@@ -170,12 +180,13 @@ function attachVodStreams(fichasMap, fichasList) {
         const key = normKey(baseName);
         let item = fichasMap.get(key);
 
-        if (!item && fichasList.length < 3500) {
+        if (!item) {
           item = {
             id: key || `vod-${parsedStreams}`,
             tmdbId: '',
             title: baseName || currentName,
             cleanTitle: baseName || currentName,
+            searchNorm: normSearchText(`${baseName || currentName} ${currentGroup}`),
             type: epMatch || /s[eé]rie/i.test(currentGroup) ? 'serie' : 'filme',
             year: '2026',
             category: currentGroup || 'VOD',
@@ -189,7 +200,7 @@ function attachVodStreams(fichasMap, fichasList) {
             url_leg: '',
             episodes: []
           };
-          fichasMap.set(key, item);
+          if (key) fichasMap.set(key, item);
           fichasList.push(item);
         }
 
@@ -223,8 +234,6 @@ function attachVodStreams(fichasMap, fichasList) {
   }
 }
 
-// Busca ranking real de Trending / Popular no TMDB (via API key pública ou scraping leve da página oficial trending)
-// e cruza exclusivamente com os títulos que existem na pasta vod/ / fichas.txt
 async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
   const apiKey = process.env.TMDB_API_KEY || '4ef0d7355d9ffb5151e987764708ce96';
 
@@ -237,7 +246,6 @@ async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
     { type: 'serie', url: `https://api.themoviedb.org/3/tv/popular?api_key=${apiKey}&language=pt-BR&page=2` }
   ];
 
-  let rankCounter = 1;
   let tmdbOnline = false;
 
   await Promise.all(
@@ -255,11 +263,9 @@ async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
           const pop = Number(r.popularity || 0);
           const computedRank = epIdx * 30 + idx + 1;
 
-          // 1. Tenta cruzar pelo ID exato do TMDB presente na 3ª coluna do fichas.txt
           const matchedById = byTmdbId.get(`${ep.type}:${tId}`) || [];
           const candidates = [...matchedById];
 
-          // 2. Fallback pelo título normalizado caso o ID difira
           const titlesToCheck = [r.title, r.name, r.original_title, r.original_name].filter(Boolean);
           for (const t of titlesToCheck) {
             const k = normKey(t);
@@ -285,7 +291,6 @@ async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
     })
   );
 
-  // Busca notas reais individuais dos top candidatos via ID do TMDB caso algum top ainda esteja sem nota real
   const topCandidates = fichasList
     .filter(i => (i.url_dub || i.url_leg) && i.tmdbId && i.trendingRank < 9999)
     .sort((a, b) => a.trendingRank - b.trendingRank)
@@ -313,7 +318,6 @@ async function enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList) {
   return tmdbOnline;
 }
 
-// Lê canais ao vivo de aovivo.m3u / canais.m3u / catalogo.txt + EPG (epg-leve.json / epg.json)
 function loadLiveChannels() {
   const m3uPath = findFile('aovivo.m3u') || findFile('canais.m3u') || findFile('catalogo.txt');
   const epgPath = findFile('epg-leve.json') || findFile('epg.json');
@@ -395,6 +399,7 @@ function loadLiveChannels() {
       channels.push({
         id: `ch-${channels.length + 1}`,
         name: currentName,
+        searchNorm: normSearchText(`${currentName} ${currentGroup} ${programTitle}`),
         key,
         group: currentGroup || 'TV Ao Vivo',
         logo: logoUrl,
@@ -411,16 +416,13 @@ function loadLiveChannels() {
   return channels;
 }
 
-let cachedResponse = null;
+let cachedCatalog = null;
 let cacheTime = 0;
 
-module.exports = async (req, res) => {
-  res.setHeader('Access-Control-Allow-Origin', '*');
-  res.setHeader('Cache-Control', 's-maxage=600, stale-while-revalidate=1200');
-
+async function getFullCatalog() {
   const now = Date.now();
-  if (cachedResponse && now - cacheTime < 15 * 60 * 1000) {
-    return res.status(200).json(cachedResponse);
+  if (cachedCatalog && now - cacheTime < 15 * 60 * 1000) {
+    return cachedCatalog;
   }
 
   const { map: fichasMap, byTmdbId, list: fichasList } = loadFichas();
@@ -428,10 +430,6 @@ module.exports = async (req, res) => {
   const tmdbRanked = await enrichWithTmdbTrending(fichasMap, byTmdbId, fichasList);
   const channels = loadLiveChannels();
 
-  // Ordena priorizando:
-  // 1) Títulos que possuem stream ativo na pasta vod/ / filmes.m3u
-  // 2) Posição no Trending/Popular do TMDB (trendingRank menor vem primeiro)
-  // 3) Ano mais recente como critério de desempate
   const sortedVod = [...fichasList].sort((a, b) => {
     const aHasStream = (a.url_dub || a.url_leg) ? 1 : 0;
     const bHasStream = (b.url_dub || b.url_leg) ? 1 : 0;
@@ -445,15 +443,56 @@ module.exports = async (req, res) => {
 
   const withStreamCount = sortedVod.filter(i => i.url_dub || i.url_leg).length;
 
-  cachedResponse = {
+  cachedCatalog = {
     tmdbRanked,
     totalVod: fichasList.length,
     totalStreams: withStreamCount,
     totalChannels: channels.length,
-    items: sortedVod.slice(0, 1200),
+    allItems: sortedVod,
     channels
   };
   cacheTime = now;
+  return cachedCatalog;
+}
 
-  return res.status(200).json(cachedResponse);
+module.exports = async (req, res) => {
+  res.setHeader('Access-Control-Allow-Origin', '*');
+
+  const catalog = await getFullCatalog();
+  const rawQuery = (req.query && req.query.q) ? String(req.query.q) : '';
+  const qNorm = normSearchText(rawQuery);
+
+  // Modo de busca direta no catálogo completo (varre 100% dos filmes e séries sem limite de 1.200)
+  if (qNorm) {
+    const tokens = qNorm.split(' ').filter(Boolean);
+    const matchedItems = catalog.allItems
+      .filter(item => {
+        const hay = item.searchNorm || normSearchText(`${item.title} ${item.category}`);
+        return tokens.every(tok => hay.includes(tok));
+      })
+      .slice(0, 200);
+
+    const matchedChannels = catalog.channels
+      .filter(ch => {
+        const hay = ch.searchNorm || normSearchText(`${ch.name} ${ch.group} ${ch.program}`);
+        return tokens.every(tok => hay.includes(tok));
+      })
+      .slice(0, 100);
+
+    return res.status(200).json({
+      query: rawQuery,
+      items: matchedItems,
+      channels: matchedChannels
+    });
+  }
+
+  res.setHeader('Cache-Control', 's-maxage=600, stale-while-revalidate=1200');
+  return res.status(200).json({
+    tmdbRanked: catalog.tmdbRanked,
+    totalVod: catalog.totalVod,
+    totalStreams: catalog.totalStreams,
+    totalChannels: catalog.totalChannels,
+    items: catalog.allItems.slice(0, 2500),
+    channels: catalog.channels
+  });
 };

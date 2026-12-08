@@ -2,6 +2,9 @@ let state = {
   tab: 'inicio',
   vod: [],
   channels: [],
+  searchResultsVod: null,
+  searchResultsChannels: null,
+  isSearchingServer: false,
   liveEvents: [],
   upcomingEvents: [],
   liveFilter: 'todos',
@@ -21,6 +24,24 @@ const TAB_TITLES = {
   esportes: 'Esportes',
   favoritos: 'Favoritos'
 };
+
+function normText(str) {
+  return String(str || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function matchesSearch(haystack, query) {
+  const q = normText(query);
+  if (!q) return true;
+  const h = normText(haystack);
+  const tokens = q.split(' ').filter(Boolean);
+  return tokens.every(t => h.includes(t));
+}
 
 function showToast(msg) {
   const t = document.getElementById('toast');
@@ -88,15 +109,16 @@ function renderCurrentTab() {
 }
 
 function createPosterCard(item, topRank = null) {
+  const safeTitle = item.cleanTitle.replace(/'/g, '');
   const posterHtml = item.poster
-    ? `<img src="${item.poster}" alt="${item.cleanTitle}" loading="lazy" onerror="this.outerHTML='<div class=\'poster-fallback\'>${item.cleanTitle.replace(/'/g, '')}</div>'">`
-    : `<div class="poster-fallback">${item.cleanTitle}</div>`;
+    ? `<img src="${item.poster}" alt="${safeTitle}" loading="lazy" onerror="this.outerHTML='<div class=\'poster-fallback\'>${safeTitle}</div>'">`
+    : `<div class="poster-fallback">${safeTitle}</div>`;
 
   const cardInner = `
     <div class="poster-card ${topRank ? '' : 'regular-card'}">
       <div class="poster-img-wrap">${posterHtml}</div>
       <div class="card-title-text">${item.title}</div>
-      <div class="card-meta-text">${item.year} · <span class="star-gold">★</span> ${item.rating.replace('.', ',')}</div>
+      <div class="card-meta-text">${item.year} · <span class="star-gold">★</span> ${String(item.rating || '7.5').replace('.', ',')}</div>
     </div>
   `;
 
@@ -133,13 +155,50 @@ function renderVodRow(container, title, subtitle, items, isTop10 = false) {
   container.appendChild(sec);
 }
 
+function renderVodSearchGrid(container, title, subtitle, items) {
+  const sec = document.createElement('div');
+  sec.className = 'vod-row-section';
+  sec.innerHTML = `
+    <div class="row-header">
+      <h2 class="row-title">${title}</h2>
+      ${subtitle ? `<span class="row-subtitle">${subtitle}</span>` : ''}
+    </div>
+    <div class="search-results-grid"></div>
+  `;
+  const grid = sec.querySelector('.search-results-grid');
+  items.slice(0, 120).forEach(item => {
+    grid.appendChild(createPosterCard(item, null));
+  });
+  container.appendChild(sec);
+}
+
 function renderVodView() {
   const container = document.getElementById('vodRows');
   container.innerHTML = '';
 
-  const q = state.search.trim().toLowerCase();
-  let pool = state.vod;
+  const rawQ = state.search.trim();
+  const hasQuery = normText(rawQ).length > 0;
 
+  // Combina resultados locais com os resultados completos vindos da API
+  let basePool = state.vod;
+  if (hasQuery && Array.isArray(state.searchResultsVod)) {
+    const merged = new Map();
+    state.vod.forEach(item => {
+      if (matchesSearch(`${item.title} ${item.category} ${(item.genres || []).join(' ')}`, rawQ)) {
+        merged.set(`${item.type}:${item.title}`, item);
+      }
+    });
+    state.searchResultsVod.forEach(item => {
+      merged.set(`${item.type}:${item.title}`, item);
+    });
+    basePool = Array.from(merged.values());
+  } else if (hasQuery) {
+    basePool = state.vod.filter(i =>
+      matchesSearch(`${i.title} ${i.category} ${(i.genres || []).join(' ')}`, rawQ)
+    );
+  }
+
+  let pool = basePool;
   if (state.tab === 'series') {
     pool = pool.filter(i => i.type === 'serie');
   } else if (state.tab === 'filmes') {
@@ -148,8 +207,18 @@ function renderVodView() {
     pool = pool.filter(i => isFav(i.id));
   }
 
-  if (q) {
-    pool = pool.filter(i => i.title.toLowerCase().includes(q) || i.category.toLowerCase().includes(q));
+  if (hasQuery) {
+    if (!pool.length) {
+      container.innerHTML = `<div style="padding: 36px 16px; color: var(--muted); font-size: 14px;">
+        ${state.isSearchingServer ? `Buscando "${rawQ}" no catálogo completo...` : `Nenhum filme ou série encontrado para "${rawQ}".`}
+      </div>`;
+      return;
+    }
+
+    const label = state.tab === 'series' ? 'Séries encontradas' : state.tab === 'filmes' ? 'Filmes encontrados' : 'Resultados encontrados';
+    const sub = state.isSearchingServer ? 'buscando mais títulos...' : `${pool.length} títulos`;
+    renderVodSearchGrid(container, label, sub, pool);
+    return;
   }
 
   if (!pool.length) {
@@ -189,11 +258,16 @@ function renderLiveTvView() {
   const listEl = document.getElementById('liveChannelsList');
   listEl.innerHTML = '';
 
-  const q = state.search.trim().toLowerCase();
+  const rawQ = state.search.trim();
+  const hasQuery = normText(rawQ).length > 0;
+  const sourceChannels = (hasQuery && Array.isArray(state.searchResultsChannels))
+    ? state.searchResultsChannels
+    : state.channels;
+
   document.getElementById('countTodos').textContent = state.channels.length;
   document.getElementById('countFavCh').textContent = state.channels.filter(c => isFav(c.id)).length;
 
-  let filtered = state.channels;
+  let filtered = sourceChannels;
   if (state.liveFilter === 'favoritos') {
     filtered = filtered.filter(c => isFav(c.id));
   } else if (state.liveFilter === 'esportes') {
@@ -204,8 +278,8 @@ function renderLiveTvView() {
     filtered = filtered.filter(c => /filme|telecine|hbo|megapix|tnt|space|warner/i.test(c.group + ' ' + c.name));
   }
 
-  if (q) {
-    filtered = filtered.filter(c => c.name.toLowerCase().includes(q) || c.program.toLowerCase().includes(q));
+  if (hasQuery) {
+    filtered = filtered.filter(c => matchesSearch(`${c.name} ${c.group} ${c.program}`, rawQ));
   }
 
   document.getElementById('liveChannelCountLabel').textContent = `${filtered.length} canais`;
@@ -237,10 +311,10 @@ function renderLiveTvView() {
 }
 
 function renderSportsView() {
-  const q = state.search.trim().toLowerCase();
+  const rawQ = state.search.trim();
   const filterFn = ev => {
     const matchSport = state.sportFilter === 'Tudo' || ev.sport === state.sportFilter;
-    const matchQuery = !q || `${ev.home.name} ${ev.away.name} ${ev.league}`.toLowerCase().includes(q);
+    const matchQuery = matchesSearch(`${ev.home.name} ${ev.away.name} ${ev.league}`, rawQ);
     return matchSport && matchQuery;
   };
 
@@ -332,6 +406,7 @@ function playSportsBroadcast(ev, broadcast) {
     showToast(`Buscando ${broadcast.name} na aba Ao vivo...`);
     state.search = broadcast.name;
     document.getElementById('globalSearch').value = broadcast.name;
+    document.getElementById('clearSearchBtn').classList.remove('hidden');
     switchTab('aovivo');
   }
 }
@@ -426,7 +501,6 @@ function startStream({ id, title, subtitle, url }) {
     state.hls = null;
   }
 
-  // No Safari (iOS/macOS), HLS nativo é suportado diretamente pela tag <video>
   if (video.canPlayType('application/vnd.apple.mpegurl')) {
     video.src = url;
     video.play().catch(() => {});
@@ -526,9 +600,76 @@ async function loadAllData(force = false) {
   }
 }
 
-document.getElementById('globalSearch').addEventListener('input', e => {
-  state.search = e.target.value;
+let _searchTimer = null;
+let _searchController = null;
+
+function clearGlobalSearch() {
+  const input = document.getElementById('globalSearch');
+  input.value = '';
+  state.search = '';
+  state.searchResultsVod = null;
+  state.searchResultsChannels = null;
+  state.isSearchingServer = false;
+  document.getElementById('clearSearchBtn').classList.add('hidden');
   renderCurrentTab();
+}
+
+function handleSearchInput(val) {
+  state.search = val;
+  const trimmed = val.trim();
+  const clearBtn = document.getElementById('clearSearchBtn');
+  if (clearBtn) clearBtn.classList.toggle('hidden', trimmed.length === 0);
+
+  clearTimeout(_searchTimer);
+  if (_searchController) {
+    _searchController.abort();
+    _searchController = null;
+  }
+
+  if (!trimmed) {
+    state.searchResultsVod = null;
+    state.searchResultsChannels = null;
+    state.isSearchingServer = false;
+    renderCurrentTab();
+    return;
+  }
+
+  state.isSearchingServer = true;
+  renderCurrentTab();
+
+  _searchTimer = setTimeout(async () => {
+    try {
+      _searchController = new AbortController();
+      const resp = await fetch(`/api/catalog?q=${encodeURIComponent(trimmed)}`, {
+        signal: _searchController.signal
+      });
+      if (resp.ok) {
+        const data = await resp.json();
+        if (state.search.trim() === trimmed) {
+          state.searchResultsVod = data.items || [];
+          state.searchResultsChannels = data.channels || [];
+          state.isSearchingServer = false;
+          renderCurrentTab();
+        }
+      }
+    } catch (err) {
+      if (err.name !== 'AbortError') {
+        state.isSearchingServer = false;
+        renderCurrentTab();
+      }
+    }
+  }, 240);
+}
+
+const searchEl = document.getElementById('globalSearch');
+searchEl.addEventListener('input', e => handleSearchInput(e.target.value));
+searchEl.addEventListener('search', e => handleSearchInput(e.target.value));
+searchEl.addEventListener('keydown', e => {
+  if (e.key === 'Enter') {
+    e.preventDefault();
+    handleSearchInput(e.target.value);
+    searchEl.blur();
+  }
 });
 
 document.querySelectorAll('#liveFilterPills .filter-pill').forEach(btn => {
