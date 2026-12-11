@@ -295,13 +295,19 @@
       "episode": 1,
       "epCode": "T01E01",
       "audioMode": "dub",
-      "currentTime": 10,
+      "currentTime": 11,
       "duration": 1397,
       "progressPct": 1,
-      "updatedAt": 1797020956496
+      "updatedAt": 1797020958421
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-11 16:29:19 (MS)",
+      "action": "progresso",
+      "detail": "Dragon Ball Super: Beerus T01E01 (1%)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-11 16:29:17 (MS)",
       "action": "progresso",
@@ -399,5 +405,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797020956496
+  "updatedAt": 1797020958422
 }
