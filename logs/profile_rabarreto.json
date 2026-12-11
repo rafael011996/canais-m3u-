@@ -17,7 +17,7 @@
       "rating": "7.7",
       "category": "Terror",
       "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98853.mp4",
-      "watchedAt": 1797019553308
+      "watchedAt": 1797019582622
     },
     {
       "id": "filme-1437511",
@@ -284,6 +284,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:06:24 (MS)",
+      "action": "assistiu",
+      "detail": "Cara (filme)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 16:05:54 (MS)",
       "action": "assistiu",
       "detail": "Cara (filme)",
@@ -344,5 +350,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019553309
+  "updatedAt": 1797019582622
 }
