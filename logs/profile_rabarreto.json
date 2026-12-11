@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "serie-312359",
+      "title": "Dragon Ball Super: Beerus",
+      "cleanTitle": "Dragon Ball Super: Beerus",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
+      "rating": "7.5",
+      "category": "Animação",
+      "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
+      "watchedAt": 1797020943777
+    },
+    {
       "id": "serie-64840",
       "title": "Signal",
       "cleanTitle": "Signal",
@@ -54,18 +66,6 @@
       "category": "Catálogo",
       "url": "https://nixplay.lat/movie/saimo-vods/221097/791523.mp4",
       "watchedAt": 1797019514806
-    },
-    {
-      "id": "serie-312359",
-      "title": "Dragon Ball Super: Beerus",
-      "cleanTitle": "Dragon Ball Super: Beerus",
-      "type": "serie",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
-      "rating": "7.5",
-      "category": "Animação",
-      "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
-      "watchedAt": 1797016477381
     },
     {
       "id": "filme-1263337",
@@ -284,6 +284,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:29:05 (MS)",
+      "action": "assistiu",
+      "detail": "Dragon Ball Super: Beerus (serie)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 16:28:28 (MS)",
       "action": "assistiu",
       "detail": "Signal (serie)",
@@ -362,5 +368,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797020907594
+  "updatedAt": 1797020943777
 }
