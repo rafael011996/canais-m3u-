@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-1400940",
+      "title": "Cara",
+      "cleanTitle": "Cara",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+      "rating": "7.7",
+      "category": "Terror",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98853.mp4",
+      "watchedAt": 1797017966550
+    },
+    {
       "id": "serie-312359",
       "title": "Dragon Ball Super: Beerus",
       "cleanTitle": "Dragon Ball Super: Beerus",
@@ -18,18 +30,6 @@
       "category": "Animação",
       "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
       "watchedAt": 1797016477381
-    },
-    {
-      "id": "filme-1400940",
-      "title": "Cara-de-Barro (2026)",
-      "cleanTitle": "Cara-de-Barro",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "rating": "7.7",
-      "category": "Terror",
-      "url": "https://comprarebom.xyz/cdn/down/acf16c5ae69c9ef4e24db621/index.m3u8",
-      "watchedAt": 1797016374696
     },
     {
       "id": "filme-1263337",
@@ -302,6 +302,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-11 15:39:27 (MS)",
+      "action": "assistiu",
+      "detail": "Cara (filme)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 15:23:51 (MS)",
       "action": "sync",
       "detail": "Sincronização automática de dispositivo",
@@ -314,5 +320,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797017029806
+  "updatedAt": 1797017966550
 }
