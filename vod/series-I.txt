@@ -182,7 +182,7 @@ Ingovernável		1	27
 Ingress The Animation		1	11
 Inheritance Detective		1	10
 Inimigo Interno	2019	1	13
-Inimigo Íntimo	2018	1	113
+Inimigo Íntimo	2018	1	111
 Initial D		1	75
 Ink Master		1	30
 Innocent Venus		1	12
@@ -295,7 +295,7 @@ Iron Chef- México		2	8
 Iron Wok Jan!		2	12
 Irracional	2024	2	8
 Irracional: A Ciência do Crime		2	11
-Irracional: A Ciência do Crime	2023	2	28
+Irracional: A Ciência do Crime	2023	2	11
 Irreverent		2	10
 IS: Infinite Stratos		2	23
 Is the Order a Rabbit?		3	10

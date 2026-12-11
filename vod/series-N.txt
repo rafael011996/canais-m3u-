@@ -104,8 +104,7 @@ Narcos	2015	1	30
 Narcos: México	2018	1	30
 Narcosatânica	2023	1	3
 Narcoworld: Histórias do Tráfico		1	4
-Narenare -Cheer for you!		1	12
-Narrativas Negras Não Contadas		1	11
+Narrativas Negras Não Contadas		1	9
 Narrativas Negras Não Contadas	2024	1	6
 Narue No Sekai		1	12
 Naruto	2002	1	462
@@ -136,9 +135,9 @@ NBA 5 em Quadra		1	18
 NCIS Havaí: Investigações Criminais	2021	1	54
 NCIS: Investigação Naval	2003	1	508
 NCIS: Los Angeles	2009	1	322
-NCIS: New York (2026)		1	3
+NCIS: New York	2026	1	3
 NCIS: Nova Orleans	2014	1	155
-NCIS: Origins	2024	1	50
+NCIS: Origins	2024	1	40
 NCIS: Sydney	2023	1	38
 NCIS Tony e Ziva		1	10
 NCIS: Tony & Ziva	2025	1	10
@@ -195,11 +194,10 @@ NieR:Automata Ver1.1a	2023	1	24
 Night Head 2041	2041	1	12
 Night Stalker: Tortura e Terror		1	4
 Night Tales	2026	1	24
-Night Warriors: Darkstalkers Revenge		1	3
 Nightflyers		1	10
 Nightsleeper	2024	1	6
-Nijiyon Animation		2	24
-Nijuu Mensou No Musume		2	21
+Nijiyon Animation		1	24
+Nijuu Mensou No Musume		1	21
 Nikita	2010	2	73
 Niko e a Espada da Luz	2017	2	23
 Nilba e os Desastronautas		2	39
@@ -244,7 +242,7 @@ No Escape		2	7
 No Escuro		2	52
 No Escuro	2019	2	52
 No Fogo Com Bronze		2	10
-No Fogo Com Bronze	2026	2	10
+No Fogo Com Bronze	2026	2	6
 No Game, No Life		2	12
 No Limite		2	53
 No Limite da Lei		2	8
@@ -298,8 +296,8 @@ Nos Bons e nos maus Dias		2	6
 Nos Campos Do Holocausto		2	11
 Nós Éramos Reis		2	6
 Nós, Os Filhos da Estação Zoo		2	8
-Nos Seus Sonhos	2023	3	6
-Nós Somos a Onda		3	6
+Nos Seus Sonhos	2023	2	6
+Nós Somos a Onda		2	6
 Nós Somos a Onda	2019	3	6
 Nos Tempos do Imperador		3	154
 Nos Tempos do Imperador	2021	3	154
@@ -365,7 +363,6 @@ Nua e Crua		3	8
 Nua e Crua - Ciplak		3	8
 Nua na Rede: A Verdade Sobre Rose Leonel		3	5
 Nukitashi the Animation		3	15
-Nukitashi the Animation	2025	3	1
 Numb3rs	2005	3	13
 Numbers		3	12
 Numero 309		3	201

@@ -52,7 +52,7 @@ Efeito Carbonaro		0	115
 Efeitos Colaterais		0	10
 Efeitos Colaterais	2025	0	10
 Ego		0	13
-Ei Arnold!	1996	0	104
+Ei Arnold!	1996	0	100
 Eikyuu Shounen: Eternal Boys		0	11
 Einstein		0	33
 Einstein	2017	0	33
@@ -214,7 +214,7 @@ Entre Pai e Filho		2	20
 Entre Paredes		2	10
 Entre Paredes	2025	2	10
 Entrelinhas Pontilhadas	2021	2	6
-Entrevías	2022	2	33
+Entrevías	2022	2	32
 Entrevista com o Vampiro	2022	2	22
 Enxame		2	7
 Enxame	2023	2	7
@@ -232,7 +232,7 @@ Era Uma Vez Amor		2	12
 Era uma vez em Chipre -Bir Zamanlar Kıbrıs		2	21
 Era uma Vez em Istambul - Bir Zamanlar Istanbul		2	16
 Era uma Vez no País das Maravilhas		2	9
-Éramos Seis		2	216
+Éramos Seis		2	162
 ERASED		2	10
 Erementar Gerad		2	25
 Eren the Southpaw		2	13
@@ -264,6 +264,7 @@ Esconda-se		2	12
 Escondi Você no Meu Coração		2	7
 Escondida - Annemizi Saklarken		2	8
 Escorpiao - Akrep		2	19
+Escrava Isaura		2	71
 Escrava Mãe		2	159
 Escrava Mãe	2016	2	159
 Escravos da Fé - Os Arautos do Evangelho		2	3
@@ -297,7 +298,7 @@ Esquadrão de Heróis	2009	2	52
 Esquadrão Especial Winspector		2	49
 Esquadrão Especial Winspector	1990	2	49
 Esquadrão Relâmpago Changeman		2	55
-Esquadrão Relâmpago Changeman	1985	2	55
+Esquadrão Relâmpago Changeman	1985	3	55
 Esquadrao Resgate		3	84
 Esquadrão Suicida: Isekai	2024	3	10
 Esquadrão Super Feras Liveman		3	49
@@ -355,9 +356,10 @@ Estrelas no Altar: Anele & Buzza	2026	3	4
 Estudos Sociais Crescendo na Era Digital		3	5
 Êta Mundo Bom!		3	100
 Êta Mundo Bom!	2016	3	187
-Eta Mundo Melhor		3	221
+Eta Mundo Melhor		3	220
 Êta Mundo Melhor!	2025	3	218
 Eternal Yesterday		3	8
+Eternally Yours		3	3
 Eternamente Apaixonados		3	120
 Ethan o Caminhão Basculante	2017	3	26
 Etiqueta pelo Mundo		3	6
@@ -396,8 +398,8 @@ Eu Sou Aquele		3	8
 Eu Sou Aquele	2026	3	8
 Eu Sou Franky		3	160
 Eu Sou Groot		3	10
-Eu sou Mae - Sandık Kokusu		3	50
-Eu sou o Conde Mais Bonito	2025	3	13
+Eu sou Mae - Sandık Kokusu		4	50
+Eu sou o Conde Mais Bonito	2025	4	13
 Eu Sou o Máximo	1997	4	9
 Eu Te Amo, Agora Morra: O Caso de Michelle Carter	2019	4	2
 Eu Tenho Um Problema - Bir Derdim Var		4	6
@@ -437,7 +439,7 @@ ExArm		4	3
 Exception		4	8
 exception	2022	4	8
 Exclusive Love		4	12
-Exhumed		4	11
+Exhumed		4	10
 Exilados - Surgunler		4	10
 Exilio em Azul - Maviye Sürgün		4	21
 Expatriadas		4	6

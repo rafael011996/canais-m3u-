@@ -44,7 +44,7 @@ Família de Ferro	2024	0	12
 Família Dinossauros		0	65
 Família Dinossauros	1991	0	65
 Familia e Tudo		0	177
-Família é Tudo	2024	0	176
+Família é Tudo	2024	0	5
 Família em Concerto		0	10
 Família em Obras		0	204
 Família em Primeiro Lugar		0	8
@@ -65,7 +65,7 @@ Famous in Love	2017	0	20
 Fanático		0	5
 Fancy Land		0	24
 Fanfare of Adolescence		0	13
-Fantasmas		0	94
+Fantasmas		0	72
 Fantasmas [126027]		0	94
 Fantasmas	2021	0	96
 Fantasmas de Beirute		0	4
@@ -86,19 +86,18 @@ Fastest Car		0	15
 Fastest Cars in the Dirty South		0	7
 Fastlane: Vivendo no Limite	2002	0	22
 Fatal Crossing As Garotas da Balsa		0	8
+Fatal Games		0	3
 Fatal Injections		0	8
 Fate: A Saga Winx		0	13
 Fate/Apocrypha		0	17
 Fate/EXTRA Last Encore		0	10
 Fate/Grand Order Absolute Demonic Front: Babylonia		0	13
-Fate/kaleid liner Prisma☆Illya		0	30
 Fate/stay night [Unlimited Blade Works]		0	36
 Fate/stay night	2006	0	25
 Fate/strange Fake		0	13
 Fate/Zero		0	25
 Fated to Love You		0	20
-Fatekaleid liner Prisma Illya		0	30
-Fatih		1	5
+Fatih		0	5
 Fatih Terim: Lenda do Futebol		1	4
 Fatih Terim: Lenda do Futebol	2022	1	4
 Fatma		1	6
@@ -198,7 +197,7 @@ Fightland	2026	1	8
 Filhas de Eva		1	12
 Filhas do Sol - Güneşin Kızları		1	39
 Filhinho da Mamãe	2020	1	8
-Filho Pródigo		2	33
+Filho Pródigo		1	33
 Filhos da Anarquia	2008	2	92
 Filhos da Liberdade		2	3
 Filhos da Pátria		2	12
@@ -298,12 +297,12 @@ Fome de Respostas		2	4
 Fome de Respostas	2022	2	4
 Fontes Termais de Outro Mundo Diarios de um entusiasta de termas que foi transportado para um paraiso		2	12
 Food for the Soul		2	12
-Food Truck - A Batalha		3	30
+Food Truck - A Batalha		2	30
 Food Wars Shokugeki no Soma		3	76
 Food Wars! Shokugeki no Soma	2015	3	86
 Foodie Love		3	8
 Foodie Love	2019	3	8
-Fool in love		3	14
+Fool in love		3	16
 Fool Night		3	12
 For All Mankind	2019	3	50
 For Life		3	23
@@ -319,7 +318,7 @@ Forasteiros em Bollywood	2025	3	7
 Força Danger		3	65
 Força de Elite		3	4
 Força de Mulher		3	242
-Força de Mulher	2017	3	241
+Força de Mulher	2017	3	20
 Forca de Mulher - Kadin		3	242
 Força de um Desejo		3	226
 Força de um Desejo	1999	3	226
@@ -398,7 +397,7 @@ Fumetsu no Anata e		3	62
 Fundação	2021	3	30
 Fundamentos do Prazer		3	3
 Funk Doc Popular e Proibido		3	6
-Funk.Doc: Popular & Proibido	2022	4	6
+Funk.Doc: Popular & Proibido	2022	3	6
 Funkbol		4	5
 Funkbol	2022	4	18
 Furacao Katrina Corrida Contra o Tempo		4	5

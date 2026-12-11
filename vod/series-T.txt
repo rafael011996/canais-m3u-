@@ -10,7 +10,6 @@ Tacoma FD		0	28
 Tada-kun Wa Koi Wo Shinai		0	13
 Tadaima,Okaeri		0	12
 Tainá e os Guardiões da Amazônia		0	26
-Taishou Itsuwari Bridal/大正偽りブラヰダル～身代わり花嫁と軍服の猛愛		0	8
 Taiso Samurai		0	11
 Taj Mahal 1989 (2020)		0	7
 Takahashi Rumiko Gekijou		0	11
@@ -34,7 +33,6 @@ Tales by Light		0	18
 Tales of the Walking Dead		0	6
 Tales of the Walking Dead	2022	0	6
 Tales of Wedding Rings		0	25
-Tales of Zestiria the X		0	17
 Talk Queens		0	10
 Talking Tom and Friends	2014	0	130
 Talvez Amanhã		0	12
@@ -63,7 +61,7 @@ Taste the Nation with Padma Lakshmi		0	24
 TASUKETSU -Fate of the Majority		0	22
 Tatami: Uma Viagem no Tempo	2022	0	6
 Tatsuki Fujimoto 17-26	2025	0	8
-Tatsuki Um Professor Bonzinho Demais	2026	0	8
+Tatsuki Um Professor Bonzinho Demais	2026	0	10
 Tattoo Fail		0	6
 Taxista		0	48
 Taxitramas		0	12
@@ -89,7 +87,6 @@ Ted Bundy: As Sobreviventes		0	4
 Ted Bundy Falling For A Killer		0	5
 Ted Lasso	2020	0	44
 Ted o Trem		0	7
-Teekyuu		0	108
 Teen Torture Inc		0	3
 Teen Wolf		0	100
 Teenage Euthanasia	2021	0	17
@@ -98,13 +95,13 @@ Tegami Bachi		0	50
 Tegami Bachi: Letter Bee		0	49
 Teias do Destino		0	121
 Tekken: Bloodline	2022	0	6
-Teletubbies		1	26
-Teletubbies [211069]		1	26
-Tem que Suar		1	35
+Teletubbies		0	26
+Teletubbies [211069]		0	26
+Tem que Suar		0	35
 Temperature of Love		1	40
 Tempero do Amor	2026	1	8
 Tempestade de Andorinhas - Kirlangic Firtinasi		1	7
-Tempestade de Emoções		1	12
+Tempestade de Emoções		1	13
 Tempestades Implacáveis		1	6
 Templários		1	18
 Tempo de Amar		1	148
@@ -120,7 +117,6 @@ Tenchi Muyo!		1	26
 Tenchi Muyo!	1995	1	26
 Tenchi Muyo! GXP		1	5
 Tenchi Muyo! War on Geminar		1	13
-Tenchi Souzou Design-bu		1	12
 TENGOKU-DAIMAKYO: ILUSÃO CELESTIAL	2023	1	13
 Tenho Que Morrer Todas as Noites		1	8
 Tenho Que Morrer Todas as Noites	2024	1	8
@@ -140,7 +136,7 @@ Terapia de Casal		1	10
 Terça do Terror		1	8
 Terça do Terror	2024	1	8
 Terceira Metade		1	11
-Terceira Metade	2025	1	11
+Terceira Metade	2025	1	10
 Teresa		1	152
 Teresa	2010	1	152
 Terra à Venda		1	8
@@ -161,7 +157,7 @@ Terra do Ouro		1	10
 Terra do Ouro	2026	1	8
 Terra dos Meninos Pelados		1	4
 Terra e Paixão		1	221
-Terra e Paixão	2023	1	219
+Terra e Paixão	2023	1	172
 Terra Incógnita	2022	1	16
 Terra Indomável	2025	1	6
 Terra Nostra		1	150
@@ -189,20 +185,19 @@ Tetos de Vidro - Cam Tavanlar		1	8
 Tex Mex Motors		1	8
 Tex Mex Motors	2023	1	8
 Texas		1	19
-Texhnolyze		1	17
 Thame e Po Bate Coracao		1	13
 Thame e Po: Bate Coração	2024	1	13
 Thank You, Goodnight: A História de Bon Jovi	2024	1	4
 TharnType The Series		1	13
 That 90s Show		1	26
 That Damn Michael Che		1	6
-That Time I Got Reincarnated as a Slime	2018	1	101
+That Time I Got Reincarnated as a Slime	2018	1	100
 The 4400		1	43
-The 8 Show		2	8
-The 90s The Pagode Explosion		2	3
-The A List		2	21
-The ABC Murders	2018	2	3
-The Accidental Influencer		2	13
+The 8 Show		1	8
+The 90s The Pagode Explosion		1	3
+The A List		1	21
+The ABC Murders	2018	1	3
+The Accidental Influencer		1	13
 The Acolyte	2024	2	8
 The Act		2	8
 The Affair: Infidelidade		2	53
@@ -226,7 +221,7 @@ The Beatles: Get Back		2	3
 The Beauty: Lindos de Morrer	2026	2	11
 The Beginning After the End	2025	2	24
 The Best Thing		2	28
-The Best Thing	2025	2	28
+The Best Thing	2025	2	3
 The Betrayal Knows My Name (Uragiri wa Boku no Namae wo Shitteiru)		2	24
 The Big Cigar: a Fuga		2	6
 The Big Cigar: a Fuga	2024	2	6
@@ -249,7 +244,6 @@ The Brilliant Healer's New Life in the Shadows		2	12
 The Brilliant Healer's New Life in the Shadows	2025	2	10
 The Brilliant Healers New Life in the Shadows		2	12
 The 'Burbs		2	8
-The Café Terraceand Its Goddesses		2	23
 The Calling		2	8
 The Captain		2	7
 The Capture	2019	2	18
@@ -265,7 +259,6 @@ The Changeling - Sombras de Nova York	2023	2	8
 The Chi		2	10
 The Chi	2018	2	20
 The Choe Show		2	4
-The Chosen		2	1
 The Chosen: Os Escolhidos	2019	2	47
 The Circle		2	64
 The Circle Brasil		2	12
@@ -298,13 +291,13 @@ The Detective Is Already Dead		2	16
 The Deuce		2	25
 The Devil is a Part-Timer!		2	30
 The Devil Punisher		2	20
-The Disappearance		3	7
-The Do-Over Damsel Conquers the Dragon Emperor		3	12
-The Double Game		3	20
-The Double Game	2026	3	19
-The Dreamer Memorias de Uma Escritora		3	6
-The Drop: Uma Saga Snowfall		3	8
-The Drop: Uma Saga Snowfall	2026	3	6
+The Disappearance		2	7
+The Do-Over Damsel Conquers the Dragon Emperor		2	12
+The Double Game		2	20
+The Double Game	2026	2	19
+The Dreamer Memorias de Uma Escritora		2	6
+The Drop: Uma Saga Snowfall		2	8
+The Drop: Uma Saga Snowfall	2026	2	6
 The Dropout	2022	3	8
 The Drops of God		3	24
 The Duke of Death and His Maid		3	60
@@ -398,13 +391,13 @@ The Grand ioso Tour		3	3
 The Grand-ioso Tour	2026	3	2
 The Grand Tour		3	46
 The Great	2020	3	30
-The Great Grape Ape Show		4	16
-The Great North		4	97
-The Great North	2021	4	97
-The Great Pottery Throw Down		4	10
-The Greatest Demon Lord Is Reborn as a Typical Nobody		4	12
-The Guilty		4	14
-The Hardy Boys		4	31
+The Great Grape Ape Show		3	16
+The Great North		3	97
+The Great North	2021	3	97
+The Great Pottery Throw Down		3	10
+The Greatest Demon Lord Is Reborn as a Typical Nobody		3	12
+The Guilty		3	14
+The Hardy Boys		3	31
 The Head Mistério na Antártida		4	13
 The Heart Killers		4	12
 The Heike Story		4	11
@@ -415,7 +408,7 @@ The High School Heroes	2021	4	8
 The Holy Grail of Eris		4	12
 The Home Edit: A Arte de Organizar		4	17
 The Hot Zone		4	12
-The Hot Zone	2019	4	12
+The Hot Zone	2019	4	6
 The Hour		4	12
 The House		4	1
 The Human Crazy University		4	12
@@ -446,7 +439,7 @@ The L Word		4	70
 The L Word- Generation Q		4	18
 The L Word: Geração Q		4	8
 The Lady and the Dale		4	4
-The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	9
+The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life		4	10
 The Land Of Warriors		4	38
 The Last Kingdom	2015	4	46
 The Last Oath	2026	4	24
@@ -474,7 +467,7 @@ The Mandalorian	2019	4	24
 The Many Sides of Voice Actor Radio		4	10
 The Masked Singer Brasil		4	60
 The Master of Diabolism		4	43
-The Master of Ragnarok & Blesser of Einherjar		4	12
+The Master of Ragnarok & Blesser of Einherjar		4	1
 The Matchmakers		4	12
 The Melancholy of Haruhi Suzumiya		4	26
 The Mick		4	37
@@ -498,13 +491,13 @@ The Nevers		4	6
 The New Employee		4	7
 THE NEW GATE		4	12
 The New Look		4	10
-The New Look	2024	5	3
-The Newsreader		5	18
-The Newsroom	2012	5	25
-The Night I Got Pregnant by the CEO		5	9
-The Night I Got Pregnant by the CEO	2026	5	9
-The Night Of		5	8
-The O C - Um Estranho No Paraiso		5	92
+The New Look	2024	4	3
+The Newsreader		4	18
+The Newsroom	2012	4	25
+The Night I Got Pregnant by the CEO		4	9
+The Night I Got Pregnant by the CEO	2026	4	9
+The Night Of		4	8
+The O C - Um Estranho No Paraiso		4	92
 The OA		5	16
 The Oath		5	10
 The Oblivious Saint Can't Contain Her Power	2026	5	12
@@ -598,13 +591,13 @@ The Spanish Princess		5	16
 The Stand	2020	5	9
 The Strain	2014	5	46
 The Stranger		5	5
-The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser		6	5
-The Strongest Magician in the Demon Lord's Army Was a Human		6	12
-The Strongest Sage With the Weakest Crest		6	12
-The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-		6	12
-The Super Globetrotters	1979	6	13
-The Swarm		6	8
-The Taste Brasil		6	70
+The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser		5	5
+The Strongest Magician in the Demon Lord's Army Was a Human		5	12
+The Strongest Sage With the Weakest Crest		5	12
+The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-		5	12
+The Super Globetrotters	1979	5	13
+The Swarm		5	8
+The Taste Brasil		5	70
 The Tasty Florida		6	8
 The Teacher		6	4
 The Tech Bro Murders		6	6
@@ -638,7 +631,7 @@ The Villainess Is Adored by the Prince of the Neighbor Kingdom		6	6
 The Vince Staples Show		6	5
 The Vince Staples Show	2024	6	5
 The Vineyard Man		6	16
-The Voice		6	29
+The Voice		6	19
 The Voice Brasil		6	107
 The Voice Kids		6	73
 The Vow		6	15
@@ -669,7 +662,7 @@ The Witcher: A Origem	2022	6	4
 The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat		6	4
 The World Ends With You The Animation		6	12
 The World of GOLDEN EGGS		6	11
-The World's Strongest Witch	2026	6	9
+The World's Strongest Witch	2026	6	10
 The Wrong Way to Use Healing Magic		6	13
 The Wrong Way to Use Healing Magic	2024	6	8
 The Yakuza Boss’s Beloved	2025	6	8
@@ -698,18 +691,19 @@ Thundarr, O bárbaro		6	13
 Thundarr, O bárbaro	1980	6	13
 Thunder 3	2026	6	12
 ThunderCats		6	130
-ThunderCats	1985	7	130
-ThunderCats	2011	7	130
-ThunderCats Roar		7	52
-Ti Ti Ti		7	209
-Tico e Teco: Defensores da Lei	1989	7	65
-Tico e Teco: Vida no Parque		7	25
-Tico e Teco: Vida no Parque	2021	7	25
+ThunderCats	1985	6	130
+ThunderCats	2011	6	65
+ThunderCats Roar		6	52
+Ti Ti Ti		6	209
+Tico e Teco: Defensores da Lei	1989	6	65
+Tico e Teco: Vida no Parque		6	25
+Tico e Teco: Vida no Parque	2021	6	25
 Tidelands		7	8
 Tieta		7	294
 TIGER & BUNNY		7	45
 Tigue e Lupa: Os Detetives		7	20
 Timão e Pumba	1995	7	100
+Timberlake		7	2
 Time		7	8
 Time Between Dog and Wolf		7	16
 Time Patrol Bon		7	24
@@ -737,7 +731,7 @@ Titãs	2018	7	48
 Titio Avô	2013	7	119
 TO BE HERO X		7	24
 Tô de Graça		7	225
-Tô de Graça	2017	7	203
+Tô de Graça	2017	7	135
 To Lose - Ayrilik da Sevdaya Dahil		7	8
 To Love & Cherish	2026	7	4
 To My Beloved Thief		7	16
@@ -790,7 +784,7 @@ Tokyo Revengers	2021	7	93
 Tokyo Salad Bowl	2025	7	9
 Tokyo Underground		7	26
 Tokyo Vice		7	18
-Tokyo Vice	2022	7	15
+Tokyo Vice	2022	7	11
 Tom e Jerry em Nova Iorque		7	13
 Tom Jones		7	4
 Tom Swift		7	10
@@ -798,12 +792,12 @@ Tom Swift	2022	7	10
 Tom Tem Dez Anos		7	20
 Toma Lá, Dá Cá		7	91
 Tomb Raider: A Lenda de Lara Croft		7	16
-Tomb Raider: A Lenda de Lara Croft	2024	8	16
-Tomb Raider King	2026	8	12
-Tomo-chan Is a Girl!		8	13
-Tomo-chan Is a Girl!	2023	8	12
-Tomodachi Game		8	12
-Tonagura		8	13
+Tomb Raider: A Lenda de Lara Croft	2024	7	16
+Tomb Raider King	2026	7	12
+Tomo-chan Is a Girl!		7	13
+Tomo-chan Is a Girl!	2023	7	12
+Tomodachi Game		7	12
+Tonagura		7	13
 Tonari no Kyuuketsuki-san		8	12
 Tonari no Yokai-san		8	13
 Tonikaku Kawaii		8	12
@@ -898,12 +892,12 @@ Transplant: Uma Nova Vida		8	39
 Trapaceiros - Fraudadores - Sahtekarlar		8	22
 Trapped		8	20
 Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs	2022	8	24
-Tratamento de Choque		9	168
-Tratamento de Choque	2012	9	100
-Trato Feito	2009	9	20
-Trato Feito: Pé Na Estrada	2022	9	8
-Travelers		9	32
-Travessia		9	258
+Tratamento de Choque		8	168
+Tratamento de Choque	2012	8	100
+Trato Feito	2009	8	20
+Trato Feito: Pé Na Estrada	2022	8	8
+Travelers		8	32
+Travessia		8	258
 Travessuras da Menina Ma		9	20
 Treadstone		9	10
 Treadstone	2019	9	10
@@ -945,6 +939,7 @@ TRIGUN STAMPEDE	2023	9	24
 Trillion Game		9	26
 Trinity		9	7
 Trinity Blood		9	22
+Trinity Seven		9	12
 Trinta e Nove		9	12
 Trinta e Nove	2022	9	12
 Trinta,Mas Dezessete		9	16
@@ -976,7 +971,6 @@ Truth Be Told		9	28
 Truth Seekers		9	8
 Try Knights		9	9
 Trying	2020	9	40
-Tsubasa Chronicle		9	47
 Tsugu Tsugumomo		9	12
 Tsugumomo	2017	9	12
 Tsukigakirei		9	12
@@ -998,12 +992,12 @@ Tucci na Itália	2025	9	5
 Tudo Aquilo Que Nunca Foi Dito		9	9
 Tudo Aquilo Que Nunca Foi Dito	2022	9	8
 Tudo Bem, Isso é Amor		9	16
-Tudo Bem Nao Ser Normal		10	16
-Tudo Culpa Dela		10	8
-Tudo é Justo	2025	10	17
-Tudo Igual… SQN		10	18
-Tudo Igual… SQN	2022	10	18
-Tudo leva a Merdenburgo		10	9
+Tudo Bem Nao Ser Normal		9	16
+Tudo Culpa Dela		9	8
+Tudo é Justo	2025	9	17
+Tudo Igual… SQN		9	18
+Tudo Igual… SQN	2022	9	18
+Tudo leva a Merdenburgo		9	9
 Tudo na Panela		10	10
 Tudo Novo de Novo		10	12
 Tudo ou Nada: Juventus		10	8
@@ -1016,7 +1010,7 @@ Tudo pra Ontem	2023	10	8
 Tudo que amamos		10	8
 Tudo Sob Controle		10	4
 Tudo Sobre os Washingtons		10	10
-Tulsa King	2022	10	37
+Tulsa King	2022	10	38
 Túmulos que Falam		10	3
 Tune In to the Midnight Heart		10	12
 Túnel do Amor		10	73

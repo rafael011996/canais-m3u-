@@ -2,19 +2,17 @@ A Gatherers Adventure in Isekai		0	12
 A Girl and Her Guard Dog		0	13
 A Guerra Mundial 1914	1945	0	8
 As Garotas do Surfe Havai		0	4
-Ga-Rei Zero		0	11
 Gabriel Monteiro – Herói Fake		0	4
 Gabriela		0	77
 Gachiakuta	2025	0	24
 Gaddar: Sem Piedade		0	20
-Gaddar: Sem Piedade	2024	0	62
+Gaddar: Sem Piedade	2024	0	20
 Gaikotsu Shotenin Honda san		0	12
 Gakuen Basara: Samurai High School		0	10
 Gakuen Handsome		0	12
 Gakuen Utopia Manabi Straight!		0	12
 Gal to Kyouryuu (2020)		0	12
 Galáxia Criativa	2013	0	26
-Galaxy Angel		0	25
 Galera do Barulho		0	20
 Galera do Barulho [93825]		0	20
 Galera do Barulho	1989	0	20
@@ -53,7 +51,7 @@ Gankutsuou		0	23
 Gantz	2004	0	26
 Garavito: O Monstro Serial		0	4
 García!	2022	0	6
-GaReiZero		0	11
+Garfield		0	17
 Garfield e Seus Amigos	1988	0	57
 Gargantia on the Verdurous Planet		0	1
 Gárgulas	1994	0	78
@@ -98,8 +96,8 @@ Gatunas		0	20
 Gavan Infinity		0	23
 Gavião Arqueiro		0	6
 Gecko's Garage	2015	0	8
-Geddy Lee Asks: Are Bass Players Human Too	2023	1	4
-Geek Girl	2024	1	10
+Geddy Lee Asks: Are Bass Players Human Too	2023	0	4
+Geek Girl	2024	0	10
 Gekidol		1	12
 Gêmeas: Mórbida Semelhança		1	6
 Gêmeas Trans: Uma Nova Vida		1	6
@@ -198,8 +196,8 @@ Glasslip		1	13
 Glee: Em Busca da Fama	2009	1	116
 Glee: O Preço da Fama		1	3
 Glee: O Preço da Fama	2023	1	3
-Gleipnir		2	13
-Glitch	2015	2	18
+Gleipnir		1	13
+Glitch	2015	1	18
 Glitter e Ganância: A História de Lisa Frank	2024	2	4
 Global Citizen Festival		2	8
 Globo Reporter		2	11
@@ -298,8 +296,8 @@ Grandes Fracassos Woodstock 99		2	3
 Grandes Fugas Com Morgan Freeman		2	8
 Grandes Fugas com Morgan Freeman	2021	2	16
 Grandes Investigações: Detetives da Índia		2	4
-Grandes Jogadas com Shaquille O Neal		3	6
-Grandes Máquinas da História com Dolph Lundgren		3	4
+Grandes Jogadas com Shaquille O Neal		2	6
+Grandes Máquinas da História com Dolph Lundgren		2	4
 Grandes Migrações		3	6
 Grandes Mitos Gregos		3	40
 Grandes Relíquias da História com Mike Wolfe		3	8
@@ -398,8 +396,8 @@ Guilty Crown		3	22
 Gülcemal		3	13
 GUlizar		3	10
 Guller ve Gunahlar		3	29
-Gundam Build Fighters		4	50
-Gungrave		4	26
+Gundam Build Fighters		3	50
+Gungrave		3	26
 Gunpowder		4	3
 Gunther: O Cachorro Milionário		4	4
 Guraburu!		4	12

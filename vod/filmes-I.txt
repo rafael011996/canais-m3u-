@@ -21,12 +21,12 @@ I Love You (2020) (2020)	leg=20:154109
 I Love You Forever (2025)	leg=20:261386
 I'm Your Man (2011)	leg=20:155644
 I'm Your Venus	dub=22:329894,26:329894,24:329894,32:74884	leg=18:1275897.mp4?lang=leg,32:74884,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789577.mp4
-I Met A Girl	dub=22:73276,26:73276,24:73276,32:74845	leg=18:1478392.mp4?lang=leg,32:74845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789386.mp4
+I Met A Girl	dub=22:73276,26:73276,24:73276,32:74845	leg=32:74845,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789386.mp4
 I.S.S	dub=32:35947,32:74889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780742.mp4	leg=32:74889,32:289501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789610.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796410.mp4
 I.S.S. (2024)	dub=22:274993,22:274992,26:274993,26:274992,24:274993,24:274992,20:242845
 I Saw the Face of God in the Jet Wash	dub=22:401697,26:401697,24:401697	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802798.mp4
 I Saw the TV Glow	dub=22:279133,22:279132,26:279133,26:279132,24:279133,24:279132,32:49209,32:74855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783711.mp4	leg=32:74855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789430.mp4
-I Still Believe	dub=22:42504,26:42504,24:42504,32:74861	leg=18:715782.mp4?lang=leg,32:74861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789453.mp4
+I Still Believe	dub=22:42504,26:42504,24:42504,32:74861	leg=32:74861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789453.mp4
 I Still Believe (2015)	leg=20:155640
 I Swear	dub=22:372952,22:367087,26:372952,26:367087,24:372952,24:367087,32:98336	leg=32:98336,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794518.mp4
 I Used to Be Funny	dub=22:267699,26:267699,24:267699,32:74850	leg=32:74850,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789410.mp4
@@ -59,7 +59,7 @@ Idas e Vindas de Amor	dub=22:26580,26:26580,24:26580,32:15622,http://encontreaqu
 Idas e Vindas do Amor (2010)	dub=18:32856,22:406484,22:406483,26:406484,26:406483,24:406484,24:406483,20:285427,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085608.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085630.mp4
 Identicos (2018)	dub=18:489988
 Idênticos Dois Destinos Cruzados Por Um Sonho	dub=18:279914,22:405845,22:405844,26:405845,26:405844,24:405845,24:405844,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084978.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084942.mp4
-Identidade	dub=18:1010227,32:26807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778612.mp4	leg=32:74906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789322.mp4
+Identidade	dub=32:26807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778612.mp4	leg=32:74906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789322.mp4
 Identidade [541524]	dub=18:541524,22:373821,22:373820,26:373821,26:373820,24:373821,24:373820,32:26807,32:74906
 Identidade (2003)	dub=18:2832,20:276555
 Identidade (2021)	dub=18:21191
@@ -88,7 +88,7 @@ iHostage 4K	dub=22:364617,26:364617,24:364617,32:56272
 II Guerra Mundial Filmes Perdidos A Guerra no Ar	dub=22:344558,26:344558,24:344558,32:36938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780954.mp4
 Ik ben geen robot	dub=22:338304,26:338304,24:338304,32:74938	leg=18:1178556.mp4?lang=leg,32:74938,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789611.mp4
 Ike: O Dia D (2004)	dub=18:31065
-Il corpo	dub=18:155128,22:375954,22:375953,26:375954,26:375953,24:375954,24:375953,32:253388,32:254755,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795406.mp4	leg=18:155128.mp4?lang=leg,32:253684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795559.mp4
+Il corpo	dub=22:375954,22:375953,26:375954,26:375953,24:375954,24:375953,32:253388,32:254755,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795406.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796079.mp4	leg=32:253684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795559.mp4
 Il Divorzio (1970)	dub=20:2615
 Il legionario	dub=18:846800,22:371681,22:371680,26:371681,26:371680,24:371681,24:371680,32:250521,32:254756,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796108.mp4	leg=32:250476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795079.mp4
 Il Nibbio	dub=22:350375,26:350375,24:350375,32:74945	leg=32:74945,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789244.mp4
@@ -125,6 +125,7 @@ Ilusões Perigosas	dub=18:18801,22:376920,26:376920,24:376920,32:253863,http://e
 Imaculada (2024)	dub=18:1041613,22:273068,22:273067,26:273068,26:273067,24:273068,24:273067,32:56277,32:49233,20:242624	leg=32:74983,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789456.mp4
 Imaculada 4K	dub=22:274964,26:274964,24:274964,32:56277
 Imagem da Incompletude	dub=32:253855,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795866.mp4
+Imagens de uma Despedida	dub=18:1532538
 Imagens do Além (2008)	dub=18:10885,22:319849,22:319848,26:319849,26:319848,24:319849,24:319848,32:49237,32:75005,20:304781	leg=32:75005,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789646.mp4
 Imagens do Inconsciente - Em Busca do Espaço Cotidiano	dub=18:811104,22:324007,26:324007,24:324007
 Imaginário: Brinquedo Diabólico (2024)	dub=18:1125311,22:255255,22:255253,26:255255,26:255253,24:255255,24:255253,32:56281,32:49239,20:239625	leg=32:74989,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789519.mp4
@@ -136,13 +137,13 @@ Imagine Só (2009)	dub=18:19724,22:353661,22:353660,26:353661,26:353660,24:35366
 Imagining Zootopia	dub=18:391711
 Imani	leg=18:1064750.mp4?lang=leg
 imbécil	dub=32:15636,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775925.mp4
-Imersão	dub=18:462146,32:44687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782649.mp4	leg=32:74994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789581.mp4
+Imersão	dub=32:44687,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782649.mp4	leg=32:74994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789581.mp4
 Imersão [747765]	dub=18:747765,32:44687,32:74994
 Imersão (2020)	leg=20:155654
 Imersão (2022)	dub=22:181094,22:181088,26:181094,26:181088,24:181094,24:181088	leg=18:842725.mp4?lang=leg,20:155652
 IMERSO EM SEU AMOR	dub=32:302476	leg=32:302476,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798263.mp4
 Immortal	dub=18:731776
-Imortais	dub=18:1228668,22:378027,22:378026,26:378027,26:378026,24:378027,24:378026,32:4157,32:254757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796139.mp4	leg=32:254654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795956.mp4
+Imortais	dub=22:378027,22:378026,26:378027,26:378026,24:378027,24:378026,32:4157,32:254757,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796139.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803855.mp4	leg=32:254654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795956.mp4
 Imortais (2011)	dub=18:37958
 Imortais (2025)	dub=18:1330441,20:296854
 Imortal? Já Estive Lá, Fiz Isso	dub=32:98525,32:302267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794494.mp4	leg=32:302267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798316.mp4
@@ -155,7 +156,7 @@ Impacto Mortal: A Vingança	dub=18:36147
 Impacto Profundo (1998)	dub=18:8656,22:20053,26:20053,24:20053,32:4162,20:1940,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803920.mp4
 Imparável (2024)	dub=18:1101448,22:305269,22:305268,26:305269,26:305268,24:305269,24:305268,32:56301,32:26831,20:254104	leg=32:75002,20:261284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789614.mp4
 Imparável 4K	dub=22:305581,26:305581,24:305581,32:56301
-Impasse	dub=18:1259784,32:4158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803889.mp4	leg=32:75010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789246.mp4
+Impasse	dub=32:4158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803889.mp4	leg=32:75010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789246.mp4
 Impasse [978479]	dub=18:978479,32:4158,32:75010
 Impasse (2021)	dub=18:718949,22:150739,22:150738,26:150739,26:150738,24:150739,24:150738	leg=20:155655
 Impasse (2022)	dub=20:279076
@@ -204,7 +205,7 @@ In Search of Bass Reeves	dub=18:1292936,22:282086,26:282086,24:282086,32:75077	l
 In Search of Darkness 1990 (1994)	dub=22:399586,26:399586,24:399586	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801842.mp4
 In Search of Tomorrow (2022)	leg=20:155658
 In the Blue Light	dub=22:400800,26:400800,24:400800	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802425.mp4
-In the Earth	dub=22:148633,22:148622,26:148633,26:148622,24:148633,24:148622,32:49259,32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783623.mp4	leg=18:1597906.mp4?lang=leg,32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789243.mp4
+In the Earth	dub=22:148633,22:148622,26:148633,26:148622,24:148633,24:148622,32:49259,32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783623.mp4	leg=32:75083,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789243.mp4
 In the Hand of Dante	dub=18:1020047,22:384460,26:384460,24:384460,32:307289	leg=32:307289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799625.mp4
 In The Heart Of The Machine LEG (2022)	leg=20:145946
 In the Land of Saints and Sinners	dub=22:246197,26:246197,24:246197,32:75067	leg=32:75067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789579.mp4
@@ -223,7 +224,7 @@ Inaudito	dub=18:480512
 INCENDEIE MEU CORPO E DOMINE MINHA ALMA	dub=32:302159	leg=32:302159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798183.mp4
 Incendiário	dub=22:379462,22:379461,26:379462,26:379461,24:379462,24:379461,32:256507,32:256477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796433.mp4	leg=32:256477,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796358.mp4
 Incêndios (2010)	dub=18:46738,22:311133,26:311133,24:311133,32:75103	leg=32:75103,20:155660,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789369.mp4
-Incident	leg=18:47873.mp4?lang=leg,32:75108,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789393.mp4
+Incident	leg=32:75108,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789393.mp4
 Incident [1108462]	dub=18:1108462,22:314595,26:314595,24:314595,32:75108
 Incisões Perigosas (2020)	dub=18:763368,22:281315,22:281314,26:281315,26:281314,24:281315,24:281314,32:49264,32:75098,20:246359	leg=32:75098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789331.mp4
 Incitamento	dub=18:622962	leg=18:622962.mp4?lang=leg
@@ -244,7 +245,7 @@ Indecente (2022)	dub=22:146816,22:146813,26:146816,26:146813,24:146816,24:146813
 Independence Day (1996)	dub=18:602,22:91998,26:91998,24:91998,32:4194,20:1941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803755.mp4
 Independence Day: O Ressurgimento (2016)	dub=18:47933,22:91999,26:91999,24:91999,32:4187,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803687.mp4
 Indiana Jones 4: The Return of a Legend (2008)	dub=20:73072
-Indiana Jones e A Relíquia do Destino (2023)	dub=18:335977,22:230297,22:216986,26:230297,26:216986,24:230297,24:216986,32:56331,32:11977,20:239323	leg=32:75119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789437.mp4
+Indiana Jones e A Relíquia do Destino (2023)	dub=18:335977,22:230297,22:216986,26:230297,26:216986,24:230297,24:216986,32:56331,32:11977,20:186712	leg=32:75119,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789437.mp4
 Indiana Jones e A Relíquia do Destino 4K	dub=22:230281,26:230281,24:230281,32:56331
 Indiana Jones e a Última Cruzada (1989)	dub=18:89,22:183748,26:183748,24:183748,32:4190,20:73071,20:73069,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803720.mp4
 Indiana Jones e o Reino da Caveira de Cristal	dub=32:4198,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803789.mp4
@@ -255,13 +256,13 @@ Indianara	dub=18:597686,22:253274,26:253274,24:253274
 Indiferença	dub=32:21446,32:75124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777147.mp4	leg=32:75124,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789490.mp4
 Indiferença (2024)	dub=22:247275,22:247274,26:247275,26:247274,24:247275,24:247274,20:239508,20:220095
 Indivisível (2018)	dub=18:514407,22:300622,26:300622,24:300622,32:36943,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780983.mp4
-Indomáveis	dub=18:889975,32:53111,32:75130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784548.mp4	leg=32:75130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789520.mp4
+Indomáveis	dub=32:53111,32:75130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784548.mp4	leg=32:75130,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789520.mp4
 Indomáveis (2021)	dub=18:744,22:237186,22:237179,26:237186,26:237179,24:237186,24:237179,20:217488
 Indústria Americana (2019)	dub=18:565716,22:28605,26:28605,24:28605,20:926
 Indústria do Prazer	dub=18:850025,22:276021,22:276020,26:276021,26:276020,24:276021,24:276020,32:44692,32:75135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782678.mp4	leg=32:75135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789551.mp4
 Inexplicável (2024)	dub=18:1142364,22:309309,26:309309,24:309309,32:38352,20:254543,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781393.mp4
 Infância	dub=22:375931,26:375931,24:375931,32:253670,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795471.mp4
-Infância Roubada	dub=18:81556,22:384212,22:328177,26:384212,26:328177,24:384212,24:328177,32:21459,32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777230.mp4	leg=32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789587.mp4
+Infância Roubada	dub=22:384212,22:328177,26:384212,26:328177,24:384212,24:328177,32:21459,32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777230.mp4	leg=32:75264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789587.mp4
 Infância Sombria	dub=18:1162858,22:357650,22:357647,26:357650,26:357647,24:357650,24:357647,32:594,32:75258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796219.mp4	leg=32:75258,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789555.mp4
 Infantaria	dub=18:985166,22:390147,26:390147,24:390147,32:310712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800622.mp4
 Infecção em Nova York (2006)	dub=18:17245,22:357577,22:357576,26:357577,26:357576,24:357577,24:357576,32:49249,32:75140,20:280441	leg=32:75140,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789583.mp4
@@ -278,7 +279,7 @@ Inferno de Dante Uma Animacao Epica (2010)	dub=18:31967,22:321259,22:321258,26:3
 Inferno na Fronteira (2019)	dub=18:576379,22:31925,26:31925,24:31925,32:35028,20:40688,20:153389,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780389.mp4
 Inferno na Ilha	dub=18:73211
 Inferno na montanha	dub=18:862855,22:333240,26:333240,24:333240,32:4214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803918.mp4
-Inferno na Torre	dub=18:645985,22:398811,22:398810,26:398811,26:398810,24:398811,24:398810,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801855.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801939.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801993.mp4
+Inferno na Torre	dub=22:398811,22:398810,26:398811,26:398810,24:398811,24:398810,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801855.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801939.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801993.mp4
 Inferno na Torre (2024)	dub=18:5919,20:306928
 Inferno no Bronx	dub=22:315822,22:315821,26:315822,26:315821,24:315822,24:315821,32:21451,32:75163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777173.mp4	leg=32:75163,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789261.mp4
 Inferno no Faroeste 2 (2017)	dub=18:473165,22:21383,26:21383,24:21383,32:75174,20:63957,20:153392	leg=32:75174,20:155662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789323.mp4
@@ -302,7 +303,7 @@ Infiltração (2022)	dub=20:250178
 Infiltrada Golpe de Vingança	dub=22:198187,22:198186,26:198187,26:198186,24:198187,24:198186,32:44706,32:75220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782763.mp4	leg=32:75220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789569.mp4
 Infiltrada: Golpe de Vingança (2022)	dub=20:152532	leg=20:154566
 Infiltrada no Natal (2019)	dub=18:627471,22:89005,26:89005,24:89005,32:39840,20:71608,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781763.mp4
-Infiltrado	dub=18:373922,22:276104,22:276103,26:276104,26:276103,24:276104,24:276103,32:56320,32:4226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785259.mp4	leg=32:75210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789505.mp4
+Infiltrado	dub=22:276104,22:276103,26:276104,26:276103,24:276104,24:276103,32:56320,32:4226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785259.mp4,20:126616	leg=32:75210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789505.mp4
 Infiltrado (2021)	dub=18:637649,20:73755	leg=20:155668
 Infiltrado (2023)	dub=18:982940,32:300821,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805159.mp4,20:245112
 Infiltrado 4K	dub=22:131098,26:131098,24:131098,32:56320
@@ -321,23 +322,23 @@ Influencer de Mentira 4K	dub=22:168527,26:168527,24:168527,32:56326
 Influencer do Mal: A História de Jodi Hildebrandt (2025)	dub=18:1591516,22:359201,22:359200,26:359201,26:359200,24:359201,24:359200,32:310328,32:591,20:281919	leg=32:75246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789299.mp4
 Influencer do Mal A História de Jodi Hildebrandt 4K	dub=22:389190,26:389190,24:389190,32:310328
 Influencers	dub=22:357781,26:357781,24:357781,32:75250	leg=18:1476740.mp4?lang=leg,32:75250,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789329.mp4
-Influência	dub=18:1033185,32:49284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783747.mp4
+Influência	dub=32:49284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783747.mp4
 Influência (2019)	dub=18:605373,22:30402,26:30402,24:30402
 Informante (2023)	dub=18:1070802,22:253538,22:253537,26:253538,26:253537,24:253538,24:253537,32:44716,32:75253,20:226707	leg=32:75253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789523.mp4
 Ingresso Para o Paraíso	dub=22:178554,22:178553,26:178554,26:178553,24:178554,24:178553,32:56337,32:15659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785439.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775651.mp4	leg=32:75271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789650.mp4
 Ingresso Para o Paraíso 4K	dub=22:179745,26:179745,24:179745,32:56337
 Ingrid Vai para o Oeste	dub=18:411741
 Inherit the Witch (2024)	dub=18:1352445
-Inheritance	dub=18:1489869,32:44711,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782795.mp4	leg=32:75269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789620.mp4
+Inheritance	dub=32:44711,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782795.mp4	leg=32:75269,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789620.mp4
 Inheritance [775284]	dub=22:318616,22:318615,26:318616,26:318615,24:318616,24:318615,32:44711,32:75269	leg=18:775284.mp4?lang=leg
 Inheritance (2017)	leg=20:155677
 Iniciação (2021)	dub=18:611489,22:387057,22:387056,26:387057,26:387056,24:387057,24:387056,32:49287,32:75276,20:73760	leg=32:75276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789678.mp4
 Inimiga Perfeita (2021)	dub=18:655917,22:142014,22:142012,26:142014,26:142012,24:142014,24:142012,32:4230,32:75281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803607.mp4	leg=32:75281,20:155678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789704.mp4
 Inimigo Desconhecido (2018)	dub=18:498945,22:26581,26:26581,24:26581,32:44721,20:287513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782855.mp4
 Inimigo do Estado (1998)	dub=18:9798,22:20056,26:20056,24:20056,32:4238,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803675.mp4
-Inimigo Íntimo	dub=18:545284,22:396208,22:396207,26:396208,26:396207,24:396208,24:396207,32:52892,32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784599.mp4	leg=32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789755.mp4
+Inimigo Íntimo	dub=22:396208,22:396207,26:396208,26:396207,24:396208,24:396207,32:52892,32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784599.mp4	leg=32:75297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789755.mp4
 Inimigo Íntimo (2018)	dub=18:4477,20:306221
-Inimigo Invisível	dub=18:717042,32:4234,32:75287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803641.mp4	leg=32:75287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789726.mp4
+Inimigo Invisível	dub=32:4234,32:75287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803641.mp4	leg=32:75287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789726.mp4
 Inimigo Invisível (2019)	dub=18:614202,22:375049,22:375048,26:375049,26:375048,24:375049,24:375048,20:153025,20:42341	leg=20:155679
 Inimigo Invisível (2021)	dub=20:129980
 Inimigo Mortal (2017)	dub=18:460648,22:376784,22:22527,26:376784,26:22527,24:376784,24:22527,32:4242,20:2991,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803708.mp4
@@ -347,7 +348,7 @@ Inimigo Público nº 1 Parte 2	dub=18:15362,22:94728,26:94728,24:94728,32:26868,
 INIMIGOS CAEM, AMOR PERMANECE	dub=32:301664,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797661.mp4
 INIMIGOS COM BENEFICIOS O CASAMENTO DO CEO ATACA	dub=32:302106	leg=32:302106,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797933.mp4
 Inimigos Íntimos	dub=18:484901,22:34186,26:34186,24:34186,32:26873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778651.mp4
-Inimigos Públicos	dub=18:179002,22:348803,22:348802,26:348803,26:348802,24:348803,24:348802,32:21456,32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777202.mp4	leg=32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789817.mp4
+Inimigos Públicos	dub=22:348803,22:348802,26:348803,26:348802,24:348803,24:348802,32:21456,32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777202.mp4	leg=32:75302,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789817.mp4
 Initial D Legend 2: Racer	leg=18:321487.mp4?lang=leg
 Initial D Legend 3: Dream	leg=18:372758.mp4?lang=leg
 Initial D Third Stage	dub=18:80741
@@ -358,7 +359,7 @@ Injustice (2001)	dub=18:831405	leg=20:155682
 Injustice (2021)	dub=20:73761
 Injustice System	dub=18:800590
 Inkabi (2024)	dub=18:1259526
-Inocência	dub=18:770447,32:21460,32:75309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777421.mp4	leg=32:75309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789294.mp4
+Inocência	dub=32:21460,32:75309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777421.mp4	leg=32:75309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789294.mp4
 Inocência (2020)	dub=18:194856,22:231336,22:231324,26:231336,26:231324,24:231336,24:231324
 Inocente	dub=18:83242,22:401981,22:401980,26:401981,26:401980,24:401981,24:401980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802520.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802702.mp4
 Inocente ou Culpado	dub=18:41952,22:370340,22:370339,26:370340,26:370339,24:370340,24:370339,32:249188,32:249223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794816.mp4	leg=32:249223,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794549.mp4
@@ -367,8 +368,8 @@ Inquilinos Macabros	leg=18:977177.mp4?lang=leg
 Insaciável (2026)	dub=18:1363387,22:398814,22:384735,26:398814,26:384735,24:398814,24:384735,32:307582,20:306929,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085651.mp4	leg=18:1363387.mp4?lang=leg,32:307582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799602.mp4
 Insaciável 4K	dub=22:404036,22:403974,26:404036,26:403974,24:404036,24:403974
 Insanatório: Quem Entra, Não Sai (2008)	dub=18:17166,22:134052,26:134052,24:134052,20:153026
-Insanidade	dub=18:520905,22:178817,22:178798,26:178817,26:178798,24:178817,24:178798,32:49294,32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783827.mp4	leg=32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789325.mp4
-Insano	dub=18:1286547,22:379418,22:379417,26:379418,26:379417,24:379418,24:379417,32:256511,32:256518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796548.mp4	leg=32:256478,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796388.mp4
+Insanidade	dub=22:178817,22:178798,26:178817,26:178798,24:178817,24:178798,32:49294,32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783827.mp4	leg=32:75314,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789325.mp4
+Insano	dub=22:379418,22:379417,26:379418,26:379417,24:379418,24:379417,32:256511,32:256518,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796548.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796759.mp4	leg=32:256478,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796388.mp4
 Insano (2024)	dub=20:297717
 Insecta	dub=22:404488,26:404488,24:404488	leg=18:1757324.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806560.mp4
 Insecure O Fim	dub=18:920332,22:144908,22:144902,26:144908,26:144902,24:144908,24:144902,32:75320	leg=32:75320,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789385.mp4
@@ -387,6 +388,7 @@ Insônia Mortal	dub=18:677135	leg=18:677135.mp4?lang=leg
 Inspetor Aranha (2022)	dub=18:987750,22:184069,22:184061,26:184069,26:184061,24:184069,24:184061,32:9679,32:75336,20:147080	leg=32:75336,20:155685,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789451.mp4
 Inspetor Bugiganga	dub=18:332,22:101657,26:101657,24:101657,32:4246,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803742.mp4
 Inspetor Bugiganga 2	dub=18:19766,22:344560,22:344559,26:344560,26:344559,24:344560,24:344559,32:15663,32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775681.mp4	leg=32:75331,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789428.mp4
+Inspetor Gallo e o Rapto da Garota de Sanja City	dub=18:1392251
 Inspetor Zende (2025)	dub=18:1404864,22:343559,26:343559,24:343559,32:75341,20:272071	leg=32:75341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789479.mp4
 Inspiração de Natal	dub=22:230282,22:230272,26:230282,26:230272,24:230282,24:230272,32:39849,32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781833.mp4	leg=32:75346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789509.mp4
 Instacrime	dub=22:400053,26:400053,24:400053,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802040.mp4
@@ -401,13 +403,13 @@ Instadocs: O Jogo dos Palpites (2026)	dub=20:303715
 Instadocs O Jogo dos Palpites 4K	dub=22:388786,26:388786,24:388786,32:310009
 Instadocs: The Decoy Plane (2026)	dub=18:1760262,22:395219,22:395218,26:395219,26:395218,24:395219,24:395218,32:314658,32:314513,20:305850	leg=32:314513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801300.mp4
 Instante	dub=22:398409,26:398409,24:398409	leg=18:1659193.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801654.mp4
-Instinct	dub=18:1236061,32:26891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778418.mp4
+Instinct	dub=32:26891,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778418.mp4
 Instinct [735376]	dub=18:735376,22:185267,26:185267,24:185267,32:26891
-Instinto	dub=18:1286641,32:26896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778444.mp4
+Instinto	dub=32:26896,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778444.mp4
 Instinto [1395618]	dub=18:1395618
 Instinto [1435476]	dub=18:1435476,22:94756,26:94756,24:94756,32:26896
 Instinto (2019)	dub=18:500916
-Instinto Assassino	dub=18:123324,32:4250,32:75352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803776.mp4	leg=32:75352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789540.mp4
+Instinto Assassino	dub=32:4250,32:75352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803776.mp4	leg=32:75352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789540.mp4
 Instinto Assassino (2021)	dub=22:160427,22:160426,26:160427,26:160426,24:160427,24:160426	leg=20:155686
 Instinto Fatal (2024)	dub=18:1109406,22:367823,22:367822,26:367823,26:367822,24:367823,24:367822,32:251427,32:98716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804872.mp4	leg=32:98662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794578.mp4
 Instinto Materno	dub=22:383108,22:383107,26:383108,26:383107,24:383108,24:383107,32:56346,32:26900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785501.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778468.mp4	leg=32:75357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789571.mp4
@@ -449,7 +451,7 @@ Intervencao (2021)	dub=18:651915,22:145359,26:145359,24:145359
 Intervenção, É Proibido Morrer (2021)	dub=20:91125
 Intimidade Entre Estranhos	dub=18:555794
 Íntimo & Pessoal	dub=18:9302,22:394568,22:394567,26:394568,26:394567,24:394568,24:394567,32:313924,32:313962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801271.mp4	leg=32:313962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801151.mp4
-Into The Dark	dub=18:385928,18:951959
+Into The Dark	dub=18:385928
 Into the Dark: A Casa da Árvore (2019)	dub=18:580944,20:40689
 Into the Dark - A Invasão	dub=18:680734,22:44560,26:44560,24:44560,32:49309,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783916.mp4
 Into the Thicket	dub=18:1035992
@@ -458,7 +460,7 @@ Intriga Internacional	dub=22:391903,22:391902,26:391903,26:391902,24:391903,24:3
 Intrigas de Estado	dub=18:16995
 Intrigo: Samaria	dub=18:482568	leg=18:482568.mp4?lang=leg
 Intrusion (2021)	dub=18:785752,22:129581,22:129573,26:129581,26:129573,24:129581,24:129573,32:4262,32:75409,20:65560	leg=32:75409,20:155694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789439.mp4
-Intruso	dub=18:1263334,18:427720,32:56354,32:35942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785559.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780712.mp4	leg=32:75414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789461.mp4
+Intruso	dub=32:56354,32:35942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785559.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780712.mp4	leg=32:75414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789461.mp4
 Intruso (2023)	dub=18:760245,22:354225,22:238561,26:354225,26:238561,24:354225,24:238561
 Intruso 4K	dub=22:238560,26:238560,24:238560,32:56354
 Inu-Oh (2022)	dub=18:642538,22:223118,26:223118,24:223118,32:9681,https://embedplayer2.xyz/cdn/hls/f76cdda46082747c0cc7b165ebb4ab62/master.txt,20:160171,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774007.mp4
@@ -485,7 +487,7 @@ Invasão Bolchevique (2022)	dub=18:962431,20:130070
 Invasão Cósmica (2021)	dub=18:681887,22:130203,22:130201,26:130203,26:130201,24:130203,24:130201,32:35962,32:75445,20:65564	leg=32:75445,20:155696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789651.mp4
 Invasão de Domicílio (2021)	dub=18:835551,22:282088,22:282087,26:282088,26:282087,24:282088,24:282087,32:44746,32:75451,20:247358	leg=32:75451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789681.mp4
 Invasão de Lua de Mel (2025)	dub=18:1361622,22:310402,22:310401,26:310402,26:310401,24:310402,24:310401,32:15677,32:75471,20:255132	leg=32:75471,20:261311,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789368.mp4
-Invasão de Privacidade	dub=18:340677,22:347122,22:104416,26:347122,26:104416,24:347122,24:104416,32:26928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778614.mp4
+Invasão de Privacidade	dub=22:347122,22:104416,26:347122,26:104416,24:347122,24:104416,32:26928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778614.mp4
 Invasão de Privacidade (1993)	dub=18:867,20:248101
 Invasão do Mundo: Batalha de Los Angeles (2011)	dub=18:44943,22:384214,22:384213,26:384214,26:384213,24:384214,24:384213,32:4290,32:307290,20:270711	leg=32:307290,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799655.mp4
 Invasão Final (2021)	dub=18:910762,22:254086,26:254086,24:254086,32:35966,20:282360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780852.mp4
@@ -496,16 +498,16 @@ Invasão U.S.A.	dub=32:250794,32:289488,http://encontreaquix.org:80/movie/3llohw
 Invasão U S.A (1985)	dub=22:371893,22:371892,26:371893,26:371892,24:371893,24:371892,32:300822,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805173.mp4
 Invasão Zumbi 2: Península (2020)	dub=18:581392,22:401983,22:401982,26:401983,26:401982,24:401983,24:401982,32:4298,20:42343,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803679.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802732.mp4
 Invasão Zumbi (2016)	dub=18:396535,22:21756,26:21756,24:21756,32:49299,20:248588,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783858.mp4
-Invasion	dub=22:62559,26:62559,24:62559,32:75429	leg=18:485374.mp4?lang=leg,32:75429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789557.mp4
+Invasion	dub=22:62559,26:62559,24:62559,32:75429	leg=32:75429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789557.mp4
 Invasión (1969)	leg=20:155695
 Invasor (2021)	dub=18:734372,22:224736,22:224735,26:224736,26:224735,24:224736,24:224735,32:44739,32:75424,20:163890	leg=32:75424,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789526.mp4
 Invasor Zim e o Florpus (2019)	dub=18:472983,22:28267,26:28267,24:28267,32:9686,20:2807,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774043.mp4
-Invasores	dub=18:197823,22:400855,22:400854,26:400855,26:400854,24:400855,24:400854,32:49318,32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783596.mp4	leg=32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800079.mp4
+Invasores	dub=22:400855,22:400854,26:400855,26:400854,24:400855,24:400854,32:49318,32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783596.mp4	leg=32:308364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800079.mp4
 Invasores (2007)	dub=18:4858,20:304427
 Invasores da Noite (2021)	dub=18:795778,22:369211,22:369210,26:369211,26:369210,24:369211,24:369210,32:99460,32:99533,20:290793	leg=32:99533,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794618.mp4
 Invasores - Nenhum Sistema Está à Salvo (2014)	dub=18:284427,22:339936,22:339935,26:339936,26:339935,24:339936,24:339935,32:44744,32:75440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782564.mp4	leg=32:75440,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789619.mp4
 Invencíveis	dub=18:95524
-Invencível	dub=18:227306,22:323405,22:323404,26:323405,26:323404,24:323405,24:323404,32:56368,32:26933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785190.mp4	leg=32:75486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789433.mp4
+Invencível	dub=22:323405,22:323404,26:323405,26:323404,24:323405,24:323404,32:56368,32:26933,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785190.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778640.mp4	leg=32:75486,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789433.mp4
 Invencível (2006)	dub=18:11652
 Invencível (2014)	dub=18:765897,20:706
 Invencível (2025)	dub=20:261201
@@ -528,7 +530,7 @@ Investigando Lucy Letby (2026)	dub=18:1620991,22:365407,22:365406,26:365407,26:3
 Investigando Lucy Letby 4K	dub=22:391438,26:391438,24:391438,32:311324
 Invictus (2009)	dub=18:22954,22:355730,22:355729,26:355730,26:355729,24:355730,24:355729,32:26961,32:75496,20:2302	leg=32:75496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789483.mp4
 Invincible: Atom Eve	dub=18:1675955
-Invisíveis	dub=18:665899,22:197641,22:197640,26:197641,26:197640,24:197641,24:197640,32:26952,32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778731.mp4	leg=32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789544.mp4
+Invisíveis	dub=22:197641,22:197640,26:197641,26:197640,24:197641,24:197640,32:26952,32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778731.mp4	leg=32:75506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789544.mp4
 Invisíveis (2022)	dub=20:151403	leg=20:155699,20:155697
 Invitation to a Murder (2023)	leg=18:989473.mp4?lang=leg,20:155701,20:155698
 Invocação do Mal 2 (2016)	dub=18:259693,22:108621,26:108621,24:108621,32:249269,20:798,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794553.mp4
@@ -566,7 +568,7 @@ Irmão Sol, Irmã Lua	dub=18:2587
 Irmao Urso 1	dub=22:20376,26:20376,24:20376,32:9692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774077.mp4
 Irmão Urso 2 (2006)	dub=18:10010,22:20377,26:20377,24:20377,32:9697,20:21060,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774145.mp4
 Irmão Urso (2003)	dub=18:10009,20:21059
-Irmãos	dub=18:616446,32:56363,32:4311,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785161.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803820.mp4	leg=32:75531,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789283.mp4
+Irmãos	dub=32:56363,32:4311,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785161.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803820.mp4	leg=32:75531,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789283.mp4
 Irmãos [542491]	dub=18:542491,22:290771,22:290769,26:290771,26:290769,24:290771,24:290769,32:4311,32:75531
 Irmãos (2024)	dub=18:12133,20:249296
 Irmãos 4K	dub=22:290770,26:290770,24:290770,32:56363
@@ -578,7 +580,7 @@ Irmãos de Honra (2022)	dub=18:653851,22:185242,22:185241,26:185242,26:185241,24
 Irmãos de Honra (2023)	dub=20:148636
 Irmãos de Honra 4K	dub=22:185257,26:185257,24:185257,32:56373
 Irmãos de Orfanato (2025)	dub=18:1244975,22:367425,22:367424,26:367425,26:367424,24:367425,24:367424,32:98269,32:98342,20:287873	leg=32:98342,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794548.mp4
-Irmãos de Sangue	dub=18:1393539,22:340247,26:340247,24:340247,32:38375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781527.mp4
+Irmãos de Sangue	dub=22:340247,26:340247,24:340247,32:38375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781527.mp4
 Irmãos de Sangue (2024)	dub=20:269421
 Irmãos de Sangue: Muhammad Ali e Malcolm X (2021)	dub=18:861604,22:127451,22:127417,26:127451,26:127417,24:127451,24:127417,32:75541,20:65547	leg=32:75541,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789346.mp4
 Irmãos do Crime (2019)	dub=18:431582,22:193046,22:193045,26:193046,26:193045,24:193046,24:193045,32:21470,32:75556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777473.mp4	leg=32:75556,20:155705,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789443.mp4
@@ -601,7 +603,7 @@ Iron Maiden: Burning Ambition (2026)	dub=18:1642859,22:382409,22:382408,26:38240
 Iron Maiden: Rock In Rio 2019 (2019)	dub=20:40691
 Iron Maiden: Rock In Rio 2022 (2022)	dub=20:130105
 Iron Will: O Grande Desafio (1994)	dub=18:24767
-Irresistible	dub=18:766938,32:4315,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803853.mp4	leg=32:75571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789498.mp4
+Irresistible	dub=32:4315,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803853.mp4	leg=32:75571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789498.mp4
 Irresistible [420759]	dub=18:420759
 Irresistible [583312]	dub=22:98391,22:68451,26:98391,26:68451,24:98391,24:68451,32:4315,32:75571	leg=18:583312.mp4?lang=leg
 Irresistible (2011)	leg=20:155708
@@ -618,7 +620,7 @@ Isi & Ossi (2020)	dub=18:658760,22:35981,26:35981,24:35981,32:56378,32:42072,20:
 Isi & Ossi 4K	dub=22:46140,26:46140,24:46140,32:56378
 Island Escape (2023)	dub=18:1151703
 Isolado na Pandemia (2020)	dub=18:661950,22:93481,26:93481,24:93481,32:49324,20:42348,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783649.mp4
-Isolados	dub=18:552670,32:49339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783745.mp4
+Isolados	dub=32:49339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783745.mp4
 Isolados (2014)	dub=18:228172,22:31926,26:31926,24:31926,20:153031
 Isolados (2018)	dub=20:294606
 Isolados Medo Invisível	dub=22:352913,22:352912,26:352913,26:352912,24:352913,24:352912,32:35971,32:75596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780881.mp4	leg=32:75596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789666.mp4

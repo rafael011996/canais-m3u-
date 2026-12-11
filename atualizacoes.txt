@@ -1,0 +1,20 @@
+========================================================================
+DATA DA ATUALIZAÇÃO: 11/12/2026 às 17:10:07 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 475 Canais | 28079 Filmes | 48 Séries | 0 Doramas | 23 Animes
+RESUMO DA RODADA: +5 adicionado(s) | -4 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
++ [FILME] 
++ [FILME] Bono: Histórias de "Surrender"
++ [FILME] Conheça os Pickles: Nos Bastidores de "Ganhar ou Perder"
++ [FILME] Meu "Querido" Elfo
++ [FILME] O Jogo de Amor – "Odio"
+
+REMOVIDOS:
+- [FILME] Bono: Histórias de
+- [FILME] Conheça os Pickles: Nos Bastidores de
+- [FILME] Meu
+- [FILME] O Jogo de Amor –
+========================================================================
+

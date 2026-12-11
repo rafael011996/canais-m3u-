@@ -478,7 +478,7 @@
 1	15	dub	21:149647
 1	16	dub	21:149686
 @Quilos Mortais
-1	1	dub	21:216111,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/51389?hash=7c7b56d63625f6546e0cb6d0&d=true
+1	1	dub	21:216111
 1	1	leg	19:66014/1/1.mp4?lang=leg
 1	2	dub	21:216119
 1	2	leg	19:66014/1/2.mp4?lang=leg

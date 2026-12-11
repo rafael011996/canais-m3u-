@@ -57,7 +57,7 @@ Darío Gómez: El rey del despecho		0	45
 Dark	2017	0	26
 Dark Gathering		0	25
 Dark Hole		0	12
-DARK MACHINE THE ANIMATION		0	7
+DARK MACHINE THE ANIMATION		0	8
 Dark Matter		0	39
 Dark Moon The Blood Altar		0	12
 DARK MOON: THE BLOOD ALTAR	2026	0	12
@@ -85,7 +85,6 @@ Day One		0	6
 Day One	2026	0	6
 Daybreak		0	10
 Days		0	20
-Days with My Stepsister		0	12
 DC's Legends Of Tomorrow		0	109
 DC Super Hero Girls		0	78
 De Ator a Cantor		0	8
@@ -98,7 +97,7 @@ De Casa Nova		0	75
 De Casa Nova	2016	0	75
 De Casa Nova: Cidade Renovada		0	6
 De Casa Nova: Oficina do Ben		0	9
-De Criança Para Criança		1	34
+De Criança Para Criança		0	34
 De Férias com o Ex: A Ressaca	2023	1	5
 De Férias com o Ex: América Latina		1	58
 De Férias com o Ex: América Latina	2021	1	61
@@ -181,7 +180,6 @@ Declinio dos Otomanos		1	2
 Decodificando Desastres		1	2
 Decoração Vintage com Lara Spencer		1	12
 Deep In	2026	1	12
-Deep Insanity THE LOST CHILD		1	12
 Deep Revenge		1	10
 Deep Water		1	6
 Deepa e Anoop		1	18
@@ -198,8 +196,8 @@ Deixe a vida seguir seu curso - Gelsin Hayat		1	33
 Deixe-me Apresentá-la		1	40
 Dekin no Mogura: The Earthbound Mole		1	12
 Dele & Dela	2026	1	6
-Dele e Dela		2	6
-Delegacia de Mulheres		2	17
+Dele e Dela		1	6
+Delegacia de Mulheres		1	17
 Delegado		2	6
 Delegado	2026	2	4
 Delete		2	8
@@ -219,7 +217,6 @@ DEMON LORD	2099	2	12
 Demon Lord, Retry!		2	24
 Demon Slayer: Kimetsu no Yaiba	2019	2	63
 Denki Gai no Honya san		2	12
-Dennis, o Pimentinha		2	11
 Dennis, o Pimentinha [3518]		2	76
 Dente-de-Leão	2026	2	7
 Dentro do Círculo		2	8
@@ -298,9 +295,9 @@ Desmascarado		2	12
 Desmascarado	2025	2	12
 Desmascarando um Monstro: Aileen Wuornos		2	3
 Desmascarando um Monstro: Aileen Wuornos	2026	2	3
-Desnatural	2018	3	10
-Desobedientes	2025	3	8
-Desordem Pública	2025	3	6
+Desnatural	2018	2	10
+Desobedientes	2025	2	8
+Desordem Pública	2025	2	6
 Desordenado - Darmaduman		3	9
 Despachos de Outro Lugar		3	10
 Despachos de Outro Lugar	2020	3	10
@@ -398,9 +395,9 @@ Diamantes Brutos		3	8
 Diamond no Ace	2013	3	186
 Diário das Fadas		3	28
 Diário das Fadas	2023	3	28
-Diário de Horrores		4	22
-Diário de Pilar		4	26
-Diário de um Confinado		4	6
+Diário de Horrores		3	22
+Diário de Pilar		3	26
+Diário de um Confinado		3	6
 Diário de um Gigolô		4	10
 Diario de um Jovem Medico		4	8
 Diário de Uma Futura Presidente		4	20
@@ -416,7 +413,7 @@ Diários de Quarto: Lentes Que Revelam		4	6
 Diários de Quarto: Lentes Que Revelam	2022	4	6
 Diários de um Robô-Assassino	2025	4	10
 Diários de um Vampiro	2009	4	173
-Diários de uma Apotecária	2023	4	68
+Diários de uma Apotecária	2023	4	65
 Diarra de Detroit		4	16
 Diarra de Detroit	2024	4	16
 Dias de Golfe		4	16
@@ -428,7 +425,7 @@ Dick Vigarista e Muttley		4	32
 Dickinson		4	30
 Dicky e Dawn		4	82
 Die Hart		4	10
-Dies Irae		4	17
+Dies Irae		4	16
 Difamação	2024	4	4
 Digimon		4	253
 Digimon Adventure		4	67
@@ -447,13 +444,13 @@ Digimon Zero Two		4	50
 Digman!		4	8
 Dignidade		4	8
 Dilema		4	10
-Dilema	2019	4	20
+Dilema	2019	4	19
 Dimension W		4	9
 Dinamite, o Bionicão		4	16
 Dinastia		4	108
 Dinastia: A Família Murdoch		4	4
 Dinastia: A Família Murdoch	2026	4	4
-Dinastia de Jade	2022	4	27
+Dinastia de Jade	2022	4	26
 Dinastias	2018	4	5
 Dinheiro à Mesa		4	6
 Dinheiro Fácil: A Série		4	12
@@ -498,9 +495,9 @@ Diva à Deriva	2023	4	12
 Dive Club		4	12
 Diversão Animal		4	2
 Divida de Vida - Can Borcu		4	28
-Divina Christina		5	4
-Divisão Criminal		5	109
-Divisão Palermo		5	14
+Divina Christina		4	4
+Divisão Criminal		4	109
+Divisão Palermo		4	14
 Divisão Palermo	2023	5	14
 Divorce		5	24
 Divorciados		5	50
@@ -532,8 +529,6 @@ Do Velho Ao Novo		5	74
 Do Velho Ao Novo	2013	5	74
 Do Velho ao Novo: O Hotel		5	6
 Do Velho ao Novo: O Hotel	2023	5	6
-Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?		5	12
-Do You Love Your Mom and Her TwoHit MultiTarget Attacks		5	12
 Doc		5	64
 Doc Investigacao		5	19
 DOC – Uma Nova Vida	2020	5	48
@@ -541,7 +536,7 @@ Doce Engano		5	16
 Doce Engano	2023	5	16
 Doce Mistério		5	8
 Doce Reencarnação		5	12
-Doce Veneno	2022	5	81
+Doce Veneno	2022	5	26
 Doce Veneno - Genecin Ucunda		5	82
 Doce Veneno - No Fim da Noite - Gecenin Ucunda - Poison Ivy		5	26
 Doce Vingança		5	30
@@ -598,11 +593,11 @@ DON'T TOY WITH ME, MISS NAGATORO		5	24
 Dona Beija		5	78
 Dona Beija	1986	5	78
 Dona Beja		5	40
-Dona Beja	2026	6	40
-Dona de Mim		6	218
-Dona de Mim	2025	6	217
-Donas de Casa Desesperadas		6	180
-Dongjae: entre o bem e o mal		6	10
+Dona Beja	2026	5	40
+Dona de Mim		5	218
+Dona de Mim	2025	5	217
+Donas de Casa Desesperadas		5	180
+Dongjae: entre o bem e o mal		5	10
 Dont Give Up		6	24
 Dont Look Deeper		6	14
 Donzelas Intankaveis		6	13
@@ -698,14 +693,14 @@ Dragões: Os Nove Reinos	2021	6	52
 Dragon Age: Absolvição	2022	6	6
 Dragon Ball	1986	6	153
 Dragon Ball Classico		6	153
-Dragon Ball DAIMA	2024	7	20
-Dragon Ball GT	1996	7	64
-Dragon Ball Heroes		7	20
-Dragon Ball Super	2015	7	131
-Dragon Ball Super: Beerus	2026	7	8
+Dragon Ball DAIMA	2024	6	20
+Dragon Ball GT	1996	6	64
+Dragon Ball Heroes		6	20
+Dragon Ball Super	2015	6	131
+Dragon Ball Super: Beerus	2026	6	8
 Dragon Ball Super Beerus Legendado		7	1
 Dragon Ball Z	1989	7	405
-Dragon Ball Z Kai	2009	7	246
+Dragon Ball Z Kai	2009	7	243
 Dragon Drive		7	38
 Dragon Girl		7	10
 Dragon Quest: A Aventura de Dai		7	55
@@ -742,7 +737,7 @@ Duas Caras	2007	7	168
 Duas Covas		7	3
 Duas Covas	2025	7	3
 Duas Garotas em Apuros		7	137
-Duas Garotas Em Apuros Dublado		7	137
+Duas Garotas Em Apuros Dublado		7	138
 Duas Mulheres Duas Vidas		7	255
 Duas Semanas		7	16
 Duas Sonatas		7	5
@@ -754,7 +749,7 @@ Dublin Murders	2019	7	8
 Duck Dodgers	2003	7	55
 DuckTales: Os Caçadores de Aventuras		7	72
 DuckTales: Os Caçadores de Aventuras [720]		7	120
-DuckTales: Os Caçadores de Aventuras	1987	7	120
+DuckTales: Os Caçadores de Aventuras	1987	7	73
 DuckTales: Os Caçadores de Aventuras	2017	7	75
 Dude, o Cãopanheiro		7	8
 Duelo com Bobby Flay		7	91

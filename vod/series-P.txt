@@ -92,7 +92,7 @@ Paradise PD		0	30
 Paradise Police	2018	0	40
 Paradox Live THE ANIMATION		0	12
 Paraíso		0	181
-Paraíso	2009	0	173
+Paraíso	2009	0	7
 Paraíso Tropical		0	179
 Paraíso Tropical	2007	0	179
 Parallel Me		0	8
@@ -226,6 +226,7 @@ Pequenas Histórias com Bluey	2024	2	33
 Pequenas Maravilhas		2	12
 Pequenas Mentiras - Tatli Kucuk Yalancilar		2	13
 Pequeno Gigante		2	13
+Pequeno Kev		2	20
 Pequeno Nicolás: A Surreal História de um Cara-de-pau	2024	2	3
 Pequeno Príncipe e Seus Amigos		2	39
 Pequeno Problema		2	26
@@ -238,7 +239,7 @@ Pequenos Grandes Lutadores		2	6
 Pequenos Incêndios por Toda Parte		2	8
 Pequenos Profetas	2026	2	6
 Perception: Truques da Mente		2	39
-Percy Jackson e os Olimpianos	2023	2	22
+Percy Jackson e os Olimpianos	2023	2	24
 Perdendo o Juizo		2	10
 Perdendo o Juizo	2025	2	10
 Perdida		2	11
@@ -255,7 +256,7 @@ Perfume		2	32
 Pergunte aos StoryBots		2	22
 Pergunte às Estrelas	2025	2	16
 Perícia Lab		2	19
-Perícia Lab	2022	2	24
+Perícia Lab	2022	2	6
 Periféricos		2	8
 Perigosas Peruas	1992	2	170
 Pernille		2	30
@@ -266,7 +267,7 @@ Pérola Negra	1998	2	120
 Perola Negra - Siyah Inc		2	20
 Perola Vermelha		2	102
 Perry Mason		2	16
-Perry Mason	2020	2	16
+Perry Mason	2020	2	8
 Perseguição com John Walsh		2	42
 Perseguições em Alta Velocidade		2	14
 Perseguindo as Chuvas		2	4
@@ -297,7 +298,7 @@ Pesca Mortal: O Retorno do Viking	2022	2	10
 Pessoa de Interesse		2	103
 Pestinha e Feroz		2	13
 Pet Channel		2	52
-Pet Stars		2	5
+Pet Stars		3	5
 Petals of Reincarnation		3	13
 Pete, o Gato	2017	3	41
 Peter Frederiksen: Anatomia de um Monstro		3	4
@@ -397,7 +398,7 @@ Plumas e Paetes		3	185
 Plumas & Paetês		3	184
 Plunderer		3	10
 Pluribus	2025	3	9
-Plus-Sized Elf		3	14
+Plus-Sized Elf		4	14
 Plus sized Misadventures in Love		4	12
 PLUTO		4	12
 PLUTO	2023	4	12
@@ -408,7 +409,7 @@ Pocoyo & Halloween		4	3
 Poder de Princesa	2023	4	45
 Poder Feminino	2017	4	52
 PoderM		4	4
-Poderosas do Cerrado		4	11
+Poderosas do Cerrado		4	10
 Poderosas do Cerrado	2025	4	3
 Poderosas Magiespadas		4	29
 Poderosos Chefões: As Cinco Famílias da Máfia		4	3
@@ -421,7 +422,6 @@ Pokémon Crônicas		4	16
 Pokemon Horizontes A Serie		4	101
 Poker Face		4	22
 Poker Face	2023	4	22
-Polar Bear Cafe		4	45
 Polaris Conspiracao Politica		4	9
 Polaris: Conspiração Política	2025	4	9
 Poldark: Herói de Guerra		4	43
@@ -536,7 +536,7 @@ Prefiro a Morte	2026	5	8
 Presas na Bolivia (2025)		5	6
 Presença de Anita		5	16
 Presença de Anita	2001	5	13
-Presente		5	3
+Presente		5	4
 Presente de Amor		5	100
 Presente de Amor - Regalo de Amor		5	100
 Presidente Curtis	2026	5	10
@@ -565,7 +565,7 @@ Primeiros Amores		5	6
 Primeiros Anos		5	6
 Primo		5	8
 Prince of Stride: Alternative		5	12
-Princesa e Estrategista		5	35
+Princesa e Estrategista		5	40
 Princesas da Prisao		5	10
 Princesinha Sofia		5	109
 Princess Connect! Re Dive		5	9

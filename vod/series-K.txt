@@ -193,7 +193,7 @@ Komori-san Wa Kotowarenai!		1	12
 Kono Minikuku Mo Utsukushii Sekai		1	12
 KONOSUBA -An Explosion on This Wonderful World!	2023	1	12
 Konosuba As Bencaos de Deus Neste Mundo Maravilhoso		1	33
-Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	37
+Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado		1	33
 Konosuba Uma Explosao Neste Mundo Maravilhoso		1	12
 Kore wa Zombie Desu ka?		1	12
 Koro Sensei Quest!		1	12
@@ -221,7 +221,7 @@ Kumo desu ga, Nani ka?		2	24
 Kun by Aguero		2	4
 Kun por Agüero		2	4
 Kung Fu		2	36
-Kung Fu	1972	2	15
+Kung Fu	1972	2	7
 Kung Fu: A Lenda Continua		2	36
 Kung Fu Panda: Lendas do Dragão Guerreiro	2011	2	80
 Kung Fu Panda: O Cavaleiro Dragão		2	42
@@ -236,7 +236,7 @@ Kuromukuro		2	18
 Kurt Seyit ve Şura		2	20
 Kurukshetra A Grande Guerra de Mahabharata		2	18
 Kurukshetra: A Grande Guerra de Mahabharata	2025	2	9
-Kurulus Orhan		2	25
+Kurulus Orhan		2	24
 Kuruluş Osman	2019	2	55
 Kururi Whos in Love with me		2	11
 Kusunoki's Garden of Gods		2	2
