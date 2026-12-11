@@ -17,7 +17,7 @@
       "rating": "8.3",
       "category": "Catálogo",
       "url": "https://nixplay.lat/movie/saimo-vods/221097/791523.mp4",
-      "watchedAt": 1797019494571
+      "watchedAt": 1797019514806
     },
     {
       "id": "filme-1437511",
@@ -284,6 +284,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:05:16 (MS)",
+      "action": "assistiu",
+      "detail": "O Bosque Selvagem (filme)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 16:04:55 (MS)",
       "action": "assistiu",
       "detail": "O Bosque Selvagem (filme)",
@@ -320,5 +326,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019494571
+  "updatedAt": 1797019514806
 }
