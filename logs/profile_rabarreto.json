@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-obosqueselvagem",
+      "title": "O Bosque Selvagem",
+      "cleanTitle": "O Bosque Selvagem",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/mcuUYNWGJHPEaRumOlgSZCzMRPc.jpg",
+      "rating": "8.3",
+      "category": "Catálogo",
+      "url": "https://nixplay.lat/movie/saimo-vods/221097/791523.mp4",
+      "watchedAt": 1797019481761
+    },
+    {
       "id": "filme-1437511",
       "title": "Como Roubar um Banco",
       "cleanTitle": "Como Roubar um Banco",
@@ -267,21 +279,16 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/SporTV%204K%20TV/index.m3u8",
       "watchedAt": 1796818554289
-    },
-    {
-      "id": "ch_globotvmorenamsopcao1",
-      "cleanTitle": "Globo TV Morena MS (Opção 1)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/TV%20Morena%20TV/index.m3u8",
-      "watchedAt": 1796818493166
     }
   ],
   "continueWatching": [],
   "activityLog": [
+    {
+      "when": "2026-12-11 16:04:43 (MS)",
+      "action": "assistiu",
+      "detail": "O Bosque Selvagem (filme)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-11 16:04:16 (MS)",
       "action": "assistiu",
@@ -307,5 +314,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019454663
+  "updatedAt": 1797019481761
 }
