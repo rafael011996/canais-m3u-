@@ -17,7 +17,7 @@
       "rating": "7.5",
       "category": "Animação",
       "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
-      "watchedAt": 1797021029497
+      "watchedAt": 1797021051118
     },
     {
       "id": "serie-64840",
@@ -303,6 +303,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-11 16:30:52 (MS)",
+      "action": "assistiu",
+      "detail": "Dragon Ball Super: Beerus (serie)",
+      "device": "iPhone"
+    },
+    {
       "when": "2026-12-11 16:30:32 (MS)",
       "action": "assistiu",
       "detail": "Dragon Ball Super: Beerus (serie)",
@@ -411,5 +417,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797021029497
+  "updatedAt": 1797021051118
 }
