@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-1400940",
+      "title": "Cara",
+      "cleanTitle": "Cara",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+      "rating": "7.7",
+      "category": "Terror",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98853.mp4",
+      "watchedAt": 1797019523640
+    },
+    {
       "id": "filme-1437511",
       "title": "Como Roubar um Banco",
       "cleanTitle": "Como Roubar um Banco",
@@ -30,18 +42,6 @@
       "category": "Catálogo",
       "url": "https://nixplay.lat/movie/saimo-vods/221097/791523.mp4",
       "watchedAt": 1797019514806
-    },
-    {
-      "id": "filme-1400940",
-      "title": "Cara",
-      "cleanTitle": "Cara",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "rating": "7.7",
-      "category": "Terror",
-      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98853.mp4",
-      "watchedAt": 1797017966550
     },
     {
       "id": "serie-312359",
@@ -284,6 +284,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:05:25 (MS)",
+      "action": "assistiu",
+      "detail": "Cara (filme)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 16:05:23 (MS)",
       "action": "assistiu",
       "detail": "Como Roubar um Banco (filme)",
@@ -332,5 +338,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019521554
+  "updatedAt": 1797019523640
 }
