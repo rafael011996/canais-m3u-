@@ -191,8 +191,8 @@ Scream	2015	1	29
 Scream Queens		1	23
 Scripting Your Destiny		1	10
 Scripting Your Destiny	2021	1	10
-Scrubs		1	30
-Scrubs [4556]		1	28
+Scrubs		1	24
+Scrubs [4556]		1	30
 Scum of the Brave		1	24
 SD Gundam World: Sangoku Souketsuden		1	7
 Se a Vida Te Der Tangerinas...		1	16
