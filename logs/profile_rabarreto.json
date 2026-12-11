@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-1437511",
+      "title": "Como Roubar um Banco",
+      "cleanTitle": "Como Roubar um Banco",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
+      "rating": "6.4",
+      "category": "Crime",
+      "url": "http://4t75eg.cloud/movie/enioromano22/Zmd65P/264338.mp4",
+      "watchedAt": 1797019454663
+    },
+    {
       "id": "filme-1400940",
       "title": "Cara",
       "cleanTitle": "Cara",
@@ -180,18 +192,6 @@
       "watchedAt": 1796846563019
     },
     {
-      "id": "filme-1437511",
-      "title": "Como Roubar um Banco",
-      "cleanTitle": "Como Roubar um Banco",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
-      "rating": "6.3",
-      "category": "Crime",
-      "url": "https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1437511&versao=dub",
-      "watchedAt": 1796846270776
-    },
-    {
       "id": "ch_24hdragonballsuper",
       "cleanTitle": "24H Dragon Ball Super",
       "type": "canal",
@@ -283,6 +283,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:04:16 (MS)",
+      "action": "assistiu",
+      "detail": "Como Roubar um Banco (filme)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 15:39:27 (MS)",
       "action": "assistiu",
       "detail": "Cara (filme)",
@@ -301,5 +307,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019435598
+  "updatedAt": 1797019454663
 }
