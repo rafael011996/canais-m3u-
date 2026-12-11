@@ -1,8 +1,184 @@
 {
   "username": "rabarreto",
-  "favorites": [],
+  "favorites": [
+    "ch_globotvmorenamsopcao2",
+    "rd_fmodia1005",
+    "serie-312359"
+  ],
   "searchHistory": [],
   "recentWatched": [
+    {
+      "id": "serie-312359",
+      "title": "Dragon Ball Super: Beerus",
+      "cleanTitle": "Dragon Ball Super: Beerus",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
+      "rating": "7.5",
+      "category": "Animação",
+      "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
+      "watchedAt": 1797016477381
+    },
+    {
+      "id": "filme-1400940",
+      "title": "Cara-de-Barro (2026)",
+      "cleanTitle": "Cara-de-Barro",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+      "rating": "7.7",
+      "category": "Terror",
+      "url": "https://comprarebom.xyz/cdn/down/acf16c5ae69c9ef4e24db621/index.m3u8",
+      "watchedAt": 1797016374696
+    },
+    {
+      "id": "filme-1263337",
+      "title": "Coração Selvagem (2026)",
+      "cleanTitle": "Coração Selvagem",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/n4PJa4xVo4SjIsBvTA0yGMKjTBh.jpg",
+      "rating": "7.9",
+      "category": "Aventura",
+      "url": "https://nixplay.lat/series/saimo-vods/221097/12777/1/1.mp4",
+      "watchedAt": 1796925737424
+    },
+    {
+      "id": "serie-64840",
+      "title": "Signal",
+      "cleanTitle": "Signal",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg",
+      "rating": "8.1",
+      "category": "Crime",
+      "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/237727.mp4",
+      "watchedAt": 1796925490906
+    },
+    {
+      "id": "ch_bandopcao1",
+      "cleanTitle": "Band (Opção 1)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://mondrian.claro.com.br/channels/inverse/band.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://offthesun.net/live/Q95xJg/7gkKXe/147443.m3u8",
+      "watchedAt": 1796919770358
+    },
+    {
+      "id": "ch_globotvmorenamsopcao2",
+      "cleanTitle": "Globo TV Morena MS (Opção 2)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/147400.m3u8",
+      "watchedAt": 1796875814936
+    },
+    {
+      "id": "ch_telecinepipocaopcao5",
+      "cleanTitle": "Telecine Pipoca (Opção 5)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/telecinepipoca.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://f509b27b83a6a7c132c51b6ae914ff1f.sv-nl-07-cloudfront-net.lat/stream/4637c6382ff846832da6e7791f5e8be4/error.txt",
+      "watchedAt": 1796870266271
+    },
+    {
+      "id": "ch_telecinepremiumopcao1",
+      "cleanTitle": "Telecine Premium (Opção 1)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/telecinepremium.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20UHD%20TV/index.m3u8",
+      "watchedAt": 1796870263471
+    },
+    {
+      "id": "ch_telecinepremiumopcao2",
+      "cleanTitle": "Telecine Premium (Opção 2)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/telecinepremium.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8",
+      "watchedAt": 1796870244861
+    },
+    {
+      "id": "ch_globoeptvsuldeminasopcao2",
+      "cleanTitle": "Globo EPTV Sul de Minas (Opção 2)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8",
+      "watchedAt": 1796870218037
+    },
+    {
+      "id": "ch_globoeptvsuldeminasopcao3",
+      "cleanTitle": "Globo EPTV Sul de Minas (Opção 3)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162812.m3u8",
+      "watchedAt": 1796870210082
+    },
+    {
+      "id": "ch_bandbahia",
+      "cleanTitle": "Band Bahia",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://pixcdn.cfd/stella/img/twbyWc/logo.webp",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/BAND%20BAHIA%20TV/index.m3u8",
+      "watchedAt": 1796870136183
+    },
+    {
+      "id": "serie-44217",
+      "title": "Vikings",
+      "cleanTitle": "Vikings",
+      "type": "serie",
+      "year": "2013",
+      "poster": "https://image.tmdb.org/t/p/w342/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg",
+      "rating": "8.1",
+      "category": "Ação e aventura",
+      "url": "https://nixplay.lat/series/saimo-vods/221097/44217/1/1.mp4",
+      "watchedAt": 1796861843851
+    },
+    {
+      "id": "filme-933260",
+      "title": "A Substância (2024)",
+      "cleanTitle": "A Substância",
+      "type": "filme",
+      "year": "2024",
+      "poster": "https://image.tmdb.org/t/p/w342/vWeOgzlhnP1sS23H3rzctGHB9Nb.jpg",
+      "rating": "7.1",
+      "category": "Terror",
+      "url": "https://saimo-tv.pages.dev/api/stream?tipo=movie&id=933260&versao=dub",
+      "watchedAt": 1796861714662
+    },
+    {
+      "id": "filme-969681",
+      "title": "Homem-Aranha",
+      "cleanTitle": "Homem-Aranha",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
+      "rating": "8.4",
+      "category": "Ficção científica",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4081.mp4",
+      "watchedAt": 1796846563019
+    },
     {
       "id": "filme-1437511",
       "title": "Como Roubar um Banco",
@@ -10,14 +186,127 @@
       "type": "filme",
       "year": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
-      "rating": "6.6",
+      "rating": "6.3",
       "category": "Crime",
       "url": "https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1437511&versao=dub",
-      "watchedAt": 1796754480252
+      "watchedAt": 1796846270776
+    },
+    {
+      "id": "ch_24hdragonballsuper",
+      "cleanTitle": "24H Dragon Ball Super",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://pixcdn.cfd/stella/img/7Jw2fX/logo.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/Dragon%20Ball%20Super%20TV/index.m3u8",
+      "watchedAt": 1796845456329
+    },
+    {
+      "id": "ch_disneycartoon",
+      "cleanTitle": "Disney Cartoon",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://pixcdn.cfd/stella/img/ycwNvm/logo.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/Disney%20Cartoon%20TV/index.m3u8",
+      "watchedAt": 1796844450351
+    },
+    {
+      "id": "ch_paramount4opcao2",
+      "cleanTitle": "Paramount + 4 (Opção 2)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://vipcanais.net/images/paramountplus.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8",
+      "watchedAt": 1796818587968
+    },
+    {
+      "id": "ch_sportvopcao1",
+      "cleanTitle": "SporTV (Opção 1)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/sportv.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://hls.redecanaisby.cv:8443/live/1796746107/0X6sTvS6hirPNTgNzLLAdg/sportv/live.m3u8",
+      "watchedAt": 1796818570103
+    },
+    {
+      "id": "ch_sporttv",
+      "cleanTitle": "Sport TV+",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://pixcdn.cfd/stella/img/Q7Gdnu/logo.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/Sport%20TV%2B%20TV/index.m3u8",
+      "watchedAt": 1796818567517
+    },
+    {
+      "id": "ch_sportvopcao3",
+      "cleanTitle": "SporTV (Opção 3)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/sportv.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8",
+      "watchedAt": 1796818559111
+    },
+    {
+      "id": "ch_sportvopcao2",
+      "cleanTitle": "SporTV (Opção 2)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/sportv.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/SporTV%204K%20TV/index.m3u8",
+      "watchedAt": 1796818554289
+    },
+    {
+      "id": "ch_globotvmorenamsopcao1",
+      "cleanTitle": "Globo TV Morena MS (Opção 1)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/TV%20Morena%20TV/index.m3u8",
+      "watchedAt": 1796818493166
     }
   ],
-  "continueWatching": [],
+  "continueWatching": [
+    {
+      "id": "serie-312359",
+      "title": "Dragon Ball Super: Beerus",
+      "cleanTitle": "Dragon Ball Super: Beerus",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
+      "rating": "7.5",
+      "category": "Animação",
+      "season": 1,
+      "episode": 1,
+      "epCode": "T01E01",
+      "audioMode": "dub",
+      "currentTime": 478,
+      "duration": 1397,
+      "progressPct": 34,
+      "updatedAt": 1797016480438
+    }
+  ],
   "activityLog": [
+    {
+      "when": "2026-12-11 15:23:51 (MS)",
+      "action": "sync",
+      "detail": "Sincronização automática de dispositivo",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-08 14:28:02 (MS)",
       "action": "assistiu",
@@ -25,5 +314,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1796754480252
+  "updatedAt": 1797017029806
 }
