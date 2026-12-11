@@ -17,7 +17,7 @@
       "rating": "8.1",
       "category": "Crime",
       "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/237727.mp4",
-      "watchedAt": 1797019593531
+      "watchedAt": 1797020907594
     },
     {
       "id": "filme-1400940",
@@ -284,6 +284,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:28:28 (MS)",
+      "action": "assistiu",
+      "detail": "Signal (serie)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 16:06:34 (MS)",
       "action": "assistiu",
       "detail": "Signal (serie)",
@@ -356,5 +362,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019593531
+  "updatedAt": 1797020907594
 }
