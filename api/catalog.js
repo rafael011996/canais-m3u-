@@ -90,7 +90,7 @@ function detectIsSerie(tipoRaw, generosStr = '', titulo = '') {
 
 // Lê fichas.txt: tipo \t título \t id \t pôster \t gêneros
 function loadFichas() {
-  const file = findFile('fichas.txt');
+  const file = findFile('fichas.txt') || findFile('vod/fichas.txt');
   const map = new Map();
   const byTmdbId = new Map();
   const list = [];
@@ -168,16 +168,16 @@ function loadFichas() {
   return { map, byTmdbId, list };
 }
 
-// Lê o mapa de servidores (base: 19 https://nixplay.lat/series/saimo-vods/221097/)
+// Lê o mapa de servidores (base: 18 https://nixplay.lat/movie/saimo-vods/221097/)
 function loadServerBases(vodFiles) {
   const bases = new Map();
   const candidates = [
-    findFile('indice.txt'),
-    findFile('indice'),
-    findFile('_indice.txt'),
     findFile('vod/indice.txt'),
     findFile('vod/indice'),
     findFile('vod/_indice.txt'),
+    findFile('indice.txt'),
+    findFile('indice'),
+    findFile('_indice.txt'),
     ...vodFiles.map(f => f.filePath)
   ].filter(Boolean);
 
@@ -209,7 +209,7 @@ function loadServerBases(vodFiles) {
   return bases;
 }
 
-// Converte "19:1100/1/1,23:355071,21:208429" em lista ordenada de URLs completas
+// Converte "18:1100,22:355071,28:208429" em lista ordenada de URLs completas
 function resolveServerLinks(specStr, serverBases) {
   if (!specStr) return [];
   const pairs = String(specStr).split(',').map(s => s.trim()).filter(Boolean);
@@ -233,11 +233,13 @@ function resolveServerLinks(specStr, serverBases) {
     }
     const fullUrl = `${base}${mediaPath.replace(/^\//, '')}`;
 
-    // Prioriza servidores HTTPS / estáveis (ex: nixplay.lat, 4t75eg.cloud)
+    // Prioriza servidores HTTPS / estáveis (nixplay.lat, telaplay93, 4t75eg, dbonline)
     let score = 5;
     if (fullUrl.startsWith('https://')) score += 4;
-    if (fullUrl.includes('nixplay.lat')) score += 3;
+    if (fullUrl.includes('nixplay.lat')) score += 4;
+    if (fullUrl.includes('telaplay93.top')) score += 3;
     if (fullUrl.includes('4t75eg.cloud')) score += 2;
+    if (fullUrl.includes('dbonline.tech-cdn.top')) score += 2;
     resolved.push({ url: fullUrl, score });
   }
 
@@ -245,7 +247,7 @@ function resolveServerLinks(specStr, serverBases) {
   return resolved.map(r => r.url);
 }
 
-// Lê os arquivos fatiados da pasta vod/ no formato @Título + linhas TSV
+// Lê os arquivos fatiados da pasta vod/ (filmes-*.txt e series-*-*.txt)
 function attachCompactVodCatalog(fichasMap, fichasList) {
   const vodDir = findDir('vod');
   const vodFiles = vodDir ? walkAllFilesRecursive(vodDir) : [];
@@ -254,7 +256,19 @@ function attachCompactVodCatalog(fichasMap, fichasList) {
   if (serverBases.size === 0 || vodFiles.length === 0) return;
 
   for (const { filePath, fileName } of vodFiles) {
-    if (fileName === 'indice' || fileName === 'indice.txt' || fileName === '_indice.txt') continue;
+    // Pula arquivos de índice/busca/metadados que não contêm links de stream
+    if (
+      fileName === 'indice' ||
+      fileName === 'indice.txt' ||
+      fileName === '_indice.txt' ||
+      fileName === 'busca.txt' ||
+      fileName === 'destaques.txt' ||
+      fileName === 'fichas.txt' ||
+      /^series-[#a-z]\.txt$/i.test(fileName)
+    ) {
+      continue;
+    }
+
     let content = '';
     try {
       content = fs.readFileSync(filePath, 'utf8');
@@ -263,6 +277,7 @@ function attachCompactVodCatalog(fichasMap, fichasList) {
     }
 
     const lines = content.split(/\r?\n/);
+    const isMovieSlice = /^filmes-[#a-z]\.txt$/i.test(fileName);
     let currentItem = null;
 
     for (let i = 0; i < lines.length; i++) {
@@ -270,7 +285,68 @@ function attachCompactVodCatalog(fichasMap, fichasList) {
       const line = raw.trim();
       if (!line || line.startsWith('base:')) continue;
 
-      // Cabeçalho de título: @Nome do Título 	 Ano [	 dub/leg 	 18:12345,...]
+      // 1. Formato de filmes-*.txt: Título \t dub=18:123,22:456 \t leg=18:789
+      if (isMovieSlice && !line.startsWith('@')) {
+        const parts = raw.split('\t');
+        const title = (parts[0] || '').trim();
+        if (!title) continue;
+
+        let dubSpec = '';
+        let legSpec = '';
+        for (let c = 1; c < parts.length; c++) {
+          const col = (parts[c] || '').trim();
+          if (col.startsWith('dub=')) dubSpec = col.slice(4);
+          else if (col.startsWith('leg=')) legSpec = col.slice(4);
+        }
+
+        const dubUrls = resolveServerLinks(dubSpec, serverBases);
+        const legUrls = resolveServerLinks(legSpec, serverBases);
+        const allUrls = Array.from(new Set([...dubUrls, ...legUrls]));
+        if (!allUrls.length) continue;
+
+        const key = normKey(title);
+        const yearMatch = title.match(/\((19\d{2}|20\d{2})\)/);
+        const year = yearMatch ? yearMatch[1] : '2026';
+        const cleanTitle = title.replace(/\((19\d{2}|20\d{2})\)/g, '').trim() || title;
+
+        let item = fichasMap.get(`filme:${key}`) || fichasMap.get(key);
+        if (!item) {
+          item = {
+            id: `filme-${key || fichasList.length}`,
+            tmdbId: '',
+            title,
+            cleanTitle,
+            normTitleKey: key,
+            searchNorm: normSearchText(`${title} ${year}`),
+            type: 'filme',
+            year,
+            category: 'Filmes',
+            genres: ['Filmes'],
+            poster: '',
+            rating: '7.5',
+            popularity: 0,
+            trendingRank: 9999,
+            synopsis: `${cleanTitle} (${year}) disponível no catálogo TvCampão.`,
+            url_dub: '',
+            url_leg: '',
+            alt_urls: [],
+            episodes: []
+          };
+          if (key) {
+            fichasMap.set(`filme:${key}`, item);
+            if (!fichasMap.has(key)) fichasMap.set(key, item);
+          }
+          fichasList.push(item);
+        }
+
+        if (dubUrls.length > 0 && !item.url_dub) item.url_dub = dubUrls[0];
+        if (legUrls.length > 0 && !item.url_leg) item.url_leg = legUrls[0];
+        if (!item.url_dub && item.url_leg) item.url_dub = item.url_leg;
+        item.alt_urls = Array.from(new Set([...(item.alt_urls || []), ...allUrls])).slice(0, 8);
+        continue;
+      }
+
+      // 2. Cabeçalho de série em series-*-*.txt: @Nome do Título \t Ano
       if (line.startsWith('@')) {
         const parts = raw.slice(1).split('\t');
         const title = (parts[0] || '').trim();
@@ -339,7 +415,7 @@ function attachCompactVodCatalog(fichasMap, fichasList) {
       if (!currentItem) continue;
 
       const parts = raw.split('\t');
-      // Linha de episódio: Temporada 	 Episódio 	 dub/leg 	 19:1100/1/1,23:355071...
+      // 3. Linha de episódio: Temporada \t Episódio \t dub/leg \t 19:1100/1/1,23:355071...
       if (parts.length >= 4 && /^\d+$/.test(parts[0].trim()) && /^\d+$/.test(parts[1].trim())) {
         const season = parts[0].trim();
         const episode = parts[1].trim();
@@ -348,7 +424,7 @@ function attachCompactVodCatalog(fichasMap, fichasList) {
         const urls = resolveServerLinks(linksSpec, serverBases);
 
         if (urls.length > 0) {
-          currentItem.type = 'serie';
+          if (currentItem.type !== 'anime') currentItem.type = 'serie';
           const epCode = `T${String(season).padStart(2, '0')}E${String(episode).padStart(2, '0')}`;
           const existingEp = currentItem.episodes.find(e => e.code === epCode);
 
@@ -373,7 +449,6 @@ function attachCompactVodCatalog(fichasMap, fichasList) {
           if (!currentItem.url_dub) currentItem.url_dub = urls[0];
         }
       } else if (parts.length >= 2 && /^(dub|leg)$/i.test(parts[0].trim())) {
-        // Linha alternativa de filme abaixo do @Título: dub 	 18:12345,22:67890
         const audio = parts[0].trim().toLowerCase();
         const linksSpec = (parts[1] || '').trim();
         const urls = resolveServerLinks(linksSpec, serverBases);
@@ -717,7 +792,7 @@ function loadLiveChannels() {
   const qualityRank = { '4K': 1, 'FHD': 2, 'FHD ALT': 3, 'HD': 4, 'HD ALT': 5, 'SD': 6 };
   const finalChannels = Array.from(groupedMap.values()).map(ch => {
     ch.qualities.sort((a, b) => (qualityRank[a.label] || 9) - (qualityRank[b.label] || 9));
-    // Define FHD como padrão se existir, igual à captura
+    // Define FHD como padrão se existir
     const defaultQ = ch.qualities.find(q => q.label === 'FHD') || ch.qualities[0];
     if (defaultQ) {
       ch.url = defaultQ.url;
@@ -897,6 +972,7 @@ async function getFullCatalog() {
     allItems: sortedVod,
     allFilmes: sortedFilmes,
     allSeries: sortedSeries,
+    allAnimes: sortedAnimes,
     channels
   };
   cacheTime = now;
