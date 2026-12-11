@@ -281,8 +281,33 @@
       "watchedAt": 1796818554289
     }
   ],
-  "continueWatching": [],
+  "continueWatching": [
+    {
+      "id": "serie-312359",
+      "title": "Dragon Ball Super: Beerus",
+      "cleanTitle": "Dragon Ball Super: Beerus",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
+      "rating": "7.5",
+      "category": "Animação",
+      "season": 1,
+      "episode": 1,
+      "epCode": "T01E01",
+      "audioMode": "dub",
+      "currentTime": 5,
+      "duration": 1397,
+      "progressPct": 0,
+      "updatedAt": 1797020951453
+    }
+  ],
   "activityLog": [
+    {
+      "when": "2026-12-11 16:29:12 (MS)",
+      "action": "progresso",
+      "detail": "Dragon Ball Super: Beerus T01E01 (0%)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-11 16:29:05 (MS)",
       "action": "assistiu",
@@ -368,5 +393,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797020943777
+  "updatedAt": 1797020951453
 }
