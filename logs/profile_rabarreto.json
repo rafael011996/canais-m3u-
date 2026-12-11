@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "serie-64840",
+      "title": "Signal",
+      "cleanTitle": "Signal",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg",
+      "rating": "8.1",
+      "category": "Crime",
+      "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/237727.mp4",
+      "watchedAt": 1797019593531
+    },
+    {
       "id": "filme-1400940",
       "title": "Cara",
       "cleanTitle": "Cara",
@@ -66,18 +78,6 @@
       "category": "Aventura",
       "url": "https://nixplay.lat/series/saimo-vods/221097/12777/1/1.mp4",
       "watchedAt": 1796925737424
-    },
-    {
-      "id": "serie-64840",
-      "title": "Signal",
-      "cleanTitle": "Signal",
-      "type": "serie",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg",
-      "rating": "8.1",
-      "category": "Crime",
-      "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/237727.mp4",
-      "watchedAt": 1796925490906
     },
     {
       "id": "ch_bandopcao1",
@@ -284,6 +284,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:06:34 (MS)",
+      "action": "assistiu",
+      "detail": "Signal (serie)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 16:06:24 (MS)",
       "action": "assistiu",
       "detail": "Cara (filme)",
@@ -350,5 +356,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019582622
+  "updatedAt": 1797019593531
 }
