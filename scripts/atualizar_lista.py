@@ -10,6 +10,10 @@ import unicodedata
 import sys
 import concurrent.futures
 import time
+from datetime import datetime, timezone, timedelta
+
+# Fuso horário de Campo Grande - MS (UTC-4)
+FUSO_MS = timezone(timedelta(hours=-4))
 
 # URLs oficiais do Catálogo Base
 URL_CANAIS = "https://canais-saimo.pages.dev/catalogo.txt"
@@ -54,11 +58,14 @@ def eh_fonte_desativada(url):
 # Caminhos
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
-OUTPUT_M3U = os.path.join(REPO_ROOT, "canais.m3u")       # Unificada
-OUTPUT_AOVIVO = os.path.join(REPO_ROOT, "aovivo.m3u")   # Somente canais ao vivo
-OUTPUT_VOD = os.path.join(REPO_ROOT, "vod.m3u")         # Filmes e Series
+OUTPUT_M3U = os.path.join(REPO_ROOT, "canais.m3u")           # Unificada
+OUTPUT_AOVIVO = os.path.join(REPO_ROOT, "aovivo.m3u")       # Somente canais ao vivo
+OUTPUT_VOD = os.path.join(REPO_ROOT, "vod.m3u")             # Filmes e Series
 OUTPUT_RESTRITOS = os.path.join(REPO_ROOT, "restritos.txt") # Canais Adultos +18 (com senha)
 OUTPUT_ADULTOS = os.path.join(REPO_ROOT, "adultos.m3u")     # Lista M3U Adulto separada
+OUTPUT_FICHAS = os.path.join(REPO_ROOT, "fichas.txt")       # Fichas salvas localmente
+OUTPUT_CHANGELOG = os.path.join(REPO_ROOT, "atualizacoes.txt") # Relatório legível de novidades/removidos
+SNAPSHOT_PATH = os.path.join(REPO_ROOT, "data", "snapshot_catalogo.json")
 FILMES_M3U_IN = os.path.join(REPO_ROOT, "filmes.m3u")
 
 ORDEM_CATEGORIAS_CANAIS = [
@@ -106,13 +113,12 @@ def baixar_texto(url):
 
 def normalizar_texto(texto):
     t = unicodedata.normalize("NFD", texto.strip().lower())
-    t = "".join(c for c in t if unicodedata.category(c) != "Mn")  # remove acentos
+    t = "".join(c for c in t if unicodedata.category(c) != "Mn")
     t = re.sub(r'[^a-z0-9()]+', ' ', t)
     t = re.sub(r'\s+', ' ', t).strip()
     return t
 
 def candidatos_busca(titulo):
-    """Variações do título para achar a ficha/capa (prefixo de saga, número final, ano)."""
     base = re.sub(r'\s*\((?:Dublado|Legendado|Opção|Nacional)[^)]*\)', '', titulo, flags=re.IGNORECASE).strip()
     cands = [base]
     sem_ano = re.sub(r'\s*\(\d{4}\)\s*$', '', base).strip()
@@ -127,7 +133,6 @@ _indice_fuzzy = {}
 _cache_fuzzy = {}
 
 def _buscar_fuzzy(fichas, titulo):
-    """Aproxima grafias diferentes (ex.: camera/camara). Só filmes com 1ª palavra igual e similaridade alta."""
     import difflib
     if id(fichas) not in _indice_fuzzy:
         idx = collections.defaultdict(list)
@@ -156,10 +161,9 @@ def buscar_ficha(fichas, titulo):
     return _buscar_fuzzy(fichas, cands[-1])
 
 def capa_padrao(titulo):
-    """Quando não há capa oficial no TMDB nem nas fichas, deixa vazio para usar o design nativo do app."""
     return ""
 
-# ---- Capas pelo TMDB (chave oficial integrada como fallback + suporte a env var) ----
+# ---- Capas pelo TMDB ----
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip() or "15d2ea6d0dc1d476efbca3eba2b9bbfb"
 CACHE_CAPAS = os.path.join(REPO_ROOT, "data", "capas_cache.json")
 _cache_capas = None
@@ -181,7 +185,6 @@ def salvar_cache_capas():
             json.dump(_cache_capas, f, ensure_ascii=False, indent=0, sort_keys=True)
 
 def capa_tmdb(titulo):
-    """Busca a capa no TMDB pelo nome (sem conteúdo adulto). Resultado fica em cache, inclusive 'não achei'."""
     if not TMDB_API_KEY:
         return ""
     cache = _carregar_cache_capas()
@@ -212,7 +215,7 @@ def capa_tmdb(titulo):
                     break
     except Exception as e:
         print(f"Aviso TMDB ({nome}): {e}")
-        return ""  # falha de rede: não grava em cache para tentar de novo depois
+        return ""
     cache[chave] = poster
     return poster
 
@@ -228,19 +231,14 @@ def ordenar_fontes_contingencia(urls):
         u_low = u.strip().lower()
         if not u_low.startswith("http"):
             return -100
-        # 1. HLS limpo com chunks .ts oficiais Apple ou servidores de entrega direta
         if any(h in u_low for h in ["comprarebom.xyz", "45.172.0.116", "r2.dev"]):
             return 100
-        # 2. Servidores MP4 diretos autenticados com credenciais (300MB - 800MB)
         if any(h in u_low for h in ["dbonline.tech-cdn.top", "vdcdpstop", "aponteiecair", "corruptx", "fenixhub", "apiflix"]):
             return 90
-        # 3. API de stream de alta disponibilidade
         if "saimo-tv.pages.dev/api/stream" in u_low:
             return 70
-        # 4. HLS com chunks .webp
         if any(h in u_low for h in ["maximaimg.online", "mywallpaper", "pixel-sus"]):
             return 50
-        # 5. Embedplayer / Oneplayer (precisam de proxy para não dar security error)
         if any(h in u_low for h in ["embedplayer2.xyz", "oneplayer.site"]):
             return 40
         return 10
@@ -249,6 +247,15 @@ def ordenar_fontes_contingencia(urls):
 
 def carregar_fichas():
     raw = baixar_texto(URL_FICHAS)
+    if raw and len(raw) > 500:
+        with open(OUTPUT_FICHAS, "w", encoding="utf-8") as f:
+            f.write(raw)
+        print(f"fichas.txt salvo localmente ({len(raw)} bytes).")
+    elif os.path.exists(OUTPUT_FICHAS):
+        with open(OUTPUT_FICHAS, "r", encoding="utf-8", errors="ignore") as f:
+            raw = f.read()
+        print("Usando fichas.txt local como fallback.")
+
     fichas = {}
     capa_base = "https://image.tmdb.org/t/p/w342"
     for line in raw.splitlines():
@@ -262,10 +269,10 @@ def carregar_fichas():
             tipo, tit, tmdb_id, poster, generos = parts[0], parts[1], parts[2], parts[3], parts[4]
             gens = [g.strip() for g in generos.split(",") if g.strip()]
             ano = extrair_ano(tit)
-            
             info = {
                 "tipo": tipo,
                 "titulo": tit,
+                "tmdb_id": tmdb_id.strip(),
                 "poster": f"{capa_base}{poster}" if poster else "",
                 "generos": gens,
                 "ano": ano
@@ -300,7 +307,6 @@ def carregar_destaques():
 
 
 def limpar_nome_canal(nome_bruto):
-    """Padroniza o nome do canal para exibição elegante no app TV e celular."""
     n = (nome_bruto or "").strip()
     eh_24h = "[24h]" in n.lower() or "24 horas" in n.lower()
     if eh_24h:
@@ -317,71 +323,44 @@ def normalizar_nome_canal(nome):
     n = unicodedata.normalize("NFD", nome.lower())
     n = "".join(c for c in n if unicodedata.category(c) != "Mn")
 
-    # Extrair sufixos de identificação única que NÃO devem ser fundidos
     tags_unicas = []
-    # Temporada / Season / Series: S01, T01, S02, Temporada 1, etc.
     m_temp = re.findall(r'\b(?:s|t|temporada|season)\s*(\d+)\b', n)
     for t in m_temp:
         tags_unicas.append(f"s{int(t):02d}")
-
-    # Pack: Pack 01, Pack 02, etc.
     m_pack = re.findall(r'\bpack\s*(\d+)\b', n)
     for p in m_pack:
         tags_unicas.append(f"pack{int(p):02d}")
-
-    # Parte / Vol / Volume: Parte 1, Vol 2
     m_parte = re.findall(r'\b(?:parte|vol|volume|pt)\s*(\d+)\b', n)
     for p in m_parte:
         tags_unicas.append(f"pt{int(p):02d}")
 
-    # Remove colchetes e parênteses
     n = re.sub(r'\[.*?\]|\(.*?\)', ' ', n)
-    # Remove numeração inicial (ex: "01 - Globo" -> "Globo")
     n = re.sub(r'^\s*\d+[\s\-\.]+', '', n)
-    # Remove termos de qualidade e resoluções
     n = re.sub(r'\b(4k|uhd|fhd|hd|sd|h265|hevc|raw|plus|\+|br|brazil|brasil|aovivo|ao vivo)\b', ' ', n)
     n = re.sub(r'[^a-z0-9]+', ' ', n).strip()
 
     if tags_unicas:
         n = f"{n} {' '.join(tags_unicas)}".strip()
-
     return n
 
 def detectar_qualidade(texto_nome, url=""):
-    """
-    Detecta a qualidade do canal (4K, FHD, HD, SD) a partir do nome ou URL.
-    Retorna a sigla padronizada: '4K', 'FHD', 'HD', 'SD', ou '' se não identificada.
-    """
     t = f"{texto_nome} {url}".lower()
-
-    # 4K / UHD
     if re.search(r"\b(?:4k|uhd|2160p?)\b", t):
         return "4K"
-    # Full HD (FHD / 1080p / 1080i)
     if re.search(r"\b(?:fhd|full\s*hd|1080p?|1080i)\b", t):
         return "FHD"
-    # HD (720p)
     if re.search(r"\b(?:hd|720p?)\b", t):
         return "HD"
-    # SD (480p / 360p / 576p / LQ)
     if re.search(r"\b(?:sd|480p?|360p?|576p?|576i|lq|low)\b", t):
         return "SD"
-
     return ""
 
 def tier_qualidade(f):
-    """
-    Classifica a fonte em tiers de qualidade para ordenação:
-      Tier 0: HD / FHD / 4K (Alta Definição - prioridade máxima)
-      Tier 1: Padrão / Não informada (caso não haja menção explícita)
-      Tier 2: SD / Baixa Definição (fica após os links em HD)
-    """
     q = (f.get("qualidade") or "").upper().strip()
     if not q:
         q = detectar_qualidade(f.get("nome_original", ""), f.get("url", ""))
         if q:
             f["qualidade"] = q
-
     if any(k in q for k in ["4K", "2160", "UHD", "FHD", "1080", "HD", "720"]):
         return 0
     elif any(k in q for k in ["SD", "480", "360", "576", "LQ", "LOW"]):
@@ -390,19 +369,11 @@ def tier_qualidade(f):
         return 1
 
 def eh_conteudo_adulto(nome, categoria=""):
-    """
-    Detecta se um canal ou conteúdo é adulto (+18).
-    Utiliza o mesmo padrão regex nativo do aplicativo (Lss0;->f), excluindo 'Adult Swim'.
-    """
     texto = f"{nome} {categoria}".lower().replace("adult swim", "")
     padrao = r'(?:^|[^a-z0-9])(?:adult|adulto|adultos|xxx|porn|porno|sexo|sex|erotic|erotico|hentai|playboy|sexy\s*hot|venus|sextreme|hustler|redlight|brazzers|private|for\s*man|penthouse|babes|dorcel)(?:[^a-z0-9]|$)|\+18|18\+'
     return bool(re.search(padrao, texto))
 
 def eh_conteudo_gay_ou_trans(nome):
-    """
-    Detecta canais e conteúdos voltados ao público gay, trans, travesti ou homossexual
-    para remoção completa e definitiva da lista restrita de adultos.
-    """
     texto = (nome or "").lower()
     padrao = r'(?:^|[^a-z0-9])(?:trans|travesti|shemale|ladyboy|crossdresser|homossexual|gay|glbt|lgbt|twink|bear|garotos|boys|for\s*man|men)(?:[^a-z0-9]|$)'
     return bool(re.search(padrao, texto))
@@ -413,24 +384,15 @@ def normalizar_categoria(cat, nome_canal=""):
     c_low = cat_str.lower()
     n_low = nome_str.lower()
 
-    # 1. Conteúdo Adulto (+18)
     if any(k in c_low for k in ["adult", "xxx", "porn", "porno", "sex", "+18", "18+"]) or any(k in n_low for k in ["+18", "18+", "playboy", "venus", "sextreme", "hustler"]):
         return "Adulto"
-
-    # 2. 24 Horas: prioridade absoluta para NUNCA vazar para Filmes e Séries, Infantil, Músicas ou Variedades
     if "[24h]" in n_low or re.search(r'\b24\s*h(?:oras)?\b|\b24/7\b|\[24h\]', n_low) or "24h" in c_low or "24 horas" in c_low:
         return "24 Horas"
-
-    # 3. Jogos do Dia: partidas de futebol ao vivo do dia com horário marcado [HH:MM]
     if "jogos do dia" in c_low or re.match(r"^\[\d{2}:\d{2}\]", nome_str):
         return "Jogos do Dia"
-
-    # 4. PPV: A Fazenda (todas as câmeras e feeds), BBB (Big Brother), feeds de reality shows e eventos PPV / Lutas
     if any(k in c_low for k in ["ppv", "pay-per-view", "reality", "combate", "ufc", "bjj"]) or any(k in n_low for k in ["fazenda", "bbb", "big brother", "reality", "combate", "ufc", "bjj stars", "furacao live", "onefootball", "mr. olympia", "barretos", "fcf tv"]):
         return "PPV"
 
-    # 5. Esportes: Premiere (todas as opções/clubes), SporTV, ESPN, BandSports, TNT Sports, DAZN, Copa do Brasil, Brasileirão, League Cup, NBA, Futsal, etc.
-    # Exceção: "Universal Premiere" é canal de filmes da Universal+
     eh_universal_filme = "universal premiere" in n_low or "universal+" in n_low
     if not eh_universal_filme:
         termos_esporte_cat = ["esporte", "sport", "futebol", "espn", "sportv", "dazn", "nba", "campeonatos", "futsal", "premiere", "copa", "brasileirao", "liga"]
@@ -444,62 +406,51 @@ def normalizar_categoria(cat, nome_canal=""):
         if any(k in c_low for k in termos_esporte_cat) or any(k in n_low for k in termos_esporte_nome):
             return "Esportes"
 
-    # 6. Religiosos: TV Aparecida, Pai Eterno, Canção Nova, Rede Vida, IMPD, Rede Gospel, TV Novo Tempo, RIT, Evangelizar, etc.
     termos_relig_cat = ["religio", "gospel", "catolico", "evangelico"]
     termos_relig_nome = ["aparecida", "pai eterno", "cancao nova", "canção nova", "evangelizar", "redavida", "rede vida", "redegospel", "rede gospel", "novo tempo", "boa vontade"]
     if any(k in c_low for k in termos_relig_cat) or any(k in n_low for k in termos_relig_nome) or re.search(r'\b(?:rit|impd)\b', n_low):
         return "Religiosos"
 
-    # 7. Notícias: GloboNews, SBT News, Record News, CNN Brasil, BandNews, Jovem Pan News, CNBC Brasil, Canal UOL, France 24
     termos_notic_cat = ["noticia", "news", "jornal", "cnn", "bandnews", "globonews"]
     termos_notic_nome = ["globonews", "globo news", "cnn brasil", "bandnews", "band news", "jovem pan news", "record news", "sbt news", "cnbc brasil", "canal uol", "france 24", "tvideonews"]
     if any(k in c_low for k in termos_notic_cat) or any(k in n_low for k in termos_notic_nome):
         return "Notícias"
 
-    # 8. Infantil: Cartoon, Discovery Kids, Gloob, Nickelodeon, etc.
     termos_inf_cat = ["infantil", "infantis", "kids", "desenho", "animacao", "anime"]
     termos_inf_nome = ["cartoon", "gloob", "nickelodeon", "nick jr", "disney jr", "discovery kids", "tooncast", "boomerang", "dumdum", "nickonline", "nicktoons", "tv rá tim bum", "tv ra tim bum", "anime channel", "otaku sign", "geekdot", "loading", "zoomoo"]
     if any(k in c_low for k in termos_inf_cat) or any(k in n_low for k in termos_inf_nome):
         return "Infantil"
 
-    # 9. Documentários: Discovery, History, Animal Planet, Nat Geo, Curta, etc.
     termos_doc_cat = ["doc", "discovery", "history", "animal", "geographic"]
     termos_doc_nome = ["discovery channel", "discovery theater", "discovery turbo", "discovery science", "discovery id", "discovery home", "discovery world", "discovery h&h", "history", "history 2", "animal planet", "nat geo", "national geographic", "curta", "h2 4k", "id 4k"]
     if any(k in c_low for k in termos_doc_cat) or any(k in n_low for k in termos_doc_nome):
         return "Documentários"
 
-    # 10. Músicas: Multishow, BIS, MTV, Trace, Retro Music, Now Rock, Music Box Brazil, Top TV
     termos_mus_cat = ["musica", "music", "mtv", "multishow", "bis"]
     termos_mus_nome = ["multishow", "bis", "mtv", "trace", "music box brazil", "now rock", "retro music", "top tv"]
     if any(k in c_low for k in termos_mus_cat) or any(k in n_low for k in termos_mus_nome):
         return "Músicas"
 
-    # 11. Filmes e Séries: Telecine, HBO, Warner, Universal TV, Sony, Megapix, TNT Séries, Eurochannel, Paramount, Disney, etc.
     termos_film_cat = ["filme", "serie", "cinema", "telecine", "hbo", "paramount", "disney", "prime video", "apple tv", "max", "legendado"]
     termos_film_nome = ["telecine", "hbo", "megapix", "tnt", "space", "axn", "warner", "universal tv", "paramount", "sony", "cinemax", "usa network", "studio universal", "universal premiere", "canal brasil", "eurochannel", "film&arts", "syfy", "tcm", "runtime", "moviesphere", "classique faroeste", "tv clássicos", "amc"]
     if any(k in c_low for k in termos_film_cat) or any(k in n_low for k in termos_film_nome):
         return "Filmes e Séries"
 
-    # 12. TV Aberta: Globo, Record, SBT, Band, RedeTV!, TV Cultura, TV Brasil, TV Gazeta e afiliadas regionais (canais 4K abertos ficam aqui)
     termos_aberta_cat = ["aberto", "aberta", "local", "nacional", "globo", "record", "sbt", "band"]
     termos_aberta_nome = ["globo", "record", "sbt", "bandeirantes", "band ", "band tv", "cultura", "redetv", "rede tv", "tv brasil", "canal gov", "tv justica", "tv justiça", "tv senado", "canal educacao", "futura", "tv a critica", "tv gazeta", "rede brasil", "playtv", "tv uniao", "tve bahia"]
     if any(k in c_low for k in termos_aberta_cat) or any(k in n_low for k in termos_aberta_nome):
         return "TV Aberta"
 
-    # 13. Pluto TV
     if "pluto" in c_low:
         return "Pluto TV"
 
-    # Não criar abas para tags técnicas de resolução ou idioma (4K, Legendados)
     if any(k in c_low for k in ["4k", "fhdr", "uhd", "legendado", "legendados"]):
         return "Variedades"
 
-    # 14. Outras categorias: manter a categoria original limpa em vez de forçar tudo em Variedades
     limpo = re.sub(r"^canais\s*\|\s*", "", cat_str, flags=re.IGNORECASE).strip()
     return limpo if limpo else "Variedades"
 
 def extrair_credenciais_xtream(url):
-    """Detecta e extrai credenciais de servidores Xtream Codes."""
     try:
         p = urllib.parse.urlparse(url)
         qs = urllib.parse.parse_qs(p.query)
@@ -513,7 +464,6 @@ def extrair_credenciais_xtream(url):
     return None
 
 def mascarar_url_log(url):
-    """Remove credenciais da URL para exibição segura em relatórios/painel."""
     try:
         parsed = urllib.parse.urlparse(url)
         host = parsed.netloc or url
@@ -521,13 +471,7 @@ def mascarar_url_log(url):
     except Exception:
         return "servidor"
 
-
 def testar_servidor_lista(url):
-    """
-    Testa se uma URL de lista enviada pelo painel (Xtream Codes ou M3U) está online e funcional.
-    Suporta gzip, tenta API Xtream com User-Agent padrão e faz fallback direto para M3U.
-    Retorna (ok: bool, motivo: str, latencia_ms: float).
-    """
     url = url.strip()
     if not url.startswith(("http://", "https://")):
         return (False, "URL inválida (precisa começar com http:// ou https://)", 99999.0)
@@ -567,7 +511,6 @@ def testar_servidor_lista(url):
         except Exception as e:
             motivo_xtream = f"API Xtream falhou ({type(e).__name__})"
 
-    # Teste direto como lista M3U (também serve como fallback se player_api.php falhar)
     try:
         t1 = time.perf_counter()
         req = urllib.request.Request(
@@ -599,13 +542,7 @@ def testar_servidor_lista(url):
             det = f"{motivo_xtream} | Fallback M3U: {det}"
         return (False, det, 99999.0)
 
-
 def processar_listas_recebidas_painel():
-    """
-    Recebe novas listas enviadas pelo painel do celular (via variável NOVAS_LISTAS_PAINEL),
-    testa cada servidor, adiciona os ativos à lista mestre (data/listas_extras.txt)
-    e grava um resumo em data/ultimo_envio_painel.json para exibição no painel.
-    """
     bruto = os.environ.get("NOVAS_LISTAS_PAINEL", "").strip()
     if not bruto:
         return
@@ -639,7 +576,6 @@ def processar_listas_recebidas_painel():
         if url in existentes:
             duplicadas.append(label)
             detalhes.append({"servidor": label, "status": "duplicada", "detalhe": "Já está na lista mestre"})
-            print(f"  [DUPLICADA] {label}")
             continue
 
         ok, motivo, lat_ms = testar_servidor_lista(url)
@@ -647,11 +583,9 @@ def processar_listas_recebidas_painel():
             existentes.add(url)
             adicionadas.append(url)
             detalhes.append({"servidor": label, "status": "adicionada", "detalhe": motivo, "latencia_ms": round(lat_ms, 1)})
-            print(f"  [OK -> ADICIONADA] {label} - {motivo}")
         else:
             rejeitadas.append(label)
             detalhes.append({"servidor": label, "status": "offline", "detalhe": motivo})
-            print(f"  [REJEITADA] {label} - {motivo}")
 
     if adicionadas:
         os.makedirs(os.path.dirname(caminho_extras), exist_ok=True)
@@ -665,11 +599,9 @@ def processar_listas_recebidas_painel():
                 f.write("\n")
             for u in adicionadas:
                 f.write(u + "\n")
-        print(f"Adicionada(s) {len(adicionadas)} nova(s) lista(s) ativa(s) em data/listas_extras.txt.")
 
-    from datetime import datetime, timezone
     resumo = {
-        "data": datetime.now(timezone.utc).isoformat(),
+        "data": datetime.now(FUSO_MS).strftime("%d/%m/%Y %H:%M:%S (MS)"),
         "testadas": len(candidatas),
         "adicionadas": len(adicionadas),
         "duplicadas": len(duplicadas),
@@ -681,14 +613,7 @@ def processar_listas_recebidas_painel():
     with open(caminho_resumo, "w", encoding="utf-8") as f:
         json.dump(resumo, f, indent=2, ensure_ascii=False)
 
-
 def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
-    """
-    Lê listas extras de data/listas_extras.txt ou da variável de ambiente M3U_EXTRA_URL.
-    Une canais com os do catálogo oficial (por nome) ou adiciona novos canais.
-    Para servidores Xtream Codes, utiliza a API nativa (action=get_live_streams) em segundos.
-    Separa canais ao vivo de filmes/séries (VOD) e canais adultos (+18 para restritos.txt).
-    """
     if canais_adultos is None:
         canais_adultos = []
 
@@ -709,7 +634,6 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
             if u_clean and u_clean not in urls_para_processar:
                 urls_para_processar.append(u_clean)
 
-    # Fusão inteligente: preserva os canais oficiais do Saimo intactos e adiciona os canais exclusivos da lista do usuário
     print(f"Carregando e fundindo {len(urls_para_processar)} lista(s) extra(s)...")
 
     aliases = {
@@ -739,7 +663,6 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
             mapa_adultos[norm] = ch
 
     total_adicionados = 0
-    total_fundidos = 0
     total_adultos = 0
 
     caminho_desenhos_ativos = os.path.join(REPO_ROOT, "data", "desenhos_ativos.json")
@@ -754,7 +677,6 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
     for item in urls_para_processar:
         xtream_info = extrair_credenciais_xtream(item)
         if xtream_info:
-            print(f"Detectado Xtream Codes: {xtream_info['base']} (Usuário: {xtream_info['user']})")
             base = xtream_info["base"]
             user = xtream_info["user"]
             pwd = xtream_info["pwd"]
@@ -766,7 +688,6 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                 cat_map = {}
                 streams = []
 
-                # Se o cache já existe no disco, reaproveita diretamente para evitar timeouts na API externa
                 target_cache = cache_file if os.path.exists(cache_file) else (legacy_cache if os.path.exists(legacy_cache) else None)
                 if target_cache:
                     try:
@@ -774,9 +695,8 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                             cache_data = json.load(cf)
                             cat_map = cache_data.get("categories", {})
                             streams = cache_data.get("streams", [])
-                            print(f"Usando cache local permanente para {base} ({len(streams)} streams em cache).")
-                    except Exception as ec:
-                        print(f"Aviso ao ler cache local: {ec}")
+                    except Exception:
+                        pass
 
                 if not streams:
                     url_cat = f"{base}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pwd)}&action=get_live_categories"
@@ -797,13 +717,11 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                                 os.makedirs(os.path.dirname(cache_file), exist_ok=True)
                                 with open(cache_file, "w", encoding="utf-8") as cf:
                                     json.dump({"categories": cat_map, "streams": streams}, cf, ensure_ascii=False)
-                        except Exception as ej:
-                            print(f"Aviso ao decodificar JSON ao vivo: {ej}")
+                        except Exception:
+                            pass
 
                 if not streams:
-                    print(f"Aviso: Nenhum canal obtido para {base}.")
                     continue
-                print(f"Recebidos {len(streams)} canais ao vivo da lista extra Xtream.")
 
                 for s in streams:
                     nome_canal = s.get("name", "").strip()
@@ -815,12 +733,10 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                     cat_bruta = cat_map.get(cat_id, "") or "Variedades"
                     url_canal = f"{base}/live/{user}/{pwd}/{sid}.m3u8"
 
-                    # Identificar se é canal adulto (+18)
                     is_adult = (cat_id == "12") or ("adult" in cat_bruta.lower()) or eh_conteudo_adulto(nome_canal, cat_bruta)
                     qual_detectada = detectar_qualidade(nome_canal, url_canal)
 
                     if is_adult:
-                        # Exclui completamente conteúdos gay e trans da lista adulta
                         if eh_conteudo_gay_ou_trans(nome_canal):
                             continue
                         norm = normalizar_nome_canal(nome_canal)
@@ -829,29 +745,17 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                             urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
                             if url_canal.lower().strip() not in urls_existentes:
                                 ch_alvo["fontes"].append({
-                                    "url": url_canal,
-                                    "referer": "",
-                                    "agente": "Mozilla/5.0",
-                                    "qualidade": qual_detectada,
-                                    "nome_original": nome_canal,
-                                    "ativo": True,
-                                    "latencia_ms": 110.0
+                                    "url": url_canal, "referer": "", "agente": "Mozilla/5.0",
+                                    "qualidade": qual_detectada, "nome_original": nome_canal,
+                                    "ativo": True, "latencia_ms": 110.0
                                 })
-                                if not ch_alvo.get("logo") and logo_canal:
-                                    ch_alvo["logo"] = logo_canal
                         else:
                             novo_ch = {
-                                "nome": nome_canal,
-                                "categoria": "Adulto",
-                                "logo": logo_canal,
+                                "nome": nome_canal, "categoria": "Adulto", "logo": logo_canal,
                                 "fontes": [{
-                                    "url": url_canal,
-                                    "referer": "",
-                                    "agente": "Mozilla/5.0",
-                                    "qualidade": qual_detectada,
-                                    "nome_original": nome_canal,
-                                    "ativo": True,
-                                    "latencia_ms": 110.0
+                                    "url": url_canal, "referer": "", "agente": "Mozilla/5.0",
+                                    "qualidade": qual_detectada, "nome_original": nome_canal,
+                                    "ativo": True, "latencia_ms": 110.0
                                 }],
                                 "ordem": ordem_global_adulto
                             }
@@ -861,16 +765,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                             total_adultos += 1
                         continue
 
-                    # Canal normal - Filtrar apenas áudio em Português do Brasil
                     if (cat_id == "294") or eh_fonte_legendada(nome_canal) or eh_canal_portugal(nome_canal, cat_bruta):
                         continue
 
-                    cat_normalizada = normalizar_categoria(cat_bruta, nome_canal)
-
-                    # Regra estrita do usuário:
-                    # 1. Da lista do usuário, importar EXCLUSIVAMENTE canais 24 Horas de Desenho e Animação!
-                    # 2. Para todas as outras categorias (TV Aberta, Esportes, Filmes e Séries, etc.), manter SOMENTE os canais oficiais do Saimo!
-                    # 3. Não adicionar servidores da lista do usuário em canais do Saimo!
                     eh_24h_desenho = (
                         (str(cat_id) in ["3997", "3996"]) or
                         (("24h" in cat_bruta.lower() or "[24h]" in nome_canal.lower()) and any(k in cat_bruta.lower() or k in nome_canal.lower() for k in ["desenho", "anime", "animacao"]))
@@ -892,14 +789,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                         "categoria": "24 Horas",
                         "logo": logo_canal,
                         "fontes": [{
-                            "url": url_canal,
-                            "referer": "",
-                            "agente": "Mozilla/5.0",
-                            "qualidade": qual_detectada,
-                            "legendado": False,
-                            "nome_original": nome_canal,
-                            "ativo": False,
-                            "latencia_ms": 110.0
+                            "url": url_canal, "referer": "", "agente": "Mozilla/5.0",
+                            "qualidade": qual_detectada, "legendado": False,
+                            "nome_original": nome_canal, "ativo": False, "latencia_ms": 110.0
                         }],
                         "ordem": ordem_global,
                         "origem_usuario": True
@@ -912,7 +804,6 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
             except Exception as e:
                 print(f"Erro ao processar Xtream {item}: {e}")
 
-        # Fallback para listas M3U normais
         conteudo = ""
         if os.path.exists(item):
             with open(item, "r", encoding="utf-8", errors="ignore") as f:
@@ -926,7 +817,6 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                     conteudo = f.read()
 
         if not conteudo:
-            print(f"Aviso: Não foi possível baixar/ler lista extra: {item}")
             continue
 
         linhas = conteudo.splitlines()
@@ -969,7 +859,6 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                     qual_detectada = detectar_qualidade(nome_canal, url_canal)
 
                     if is_adult:
-                        # Exclui completamente conteúdos gay e trans da lista adulta
                         if eh_conteudo_gay_ou_trans(nome_canal):
                             continue
                         norm = normalizar_nome_canal(nome_canal)
@@ -978,25 +867,15 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                             urls_existentes = {f["url"].lower().strip() for f in ch_alvo["fontes"]}
                             if url_canal.lower().strip() not in urls_existentes:
                                 ch_alvo["fontes"].append({
-                                    "url": url_canal,
-                                    "referer": ref_atual,
-                                    "agente": ua_atual,
-                                    "qualidade": qual_detectada,
-                                    "nome_original": nome_canal
+                                    "url": url_canal, "referer": ref_atual, "agente": ua_atual,
+                                    "qualidade": qual_detectada, "nome_original": nome_canal
                                 })
-                                if not ch_alvo.get("logo") and logo_canal:
-                                    ch_alvo["logo"] = logo_canal
                         else:
                             novo_ch = {
-                                "nome": nome_canal,
-                                "categoria": "Adulto",
-                                "logo": logo_canal,
+                                "nome": nome_canal, "categoria": "Adulto", "logo": logo_canal,
                                 "fontes": [{
-                                    "url": url_canal,
-                                    "referer": ref_atual,
-                                    "agente": ua_atual,
-                                    "qualidade": qual_detectada,
-                                    "nome_original": nome_canal
+                                    "url": url_canal, "referer": ref_atual, "agente": ua_atual,
+                                    "qualidade": qual_detectada, "nome_original": nome_canal
                                 }],
                                 "ordem": ordem_global_adulto
                             }
@@ -1025,13 +904,9 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
                             "categoria": "24 Horas",
                             "logo": logo_canal,
                             "fontes": [{
-                                "url": url_canal,
-                                "referer": ref_atual,
-                                "agente": ua_atual,
-                                "qualidade": qual_detectada,
-                                "nome_original": nome_canal,
-                                "ativo": False,
-                                "latencia_ms": 110.0
+                                "url": url_canal, "referer": ref_atual, "agente": ua_atual,
+                                "qualidade": qual_detectada, "nome_original": nome_canal,
+                                "ativo": False, "latencia_ms": 110.0
                             }],
                             "ordem": ordem_global,
                             "origem_usuario": True
@@ -1043,7 +918,7 @@ def carregar_e_fundir_listas_extras(canais_por_cat, canais_adultos=None):
 
                 extinf_atual = None
 
-    print(f"Fusão de listas extras concluída: {total_fundidos} fontes fundidas, {total_adicionados} novos canais normais, {total_adultos} canais adultos separados (+18).")
+    print(f"Fusão de listas extras concluída: {total_adicionados} novos canais 24h, {total_adultos} canais adultos.")
     return canais_por_cat, canais_adultos
 
 def processar_canais():
@@ -1102,7 +977,7 @@ def processar_canais():
 
         if chave == "canal":
             salvar_canal()
-            canal_atual = re.sub(r'(?i)saimo', '', valor).strip()
+            canal_atual = re.sub(r'(?i)\bsaimo\b', '', valor).strip()
             categoria_atual = "Geral"
             logo_atual = ""
             fontes = []
@@ -1139,7 +1014,6 @@ def formatar_canais_m3u(canais_por_cat):
 
     for cat in ordem_final:
         lista_canais = canais_por_cat[cat]
-        # Preservar a ordem original do catalogo em vez de alfabetica
         lista_canais.sort(key=lambda x: x.get("ordem", 0))
 
         for ch in lista_canais:
@@ -1176,18 +1050,9 @@ def formatar_canais_m3u(canais_por_cat):
     return resultado
 
 def formatar_agrupamento_temporadas(dados_agrupados, grupo_nome_singular, fichas):
-    """
-    Formata as séries no padrão oficial de VOD/Séries de IPTV:
-    1. Uma única pasta raiz por tipo: group-title="Séries Dubladas", "Séries Legendadas", etc.
-    2. Identificação por série via tags (series-name, season-number, episode-number) e padrão S01E01,
-       permitindo que apps de IPTV (IPTV Smarters, TiviMate, XCIPTV, apps de iOS) agrupem cada série
-       e suas respectivas temporadas automaticamente.
-    3. Sem separadores artificiais que duplicam o primeiro episódio.
-    """
     linhas_dub = []
     linhas_leg = []
 
-    # Ordena os títulos em ordem alfabética
     for titulo in sorted(dados_agrupados.keys()):
         por_versao = dados_agrupados[titulo]
         for v_code in ["dub", "leg"]:
@@ -1197,7 +1062,6 @@ def formatar_agrupamento_temporadas(dados_agrupados, grupo_nome_singular, fichas
             eh_dub = (v_code == "dub")
             v_extenso = "Dublado" if eh_dub else "Legendado"
 
-            # Pasta principal única
             if grupo_nome_singular.lower() == "série":
                 grupo = "Séries Dubladas" if eh_dub else "Séries Legendadas"
             elif grupo_nome_singular.lower() == "dorama":
@@ -1211,17 +1075,13 @@ def formatar_agrupamento_temporadas(dados_agrupados, grupo_nome_singular, fichas
 
             dest_lista = linhas_dub if eh_dub else linhas_leg
 
-            # Percorre temporadas em ordem numérica (1, 2, 3...)
             for temp in sorted(por_temp.keys()):
                 eps = por_temp[temp]
                 if not eps:
                     continue
-                # Ordena episódios em ordem crescente (1, 2, 3...)
                 eps.sort(key=lambda x: x[0])
-
                 poster_temp = eps[0][1] or poster_padrao
 
-                # Episódios da temporada (formatados exatamente igual aos filmes)
                 for ep_num, poster_ep, fontes in eps:
                     s_tag = f"S{temp:02d}E{ep_num:02d}"
                     tvg_name = f"{titulo} ({v_extenso}) {s_tag}"
@@ -1244,16 +1104,97 @@ def formatar_agrupamento_temporadas(dados_agrupados, grupo_nome_singular, fichas
         linhas_finais.append(u)
 
     return linhas_finais, len(linhas_dub), len(linhas_leg)
-    for ext, u in linhas_leg:
-        linhas_finais.append(ext)
-        linhas_finais.append(u)
 
-    return linhas_finais, len(linhas_dub), len(linhas_leg)
+def extrair_filmes_banco(destaques, fichas):
+    """Baixa filmes diretamente dos arquivos fatiados de filmes-saimo.pages.dev (0..z)."""
+    print("Baixando filmes diretamente da base online (filmes-saimo.pages.dev)...")
+    em_alta_list = destaques.get("Em alta", [])
+    lancamentos_list = destaques.get("Lançamentos de 2026", [])
+
+    letras = ["#"] + [chr(c) for c in range(ord("a"), ord("z") + 1)]
+    filmes_por_grupo = collections.defaultdict(list)
+    titulos_coletados = set()
+    total_links = 0
+
+    for letra in letras:
+        letra_enc = "%23" if letra == "#" else letra
+        conteudo = baixar_texto(f"{BASE_FILMES}filmes-{letra_enc}.txt")
+        if not conteudo:
+            continue
+
+        # Pode haver sub-arquivos filmes-{letra}-0.txt, 1.txt... ou linhas diretas
+        blocos = [conteudo]
+        pedacos = set()
+        for l in conteudo.splitlines():
+            cols = l.split("\t")
+            if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
+                pedacos.add(int(cols[2].strip()))
+        for p in sorted(pedacos):
+            sub = baixar_texto(f"{BASE_FILMES}filmes-{letra_enc}-{p}.txt")
+            if sub:
+                blocos.append(sub)
+
+        for bloco in blocos:
+            atual_tit = None
+            for raw_l in bloco.splitlines():
+                l = raw_l.strip()
+                if not l:
+                    continue
+                if l.startswith("@"):
+                    atual_tit = l[1:].split("\t")[0].strip()
+                elif atual_tit:
+                    parts = l.split("\t")
+                    # Formato: v_code \t urls  OU  0 \t 0 \t v_code \t urls
+                    if len(parts) >= 4:
+                        v_code = parts[2].strip().lower()
+                        urls_raw = parts[3]
+                    elif len(parts) >= 2 and ("http" in parts[1]):
+                        v_code = parts[0].strip().lower()
+                        urls_raw = parts[1]
+                    else:
+                        continue
+
+                    urls = [u.strip() for u in urls_raw.split(",") if u.strip()]
+                    fontes = ordenar_fontes_contingencia(urls)
+                    if not fontes:
+                        continue
+
+                    eh_dub = v_code.startswith("dub")
+                    v_extenso = "Dublado" if eh_dub else "Legendado"
+                    ano_titulo = extrair_ano(atual_tit)
+                    chave_com_ano = normalizar_texto(atual_tit)
+                    chave_sem_ano = normalizar_texto(re.sub(r'\s*\(\d{4}\)\s*$', '', atual_tit))
+
+                    info = fichas.get(chave_com_ano) or fichas.get(chave_sem_ano) or buscar_ficha(fichas, atual_tit)
+                    poster = (info["poster"] if info else "") or capa_tmdb(atual_tit) or ""
+                    generos = info["generos"] if info else []
+                    ano_final = ano_titulo or (info.get("ano") if info else None)
+
+                    pode_ser_2026 = (ano_final == 2026) or (ano_final is None and "2026" in atual_tit)
+                    if pode_ser_2026 and any(item["chave_sem_ano"] == chave_sem_ano for item in lancamentos_list):
+                        grupo = "Filmes - Lançamentos 2026"
+                    elif any(item["chave_sem_ano"] == chave_sem_ano for item in em_alta_list):
+                        grupo = "Filmes - Em Alta"
+                    elif generos:
+                        grupo = f"Filmes - {generos[0].capitalize()}"
+                    else:
+                        grupo = "Filmes - Geral"
+
+                    logo_str = f' tvg-logo="{poster}"' if poster else ""
+                    titulos_coletados.add(atual_tit)
+                    for idx_f, u_f in enumerate(fontes):
+                        suf_op = f" (Opção {idx_f + 1})" if len(fontes) > 1 else ""
+                        tit_exib = f"{atual_tit} ({v_extenso}){suf_op}"
+                        ext = f'#EXTINF:-1 tvg-name="{atual_tit}" tvg-type="movie"{logo_str} group-title="{grupo}",{tit_exib}'
+                        filmes_por_grupo[grupo].append((ext, u_f))
+                        total_links += 1
+
+    print(f"Filmes online coletados: {len(titulos_coletados)} filmes ({total_links} links).")
+    return filmes_por_grupo, titulos_coletados
 
 def extrair_series_banco(destaques, fichas):
     print("Processando banco de Séries (Separando Dubladas e Legendadas)...")
     series_alvo = []
-    
     for fila in ["Séries em alta", "Séries novas de 2026"]:
         for item in destaques.get(fila, []):
             if item.get("letra"):
@@ -1264,7 +1205,6 @@ def extrair_series_banco(destaques, fichas):
         por_letra[s["letra"]].append(s)
 
     dados_series = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
-    series_processadas = set()
 
     for letra, lista_series in por_letra.items():
         letra_enc = "%23" if letra == "#" else letra
@@ -1297,10 +1237,7 @@ def extrair_series_banco(destaques, fichas):
                 if l.startswith("@"):
                     nome_linha = l[1:].split("\t")[0].strip()
                     atual_serie = next((s for s in series_pedaco if s["titulo"].lower() == nome_linha.lower()), None)
-                    if atual_serie:
-                        series_processadas.add(atual_serie["titulo"])
                 elif atual_serie:
-                    # Animes duplicados na fila de séries do banco são ignorados aqui para ficarem no grupo de Animes
                     if atual_serie["titulo"].strip().lower() in ["one piece", "dragon ball super: beerus", "black clover", "bleach", "hunter x hunter", "hunter x hunter (2011)"]:
                         continue
 
@@ -1328,13 +1265,13 @@ def extrair_series_banco(destaques, fichas):
 
     linhas_series, n_dub, n_leg = formatar_agrupamento_temporadas(dados_series, "série", fichas)
     print(f"Séries processadas: {len(dados_series)} séries ({n_dub} itens dublados, {n_leg} itens legendados).")
-    return linhas_series
+    return linhas_series, set(dados_series.keys())
 
 def extrair_doramas_banco(fichas):
-    print("Processando banco de Doramas (Separando Dublados e Legendados)...")
+    print("Processando banco de Doramas...")
     raw = baixar_texto(URL_DORAMAS)
     if not raw:
-        return []
+        return [], set()
 
     dados_doramas = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
     atual_dorama = None
@@ -1372,13 +1309,13 @@ def extrair_doramas_banco(fichas):
 
     linhas_doramas, n_dub, n_leg = formatar_agrupamento_temporadas(dados_doramas, "dorama", fichas)
     print(f"Doramas processados: {len(dados_doramas)} doramas ({n_dub} itens dublados, {n_leg} itens legendados).")
-    return linhas_doramas
+    return linhas_doramas, set(dados_doramas.keys())
 
 def extrair_animes_destaques(destaques, fichas):
-    print("Processando banco de Animes (Separando Dublados e Legendados)...")
+    print("Processando banco de Animes...")
     raw = baixar_texto(URL_ANIMES)
     if not raw:
-        return []
+        return [], set()
 
     animes_destaques_set = set(item["chave_sem_ano"] for item in destaques.get("Animes", []))
     famosos = ["one piece", "bleach", "dragon ball", "naruto", "jujutsu kaisen", "demon slayer", "solo leveling", "black clover", "hunter x hunter", "attack on titan", "shingeki no kyojin", "death note", "chainsaw man", "spy x family"]
@@ -1426,13 +1363,9 @@ def extrair_animes_destaques(destaques, fichas):
 
     linhas_animes, n_dub, n_leg = formatar_agrupamento_temporadas(dados_animes, "anime", fichas)
     print(f"Animes processados: {len(dados_animes)} animes ({n_dub} itens dublados, {n_leg} itens legendados).")
-    return linhas_animes
+    return linhas_animes, set(dados_animes.keys())
 
 def carregar_filmes_extras():
-    """
-    Opção A: Carrega filmes de listas extras (Xtream Codes / M3U) e adiciona ao catálogo VOD.
-    Executado durante a geração diária (main()), sem pesar no ciclo rápido de canais ao vivo.
-    """
     caminho_arquivo = os.path.join(REPO_ROOT, "data", "listas_extras.txt")
     urls_para_processar = []
 
@@ -1451,10 +1384,10 @@ def carregar_filmes_extras():
                 urls_para_processar.append(u_clean)
 
     if not urls_para_processar:
-        return []
+        return [], set()
 
-    print(f"Carregando catálogo VOD (Filmes) de {len(urls_para_processar)} lista(s) extra(s)...")
     linhas_filmes_extras = []
+    titulos_extras = set()
 
     for item in urls_para_processar:
         xtream_info = extrair_credenciais_xtream(item)
@@ -1463,7 +1396,6 @@ def carregar_filmes_extras():
             user = xtream_info["user"]
             pwd = xtream_info["pwd"]
             try:
-                # 1. Categorias VOD
                 cat_map = {}
                 url_cat = f"{base}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pwd)}&action=get_vod_categories"
                 texto_cat = baixar_texto(url_cat)
@@ -1474,12 +1406,10 @@ def carregar_filmes_extras():
                     except Exception:
                         pass
 
-                # 2. Streams VOD (filmes)
                 url_vod = f"{base}/player_api.php?username={urllib.parse.quote(user)}&password={urllib.parse.quote(pwd)}&action=get_vod_streams"
                 texto_vod = baixar_texto(url_vod)
                 if texto_vod:
                     vod_list = json.loads(texto_vod)
-                    print(f"Recebidos {len(vod_list)} filmes extras via Xtream API.")
                     for v in vod_list:
                         name = v.get("name", "").strip()
                         sid = v.get("stream_id")
@@ -1496,71 +1426,63 @@ def carregar_filmes_extras():
                         extinf = f'#EXTINF:-1 tvg-name="{name}" tvg-type="movie"{logo_attr} group-title="{cat_nome}",{name}'
                         linhas_filmes_extras.append(extinf)
                         linhas_filmes_extras.append(url_filme)
+                        titulos_extras.add(name)
             except Exception as e:
                 print(f"Erro ao carregar filmes extras de {item}: {e}")
 
-    print(f"Total de filmes extras carregados para VOD: {len(linhas_filmes_extras) // 2} títulos.")
-    return linhas_filmes_extras
+    return linhas_filmes_extras, titulos_extras
 
 def processar_filmes(fichas, destaques):
-    if not os.path.exists(FILMES_M3U_IN):
-        return []
+    # 1. Baixa os filmes diretamente da base online
+    filmes_por_grupo, titulos_filmes = extrair_filmes_banco(destaques, fichas)
 
-    print(f"Lendo filmes de {FILMES_M3U_IN}...")
-    em_alta_list = destaques.get("Em alta", [])
-    lancamentos_list = destaques.get("Lançamentos de 2026", [])
+    # 2. Se existir filmes.m3u local adicional, incorpora também
+    if os.path.exists(FILMES_M3U_IN):
+        em_alta_list = destaques.get("Em alta", [])
+        lancamentos_list = destaques.get("Lançamentos de 2026", [])
 
-    filmes_por_grupo = collections.defaultdict(list)
-    total_filmes_lidos = 0
-
-    with open(FILMES_M3U_IN, "r", encoding="utf-8", errors="ignore") as f:
-        linha_extinf = None
-        for line in f:
-            l = line.strip()
-            if not l:
-                continue
-            if l.startswith("#EXTINF"):
-                linha_extinf = l
-            elif l.startswith("http") and linha_extinf:
-                url = l
-                if eh_fonte_desativada(url):
-                    linha_extinf = None
+        with open(FILMES_M3U_IN, "r", encoding="utf-8", errors="ignore") as f:
+            linha_extinf = None
+            for line in f:
+                l = line.strip()
+                if not l:
                     continue
+                if l.startswith("#EXTINF"):
+                    linha_extinf = l
+                elif l.startswith("http") and linha_extinf:
+                    url = l
+                    if eh_fonte_desativada(url):
+                        linha_extinf = None
+                        continue
 
-                total_filmes_lidos += 1
-                virgula_idx = linha_extinf.rfind(",")
-                titulo_exibicao = linha_extinf[virgula_idx + 1:].strip() if virgula_idx != -1 else "Filme"
-                ano_titulo = extrair_ano(titulo_exibicao)
+                    virgula_idx = linha_extinf.rfind(",")
+                    titulo_exibicao = linha_extinf[virgula_idx + 1:].strip() if virgula_idx != -1 else "Filme"
+                    ano_titulo = extrair_ano(titulo_exibicao)
+                    nome_sem_versao = re.sub(r'\s*\((?:Dublado|Legendado|Opção)[^)]*\)', '', titulo_exibicao).strip()
+                    chave_com_ano = normalizar_texto(nome_sem_versao)
+                    chave_sem_ano = normalizar_texto(re.sub(r'\s*\(\d{4}\)\s*$', '', nome_sem_versao))
 
-                nome_sem_versao = re.sub(r'\s*\((?:Dublado|Legendado|Opção)[^)]*\)', '', titulo_exibicao).strip()
-                chave_com_ano = normalizar_texto(nome_sem_versao)
-                chave_sem_ano = normalizar_texto(re.sub(r'\s*\(\d{4}\)\s*$', '', nome_sem_versao))
+                    info = fichas.get(chave_com_ano) or fichas.get(chave_sem_ano) or buscar_ficha(fichas, nome_sem_versao)
+                    poster = (info["poster"] if info else "") or capa_tmdb(nome_sem_versao) or capa_padrao(nome_sem_versao)
+                    generos = info["generos"] if info else []
+                    ano_final = ano_titulo or (info.get("ano") if info else None)
 
-                info = fichas.get(chave_com_ano) or fichas.get(chave_sem_ano) or buscar_ficha(fichas, nome_sem_versao)
-                poster = (info["poster"] if info else "") or capa_tmdb(nome_sem_versao) or capa_padrao(nome_sem_versao)
-                generos = info["generos"] if info else []
-                ano_final = ano_titulo or (info.get("ano") if info else None)
+                    pode_ser_lancamento_2026 = (ano_final == 2026) or (ano_final is None and "2026" in titulo_exibicao)
+                    if pode_ser_lancamento_2026 and any(item["chave_sem_ano"] == chave_sem_ano for item in lancamentos_list):
+                        grupo = "Filmes - Lançamentos 2026"
+                    elif any(item["chave_sem_ano"] == chave_sem_ano for item in em_alta_list):
+                        grupo = "Filmes - Em Alta"
+                    elif generos:
+                        grupo = f"Filmes - {generos[0].capitalize()}"
+                    else:
+                        grupo = "Filmes - Geral"
 
-                grupo = None
-                pode_ser_lancamento_2026 = (ano_final == 2026) or (ano_final is None and "2026" in titulo_exibicao)
+                    logo_str = f' tvg-logo="{poster}"' if poster else ""
+                    novo_extinf = f'#EXTINF:-1 tvg-name="{nome_sem_versao}" tvg-type="movie"{logo_str} group-title="{grupo}",{titulo_exibicao}'
+                    filmes_por_grupo[grupo].append((novo_extinf, url))
+                    titulos_filmes.add(nome_sem_versao)
+                    linha_extinf = None
 
-                if pode_ser_lancamento_2026 and any(item["chave_sem_ano"] == chave_sem_ano for item in lancamentos_list):
-                    grupo = "Filmes - Lançamentos 2026"
-                elif any(item["chave_sem_ano"] == chave_sem_ano for item in em_alta_list):
-                    grupo = "Filmes - Em Alta"
-                elif generos:
-                    grupo = f"Filmes - {generos[0].capitalize()}"
-                else:
-                    grupo = "Filmes - Geral"
-
-                logo_str = f' tvg-logo="{poster}"' if poster else ""
-                novo_extinf = f'#EXTINF:-1 tvg-name="{nome_sem_versao}" tvg-type="movie"{logo_str} group-title="{grupo}",{titulo_exibicao}'
-
-                filmes_por_grupo[grupo].append((novo_extinf, url))
-                linha_extinf = None
-
-    print(f"Filmes processados: {total_filmes_lidos} links.")
-    
     ordem_grupos_filmes = [
         "Filmes - Em Alta",
         "Filmes - Lançamentos 2026",
@@ -1595,13 +1517,9 @@ def processar_filmes(fichas, destaques):
                 resultado_filmes.append(ext)
                 resultado_filmes.append(link)
 
-    return resultado_filmes
+    return resultado_filmes, titulos_filmes
 
 def testar_fonte(f):
-    """
-    Teste de disponibilidade e medição precisa de latência (TTFB / velocidade)
-    com headers otimizados para servidores IPTV e streams HLS/TS.
-    """
     url = f.get("url", "").strip()
     ref = f.get("referer", "").strip()
     headers = {
@@ -1621,7 +1539,6 @@ def testar_fonte(f):
             if r.status < 400 and (chunk or r.status in (200, 206)):
                 return (True, elapsed_ms)
     except Exception:
-        # Fallback rápido com método HEAD
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "VLC/3.0.18 LibVLC/3.0.18"}, method="HEAD")
             t0 = time.perf_counter()
@@ -1634,13 +1551,10 @@ def testar_fonte(f):
     return (False, 99999.0)
 
 def eh_fonte_legendada(nome):
-    """Retorna True se o nome original indicar áudio em inglês / legendado ([LEG], ENG, SAP, etc.)."""
     nl = (nome or "").lower()
     return bool(re.search(r"\[leg\]|\(leg\)|\b(?:leg|legendado|eng|english|sap|original)\b", nl))
 
-
 def eh_canal_portugal(nome, categoria=""):
-    """Identifica canais de Portugal (ex.: 'PT - SportTV 1', 'PT - Benfica TV', 'RTP 1', etc.) para exclusão."""
     n = (nome or "").strip()
     c = (categoria or "").strip().lower()
     nl = n.lower()
@@ -1652,29 +1566,16 @@ def eh_canal_portugal(nome, categoria=""):
         return True
     return False
 
-
 def validar_canais(canais_por_cat, canais_adultos=None):
-    """
-    Testa os links dos canais ao vivo e adultos, mede latência (ping/velocidade) e coloca
-    o link mais rápido em primeiro lugar (Opção 1 / Principal).
-    Remove canais 100% fora do ar (0 links ativos), canais de Portugal (PT) e conteúdo gay/trans.
-    """
     if canais_adultos is None:
         canais_adultos = []
 
-    # Remover canais de Portugal (PT) de todas as categorias
-    removidos_pt = 0
     for cat in list(canais_por_cat.keys()):
-        antes = len(canais_por_cat[cat])
         canais_por_cat[cat] = [
             ch for ch in canais_por_cat[cat]
             if not eh_canal_portugal(ch.get("nome", ""), cat)
         ]
-        removidos_pt += antes - len(canais_por_cat[cat])
-    if removidos_pt:
-        print(f"Filtro Portugal (PT): {removidos_pt} canal(is) PT removido(s).")
 
-    # Filtrar gay/trans e PT da lista adulta
     canais_adultos = [
         ch for ch in canais_adultos
         if not eh_conteudo_gay_ou_trans(ch.get("nome", ""))
@@ -1688,8 +1589,7 @@ def validar_canais(canais_por_cat, canais_adultos=None):
     if not todos:
         return canais_por_cat, canais_adultos
 
-    print(f"Validando e medindo velocidade de {len(todos)} links ({len(todos_normais)} normais + {len(todos_adultos)} adultos)...")
-    
+    print(f"Validando velocidade de {len(todos)} links de canais...")
     fontes_unicas = {}
     for f in todos:
         chave = (f["url"], f.get("referer", ""))
@@ -1697,7 +1597,6 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             fontes_unicas[chave] = f
             
     chaves = list(fontes_unicas.keys())
-    # Não testar em massa servidores privados de IPTV (como 4t75eg.cloud) para evitar bloqueio de IP por firewall
     chaves_para_testar = [k for k in chaves if not ("4t75eg.cloud" in k[0].lower() or "/live/" in k[0].lower())]
     with concurrent.futures.ThreadPoolExecutor(max_workers=30) as ex:
         resultados_lista = list(ex.map(testar_fonte, [fontes_unicas[k] for k in chaves_para_testar]))
@@ -1715,18 +1614,13 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             def sort_key(f):
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
-                # 1o: Resolução (0 = HD/FHD/4K/UHD SEMPRE no topo absoluto; 1 = Padrão; 2 = SD após HD)
                 res_tier = tier_qualidade(f)
-                # 2o: Ativo no teste recente do robô (0 se vivo/respondendo, 1 se fora do ar)
                 ativo_rank = 0 if res[0] else 1
-                # 3o: Idioma (0 se Português/Dublado, 1 se [LEG]/Inglês)
                 leg_rank = 1 if f.get("legendado") else 0
-                # 4o: Latência / Velocidade em ms (menor tempo de resposta primeiro dentro de cada tier)
                 latencia = res[1]
                 return (res_tier, ativo_rank, leg_rank, latencia)
 
             ch["fontes"].sort(key=sort_key)
-
             for f in ch["fontes"]:
                 chave = (f["url"], f.get("referer", ""))
                 res = resultado.get(chave, (False, 99999.0))
@@ -1744,10 +1638,8 @@ def validar_canais(canais_por_cat, canais_adultos=None):
 
     for lista in canais_por_cat.values():
         ordenar_lista(lista)
-
     ordenar_lista(canais_adultos)
 
-    # Remover canais 100% fora do ar (0 links ativos) quando a rede estiver saudável (preservando sempre todos os canais oficiais do Saimo e os exclusivos do usuário)
     removidos_mortos = 0
     if vivos > 0 and taxa >= 0.25:
         for cat in list(canais_por_cat.keys()):
@@ -1763,19 +1655,15 @@ def validar_canais(canais_por_cat, canais_adultos=None):
             if any(f.get("ativo") for f in ch.get("fontes", []))
         ]
         removidos_mortos += antes_ad - len(canais_adultos)
-        if removidos_mortos:
-            print(f"Limpeza automática: {removidos_mortos} canal(is) 100% fora do ar removido(s).")
 
-    # Salva relatório de saúde dos links para aviso no painel.html
     try:
-        from datetime import datetime, timezone
         links_testados = len(resultado)
         links_caidos = max(0, links_testados - vivos)
         saude_path = os.path.join(REPO_ROOT, "data", "saude_links.json")
         os.makedirs(os.path.dirname(saude_path), exist_ok=True)
         with open(saude_path, "w", encoding="utf-8") as fp:
             json.dump({
-                "data": datetime.now(timezone.utc).isoformat(),
+                "data": datetime.now(FUSO_MS).strftime("%d/%m/%Y %H:%M:%S (MS)"),
                 "links_testados": links_testados,
                 "links_ativos": vivos,
                 "links_caidos": links_caidos,
@@ -1789,7 +1677,6 @@ def validar_canais(canais_por_cat, canais_adultos=None):
 def salvar_canais_json(canais_por_cat):
     total = sum(len(v) for v in canais_por_cat.values())
     if total < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo exigido: 500). Abortando gravação de data/canais.json para não apagar canais existentes!")
         return
     caminho = os.path.join(REPO_ROOT, "data", "canais.json")
     os.makedirs(os.path.dirname(caminho), exist_ok=True)
@@ -1821,10 +1708,8 @@ def salvar_canais_json(canais_por_cat):
             })
     with open(caminho, "w", encoding="utf-8") as f:
         json.dump(lista_saida, f, ensure_ascii=False, indent=2)
-    print(f"data/canais.json atualizado: {len(lista_saida)} canais.")
 
 def salvar_restritos_txt(canais_adultos):
-    """Grava restritos.txt no formato nativo lido pelo app Android apenas após digitar a senha."""
     caminho = OUTPUT_RESTRITOS
     linhas = []
     canais = [ch for ch in sorted(canais_adultos, key=lambda x: x.get("ordem", 0)) if not eh_conteudo_gay_ou_trans(ch.get("nome", ""))]
@@ -1847,7 +1732,6 @@ def salvar_restritos_txt(canais_adultos):
         linhas.append("")
     with open(caminho, "w", encoding="utf-8") as f:
         f.write("\n".join(linhas))
-    print(f"restritos.txt atualizado: {len(canais)} canais adultos salvos (protegidos por senha).")
 
 def salvar_restritos_json(canais_adultos):
     caminho = os.path.join(REPO_ROOT, "data", "restritos.json")
@@ -1876,7 +1760,6 @@ def salvar_restritos_json(canais_adultos):
         })
     with open(caminho, "w", encoding="utf-8") as f:
         json.dump(lista_saida, f, ensure_ascii=False, indent=2)
-    print(f"data/restritos.json atualizado: {len(lista_saida)} canais.")
 
 def formatar_adultos_m3u(canais_adultos):
     resultado = []
@@ -1905,7 +1788,6 @@ def formatar_adultos_m3u(canais_adultos):
 def salvar_catalogo_txt(canais_por_cat):
     total = sum(len(v) for v in canais_por_cat.values())
     if total < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total} canais gerados (mínimo de segurança: 500). Abortando gravação de catalogo.txt para não apagar os canais existentes!")
         return
     caminho = os.path.join(REPO_ROOT, "catalogo.txt")
     linhas = []
@@ -1932,155 +1814,135 @@ def salvar_catalogo_txt(canais_por_cat):
             linhas.append("")
     with open(caminho, "w", encoding="utf-8") as f:
         f.write("\n".join(linhas))
-    print(f"catalogo.txt atualizado: {len(linhas)} linhas.")
 
-
-def sincronizar_epg_e_guia():
-    """Baixa o EPG central e guia.txt mais recentes de canais-saimo.pages.dev e gera a tabela completa enriquecida."""
-    print("Sincronizando guia de programacao (EPG) e tabelas...")
-    base_saimo = "https://canais-saimo.pages.dev/"
-    headers = {"User-Agent": "Mozilla/5.0"}
-    for fname in ["epg.json", "epg-leve.json"]:
-        dest = os.path.join(REPO_ROOT, fname)
+# ==============================================================================
+# RELATÓRIO DE ATUALIZAÇÕES (DATA + ADICIONADOS + REMOVIDOS EM atualizacoes.txt)
+# ==============================================================================
+def _carregar_snapshot_anterior():
+    if os.path.exists(SNAPSHOT_PATH):
         try:
-            req = urllib.request.Request(base_saimo + fname, headers=headers)
-            with urllib.request.urlopen(req, timeout=25) as r:
-                dados = r.read()
-                if len(dados) > 1000:
-                    with open(dest, "wb") as f:
-                        f.write(dados)
-                    print(f"EPG atualizado: {fname} ({len(dados)} bytes)")
-        except Exception as e:
-            print(f"Aviso ao baixar {fname}: {e}")
+            with open(SNAPSHOT_PATH, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
 
-    try:
-        req_guia = urllib.request.Request(base_saimo + "guia.txt", headers=headers)
-        with urllib.request.urlopen(req_guia, timeout=15) as r:
-            saimo_guia = r.read().decode("utf-8", errors="ignore")
-    except Exception as e:
-        print(f"Aviso ao baixar guia.txt: {e}")
-        saimo_guia = ""
-
-    meuguia_map = {}
-    guiadetv_map = {}
-    alias_map = {}
-
-    for l in saimo_guia.splitlines():
-        if not l or l.startswith("#"): continue
-        parts = l.split("	")
-        if len(parts) >= 3:
-            t, k, v = parts[0].strip().lower(), parts[1].strip(), parts[2].strip()
-            if t == "guiadetv": guiadetv_map[k.lower()] = v
-            elif t == "meuguia": meuguia_map[k] = v
-            elif t == "alias": alias_map[k.lower()] = v.lower()
-
-    guiadetv_extras = {
-        'sabor arte': 'sabor-arte', 'sabor e arte': 'sabor-arte',
-        'fashion tv': 'fashion-tv', 'euronews': 'euronews',
-        'tv justica': 'tv-justica', 'playtv': 'playtv',
-        'canal do boi': 'canal-do-boi', 'tve bahia': 'tv-brasil',
-        'tv brasil 2': 'canal-gov', 'canal gov': 'canal-gov',
-        'tv assembleia': 'tv-camara', 'tv camara': 'tv-camara',
-        'tv senado': 'tv-senado', 'woohoo': 'woohoo',
-        'trace brazuca': 'trace-brazuca', 'canal rural': 'canal-rural',
-        'cancao nova': 'cancao-nova', 'rede vida': 'rede-vida',
-        'rede brasil': 'rede-brasil', 'redetv': 'rede-tv',
-        'tv aparecida': 'tv-aparecida', 'tv gazeta': 'tv-gazeta',
-        'gazeta': 'tv-gazeta', 'tv cultura': 'tv-cultura',
-        'cultura': 'tv-cultura', 'cbr': 'canal-brasil',
-        'canal brasil': 'canal-brasil', 'combate': 'combate',
-        'premiere clubes': 'premiere-fc', 'premiere fc': 'premiere-fc',
-        'premiere': 'premiere-fc', 'premiere 2': 'premiere-2',
-        'premiere 3': 'premiere-3', 'premiere 4': 'premiere-4',
-        'premiere 5': 'premiere-5', 'premiere 6': 'premiere-6',
-        'premiere 7': 'premiere-7', 'premiere 8': 'premiere-fc',
-        'premiere 9': 'premiere-fc', 'tnt series': 'tnt-series',
-        'tnt novelas': 'tnt-novelas', 'discovery home health': 'discovery-home-health',
-        'discovery h h': 'discovery-home-health', 'discovery id': 'investigacao-discovery',
-        'investigacao discovery': 'investigacao-discovery', 'universal tv': 'universal-tv',
-        'studio universal': 'studio-universal', 'warner': 'warner',
-        'sony channel': 'sony', 'history 2': 'history-2', 'h2': 'history-2',
-    }
-    for k, v in guiadetv_extras.items():
-        guiadetv_map[k] = v
-
-    meuguia_extras = {
-        'Modo Viagem': 'MDO', 'modo viagem': 'MDO',
-        'Fish TV': 'FSH', 'TV Pai Eterno': 'PAI', 'TV Evangelizar': 'EVG',
-        'TV Novo Tempo': 'NTM', 'RIT': 'RIT', 'PlayTV': 'PLT',
-        'Canal do Boi': 'BOI', 'Canção Nova': 'CNO', 'Rede Vida': 'RDV',
-        'TV Brasil': 'TED', 'TV Cultura': 'CUL', 'TV Aparecida': 'TAP',
-        'TV Gazeta': 'GAZ', 'TNT Séries': 'TBS', 'Discovery Home & Health': 'HEA',
-        'Canal Brasil': 'CBR',
-    }
-    for k, v in meuguia_extras.items():
-        meuguia_map[k] = v
-
-    caminho_cat = os.path.join(REPO_ROOT, "catalogo.txt")
-    canais_locais = []
-    if os.path.exists(caminho_cat):
-        with open(caminho_cat, "r", encoding="utf-8", errors="ignore") as f:
+    # Fallback: se ainda não existe snapshot_catalogo.json, lê estado atual do disco
+    snap = {"canais": [], "filmes": [], "series": [], "doramas": [], "animes": []}
+    if os.path.exists(OUTPUT_AOVIVO):
+        with open(OUTPUT_AOVIVO, "r", encoding="utf-8", errors="ignore") as f:
             for l in f:
-                if l.startswith("canal:"):
-                    canais_locais.append(l.split(":", 1)[1].strip())
+                if l.startswith("#EXTINF:"):
+                    m = re.search(r'tvg-name="([^"]+)"', l)
+                    if m:
+                        snap["canais"].append(m.group(1).strip())
+    if os.path.exists(OUTPUT_VOD):
+        with open(OUTPUT_VOD, "r", encoding="utf-8", errors="ignore") as f:
+            for l in f:
+                if l.startswith("#EXTINF:"):
+                    m_g = re.search(r'group-title="([^"]+)"', l)
+                    m_n = re.search(r'tvg-name="([^"]+)"', l)
+                    if not m_n:
+                        continue
+                    grp = (m_g.group(1) if m_g else "").lower()
+                    raw_n = m_n.group(1).strip()
+                    clean_n = re.sub(r'\s*\((?:Dublado|Legendado)\)\s*S\d+E\d+.*$', '', raw_n, flags=re.IGNORECASE).strip()
+                    if grp.startswith("filmes"):
+                        snap["filmes"].append(clean_n)
+                    elif grp.startswith("séries") or grp.startswith("series"):
+                        snap["series"].append(clean_n)
+                    elif grp.startswith("doramas"):
+                        snap["doramas"].append(clean_n)
+                    elif grp.startswith("animes"):
+                        snap["animes"].append(clean_n)
 
-    for ch in canais_locais:
-        n = normalizar_nome_canal(ch)
-        if (n.startswith('globo ') or ' globo ' in n) and 'globo news' not in n and 'globonews' not in n and n not in guiadetv_map:
-            alias_map[n] = 'globo sp'
-        elif (n.startswith('sbt ') or ' sbt ' in n) and 'sbt news' not in n and n not in guiadetv_map:
-            alias_map[n] = 'sbt'
-        elif (n.startswith('record ') or ' record ' in n) and 'record news' not in n and n not in guiadetv_map:
-            alias_map[n] = 'record'
-        elif n.startswith('band ') and 'band news' not in n and 'band sports' not in n and n not in guiadetv_map:
-            alias_map[n] = 'band'
-        elif n.startswith('premiere ') and n not in guiadetv_map:
-            alias_map[n] = 'premiere'
-        elif n.startswith('sportv ') and n not in guiadetv_map:
-            alias_map[n] = 'sportv'
-        elif n.startswith('espn ') and n not in guiadetv_map:
-            alias_map[n] = 'espn'
+    for k in snap:
+        snap[k] = sorted(list(set(snap[k])))
+    return snap
 
-    linhas_guia = [
-        '# guia.txt — tabelas do guia de programação TV & Filmes',
-        '# Campos separados por TAB: [tipo]<TAB>[chave]<TAB>[valor]',
-        ''
+def registrar_relatorio_atualizacao(novo_snap, modo="Atualização Completa"):
+    agora_str = datetime.now(FUSO_MS).strftime("%d/%m/%Y às %H:%M:%S (Campo Grande - MS)")
+    anterior = _carregar_snapshot_anterior()
+
+    categorias_config = [
+        ("canais", "CANAL"),
+        ("filmes", "FILME"),
+        ("series", "SÉRIE"),
+        ("doramas", "DORAMA"),
+        ("animes", "ANIME"),
     ]
-    for k, v in sorted(meuguia_map.items()):
-        linhas_guia.append(f'meuguia	{k}	{v}')
-    linhas_guia.append('')
-    for k, v in sorted(guiadetv_map.items()):
-        linhas_guia.append(f'guiadetv	{k}	{v}')
-    linhas_guia.append('')
-    for k, v in sorted(alias_map.items()):
-        if k != v:
-            linhas_guia.append(f'alias	{k}	{v}')
-    linhas_guia.append('')
-    linhas_guia.append('feed	-	https://iptv-epg.org/files/epg-br.xml')
-    linhas_guia.append('feed	-	https://www.open-epg.com/files/brazil3.xml')
-    linhas_guia.append('')
-    linhas_guia.append('pluto	-	https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml')
 
-    with open(os.path.join(REPO_ROOT, "guia.txt"), "w", encoding="utf-8") as f:
-        f.write("\n".join(linhas_guia) + "\n")
-    print("guia.txt e feeds XMLTV sincronizados com sucesso.")
+    adicionados_linhas = []
+    removidos_linhas = []
 
+    for chave, tag in categorias_config:
+        # Se o modo foi apenas "--aovivo", preserva a lista anterior de VOD para não marcar como removido
+        if modo == "Atualização Canais Ao Vivo" and chave != "canais":
+            novo_snap[chave] = anterior.get(chave, [])
+            continue
+
+        set_ant = set(anterior.get(chave, []))
+        set_nov = set(novo_snap.get(chave, []))
+
+        novos = sorted(set_nov - set_ant)
+        removidos = sorted(set_ant - set_nov)
+
+        for item in novos:
+            adicionados_linhas.append(f"+ [{tag}] {item}")
+        for item in removidos:
+            removidos_linhas.append(f"- [{tag}] {item}")
+
+    bloco = [
+        "========================================================================",
+        f"DATA DA ATUALIZAÇÃO: {agora_str}",
+        f"TIPO: {modo}",
+        f"TOTAIS ATUAIS: {len(novo_snap['canais'])} Canais | {len(novo_snap['filmes'])} Filmes | {len(novo_snap['series'])} Séries | {len(novo_snap['doramas'])} Doramas | {len(novo_snap['animes'])} Animes",
+        f"RESUMO DA RODADA: +{len(adicionados_linhas)} adicionado(s) | -{len(removidos_linhas)} removido(s)",
+        "------------------------------------------------------------------------",
+        "ADICIONADOS NOVOS:"
+    ]
+    if adicionados_linhas:
+        bloco.extend(adicionados_linhas)
+    else:
+        bloco.append("  (Nenhum item novo nesta execução)")
+
+    bloco.append("")
+    bloco.append("REMOVIDOS:")
+    if removidos_linhas:
+        bloco.extend(removidos_linhas)
+    else:
+        bloco.append("  (Nenhum item removido nesta execução)")
+    bloco.append("========================================================================\n\n")
+
+    texto_novo_bloco = "\n".join(bloco)
+
+    historico_anterior = ""
+    if os.path.exists(OUTPUT_CHANGELOG):
+        with open(OUTPUT_CHANGELOG, "r", encoding="utf-8", errors="ignore") as f:
+            historico_anterior = f.read()
+
+    # Mantém até ~200 KB no atualizacoes.txt para não inflar o repositório
+    conteudo_final = (texto_novo_bloco + historico_anterior)[:200000]
+    with open(OUTPUT_CHANGELOG, "w", encoding="utf-8") as f:
+        f.write(conteudo_final)
+
+    os.makedirs(os.path.dirname(SNAPSHOT_PATH), exist_ok=True)
+    with open(SNAPSHOT_PATH, "w", encoding="utf-8") as f:
+        json.dump(novo_snap, f, ensure_ascii=False, indent=2)
+
+    print(f"Relatório gravado em atualizacoes.txt ({agora_str}): +{len(adicionados_linhas)} novos, -{len(removidos_linhas)} removidos.")
 
 def main_aovivo():
-    """Atualização rápida: só canais ao vivo. Reaproveita o VOD já gerado."""
     processar_listas_recebidas_painel()
-    print("Atualizando canais ao vivo (separando canais adultos para restritos.txt)...")
+    print("Atualizando canais ao vivo...")
     epg_urls = "https://iptv-epg.org/files/epg-br.xml,https://www.open-epg.com/files/brazil3.xml,https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml"
     
     canais_por_cat, canais_adultos = processar_canais()
     total_canais = sum(len(v) for v in canais_por_cat.values())
     if total_canais < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 500). Abortando atualização de aovivo.m3u e canais.m3u para proteger as categorias 24h e lista completa!")
+        print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 350). Mantendo arquivos atuais.")
         return
 
     canais_por_cat, canais_adultos = validar_canais(canais_por_cat, canais_adultos)
-
-    # 1. Salva canais ao vivo normais (LIVRES de canais adultos)
     salvar_canais_json(canais_por_cat)
     salvar_catalogo_txt(canais_por_cat)
     linhas_canais = formatar_canais_m3u(canais_por_cat)
@@ -2091,7 +1953,6 @@ def main_aovivo():
             '# Lista dedicada exclusivamente a canais de TV ao vivo (livre de conteúdo adulto)', ''
         ] + linhas_canais))
 
-    # 2. Salva canais adultos (+18) isolados no restritos.txt (aparecem no app apenas após digitar a senha)
     if canais_adultos:
         salvar_restritos_txt(canais_adultos)
         salvar_restritos_json(canais_adultos)
@@ -2101,8 +1962,6 @@ def main_aovivo():
                 f'#EXTM3U name="Canais Adultos +18 (Restrito)"',
                 '# Lista restrita protegida por controle parental', ''
             ] + linhas_adultos))
-    else:
-        print("Aviso: nenhum canal adulto retornado nesta execução; mantendo restritos.txt, data/restritos.json e adultos.m3u existentes.")
 
     corpo_vod = []
     if os.path.exists(OUTPUT_VOD):
@@ -2115,7 +1974,15 @@ def main_aovivo():
     ] + linhas_canais + corpo_vod
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
         f.write("\n".join(todas))
-    print("aovivo.m3u (sem adultos), restritos.txt (adultos com senha) e canais.m3u atualizados.")
+
+    nomes_canais = sorted(list({ch["nome"] for lista in canais_por_cat.values() for ch in lista}))
+    registrar_relatorio_atualizacao({
+        "canais": nomes_canais,
+        "filmes": [],
+        "series": [],
+        "doramas": [],
+        "animes": []
+    }, modo="Atualização Canais Ao Vivo")
 
 def main():
     processar_listas_recebidas_painel()
@@ -2130,85 +1997,74 @@ def main():
     fichas = carregar_fichas()
     destaques = carregar_destaques()
 
-    # 1. Canais Ao Vivo
+    # 1. Canais Ao Vivo (sem abortar VOD caso falhe)
     canais_por_cat, canais_adultos = processar_canais()
     total_canais = sum(len(v) for v in canais_por_cat.values())
-    if total_canais < 350:
-        print(f"PROTEÇÃO ATIVADA: Apenas {total_canais} canais gerados (mínimo exigido: 500). Abortando atualização de aovivo.m3u e canais.m3u para proteger as categorias 24h e lista completa!")
-        return
+    linhas_canais = []
+    nomes_canais_snap = []
 
-    canais_por_cat, canais_adultos = validar_canais(canais_por_cat, canais_adultos)
-    if canais_adultos:
-        salvar_restritos_txt(canais_adultos)
-        salvar_restritos_json(canais_adultos)
-        linhas_adultos = formatar_adultos_m3u(canais_adultos)
-        with open(OUTPUT_ADULTOS, "w", encoding="utf-8") as f:
-            f.write("\n".join([f'#EXTM3U name="Canais Adultos +18 (Restrito)"', ''] + linhas_adultos))
+    if total_canais >= 350:
+        canais_por_cat, canais_adultos = validar_canais(canais_por_cat, canais_adultos)
+        if canais_adultos:
+            salvar_restritos_txt(canais_adultos)
+            salvar_restritos_json(canais_adultos)
+            linhas_adultos = formatar_adultos_m3u(canais_adultos)
+            with open(OUTPUT_ADULTOS, "w", encoding="utf-8") as f:
+                f.write("\n".join([f'#EXTM3U name="Canais Adultos +18 (Restrito)"', ''] + linhas_adultos))
+        salvar_canais_json(canais_por_cat)
+        salvar_catalogo_txt(canais_por_cat)
+        linhas_canais = formatar_canais_m3u(canais_por_cat)
+        nomes_canais_snap = sorted(list({ch["nome"] for lista in canais_por_cat.values() for ch in lista}))
+
+        linhas_so_ao_vivo = [
+            f'#EXTM3U url-tvg="{epg_urls}" x-tvg-url="{epg_urls}" name="Canais Ao Vivo Play"',
+            '# Lista dedicada exclusivamente a canais de TV ao vivo',
+            ''
+        ] + linhas_canais
+        with open(OUTPUT_AOVIVO, "w", encoding="utf-8") as f:
+            f.write("\n".join(linhas_so_ao_vivo))
     else:
-        print("Aviso: nenhum canal adulto retornado nesta execução; mantendo restritos.txt, data/restritos.json e adultos.m3u existentes.")
-    salvar_canais_json(canais_por_cat)
-    salvar_catalogo_txt(canais_por_cat)
-    linhas_canais = formatar_canais_m3u(canais_por_cat)
+        print(f"Aviso: Apenas {total_canais} canais obtidos; preservando aovivo.m3u existente e seguindo para o VOD.")
+        if os.path.exists(OUTPUT_AOVIVO):
+            with open(OUTPUT_AOVIVO, "r", encoding="utf-8", errors="ignore") as f:
+                linhas_canais = f.read().splitlines()[3:]
+        nomes_canais_snap = _carregar_snapshot_anterior().get("canais", [])
 
-    # 2. Filmes On Demand
-    linhas_filmes = processar_filmes(fichas, destaques)
-    linhas_filmes_extras = carregar_filmes_extras()
+    # 2. Filmes On Demand (direto da base online + extras)
+    linhas_filmes, titulos_filmes = processar_filmes(fichas, destaques)
+    linhas_filmes_extras, titulos_filmes_extras = carregar_filmes_extras()
     if linhas_filmes_extras:
         linhas_filmes.extend(linhas_filmes_extras)
+        titulos_filmes.update(titulos_filmes_extras)
 
-    # 3. Séries com Temporadas e Episódios (S01 E01)
-    linhas_series = extrair_series_banco(destaques, fichas)
+    # 3. Séries
+    linhas_series, titulos_series = extrair_series_banco(destaques, fichas)
 
-    # 4. Doramas completos com Temporadas e Episódios (264 títulos)
-    linhas_doramas = extrair_doramas_banco(fichas)
+    # 4. Doramas
+    linhas_doramas, titulos_doramas = extrair_doramas_banco(fichas)
 
-    # 5. Animes populares com Temporadas e Episódios
-    linhas_animes = extrair_animes_destaques(destaques, fichas)
+    # 5. Animes
+    linhas_animes, titulos_animes = extrair_animes_destaques(destaques, fichas)
 
-    # 6. Grava canais.m3u (LISTA UNIFICADA COMPLETA)
+    # 6. Grava canais.m3u
     todas_linhas = cabecalho + linhas_canais
     if linhas_filmes:
-        todas_linhas.append("\n# ===========================================")
-        todas_linhas.append("# CATÁLOGO DE FILMES ON DEMAND")
-        todas_linhas.append("# ===========================================\n")
+        todas_linhas.extend(["\n# ===========================================", "# CATÁLOGO DE FILMES ON DEMAND", "# ===========================================\n"])
         todas_linhas.extend(linhas_filmes)
-
     if linhas_series:
-        todas_linhas.append("\n# ===========================================")
-        todas_linhas.append("# CATÁLOGO DE SÉRIES COM TEMPORADAS E EPISÓDIOS")
-        todas_linhas.append("# ===========================================\n")
+        todas_linhas.extend(["\n# ===========================================", "# CATÁLOGO DE SÉRIES COM TEMPORADAS E EPISÓDIOS", "# ===========================================\n"])
         todas_linhas.extend(linhas_series)
-
     if linhas_doramas:
-        todas_linhas.append("\n# ===========================================")
-        todas_linhas.append("# CATÁLOGO DE DORAMAS COM TEMPORADAS E EPISÓDIOS")
-        todas_linhas.append("# ===========================================\n")
+        todas_linhas.extend(["\n# ===========================================", "# CATÁLOGO DE DORAMAS COM TEMPORADAS E EPISÓDIOS", "# ===========================================\n"])
         todas_linhas.extend(linhas_doramas)
-
     if linhas_animes:
-        todas_linhas.append("\n# ===========================================")
-        todas_linhas.append("# CATÁLOGO DE ANIMES COM TEMPORADAS E EPISÓDIOS")
-        todas_linhas.append("# ===========================================\n")
+        todas_linhas.extend(["\n# ===========================================", "# CATÁLOGO DE ANIMES COM TEMPORADAS E EPISÓDIOS", "# ===========================================\n"])
         todas_linhas.extend(linhas_animes)
 
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
         f.write("\n".join(todas_linhas))
-    mb_unif = os.path.getsize(OUTPUT_M3U) / (1024 * 1024)
-    print(f"Sucesso! canais.m3u gerado em: {OUTPUT_M3U} ({mb_unif:.2f} MB, {len(todas_linhas)} linhas).")
 
-    # 7. Grava aovivo.m3u (APENAS CANAIS AO VIVO)
-    linhas_so_ao_vivo = [
-        f'#EXTM3U url-tvg="{epg_urls}" x-tvg-url="{epg_urls}" name="Canais Ao Vivo Play"',
-        '# Lista dedicada exclusivamente a canais de TV ao vivo',
-        ''
-    ] + linhas_canais
-
-    with open(OUTPUT_AOVIVO, "w", encoding="utf-8") as f:
-        f.write("\n".join(linhas_so_ao_vivo))
-    kb_aovivo = os.path.getsize(OUTPUT_AOVIVO) / 1024
-    print(f"Sucesso! aovivo.m3u gerado em: {OUTPUT_AOVIVO} ({kb_aovivo:.1f} KB).")
-
-    # 8. Grava vod.m3u (FILMES, SÉRIES, DORAMAS E ANIMES)
+    # 7. Grava vod.m3u
     vod_linhas = ['#EXTM3U name="Filmes, Séries, Doramas e Animes On Demand"', '']
     if linhas_filmes:
         vod_linhas.extend(linhas_filmes)
@@ -2223,14 +2079,23 @@ def main():
         f.write("\n".join(vod_linhas))
     salvar_cache_capas()
     mb_vod = os.path.getsize(OUTPUT_VOD) / (1024 * 1024)
-    print(f"Sucesso! vod.m3u gerado em: {OUTPUT_VOD} ({mb_vod:.2f} MB).")
+    print(f"Sucesso! vod.m3u gerado ({mb_vod:.2f} MB).")
 
-    # 9. Gera o catálogo VOD fatiado (pasta vod/) para o app TV & Filmes
+    # 8. Gera catálogo VOD fatiado (pasta vod/)
     try:
         import gerar_vod
         gerar_vod.gerar_vod_fatiado(OUTPUT_VOD)
     except Exception as e:
         print(f"Aviso ao gerar catálogo VOD fatiado: {e}")
+
+    # 9. Registra data da atualização e lista exata de adicionados/removidos em atualizacoes.txt
+    registrar_relatorio_atualizacao({
+        "canais": nomes_canais_snap,
+        "filmes": sorted(list(titulos_filmes)),
+        "series": sorted(list(titulos_series)),
+        "doramas": sorted(list(titulos_doramas)),
+        "animes": sorted(list(titulos_animes))
+    }, modo="Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)")
 
 if __name__ == "__main__":
     if "--aovivo" in sys.argv:
