@@ -40,292 +40,427 @@
 
   <!-- APP SHELL (OCULTO ATÉ LOGAR) -->
   <div id="appShell" class="hidden">
-  <!-- TOP HEADER (Mobile & Desktop) -->
-  <header class="app-header">
-    <div class="header-top-row">
-      <div class="brand-area" onclick="switchTab('inicio')">
-        <span class="brand-play">▶</span>
-        <span id="headerTitle" class="brand-name">TvCampão</span>
-      </div>
+    <!-- TOP HEADER (Mobile & Desktop) -->
+    <header id="appHeader" class="app-header">
+      <div class="header-top-row">
+        <div class="brand-area" onclick="closeVodDetails(); switchTab('inicio')">
+          <span class="brand-play">▶</span>
+          <span id="headerTitle" class="brand-name">TvCampão</span>
+        </div>
 
-      <nav class="desktop-nav">
-        <button class="d-nav-btn active" data-tab="inicio" onclick="switchTab('inicio')">Início</button>
-        <button class="d-nav-btn" data-tab="series" onclick="switchTab('series')">Séries</button>
-        <button class="d-nav-btn" data-tab="filmes" onclick="switchTab('filmes')">Filmes</button>
-        <button class="d-nav-btn" data-tab="animes" onclick="switchTab('animes')">Animes</button>
-        <button class="d-nav-btn" data-tab="aovivo" onclick="switchTab('aovivo')">Ao vivo</button>
-        <button class="d-nav-btn" data-tab="esportes" onclick="switchTab('esportes')">
-          Esportes <span class="live-dot"></span>
-        </button>
-        <button class="d-nav-btn" data-tab="favoritos" onclick="switchTab('favoritos')">Favoritos</button>
-      </nav>
-
-      <div class="header-actions">
-        <button class="icon-circle-btn accent-outline" title="Abrir link direto M3U8" onclick="promptDirectUrl()">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
-          </svg>
-        </button>
-        <button class="icon-circle-btn" title="Transmitir na TV" onclick="openCastModal()">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/>
-          </svg>
-        </button>
-        <div class="profile-menu-wrap">
-          <button id="avatarPillBtn" type="button" class="avatar-pill" onclick="toggleProfileMenu()">
-            <span id="avatarLetter" class="avatar-letter">R</span>
-            <span id="avatarName" class="avatar-name-label">Rafael</span>
-            <span class="avatar-chevron">⌄</span>
+        <nav class="desktop-nav">
+          <button class="d-nav-btn active" data-tab="inicio" onclick="closeVodDetails(); switchTab('inicio')">Início</button>
+          <button class="d-nav-btn" data-tab="series" onclick="closeVodDetails(); switchTab('series')">Séries</button>
+          <button class="d-nav-btn" data-tab="filmes" onclick="closeVodDetails(); switchTab('filmes')">Filmes</button>
+          <button class="d-nav-btn" data-tab="animes" onclick="closeVodDetails(); switchTab('animes')">Animes</button>
+          <button class="d-nav-btn" data-tab="aovivo" onclick="closeVodDetails(); switchTab('aovivo')">Ao vivo</button>
+          <button class="d-nav-btn" data-tab="esportes" onclick="closeVodDetails(); switchTab('esportes')">
+            Esportes <span class="live-dot"></span>
           </button>
-          <div id="profileDropdown" class="profile-dropdown hidden">
-            <div class="pd-header">
-              <div id="pdUserTitle" class="pd-name">Rafael</div>
-              <div id="pdUserHandle" class="pd-handle">@rabarreto</div>
-            </div>
-            <button type="button" class="pd-item" onclick="clearUserHistoryPrompt()">🧹 Limpar histórico</button>
-            <button type="button" class="pd-item danger" onclick="logoutUser()">🚪 Sair da conta</button>
-          </div>
-        </div>
-      </div>
-    </div>
+          <button class="d-nav-btn" data-tab="favoritos" onclick="closeVodDetails(); switchTab('favoritos')">Favoritos</button>
+        </nav>
 
-    <div class="header-search-row">
-      <div class="search-pill">
-        <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
-        </svg>
-        <input id="globalSearch" type="search" placeholder="Buscar filmes, séries e canais" autocomplete="off" />
-        <button id="clearSearchBtn" class="clear-search-btn hidden" type="button" onclick="clearGlobalSearch()" aria-label="Limpar busca">✕</button>
-      </div>
-      <div id="searchHistoryBar" class="search-history-bar hidden"></div>
-    </div>
-  </header>
-
-  <!-- CONTEÚDO PRINCIPAL -->
-  <main id="mainContent" class="main-shell">
-  <!-- PLAYER EMBUTIDO NO TOPO (ESTILO HYPETV) -->
-  <div id="playerOverlay" class="inline-player-dock hidden">
-    <div class="video-box" id="videoBoxWrap" onclick="togglePlayerHud()">
-      <video id="videoPlayer" playsinline webkit-playsinline autoplay></video>
-      <div id="playerStatusBanner" class="player-status hidden">Conectando ao sinal...</div>
-
-      <!-- HUD SOBREPOSTO NO VÍDEO -->
-      <div id="playerHudOverlay" class="player-hud-overlay">
-        <div class="hud-top-bar" onclick="event.stopPropagation()">
-          <button type="button" class="hud-back-btn" onclick="closePlayer()">←</button>
-          <div class="hud-top-info">
-            <div id="hudChannelTitle" class="hud-ch-name">GLOBO SP FHD</div>
-            <div id="hudChannelGroup" class="hud-ch-group">♦ GLOBO | CAPITAIS</div>
-          </div>
-          <button type="button" id="playerTopExpandBtn" class="hud-icon-btn" onclick="toggleFullPlayerMode()" title="Expandir / Minimizar">⤢</button>
-        </div>
-
-        <button type="button" id="hudCenterPlayBtn" class="hud-center-play" onclick="event.stopPropagation(); togglePlayPauseVideo()">▶</button>
-
-        <div class="hud-bottom-bar" onclick="event.stopPropagation()">
-          <div id="hudLiveProgressRow" class="hud-epg-line">
-            <span id="hudProgTitle" class="hud-prog-name">Programação ao vivo</span>
-            <span id="hudProgHours" class="hud-prog-hours"></span>
-            <div class="hud-prog-bar"><div id="hudProgFill" class="hud-prog-fill" style="width: 45%"></div></div>
-          </div>
-
-          <div id="hudVodSeekRow" class="hud-vod-seek hidden">
-            <span id="hudVodCurTime">0:00</span>
-            <input id="hudVodRange" type="range" min="0" max="100" value="0" oninput="seekVodBySlider(this.value)" />
-            <span id="hudVodDurTime">0:00</span>
-          </div>
-
-          <div class="hud-controls-row">
-            <div class="hud-ctrl-left">
-              <button type="button" id="hudMuteBtn" class="hud-ctrl-btn" onclick="toggleMuteVideo()">🔊</button>
-              <span id="hudLivePill" class="hud-live-pill">Ao vivo</span>
-              <button type="button" class="hud-ctrl-btn" onclick="openEpgGuideModal()" title="Guia de Programação">📅</button>
-            </div>
-            <div class="hud-ctrl-right">
-              <button type="button" class="hud-ctrl-btn" onclick="triggerAirPlay()" title="AirPlay / Transmitir">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-1"/><polygon points="12 15 17 21 7 21 12 15"/></svg>
-              </button>
-              <button type="button" id="playerPipBtn" class="hud-ctrl-btn" onclick="togglePictureInPicture()" title="Janela Flutuante (PiP)">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><rect x="11" y="10" width="9" height="6" rx="1" fill="currentColor"/></svg>
-              </button>
-              <button type="button" class="hud-ctrl-btn" onclick="toggleNativeFullscreen()" title="Tela Cheia">⛶</button>
+        <div class="header-actions">
+          <button class="icon-circle-btn accent-outline" title="Abrir link direto M3U8" onclick="promptDirectUrl()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+          </button>
+          <button class="icon-circle-btn" title="Transmitir na TV" onclick="openCastModal()">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/>
+            </svg>
+          </button>
+          <div class="profile-menu-wrap">
+            <button id="avatarPillBtn" type="button" class="avatar-pill" onclick="toggleProfileMenu()">
+              <span id="avatarLetter" class="avatar-letter">R</span>
+              <span id="avatarName" class="avatar-name-label">Rafael</span>
+              <span class="avatar-chevron">⌄</span>
+            </button>
+            <div id="profileDropdown" class="profile-dropdown hidden">
+              <div class="pd-header">
+                <div id="pdUserTitle" class="pd-name">Rafael</div>
+                <div id="pdUserHandle" class="pd-handle">@rabarreto</div>
+              </div>
+              <button type="button" class="pd-item" onclick="clearUserHistoryPrompt()">🧹 Limpar histórico</button>
+              <button type="button" class="pd-item danger" onclick="logoutUser()">🚪 Sair da conta</button>
             </div>
           </div>
         </div>
       </div>
-    </div>
 
-    <!-- PAINEL DE DETALHES DO CANAL + EPG + QUALIDADES (ABAIXO DO VÍDEO) -->
-    <div id="channelDetailCard" class="channel-detail-card">
-      <div class="cdc-main-row">
-        <div id="cdcLogoBox" class="cdc-logo-box"></div>
-        <div class="cdc-info">
-          <div class="cdc-title-line">
-            <span id="playerTitle" class="cdc-title">GLOBO SP FHD</span>
-            <span id="cdcLiveBadge" class="cdc-live-badge">• Ao vivo</span>
-            <button type="button" id="playerFavBtn" class="cdc-fav-btn" onclick="toggleCurrentFavorite()">♡</button>
+      <div class="header-search-row">
+        <div class="search-pill">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input id="globalSearch" type="search" placeholder="Buscar filmes, séries e canais" autocomplete="off" />
+          <button id="clearSearchBtn" class="clear-search-btn hidden" type="button" onclick="clearGlobalSearch()" aria-label="Limpar busca">✕</button>
+        </div>
+        <div id="searchHistoryBar" class="search-history-bar hidden"></div>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         TELA DE DETALHES CINEMATOGRÁFICA + PLAYER SPLIT-VIEW (VOD)
+         ========================================================= -->
+    <div id="vodDetailScreen" class="vod-detail-screen hidden">
+      <!-- Backdrop hero (estado pré-play) -->
+      <div id="vdHeroBackdrop" class="vd-hero-backdrop">
+        <div class="vd-hero-vignette"></div>
+      </div>
+
+      <!-- Pôster flutuante superior direito (estado pré-play desktop) -->
+      <div id="vdFloatingPoster" class="vd-floating-poster"></div>
+
+      <div class="vd-workspace">
+        <!-- COLUNA ESQUERDA: METADADOS, CONTROLES, COLEÇÃO, EPISÓDIOS E RECOMENDAÇÕES -->
+        <aside class="vd-left-column">
+          <div class="vd-top-nav">
+            <button type="button" class="vd-back-circle" onclick="closeVodDetails()" title="Voltar">←</button>
           </div>
-          <div id="playerSubtitle" class="cdc-group">♦ GLOBO | CAPITAIS</div>
 
-          <div id="cdcEpgNowRow" class="cdc-epg-now">
-            <span id="cdcNowHour" class="cdc-hour">14:45</span>
-            <span id="cdcNowTitle" class="cdc-now-title">Programação ao vivo</span>
-            <div class="cdc-mini-bar"><div id="cdcMiniFill" class="cdc-mini-fill" style="width: 45%"></div></div>
+          <div id="vdBreadcrumb" class="vd-breadcrumb">FILME • CATÁLOGO</div>
+          <h1 id="vdTitle" class="vd-main-title">Título</h1>
+
+          <div id="vdMetaChips" class="vd-meta-chips"></div>
+
+          <p id="vdSynopsis" class="vd-synopsis">Carregando sinopse...</p>
+
+          <div id="vdCreditsBox" class="vd-credits-box hidden">
+            <div id="vdDirectorRow" class="vd-credit-line hidden">
+              <span class="vd-credit-label">Direção</span>
+              <span id="vdDirectorVal" class="vd-credit-val"></span>
+            </div>
+            <div id="vdCastRow" class="vd-credit-line hidden">
+              <span class="vd-credit-label">Elenco</span>
+              <span id="vdCastVal" class="vd-credit-val"></span>
+            </div>
           </div>
 
-          <div id="cdcEpgNextRow" class="cdc-epg-next">
-            <span id="cdcNextHour" class="cdc-hour">15:30</span>
-            <span id="cdcNextTitle" class="cdc-next-title">A seguir: Programação</span>
-            <button type="button" class="cdc-bell-btn" onclick="openEpgGuideModal()" title="Ver guia completo">🔔</button>
+          <!-- Seletor de Áudio (Dublado / Legendado) -->
+          <div id="vdAudioToggle" class="vd-audio-toggle hidden">
+            <button type="button" id="vdBtnDub" class="vd-audio-btn active" onclick="selectVodDetailAudio('dub')">
+              <span>文A</span> Dublado
+            </button>
+            <button type="button" id="vdBtnLeg" class="vd-audio-btn" onclick="selectVodDetailAudio('leg')">
+              Legendado
+            </button>
           </div>
 
-          <!-- PÍLULAS DE QUALIDADE (4K, FHD, FHD ALT, HD, HD ALT, SD) -->
-          <div id="channelQualityPills" class="quality-pills-row"></div>
-        </div>
-      </div>
+          <!-- Botões principais de ação -->
+          <div class="vd-primary-actions">
+            <button type="button" id="vdPlayPrimaryBtn" class="vd-btn-white" onclick="startVodPlaybackFromDetail(false)">
+              <span class="vd-play-tri">▶</span>
+              <span id="vdPlayPrimaryLabel">Assistir</span>
+            </button>
+            <button type="button" id="vdRestartBtn" class="vd-btn-glass hidden" onclick="startVodPlaybackFromDetail(true)">
+              <span>↺</span> Do começo
+            </button>
+            <button type="button" id="vdTrailerBtn" class="vd-btn-glass hidden" onclick="openTrailerModal()">
+              <span>🎬</span> Trailer
+            </button>
+            <button type="button" id="vdFavBtn" class="vd-btn-circle" onclick="toggleVodDetailFavorite()" title="Favoritar">♡</button>
+          </div>
 
-      <div class="cdc-bottom-actions">
-        <button type="button" class="cdc-cast-btn" onclick="openCastModal()">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/></svg>
-          <span>Mandar pra TV</span>
-        </button>
-        <button type="button" id="cdcGuideBtn" class="cdc-guide-btn" onclick="openEpgGuideModal()">
-          <span>📅</span>
-          <span>Guia completo</span>
-        </button>
+          <!-- Status de progresso e ações de histórico -->
+          <div id="vdProgressMeta" class="vd-progress-meta hidden">
+            <div id="vdRemainingText" class="vd-remaining-text"></div>
+            <div class="vd-history-pills">
+              <button type="button" class="vd-mini-pill" onclick="markVodAsWatched()">✓ Marcar como assistido</button>
+              <button type="button" class="vd-mini-pill" onclick="removeVodFromContinue()">✕ Tirar de Continuar assistindo</button>
+            </div>
+          </div>
+
+          <!-- Episódios (quando for série/anime) -->
+          <div id="vdEpisodesBlock" class="vd-sub-section hidden">
+            <div class="vd-sub-kicker">TEMPORADAS E EPISÓDIOS</div>
+            <div class="vd-sub-head-row">
+              <h3 class="vd-sub-heading">Episódios</h3>
+              <span id="vdSeasonCountLabel" class="vd-sub-muted"></span>
+            </div>
+            <div id="vdSeasonTabs" class="season-tabs-scroller vd-compact-tabs"></div>
+            <div id="vdEpisodesList" class="episodes-list vd-compact-eps"></div>
+          </div>
+
+          <!-- Parte da coleção (quando existir no TMDB) -->
+          <div id="vdCollectionBlock" class="vd-sub-section hidden">
+            <div id="vdCollectionKicker" class="vd-sub-kicker">PARTE DA COLEÇÃO</div>
+            <h3 id="vdCollectionTitle" class="vd-sub-heading">Coleção</h3>
+            <div id="vdCollectionRow" class="vd-cards-scroller"></div>
+          </div>
+
+          <!-- Mais como este -->
+          <div id="vdSimilarBlock" class="vd-sub-section hidden">
+            <h3 class="vd-sub-heading">Mais como este</h3>
+            <div id="vdSimilarRow" class="vd-cards-scroller"></div>
+          </div>
+        </aside>
+
+        <!-- COLUNA DIREITA: PALCO DO PLAYER (VISÍVEL NO MODO ASSISTINDO) -->
+        <section id="vdRightStage" class="vd-right-stage hidden">
+          <div id="vdPlayerSlot" class="vd-player-slot"></div>
+
+          <!-- Barra inferior abaixo do vídeo (Pôster + Título + Servidores + Mandar pra TV) -->
+          <div class="vd-stage-footer">
+            <div class="vd-sf-left">
+              <img id="vdStagePoster" class="vd-sf-poster" src="" alt="" />
+              <div class="vd-sf-info">
+                <div class="vd-sf-title-row">
+                  <span id="vdStageTitle" class="vd-sf-title">Título</span>
+                  <button type="button" id="vdStageFavBtn" class="vd-sf-fav" onclick="toggleVodDetailFavorite()">♡</button>
+                </div>
+                <div id="vdStageSub" class="vd-sf-sub">♦ Categoria</div>
+                <div id="vdServerPills" class="vd-server-pills"></div>
+              </div>
+            </div>
+
+            <button type="button" class="vd-cast-tv-btn" onclick="openCastModal()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/></svg>
+              <span>Mandar pra TV</span>
+            </button>
+          </div>
+        </section>
       </div>
     </div>
 
-    <div id="playerAudioSwitch" class="audio-switch-row hidden">
-      <button id="btnDub" class="audio-pill active" onclick="switchAudioTrack('dub')">🇧🇷 Dublado</button>
-      <button id="btnLeg" class="audio-pill" onclick="switchAudioTrack('leg')">📝 Legendado</button>
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="mainContent" class="main-shell">
+      <!-- PLAYER EMBUTIDO NO TOPO (CANAIS AO VIVO / ESPORTES / DIRETO) -->
+      <div id="playerOverlay" class="inline-player-dock hidden">
+        <div class="video-box" id="videoBoxWrap" onclick="togglePlayerHud()">
+          <video id="videoPlayer" playsinline webkit-playsinline autoplay></video>
+          <div id="playerStatusBanner" class="player-status hidden">Conectando ao sinal...</div>
+
+          <!-- HUD SOBREPOSTO NO VÍDEO -->
+          <div id="playerHudOverlay" class="player-hud-overlay">
+            <div class="hud-top-bar" onclick="event.stopPropagation()">
+              <button type="button" class="hud-back-btn" onclick="handleHudBack()">←</button>
+              <div class="hud-top-info">
+                <div id="hudChannelTitle" class="hud-ch-name">GLOBO SP FHD</div>
+                <div id="hudChannelGroup" class="hud-ch-group">♦ GLOBO | CAPITAIS</div>
+              </div>
+              <button type="button" id="playerTopExpandBtn" class="hud-icon-btn" onclick="toggleFullPlayerMode()" title="Expandir / Minimizar">⤢</button>
+            </div>
+
+            <button type="button" id="hudCenterPlayBtn" class="hud-center-play" onclick="event.stopPropagation(); togglePlayPauseVideo()">▶</button>
+
+            <div class="hud-bottom-bar" onclick="event.stopPropagation()">
+              <div id="hudLiveProgressRow" class="hud-epg-line">
+                <span id="hudProgTitle" class="hud-prog-name">Programação ao vivo</span>
+                <span id="hudProgHours" class="hud-prog-hours"></span>
+                <div class="hud-prog-bar"><div id="hudProgFill" class="hud-prog-fill" style="width: 45%"></div></div>
+              </div>
+
+              <div id="hudVodSeekRow" class="hud-vod-seek hidden">
+                <span id="hudVodCurTime">0:00</span>
+                <input id="hudVodRange" type="range" min="0" max="100" value="0" oninput="seekVodBySlider(this.value)" />
+                <span id="hudVodDurTime">0:00</span>
+              </div>
+
+              <div class="hud-controls-row">
+                <div class="hud-ctrl-left">
+                  <button type="button" id="hudMuteBtn" class="hud-ctrl-btn" onclick="toggleMuteVideo()">🔊</button>
+                  <span id="hudLivePill" class="hud-live-pill">Ao vivo</span>
+                  <button type="button" id="hudGuideBtn" class="hud-ctrl-btn" onclick="openEpgGuideModal()" title="Guia de Programação">📅</button>
+                </div>
+                <div class="hud-ctrl-right">
+                  <button type="button" class="hud-ctrl-btn" onclick="triggerAirPlay()" title="AirPlay / Transmitir">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-1"/><polygon points="12 15 17 21 7 21 12 15"/></svg>
+                  </button>
+                  <button type="button" id="playerPipBtn" class="hud-ctrl-btn" onclick="togglePictureInPicture()" title="Janela Flutuante (PiP)">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><rect x="11" y="10" width="9" height="6" rx="1" fill="currentColor"/></svg>
+                  </button>
+                  <button type="button" class="hud-ctrl-btn" onclick="toggleNativeFullscreen()" title="Tela Cheia">⛶</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PAINEL DE DETALHES DO CANAL + EPG + QUALIDADES (ABAIXO DO VÍDEO) -->
+        <div id="channelDetailCard" class="channel-detail-card">
+          <div class="cdc-main-row">
+            <div id="cdcLogoBox" class="cdc-logo-box"></div>
+            <div class="cdc-info">
+              <div class="cdc-title-line">
+                <span id="playerTitle" class="cdc-title">GLOBO SP FHD</span>
+                <span id="cdcLiveBadge" class="cdc-live-badge">• Ao vivo</span>
+                <button type="button" id="playerFavBtn" class="cdc-fav-btn" onclick="toggleCurrentFavorite()">♡</button>
+              </div>
+              <div id="playerSubtitle" class="cdc-group">♦ GLOBO | CAPITAIS</div>
+
+              <div id="cdcEpgNowRow" class="cdc-epg-now">
+                <span id="cdcNowHour" class="cdc-hour">14:45</span>
+                <span id="cdcNowTitle" class="cdc-now-title">Programação ao vivo</span>
+                <div class="cdc-mini-bar"><div id="cdcMiniFill" class="cdc-mini-fill" style="width: 45%"></div></div>
+              </div>
+
+              <div id="cdcEpgNextRow" class="cdc-epg-next">
+                <span id="cdcNextHour" class="cdc-hour">15:30</span>
+                <span id="cdcNextTitle" class="cdc-next-title">A seguir: Programação</span>
+                <button type="button" class="cdc-bell-btn" onclick="openEpgGuideModal()" title="Ver guia completo">🔔</button>
+              </div>
+
+              <!-- PÍLULAS DE QUALIDADE (4K, FHD, FHD ALT, HD, HD ALT, SD) -->
+              <div id="channelQualityPills" class="quality-pills-row"></div>
+            </div>
+          </div>
+
+          <div class="cdc-bottom-actions">
+            <button type="button" class="cdc-cast-btn" onclick="openCastModal()">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 16.1A5 5 0 0 1 5.9 20M2 12.05A9 9 0 0 1 9.95 20M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6"/><line x1="2" y1="20" x2="2.01" y2="20"/></svg>
+              <span>Mandar pra TV</span>
+            </button>
+            <button type="button" id="cdcGuideBtn" class="cdc-guide-btn" onclick="openEpgGuideModal()">
+              <span>📅</span>
+              <span>Guia completo</span>
+            </button>
+          </div>
+        </div>
+
+        <div id="playerAudioSwitch" class="audio-switch-row hidden">
+          <button id="btnDub" class="audio-pill active" onclick="switchAudioTrack('dub')">🇧🇷 Dublado</button>
+          <button id="btnLeg" class="audio-pill" onclick="switchAudioTrack('leg')">📝 Legendado</button>
+        </div>
+
+        <div id="episodesSection" class="episodes-box hidden">
+          <div class="ep-box-head">
+            <span class="ep-box-title">Temporadas e Episódios</span>
+            <span id="seasonTotalLabel" class="ep-box-count"></span>
+          </div>
+          <div id="seasonTabs" class="season-tabs-scroller"></div>
+          <div id="episodesGrid" class="episodes-list"></div>
+        </div>
+      </div>
+
+      <!-- TAB: INÍCIO / FILMES / SÉRIES / FAVORITOS -->
+      <section id="vodView" class="view-section">
+        <div id="vodRows"></div>
+      </section>
+
+      <!-- TAB: AO VIVO (LISTA EPG COM BARRA LARANJA) -->
+      <section id="liveTvView" class="view-section hidden">
+        <div class="pills-scroller" id="liveFilterPills">
+          <button class="filter-pill active" data-filter="todos">Todos <span id="countTodos">0</span></button>
+          <button class="filter-pill" data-filter="favoritos">Favoritos <span id="countFavCh">0</span></button>
+          <button class="filter-pill" data-filter="esportes">Esportes</button>
+          <button class="filter-pill" data-filter="aberta">TV Aberta</button>
+          <button class="filter-pill" data-filter="filmes">Filmes & Séries</button>
+        </div>
+
+        <div class="section-sub-header">
+          <div>
+            <span class="sub-title-bold">Todos</span>
+            <span id="liveChannelCountLabel" class="sub-title-muted">0 canais</span>
+          </div>
+          <button class="guia-chip-btn" onclick="loadAllData(true)">
+            <span>📅</span> Guia
+          </button>
+        </div>
+
+        <div id="liveChannelsList" class="epg-channel-list"></div>
+      </section>
+
+      <!-- TAB: ESPORTES -->
+      <section id="sportsView" class="view-section hidden">
+        <div class="pills-scroller" id="sportFilterPills">
+          <button class="filter-pill active" data-sport="Tudo">Tudo <span id="sportCountAll">0</span></button>
+          <button class="filter-pill" data-sport="Futebol">Futebol <span id="sportCountFut">0</span></button>
+          <button class="filter-pill" data-sport="Basquete">Basquete <span id="sportCountBas">0</span></button>
+        </div>
+
+        <div class="sports-block">
+          <div class="sports-block-head">
+            <h2>Ao vivo agora</h2>
+            <span id="liveEventsCount" class="muted-count">0 eventos</span>
+          </div>
+          <div id="liveEventsCarousel" class="live-cards-carousel"></div>
+        </div>
+
+        <div class="sports-block">
+          <div class="sports-block-head">
+            <h2>Hoje, mais tarde</h2>
+            <span id="upcomingEventsCount" class="muted-count">0 eventos</span>
+          </div>
+          <div id="upcomingEventsList" class="upcoming-cards-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- MODAL TRAILER YOUTUBE -->
+    <div id="trailerModal" class="modal-backdrop center-modal hidden" onclick="if(event.target===this) closeTrailerModal()">
+      <div class="trailer-dialog">
+        <div class="modal-sheet-head">
+          <h3 id="trailerModalTitle">Trailer Oficial</h3>
+          <button class="close-x" onclick="closeTrailerModal()">✕</button>
+        </div>
+        <div class="trailer-iframe-wrap">
+          <iframe id="trailerIframe" src="" title="Trailer" frameborder="0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
     </div>
 
-    <div id="episodesSection" class="episodes-box hidden">
-      <div class="ep-box-head">
-        <span class="ep-box-title">Temporadas e Episódios</span>
-        <span id="seasonTotalLabel" class="ep-box-count"></span>
+    <!-- MODAL GUIA DE PROGRAMAÇÃO (EPG) -->
+    <div id="epgGuideModal" class="modal-backdrop hidden" onclick="if(event.target===this) closeEpgGuideModal()">
+      <div class="modal-sheet epg-sheet">
+        <div class="modal-sheet-head">
+          <div>
+            <h3 id="epgModalTitle">Guia de Programação</h3>
+            <div id="epgModalSub" class="epg-modal-sub">Programação de hoje</div>
+          </div>
+          <button class="close-x" onclick="closeEpgGuideModal()">✕</button>
+        </div>
+        <div id="epgGuideList" class="epg-guide-list"></div>
       </div>
-      <div id="seasonTabs" class="season-tabs-scroller"></div>
-      <div id="episodesGrid" class="episodes-list"></div>
     </div>
-  </div>
-    <!-- TAB: INÍCIO / FILMES / SÉRIES / FAVORITOS -->
-    <section id="vodView" class="view-section">
-      <div id="vodRows"></div>
-    </section>
 
-    <!-- TAB: AO VIVO (LISTA EPG COM BARRA LARANJA) -->
-    <section id="liveTvView" class="view-section hidden">
-      <div class="pills-scroller" id="liveFilterPills">
-        <button class="filter-pill active" data-filter="todos">Todos <span id="countTodos">0</span></button>
-        <button class="filter-pill" data-filter="favoritos">Favoritos <span id="countFavCh">0</span></button>
-        <button class="filter-pill" data-filter="esportes">Esportes</button>
-        <button class="filter-pill" data-filter="aberta">TV Aberta</button>
-        <button class="filter-pill" data-filter="filmes">Filmes & Séries</button>
-      </div>
-
-      <div class="section-sub-header">
-        <div>
-          <span class="sub-title-bold">Todos</span>
-          <span id="liveChannelCountLabel" class="sub-title-muted">0 canais</span>
+    <!-- MODAL MANDAR PRA TV -->
+    <div id="castModal" class="modal-backdrop hidden" onclick="if(event.target===this) closeCastModal()">
+      <div class="modal-sheet">
+        <div class="modal-sheet-head">
+          <h3>Transmitir TvCampão</h3>
+          <button class="close-x" onclick="closeCastModal()">✕</button>
         </div>
-        <button class="guia-chip-btn" onclick="loadAllData(true)">
-          <span>📅</span> Guia
-        </button>
+        <p class="modal-desc">Use AirPlay no iPhone/Safari ou copie o link direto para abrir no VLC / Web Video Caster da sua Smart TV.</p>
+        <button class="sheet-btn primary" onclick="triggerAirPlay()">📡 Abrir AirPlay / Espelhar Tela</button>
+        <button class="sheet-btn" onclick="copyCurrentStream()">📋 Copiar URL do Stream (.m3u8 / .mp4)</button>
       </div>
-
-      <div id="liveChannelsList" class="epg-channel-list"></div>
-    </section>
-
-    <!-- TAB: ESPORTES -->
-    <section id="sportsView" class="view-section hidden">
-      <div class="pills-scroller" id="sportFilterPills">
-        <button class="filter-pill active" data-sport="Tudo">Tudo <span id="sportCountAll">0</span></button>
-        <button class="filter-pill" data-sport="Futebol">Futebol <span id="sportCountFut">0</span></button>
-        <button class="filter-pill" data-sport="Basquete">Basquete <span id="sportCountBas">0</span></button>
-      </div>
-
-      <div class="sports-block">
-        <div class="sports-block-head">
-          <h2>Ao vivo agora</h2>
-          <span id="liveEventsCount" class="muted-count">0 eventos</span>
-        </div>
-        <div id="liveEventsCarousel" class="live-cards-carousel"></div>
-      </div>
-
-      <div class="sports-block">
-        <div class="sports-block-head">
-          <h2>Hoje, mais tarde</h2>
-          <span id="upcomingEventsCount" class="muted-count">0 eventos</span>
-        </div>
-        <div id="upcomingEventsList" class="upcoming-cards-list"></div>
-      </div>
-    </section>
-  </main>
-
-
-
-  <!-- MODAL GUIA DE PROGRAMAÇÃO (EPG) -->
-  <div id="epgGuideModal" class="modal-backdrop hidden" onclick="if(event.target===this) closeEpgGuideModal()">
-    <div class="modal-sheet epg-sheet">
-      <div class="modal-sheet-head">
-        <div>
-          <h3 id="epgModalTitle">Guia de Programação</h3>
-          <div id="epgModalSub" class="epg-modal-sub">Programação de hoje</div>
-        </div>
-        <button class="close-x" onclick="closeEpgGuideModal()">✕</button>
-      </div>
-      <div id="epgGuideList" class="epg-guide-list"></div>
     </div>
-  </div>
 
-  <!-- MODAL MANDAR PRA TV -->
-  <div id="castModal" class="modal-backdrop hidden" onclick="if(event.target===this) closeCastModal()">
-    <div class="modal-sheet">
-      <div class="modal-sheet-head">
-        <h3>Transmitir TvCampão</h3>
-        <button class="close-x" onclick="closeCastModal()">✕</button>
-      </div>
-      <p class="modal-desc">Use AirPlay no iPhone/Safari ou copie o link direto para abrir no VLC / Web Video Caster da sua Smart TV.</p>
-      <button class="sheet-btn primary" onclick="triggerAirPlay()">📡 Abrir AirPlay / Espelhar Tela</button>
-      <button class="sheet-btn" onclick="copyCurrentStream()">📋 Copiar URL do Stream (.m3u8)</button>
-    </div>
-  </div>
-
-  <!-- BOTTOM NAVIGATION BAR (Estilo iOS Safari) -->
-  <nav class="bottom-tab-bar">
-    <button class="b-tab active" data-tab="inicio" onclick="switchTab('inicio')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-      <span>Início</span>
-    </button>
-    <button class="b-tab" data-tab="series" onclick="switchTab('series')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
-      <span>Séries</span>
-    </button>
-    <button class="b-tab" data-tab="filmes" onclick="switchTab('filmes')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
-      <span>Filmes</span>
-    </button>
-    <button class="b-tab" data-tab="animes" onclick="switchTab('animes')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l3.5 6.5L22 12l-6.5 2.5L12 21l-3.5-6.5L2 12l6.5-2.5L12 3z"/></svg>
-      <span>Animes</span>
-    </button>
-    <button class="b-tab" data-tab="aovivo" onclick="switchTab('aovivo')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="8 2 12 6 16 2"/></svg>
-      <span>Ao vivo</span>
-    </button>
-    <button class="b-tab" data-tab="esportes" onclick="switchTab('esportes')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-      <span>Esportes</span>
-    </button>
-    <button class="b-tab" data-tab="favoritos" onclick="switchTab('favoritos')">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-      <span>Favoritos</span>
-    </button>
-  </nav>
-
+    <!-- BOTTOM NAVIGATION BAR (Estilo iOS Safari) -->
+    <nav class="bottom-tab-bar">
+      <button class="b-tab active" data-tab="inicio" onclick="closeVodDetails(); switchTab('inicio')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>Início</span>
+      </button>
+      <button class="b-tab" data-tab="series" onclick="closeVodDetails(); switchTab('series')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2" ry="2"/><polyline points="17 2 12 7 7 2"/></svg>
+        <span>Séries</span>
+      </button>
+      <button class="b-tab" data-tab="filmes" onclick="closeVodDetails(); switchTab('filmes')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+        <span>Filmes</span>
+      </button>
+      <button class="b-tab" data-tab="animes" onclick="closeVodDetails(); switchTab('animes')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l3.5 6.5L22 12l-6.5 2.5L12 21l-3.5-6.5L2 12l6.5-2.5L12 3z"/></svg>
+        <span>Animes</span>
+      </button>
+      <button class="b-tab" data-tab="aovivo" onclick="closeVodDetails(); switchTab('aovivo')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="15" rx="2"/><polyline points="8 2 12 6 16 2"/></svg>
+        <span>Ao vivo</span>
+      </button>
+      <button class="b-tab" data-tab="esportes" onclick="closeVodDetails(); switchTab('esportes')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+        <span>Esportes</span>
+      </button>
+      <button class="b-tab" data-tab="favoritos" onclick="closeVodDetails(); switchTab('favoritos')">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <span>Favoritos</span>
+      </button>
+    </nav>
   </div><!-- /#appShell -->
+
   <div id="toast" class="toast hidden"></div>
   <script src="/app.js"></script>
 </body>
