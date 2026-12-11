@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-1437511",
+      "title": "Como Roubar um Banco",
+      "cleanTitle": "Como Roubar um Banco",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
+      "rating": "6.4",
+      "category": "Crime",
+      "url": "http://4t75eg.cloud/movie/enioromano22/Zmd65P/264338.mp4",
+      "watchedAt": 1797019521554
+    },
+    {
       "id": "filme-obosqueselvagem",
       "title": "O Bosque Selvagem",
       "cleanTitle": "O Bosque Selvagem",
@@ -18,18 +30,6 @@
       "category": "Catálogo",
       "url": "https://nixplay.lat/movie/saimo-vods/221097/791523.mp4",
       "watchedAt": 1797019514806
-    },
-    {
-      "id": "filme-1437511",
-      "title": "Como Roubar um Banco",
-      "cleanTitle": "Como Roubar um Banco",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
-      "rating": "6.4",
-      "category": "Crime",
-      "url": "http://4t75eg.cloud/movie/enioromano22/Zmd65P/264338.mp4",
-      "watchedAt": 1797019454663
     },
     {
       "id": "filme-1400940",
@@ -284,6 +284,12 @@
   "continueWatching": [],
   "activityLog": [
     {
+      "when": "2026-12-11 16:05:23 (MS)",
+      "action": "assistiu",
+      "detail": "Como Roubar um Banco (filme)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-11 16:05:16 (MS)",
       "action": "assistiu",
       "detail": "O Bosque Selvagem (filme)",
@@ -326,5 +332,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797019514806
+  "updatedAt": 1797019521554
 }
