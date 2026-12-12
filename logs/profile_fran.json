@@ -5,15 +5,15 @@
   "recentWatched": [
     {
       "id": "filme-1400940",
-      "title": "Cara",
-      "cleanTitle": "Cara",
+      "title": "Cara-de-Barro (2026)",
+      "cleanTitle": "Cara-de-Barro",
       "type": "filme",
       "year": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
       "rating": "7.7",
       "category": "Terror",
-      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98853.mp4",
-      "watchedAt": 1797047057038
+      "url": "https://nixplay.lat/movie/saimo-vods/221097/1400940.mp4",
+      "watchedAt": 1797047128160
     },
     {
       "id": "filme-1437511",
@@ -30,6 +30,12 @@
   ],
   "continueWatching": [],
   "activityLog": [
+    {
+      "when": "2026-12-11 23:45:30 (MS)",
+      "action": "assistiu",
+      "detail": "Cara-de-Barro (filme)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-11 23:45:16 (MS)",
       "action": "progresso",
@@ -97,5 +103,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797047117743
+  "updatedAt": 1797047128161
 }
