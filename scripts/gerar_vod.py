@@ -4,7 +4,7 @@ Gera o catálogo VOD fatiado (pasta vod/) a partir do catálogo oficial Saimo
 fundido com TODOS os servidores pessoais ativos de Filmes e Séries do usuário.
 
 Recursos:
-- Sincroniza o catálogo oficial fatiado de https://filmes-saimo.pages.dev/ (CDN nixplay.lat).
+- Sincroniza o catálogo oficial fatiado de https://filmes-saimo.pages.dev/ (CDN nixplay.lat) de forma atômica.
 - Faz snapshot prévio das fontes pessoais já mescladas em vod/ (blindagem contra bloqueio de IP datacenter no GitHub Actions).
 - Testa ao vivo todos os servidores pessoais (data/listas_extras.txt + servidores VOD ativos conhecidos) e funde
   TANTO FILMES (/movie/) QUANTO SÉRIES/ANIMES/DORAMAS (/series/) com temporadas e episódios!
@@ -12,9 +12,11 @@ Recursos:
 - Atualiza indice.txt, filmes-*.txt, series-*.txt, series-*-*.txt, busca.txt, fichas.txt e data/saude_vod.json.
 """
 
+import html
 import json
 import os
 import re
+import shutil
 import time
 import unicodedata
 import urllib.error
@@ -56,6 +58,8 @@ RE_ADULT = re.compile(
 RE_PREFIXO_ARTIGO = re.compile(r'^(?:O |A |Os |As |The )', re.IGNORECASE)
 
 SERIES_POR_PEDACO = 100
+MIN_FILMES_ESPERADOS = 5000
+MIN_SERIES_ESPERADAS = 3000
 LETTERS = ["#"] + [chr(c) for c in range(ord("A"), ord("Z") + 1)]
 
 # Servidores pessoais VOD conhecidos (além dos lidos de data/listas_extras.txt)
@@ -83,7 +87,8 @@ def normalizar_chave(texto: str) -> str:
 
 
 def limpar_titulo(t: str) -> str:
-    s = RE_TAGS_BRACKET.sub("", t or "")
+    s = html.unescape(t or "")
+    s = RE_TAGS_BRACKET.sub("", s)
     s = RE_VERSAO_DISPLAY.sub("", s).strip()
     s = re.sub(r"^\s*\d+\s*[-–.]\s*", "", s).strip()
     s = re.sub(r"\s*[-–:|]+\s*$", "", s).strip()
@@ -309,8 +314,9 @@ def baixar_m3u_conta(conta: tuple[str, str, str]) -> tuple[list, list]:
 
                 attrs = dict(RE_ATTR.findall(curr))
                 display = curr.rsplit(",", 1)[-1].strip() if "," in curr else ""
-                tvg_name = (attrs.get("tvg-name") or display).strip()
-                grupo = (attrs.get("group-title") or "").strip()
+                tvg_name = html.unescape((attrs.get("tvg-name") or display).strip())
+                display = html.unescape(display)
+                grupo = html.unescape((attrs.get("group-title") or "").strip())
 
                 if RE_ADULT.search(tvg_name) or RE_ADULT.search(grupo):
                     continue
@@ -344,7 +350,7 @@ def baixar_m3u_conta(conta: tuple[str, str, str]) -> tuple[list, list]:
 
 
 def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
-    """Sincroniza o catálogo VOD oficial de https://filmes-saimo.pages.dev/ e funde filmes + séries dos servidores pessoais ativos."""
+    """Sincroniza o catálogo VOD oficial de https://filmes-saimo.pages.dev/ com proteção atômica contra quedas parciais."""
     base_url = "https://filmes-saimo.pages.dev/"
     contas = carregar_contas_pessoais()
     user_hosts = set()
@@ -353,7 +359,7 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
         user_hosts.add(net)
         user_hosts.add(net.split(":")[0])
 
-    # 1. Snapshot preventivo das fontes pessoais já mescladas (blindagem contra bloqueio datacenter)
+    # 1. Snapshot preventivo lendo o vod/ atual intacto
     snap_movies, snap_series = snapshot_fontes_pessoais_existentes(out_dir, user_hosts)
     print(f"Snapshot preventivo VOD pessoal: {len(snap_movies)} filmes, {len(snap_series)} séries preservadas em memória.")
 
@@ -372,20 +378,20 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
         print(f"Aviso ao consultar {base_url}indice.txt: {e}")
         return False
 
-    os.makedirs(out_dir, exist_ok=True)
-    # Limpa arquivos antigos .txt para não sobrarem fatias órfãs
-    for fname in os.listdir(out_dir):
-        if fname.endswith(".txt"):
-            try:
-                os.remove(os.path.join(out_dir, fname))
-            except Exception:
-                pass
+    # 2. Prepara diretório temporário isolado (não apaga out_dir antes de validar!)
+    tmp_dir = out_dir.rstrip("/\\") + "_tmp"
+    if os.path.exists(tmp_dir):
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+    os.makedirs(tmp_dir, exist_ok=True)
 
-    with open(os.path.join(out_dir, "indice.txt"), "wb") as f:
+    with open(os.path.join(tmp_dir, "indice.txt"), "wb") as f:
         f.write(indice_bytes)
 
     arquivos_base = ["destaques.txt", "fichas.txt", "busca.txt"]
     series_indices = []
+    total_filmes_idx = 0
+    total_series_idx = 0
+
     for line in indice_txt.splitlines():
         line = line.strip()
         if not line or line.startswith("base:"):
@@ -393,28 +399,46 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
         parts = line.split("\t")
         if len(parts) >= 3:
             letra = parts[0]
-            if int(parts[1]) > 0:
+            fc = int(parts[1])
+            sc = int(parts[2])
+            total_filmes_idx += fc
+            total_series_idx += sc
+            if fc > 0:
                 arquivos_base.append(f"filmes-{letra}.txt")
-            if int(parts[2]) > 0:
+            if sc > 0:
                 series_indices.append(f"series-{letra}.txt")
+
+    # Trava 1: Aborta se o indice.txt vier truncado/incompleto
+    if total_filmes_idx < MIN_FILMES_ESPERADOS or total_series_idx < MIN_SERIES_ESPERADAS:
+        print(f"[TRAVA VOD] Catálogo remoto incompleto ({total_filmes_idx} filmes, {total_series_idx} séries). Abortando atualização.")
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        return False
 
     def _baixar_salvar(fname: str) -> bool:
         try:
             dados = _fetch(fname)
-            with open(os.path.join(out_dir, fname), "wb") as f:
+            if not dados:
+                return False
+            with open(os.path.join(tmp_dir, fname), "wb") as f:
                 f.write(dados)
             return True
         except Exception:
             return False
 
+    lote1 = arquivos_base + series_indices
     with ThreadPoolExecutor(max_workers=16) as pool:
-        list(pool.map(_baixar_salvar, arquivos_base + series_indices))
+        res1 = list(pool.map(_baixar_salvar, lote1))
+
+    # Trava 2: Se algum arquivo base ou índice de letra falhar, aborta sem tocar no vod/ atual
+    if not all(res1):
+        falhas = [f for f, ok in zip(lote1, res1) if not ok]
+        print(f"[TRAVA VOD] Falha ao baixar {len(falhas)} arquivo(s) base ({falhas[:5]}). Mantendo vod/ atual intacto.")
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        return False
 
     pedacos_series = []
     for s_idx in series_indices:
-        caminho_s = os.path.join(out_dir, s_idx)
-        if not os.path.exists(caminho_s):
-            continue
+        caminho_s = os.path.join(tmp_dir, s_idx)
         letra = s_idx.split("-")[1].split(".")[0]
         chunks = set()
         with open(caminho_s, "r", encoding="utf-8", errors="ignore") as f:
@@ -426,9 +450,28 @@ def sincronizar_vod_oficial(out_dir: str = VOD_DIR) -> bool:
             pedacos_series.append(f"series-{letra}-{c}.txt")
 
     with ThreadPoolExecutor(max_workers=16) as pool:
-        list(pool.map(_baixar_salvar, pedacos_series))
+        res2 = list(pool.map(_baixar_salvar, pedacos_series))
 
-    print(f"Catálogo VOD oficial Saimo sincronizado ({1 + len(arquivos_base) + len(series_indices) + len(pedacos_series)} arquivos).")
+    # Trava 3: Se algum pedaço de série (series-X-N.txt) falhar, aborta sem perder séries
+    if not all(res2):
+        falhas = [f for f, ok in zip(pedacos_series, res2) if not ok]
+        print(f"[TRAVA VOD] Falha ao baixar {len(falhas)} pedaço(s) de séries ({falhas[:5]}). Mantendo vod/ atual intacto.")
+        shutil.rmtree(tmp_dir, ignore_errors=True)
+        return False
+
+    # 3. Tudo validado! Promove tmp_dir -> out_dir de forma segura
+    os.makedirs(out_dir, exist_ok=True)
+    for fname in os.listdir(out_dir):
+        if fname.endswith(".txt"):
+            try:
+                os.remove(os.path.join(out_dir, fname))
+            except Exception:
+                pass
+    for fname in os.listdir(tmp_dir):
+        shutil.move(os.path.join(tmp_dir, fname), os.path.join(out_dir, fname))
+    shutil.rmtree(tmp_dir, ignore_errors=True)
+
+    print(f"Catálogo VOD oficial Saimo sincronizado ({1 + len(lote1) + len(pedacos_series)} arquivos).")
     fundir_servidores_filmes_usuario(out_dir, snap_movies=snap_movies, snap_series=snap_series)
     return True
 
@@ -537,7 +580,6 @@ def fundir_servidores_filmes_usuario(
         return False
 
     def _rank(src: str) -> int:
-        # Expande somente o prefixo base para classificação precisa
         full = src
         if ":" in src and not src.startswith(("http://", "https://")):
             p = src.split(":", 1)[0]
@@ -582,7 +624,7 @@ def fundir_servidores_filmes_usuario(
                 cols = line.strip().split("\t")
                 if len(cols) < 2:
                     continue
-                tit = cols[0].strip()
+                tit = html.unescape(cols[0].strip())
                 entry = {"dub": [], "leg": []}
                 for c in cols[1:]:
                     if c.startswith("dub=") or c.startswith("leg="):
@@ -600,7 +642,6 @@ def fundir_servidores_filmes_usuario(
                     m_norm_ny_to_can[nt_ny] = (letra, tit)
 
     # 3. Carrega todas as SÉRIES existentes do Saimo em vod/
-    # series_by_letter[letra][(titulo, ano)] = defaultdict(list)  # (t, e, ver) -> [comp_urls]
     series_by_letter = defaultdict(dict)
     s_norm_to_can = {}
     s_norm_ny_to_can = {}
@@ -627,7 +668,7 @@ def fundir_servidores_filmes_usuario(
                         continue
                     if s.startswith("@"):
                         p = s[1:].split("\t", 1)
-                        tit = p[0].strip()
+                        tit = html.unescape(p[0].strip())
                         ano = p[1].strip() if len(p) > 1 else ""
                         cur_key = (tit, ano)
                         if cur_key not in series_by_letter[letra]:
@@ -725,8 +766,7 @@ def fundir_servidores_filmes_usuario(
                 extra_series_posters[ct] = poster
             s_new += 1
 
-    # 4. Baixa M3U completo (Filmes + Séries) de TODAS as contas ativas em paralelo!
-    # Otimização: se várias contas ativas estão no MESMO servidor 4t75eg.cloud, baixa cada uma em paralelo.
+    # 4. Baixa M3U completo (Filmes + Séries) de TODAS as contas ativas em paralelo
     if contas_ativas:
         print(f"Baixando catálogos completos (Filmes + Séries) de {len(contas_ativas)} contas ativas em paralelo...")
         with ThreadPoolExecutor(max_workers=min(6, len(contas_ativas))) as pool:
@@ -738,7 +778,7 @@ def fundir_servidores_filmes_usuario(
             for tit, ano, temp, ep, ver, url, poster in eps_lst:
                 _add_series_ep(tit, ano, temp, ep, ver, url, poster)
 
-    # 5. Restaura do snapshot qualquer fonte de servidor pessoal que não pôde ser alcançado agora (blindagem GitHub Actions)
+    # 5. Restaura do snapshot qualquer fonte de servidor pessoal que não pôde ser alcançado agora
     if snap_movies:
         for tit, vers in snap_movies.items():
             for ver in ("dub", "leg"):
@@ -776,7 +816,6 @@ def fundir_servidores_filmes_usuario(
     # 7. Grava series-<LETRA>.txt e series-<LETRA>-<pedaco>.txt ordenados e ranqueados
     for letra in LETTERS:
         smap = series_by_letter.get(letra, {})
-        # Limpa pedaços antigos da letra
         for fname in os.listdir(out_dir):
             if fname.startswith(f"series-{letra}-") and fname.endswith(".txt"):
                 try:
@@ -836,7 +875,7 @@ def fundir_servidores_filmes_usuario(
     if os.path.exists(busca_path):
         with open(busca_path, "r", encoding="utf-8", errors="ignore") as f:
             for l in f:
-                s = l.strip()
+                s = html.unescape(l.strip())
                 if s:
                     parts = s.split("\t")
                     if len(parts) >= 2:
@@ -861,7 +900,7 @@ def fundir_servidores_filmes_usuario(
         fichas_lines = []
         with open(fichas_path, "r", encoding="utf-8", errors="ignore") as f:
             for l in f:
-                s = l.rstrip("\r\n")
+                s = html.unescape(l.rstrip("\r\n"))
                 if s:
                     fichas_lines.append(s)
                     cols = s.split("\t")
