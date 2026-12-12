@@ -4,6 +4,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-1400940",
+      "title": "Cara",
+      "cleanTitle": "Cara",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+      "rating": "7.7",
+      "category": "Terror",
+      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/98853.mp4",
+      "watchedAt": 1797047057038
+    },
+    {
       "id": "filme-1437511",
       "title": "Como Roubar um Banco",
       "cleanTitle": "Como Roubar um Banco",
@@ -14,18 +26,6 @@
       "category": "Crime",
       "url": "http://4t75eg.cloud/movie/enioromano22/Zmd65P/264338.mp4",
       "watchedAt": 1797047012479
-    },
-    {
-      "id": "filme-1400940",
-      "title": "Cara-de-Barro (2026)",
-      "cleanTitle": "Cara-de-Barro",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "rating": "7.7",
-      "category": "Terror",
-      "url": "https://nixplay.lat/movie/saimo-vods/221097/1400940.mp4",
-      "watchedAt": 1797046982027
     }
   ],
   "continueWatching": [
@@ -49,6 +49,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-11 23:44:18 (MS)",
+      "action": "assistiu",
+      "detail": "Cara (filme)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-11 23:43:34 (MS)",
       "action": "assistiu",
@@ -74,5 +80,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797047012479
+  "updatedAt": 1797047057038
 }
