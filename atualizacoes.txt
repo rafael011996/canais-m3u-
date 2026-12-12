@@ -1,4 +1,29 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 12/12/2026 às 08:17:54 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 84 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -13 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+- [SÉRIE] (Des)encanto
+- [SÉRIE] 100 Coisas para Fazer Antes de Virar Zumbi
+- [SÉRIE] 100 Namoradas Que Te Amam Muuuuuito
+- [SÉRIE] 100-man No Inochi No Ue Ni Ore Wa Tatteiru
+- [SÉRIE] 12-sai.: Chiccha na Mune no Tokimeki
+- [SÉRIE] 2020 - Japão Submerso
+- [SÉRIE] 22 7
+- [SÉRIE] 365 Days To The Wedding
+- [SÉRIE] 3D Kanojo: Real Girl
+- [SÉRIE] 4 Contra o Apocalipse
+- [SÉRIE] 7 Seeds
+- [SÉRIE] 86 EIGHTY-SIX
+- [SÉRIE] Маэстро
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 12/12/2026 às 08:10:05 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 97 Séries | 0 Doramas | 1523 Animes
