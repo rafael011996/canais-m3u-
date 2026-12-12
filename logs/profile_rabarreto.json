@@ -5,7 +5,9 @@
     "rd_fmodia1005",
     "serie-312359"
   ],
-  "searchHistory": [],
+  "searchHistory": [
+    "dragon"
+  ],
   "recentWatched": [
     {
       "id": "serie-312359",
@@ -303,6 +305,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 08:33:43 (MS)",
+      "action": "busca",
+      "detail": "dragon",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 08:33:24 (MS)",
       "action": "progresso",
       "detail": "Dragon Ball Super Beerus Legendado T01E01 (1%)",
@@ -459,5 +467,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797078798295
+  "updatedAt": 1797078816911
 }
