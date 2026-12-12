@@ -11,6 +11,18 @@
   ],
   "recentWatched": [
     {
+      "id": "filme-39108",
+      "title": "Dragon Ball Z O Ataque do Dragão (1995)",
+      "cleanTitle": "Dragon Ball Z O Ataque do Dragão",
+      "type": "filme",
+      "year": "1995",
+      "poster": "https://image.tmdb.org/t/p/w342/3HKCZmoTK3gwYJAFBTvJETaaDFt.jpg",
+      "rating": "7.5",
+      "category": "Animação",
+      "url": "https://nixplay.lat/movie/saimo-vods/221097/39108.mp4",
+      "watchedAt": 1797078849889
+    },
+    {
       "id": "serie-312359",
       "title": "Dragon Ball Super Beerus Legendado",
       "cleanTitle": "Dragon Ball Super Beerus Legendado",
@@ -271,17 +283,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8",
       "watchedAt": 1796818559111
-    },
-    {
-      "id": "ch_sportvopcao2",
-      "cleanTitle": "SporTV (Opção 2)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://img.faz-o-eli.online/sportv.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/SporTV%204K%20TV/index.m3u8",
-      "watchedAt": 1796818554289
     }
   ],
   "continueWatching": [
@@ -305,6 +306,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 08:34:16 (MS)",
+      "action": "assistiu",
+      "detail": "Dragon Ball Z O Ataque do Dragão (filme)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 08:33:59 (MS)",
       "action": "busca",
@@ -480,5 +487,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797078833127
+  "updatedAt": 1797078849889
 }
