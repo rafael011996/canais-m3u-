@@ -10,6 +10,18 @@
   ],
   "recentWatched": [
     {
+      "id": "serie-312359",
+      "title": "Dragon Ball Super Beerus Legendado",
+      "cleanTitle": "Dragon Ball Super Beerus Legendado",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
+      "watchedAt": 1797083192350
+    },
+    {
       "id": "serie-dragonballheroes",
       "title": "Dragon Ball Heroes (2026)",
       "cleanTitle": "Dragon Ball Heroes",
@@ -44,18 +56,6 @@
       "category": "Animação",
       "url": "https://nixplay.lat/movie/saimo-vods/221097/39108.mp4",
       "watchedAt": 1797078849889
-    },
-    {
-      "id": "serie-312359",
-      "title": "Dragon Ball Super Beerus Legendado",
-      "cleanTitle": "Dragon Ball Super Beerus Legendado",
-      "type": "serie",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
-      "watchedAt": 1797078791700
     },
     {
       "id": "serie-64840",
@@ -326,6 +326,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 09:46:34 (MS)",
+      "action": "assistiu",
+      "detail": "Dragon Ball Super Beerus Legendado (serie)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 09:46:22 (MS)",
       "action": "assistiu",
       "detail": "Dragon Ball Heroes (serie)",
@@ -566,5 +572,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083180599
+  "updatedAt": 1797083192350
 }
