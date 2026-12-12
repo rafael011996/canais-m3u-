@@ -5,10 +5,7 @@
     "rd_fmodia1005",
     "serie-312359"
   ],
-  "searchHistory": [
-    "dragon ball",
-    "dragon"
-  ],
+  "searchHistory": [],
   "recentWatched": [
     {
       "id": "filme-39108",
@@ -325,6 +322,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 08:40:42 (MS)",
+      "action": "busca",
+      "detail": "dragon ball",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 08:34:23 (MS)",
       "action": "progresso",
       "detail": "Dragon Ball Z O Ataque do Dragão  (19%)",
@@ -517,5 +520,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797078857041
+  "updatedAt": 1797079236067
 }
