@@ -19,7 +19,7 @@
       "rating": "7.5",
       "category": "Séries",
       "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/80055.mp4",
-      "watchedAt": 1797083166405
+      "watchedAt": 1797083180599
     },
     {
       "id": "serie-153312",
@@ -326,6 +326,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 09:46:22 (MS)",
+      "action": "assistiu",
+      "detail": "Dragon Ball Heroes (serie)",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 09:46:08 (MS)",
       "action": "assistiu",
       "detail": "Dragon Ball Heroes (serie)",
@@ -560,5 +566,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083166405
+  "updatedAt": 1797083180599
 }
