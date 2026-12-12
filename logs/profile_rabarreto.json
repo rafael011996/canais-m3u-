@@ -299,10 +299,10 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 5,
+      "currentTime": 7,
       "duration": 5499,
       "progressPct": 0,
-      "updatedAt": 1797083414492
+      "updatedAt": 1797083416691
     },
     {
       "id": "filme-39108",
@@ -342,6 +342,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 09:50:18 (MS)",
+      "action": "progresso",
+      "detail": "Cara  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-12 09:50:16 (MS)",
       "action": "progresso",
@@ -619,5 +625,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083414492
+  "updatedAt": 1797083416691
 }
