@@ -31,8 +31,8 @@
   "continueWatching": [
     {
       "id": "filme-1400940",
-      "title": "Cara-de-Barro (2026)",
-      "cleanTitle": "Cara-de-Barro",
+      "title": "Cara",
+      "cleanTitle": "Cara",
       "type": "filme",
       "year": "2026",
       "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
@@ -42,13 +42,19 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 9,
-      "duration": 6082,
+      "currentTime": 10,
+      "duration": 5499,
       "progressPct": 0,
-      "updatedAt": 1797046997347
+      "updatedAt": 1797047062290
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-11 23:44:24 (MS)",
+      "action": "progresso",
+      "detail": "Cara  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-11 23:44:18 (MS)",
       "action": "assistiu",
@@ -80,5 +86,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797047057038
+  "updatedAt": 1797047062290
 }
