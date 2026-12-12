@@ -28,26 +28,7 @@
       "watchedAt": 1797047012479
     }
   ],
-  "continueWatching": [
-    {
-      "id": "filme-1400940",
-      "title": "Cara",
-      "cleanTitle": "Cara",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "rating": "7.7",
-      "category": "Terror",
-      "season": null,
-      "episode": null,
-      "epCode": "",
-      "audioMode": "dub",
-      "currentTime": 2374,
-      "duration": 5499,
-      "progressPct": 43,
-      "updatedAt": 1797047115094
-    }
-  ],
+  "continueWatching": [],
   "activityLog": [
     {
       "when": "2026-12-11 23:45:16 (MS)",
@@ -116,5 +97,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797047115094
+  "updatedAt": 1797047117743
 }
