@@ -10,6 +10,18 @@
   ],
   "recentWatched": [
     {
+      "id": "serie-dragonballheroes",
+      "title": "Dragon Ball Heroes (2026)",
+      "cleanTitle": "Dragon Ball Heroes",
+      "type": "serie",
+      "year": "2026",
+      "poster": "",
+      "rating": "7.5",
+      "category": "Séries",
+      "url": "http://z.newlive.cfd:80/series/tva18915vod/Rx939baRGP3TJkXb3vh/80055.mp4",
+      "watchedAt": 1797083166405
+    },
+    {
       "id": "serie-153312",
       "title": "Tulsa King",
       "cleanTitle": "Tulsa King",
@@ -272,17 +284,6 @@
       "category": "Catálogo",
       "url": "https://hls.redecanaisby.cv:8443/live/1796746107/0X6sTvS6hirPNTgNzLLAdg/sportv/live.m3u8",
       "watchedAt": 1796818570103
-    },
-    {
-      "id": "ch_sporttv",
-      "cleanTitle": "Sport TV+",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://pixcdn.cfd/stella/img/Q7Gdnu/logo.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/Sport%20TV%2B%20TV/index.m3u8",
-      "watchedAt": 1796818567517
     }
   ],
   "continueWatching": [
@@ -324,6 +325,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 09:46:08 (MS)",
+      "action": "assistiu",
+      "detail": "Dragon Ball Heroes (serie)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 09:45:37 (MS)",
       "action": "busca",
@@ -553,5 +560,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083134706
+  "updatedAt": 1797083166405
 }
