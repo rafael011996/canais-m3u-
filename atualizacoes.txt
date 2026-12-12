@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 12/12/2026 às 19:28:38 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 4955 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 12/12/2026 às 09:40:15 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 4955 Séries | 0 Doramas | 1523 Animes
@@ -6534,21 +6547,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Uchi no Maid ga Uzasugiru!
 + [ANIME] Uchi no Shishou wa Shippo ga Nai
 + [ANIME] Udon no Kuni no Kiniro Kemari
-+ [ANIME] Ueno san wa Bukiyou
-+ [ANIME] Ultimate Homem-Aranha
-+ [ANIME] Ultraman
-+ [ANIME] Ulysses: Jeanne d'Arc and the Alchemist Knight
-+ [ANIME] Um Conto Sombrio dos Grimm
-+ [ANIME] Uma Estrela Mais Radiante Que o Sol
-+ [ANIME] Uma Família da Pesada
-+ [ANIME] Uma Vizinha de Outro Mundo
-+ [ANIME] Umamusume: Cinderella Gray
-+ [ANIME] Uncle's Obsession with Cute Things
-+ [ANIME] Undead Girl Murder Farce
-+ [ANIME] Undead Unluck
-+ [ANIME] Undone
-+ [ANIME] Unicorn: Warriors Eternal
-+ [ANIME] Unnamed Memory
-+ [ANIME] Urara Meirochou
-+ [ANIME] Ursos Sem Curso
-+ 
++ [ANI
