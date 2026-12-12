@@ -15,7 +15,7 @@ from datetime import datetime, timezone, timedelta
 # Fuso horário de Campo Grande - MS (UTC-4)
 FUSO_MS = timezone(timedelta(hours=-4))
 
-# URLs oficiais do Catálogo Base
+# URLs oficiais do Catálogo Base (Saimo)
 URL_CANAIS = "https://canais-saimo.pages.dev/catalogo.txt"
 URL_DESATIVADAS = "https://saimo-tv.pages.dev/fontes-desativadas.json"
 BASE_FILMES = "https://filmes-saimo.pages.dev/"
@@ -23,6 +23,10 @@ URL_FICHAS = BASE_FILMES + "fichas.txt"
 URL_DESTAQUES = BASE_FILMES + "destaques.txt"
 URL_DORAMAS = BASE_FILMES + "redeflix/links-doramas.txt"
 URL_ANIMES = BASE_FILMES + "redeflix/links-animes.txt"
+
+# RedeflixAPI (Catálogo completo de Séries em JSON)
+URL_REDEFLIX_SERIES = "https://redeflixapi.my/list-tv-ids.txt"
+BASE_REDEFLIX_SERIE_PLAYER = "https://redeflixapi.my/serie"
 
 _fontes_desativadas_cache = None
 
@@ -262,6 +266,8 @@ def ordenar_fontes_contingencia(urls):
             return 50
         if any(h in u_low for h in ["embedplayer2.xyz", "oneplayer.site"]):
             return 40
+        if "redeflixapi.my" in u_low:
+            return 35
         return 10
     fontes_ordenadas = sorted(fontes_validas, key=rank, reverse=True)
     return fontes_ordenadas[:2]
@@ -278,6 +284,7 @@ def carregar_fichas():
         print("Usando fichas.txt local como fallback.")
 
     fichas = {}
+    fichas_por_tmdb = {}
     capa_base = "https://image.tmdb.org/t/p/w342"
     for line in raw.splitlines():
         if line.startswith("capa:"):
@@ -293,10 +300,11 @@ def carregar_fichas():
                 continue
             gens = [g.strip() for g in generos.split(",") if g.strip()]
             ano = extrair_ano(tit)
+            tid_clean = tmdb_id.strip()
             info = {
                 "tipo": tipo,
                 "titulo": tit,
-                "tmdb_id": tmdb_id.strip(),
+                "tmdb_id": tid_clean,
                 "poster": f"{capa_base}{poster}" if poster else "",
                 "generos": gens,
                 "ano": ano
@@ -306,8 +314,10 @@ def carregar_fichas():
             ch_sem = normalizar_texto(tit_sem_ano)
             if ch_sem not in fichas:
                 fichas[ch_sem] = info
-    print(f"Fichas carregadas: {len(fichas)} entradas.")
-    return fichas
+            if tid_clean and tipo in ("s", "tv", "serie"):
+                fichas_por_tmdb[tid_clean] = info
+    print(f"Fichas carregadas: {len(fichas)} entradas ({len(fichas_por_tmdb)} séries indexadas por TMDB ID).")
+    return fichas, fichas_por_tmdb
 
 def carregar_destaques():
     raw = baixar_texto(URL_DESTAQUES)
@@ -1135,7 +1145,7 @@ def formatar_agrupamento_temporadas(dados_agrupados, grupo_nome_singular, fichas
     return linhas_finais, len(linhas_dub), len(linhas_leg)
 
 def extrair_filmes_banco(destaques, fichas):
-    """Baixa todos os filmes diretamente dos arquivos fatiados de filmes-saimo.pages.dev (0..z)."""
+    """Baixa todos os filmes diretamente dos arquivos fatiados do Saimo (filmes-saimo.pages.dev)."""
     print("Baixando filmes diretamente da base online (filmes-saimo.pages.dev)...")
     em_alta_list = destaques.get("Em alta", [])
     lancamentos_list = destaques.get("Lançamentos de 2026", [])
@@ -1222,8 +1232,8 @@ def extrair_filmes_banco(destaques, fichas):
     return filmes_por_grupo, titulos_coletados
 
 def extrair_todos_animes_banco(fichas):
-    """Baixa TODOS os animes disponíveis em links-animes.txt."""
-    print("Processando banco completo de Animes...")
+    """Baixa TODOS os animes disponíveis em links-animes.txt (Saimo)."""
+    print("Processando banco completo de Animes (Saimo)...")
     raw = baixar_texto(URL_ANIMES)
     if not raw:
         return [], set(), set()
@@ -1306,56 +1316,84 @@ def _parsear_bloco_series(bloco, dados_series, dados_doramas, fichas, animes_nor
                 if ep not in eps_existentes:
                     destino[atual_serie][v_key][temp].append((ep, poster, fontes))
 
-def extrair_series_e_doramas_banco(destaques, fichas, animes_norm):
-    """Baixa TODAS as séries (#..Z) e doramas da base (redeflix/links-series-*.txt e series-*.txt)."""
-    print("Processando banco completo de Séries (#..Z) e Doramas...")
-    letras = ["#"] + [chr(c) for c in range(ord("a"), ord("z") + 1)]
+def extrair_series_e_doramas_banco(destaques, fichas, fichas_por_tmdb, animes_norm):
+    """Puxa séries diretas do Saimo como Opção 1 e complementa todo o catálogo A..Z via RedeflixAPI (Opção 2/Catálogo)."""
+    print("Processando banco completo de Séries (Saimo + RedeflixAPI) e Doramas...")
     dados_series = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
     dados_doramas = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
 
-    letras_ok = []
+    # 1. SAIMO (Prioridade / Opção 1 - links diretos .mp4/.m3u8)
+    conteudo_hash = baixar_texto(f"{BASE_FILMES}series-%23.txt", tentativas=2, timeout=20)
+    if conteudo_hash:
+        _parsear_bloco_series(conteudo_hash, dados_series, dados_doramas, fichas, animes_norm)
+    print(f"Séries diretas do Saimo carregadas: {len(dados_series)}.")
 
-    def carregar_letra_serie(letra):
-        letra_enc = "%23" if letra == "#" else letra
-        candidatas = [
-            f"{BASE_FILMES}redeflix/links-series-{letra_enc}.txt",
-            f"{BASE_FILMES}series-{letra_enc}.txt",
-        ]
-        blocos = []
-        for url_letra in candidatas:
-            conteudo_letra = baixar_texto(url_letra, tentativas=2, timeout=20)
-            if not conteudo_letra:
-                continue
-            pedacos = set()
-            for l in conteudo_letra.splitlines():
-                cols = l.split("\t")
-                if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
-                    pedacos.add(int(cols[2].strip()))
-            if not pedacos:
-                blocos.append(conteudo_letra)
-            else:
-                base_dir = url_letra.rsplit("/", 1)[0] + "/"
-                prefixo = "links-series" if "/redeflix/" in url_letra else "series"
-                for p in sorted(pedacos):
-                    sub = baixar_texto(f"{base_dir}{prefixo}-{letra_enc}-{p}.txt", tentativas=2, timeout=20)
-                    if sub:
-                        blocos.append(sub)
-            if blocos:
-                break
-        return letra, blocos
+    # 2. REDEFLIXAPI (Catálogo completo A..Z + Opção 2 nas séries do Saimo)
+    raw_rf = baixar_texto(URL_REDEFLIX_SERIES, tentativas=3, timeout=30)
+    total_rf_novas = 0
+    total_rf_backup = 0
+    if raw_rf:
+        try:
+            payload = json.loads(raw_rf)
+            items = payload.get("items", []) if isinstance(payload, dict) else payload
+            print(f"RedeflixAPI retornou {len(items)} séries no JSON.")
+            for serie in items:
+                nome_bruto = limpar_titulo_m3u(str(serie.get("nome") or serie.get("name") or serie.get("title") or ""))
+                id_tmdb = str(serie.get("id_tmdb") or serie.get("tmdb_id") or serie.get("id") or "").strip()
+                temporadas = serie.get("temporadas") or serie.get("seasons") or {}
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-        resultados_letras = list(ex.map(carregar_letra_serie, letras))
+                if not nome_bruto or not id_tmdb or not isinstance(temporadas, dict):
+                    continue
 
-    for letra, blocos in resultados_letras:
-        if blocos:
-            letras_ok.append(letra)
-            for bloco in blocos:
-                _parsear_bloco_series(bloco, dados_series, dados_doramas, fichas, animes_norm)
+                chave_norm = normalizar_texto(re.sub(r'\s*\(\d{4}\)\s*$', '', nome_bruto))
+                if chave_norm in animes_norm:
+                    continue
 
-    print(f"Letras de séries carregadas ({len(letras_ok)}/27): {', '.join(letras_ok) if letras_ok else 'nenhuma'}")
+                ficha = fichas_por_tmdb.get(id_tmdb) or fichas.get(normalizar_texto(nome_bruto)) or buscar_ficha(fichas, nome_bruto)
+                titulo_final = ficha["titulo"] if (ficha and ficha.get("titulo")) else nome_bruto
+                poster = ficha["poster"] if ficha else ""
+                generos_low = [g.lower() for g in (ficha.get("generos", []) if ficha else [])]
+                eh_dorama = any(k in g for g in generos_low for k in ["dorama", "k-drama", "kdrama", "corean"])
+                destino = dados_doramas if eh_dorama else dados_series
 
-    # Complementa com URL_DORAMAS caso esteja ativo na base
+                ja_existia_saimo = (titulo_final in destino) or (nome_bruto in destino)
+                chave_destino = nome_bruto if (nome_bruto in destino and titulo_final not in destino) else titulo_final
+
+                adicionou_algo = False
+                for temp_str, total_eps in temporadas.items():
+                    try:
+                        temp_num = int(temp_str)
+                        qtd_eps = int(total_eps)
+                    except (ValueError, TypeError):
+                        continue
+                    if temp_num <= 0 or qtd_eps <= 0:
+                        continue
+                    qtd_eps = min(qtd_eps, 500)
+                    eps_atuais = {x[0]: x for x in destino[chave_destino]["dub"][temp_num]}
+
+                    for ep_num in range(1, qtd_eps + 1):
+                        url_ep = f"{BASE_REDEFLIX_SERIE_PLAYER}/{id_tmdb}/{temp_num}/{ep_num}"
+                        if ep_num in eps_atuais:
+                            # Mantém Saimo como Opção 1 e adiciona RedeflixAPI como Opção 2
+                            fontes_ep = eps_atuais[ep_num][2]
+                            if url_ep not in fontes_ep and len(fontes_ep) < 3:
+                                fontes_ep.append(url_ep)
+                                adicionou_algo = True
+                        else:
+                            destino[chave_destino]["dub"][temp_num].append((ep_num, poster, [url_ep]))
+                            adicionou_algo = True
+
+                if adicionou_algo:
+                    if ja_existia_saimo:
+                        total_rf_backup += 1
+                    else:
+                        total_rf_novas += 1
+        except Exception as e:
+            print(f"Aviso ao processar JSON da RedeflixAPI: {e}")
+
+    print(f"RedeflixAPI integrada: {total_rf_novas} séries novas A..Z + {total_rf_backup} séries do Saimo reforçadas com Opção 2.")
+
+    # 3. Complementa com URL_DORAMAS do Saimo caso esteja ativo
     raw_doramas = baixar_texto(URL_DORAMAS, tentativas=2, timeout=20)
     if raw_doramas:
         atual_dorama = None
@@ -2029,10 +2067,10 @@ def main():
         ''
     ]
 
-    fichas = carregar_fichas()
+    fichas, fichas_por_tmdb = carregar_fichas()
     destaques = carregar_destaques()
 
-    # 1. Canais Ao Vivo (sem abortar VOD caso falhe)
+    # 1. Canais Ao Vivo (Saimo + Extras)
     canais_por_cat, canais_adultos = processar_canais()
     total_canais = sum(len(v) for v in canais_por_cat.values())
     linhas_canais = []
@@ -2065,18 +2103,20 @@ def main():
                 linhas_canais = f.read().splitlines()[3:]
         nomes_canais_snap = _carregar_snapshot_anterior().get("canais", [])
 
-    # 2. Filmes On Demand (todos da base online + extras)
+    # 2. Filmes On Demand (Saimo + Extras)
     linhas_filmes, titulos_filmes = processar_filmes(fichas, destaques)
     linhas_filmes_extras, titulos_filmes_extras = carregar_filmes_extras()
     if linhas_filmes_extras:
         linhas_filmes.extend(linhas_filmes_extras)
         titulos_filmes.update(titulos_filmes_extras)
 
-    # 3. Todos os Animes da base (antes das séries para evitar duplicidade)
+    # 3. Todos os Animes da base Saimo
     linhas_animes, titulos_animes, animes_norm = extrair_todos_animes_banco(fichas)
 
-    # 4. Todas as Séries e Doramas da base (#..Z + destaques)
-    linhas_series, titulos_series, linhas_doramas, titulos_doramas = extrair_series_e_doramas_banco(destaques, fichas, animes_norm)
+    # 4. Todas as Séries e Doramas (Saimo Opção 1 + RedeflixAPI A..Z e Opção 2)
+    linhas_series, titulos_series, linhas_doramas, titulos_doramas = extrair_series_e_doramas_banco(
+        destaques, fichas, fichas_por_tmdb, animes_norm
+    )
 
     # 5. Grava canais.m3u
     todas_linhas = cabecalho + linhas_canais
