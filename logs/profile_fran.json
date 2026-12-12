@@ -16,8 +16,33 @@
       "watchedAt": 1797046982027
     }
   ],
-  "continueWatching": [],
+  "continueWatching": [
+    {
+      "id": "filme-1400940",
+      "title": "Cara-de-Barro (2026)",
+      "cleanTitle": "Cara-de-Barro",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+      "rating": "7.7",
+      "category": "Terror",
+      "season": null,
+      "episode": null,
+      "epCode": "",
+      "audioMode": "dub",
+      "currentTime": 5,
+      "duration": 6082,
+      "progressPct": 0,
+      "updatedAt": 1797046993157
+    }
+  ],
   "activityLog": [
+    {
+      "when": "2026-12-11 23:43:15 (MS)",
+      "action": "progresso",
+      "detail": "Cara-de-Barro  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-11 23:43:03 (MS)",
       "action": "assistiu",
@@ -25,5 +50,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797046982028
+  "updatedAt": 1797046993157
 }
