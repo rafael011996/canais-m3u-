@@ -1307,7 +1307,7 @@ def _parsear_bloco_series(bloco, dados_series, dados_doramas, fichas, animes_nor
                     destino[atual_serie][v_key][temp].append((ep, poster, fontes))
 
 def extrair_series_e_doramas_banco(destaques, fichas, animes_norm):
-    """Baixa TODAS as séries (#..Z) e doramas testando os padrões da base."""
+    """Baixa TODAS as séries (#..Z) e doramas da base (redeflix/links-series-*.txt e series-*.txt)."""
     print("Processando banco completo de Séries (#..Z) e Doramas...")
     letras = ["#"] + [chr(c) for c in range(ord("a"), ord("z") + 1)]
     dados_series = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
@@ -1315,43 +1315,43 @@ def extrair_series_e_doramas_banco(destaques, fichas, animes_norm):
 
     letras_ok = []
 
-    for letra in letras:
+    def carregar_letra_serie(letra):
         letra_enc = "%23" if letra == "#" else letra
-        conteudo_letra = baixar_texto(f"{BASE_FILMES}series-{letra_enc}.txt", tentativas=2, timeout=15)
-
-        if conteudo_letra:
-            letras_ok.append(letra)
+        candidatas = [
+            f"{BASE_FILMES}redeflix/links-series-{letra_enc}.txt",
+            f"{BASE_FILMES}series-{letra_enc}.txt",
+        ]
+        blocos = []
+        for url_letra in candidatas:
+            conteudo_letra = baixar_texto(url_letra, tentativas=2, timeout=20)
+            if not conteudo_letra:
+                continue
             pedacos = set()
             for l in conteudo_letra.splitlines():
                 cols = l.split("\t")
                 if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
                     pedacos.add(int(cols[2].strip()))
-
             if not pedacos:
-                _parsear_bloco_series(conteudo_letra, dados_series, dados_doramas, fichas, animes_norm)
+                blocos.append(conteudo_letra)
             else:
-                urls_pedacos = [f"{BASE_FILMES}series-{letra_enc}-{p}.txt" for p in sorted(pedacos)]
-                with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-                    resultados_sub = list(ex.map(lambda u: baixar_texto(u, tentativas=2, timeout=20), urls_pedacos))
-                for sub in resultados_sub:
+                base_dir = url_letra.rsplit("/", 1)[0] + "/"
+                prefixo = "links-series" if "/redeflix/" in url_letra else "series"
+                for p in sorted(pedacos):
+                    sub = baixar_texto(f"{base_dir}{prefixo}-{letra_enc}-{p}.txt", tentativas=2, timeout=20)
                     if sub:
-                        _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
-        else:
-            # Tenta pedaços diretos (series-a-1.txt, series-a-2.txt...) caso não exista arquivo índice
-            encontrou_pedaco = False
-            for p in range(1, 30):
-                sub = baixar_texto(f"{BASE_FILMES}series-{letra_enc}-{p}.txt", tentativas=1, timeout=12)
-                if not sub:
-                    break
-                encontrou_pedaco = True
-                _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
-            if encontrou_pedaco:
-                letras_ok.append(letra)
+                        blocos.append(sub)
+            if blocos:
+                break
+        return letra, blocos
 
-    # Tenta também arquivo único de séries no diretório redeflix, se existir
-    raw_redeflix_series = baixar_texto(f"{BASE_FILMES}redeflix/links-series.txt", tentativas=2, timeout=20)
-    if raw_redeflix_series:
-        _parsear_bloco_series(raw_redeflix_series, dados_series, dados_doramas, fichas, animes_norm)
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+        resultados_letras = list(ex.map(carregar_letra_serie, letras))
+
+    for letra, blocos in resultados_letras:
+        if blocos:
+            letras_ok.append(letra)
+            for bloco in blocos:
+                _parsear_bloco_series(bloco, dados_series, dados_doramas, fichas, animes_norm)
 
     print(f"Letras de séries carregadas ({len(letras_ok)}/27): {', '.join(letras_ok) if letras_ok else 'nenhuma'}")
 
