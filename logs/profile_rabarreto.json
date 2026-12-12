@@ -6,6 +6,7 @@
     "serie-312359"
   ],
   "searchHistory": [
+    "dragon ball",
     "dragon"
   ],
   "recentWatched": [
@@ -305,6 +306,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 08:33:45 (MS)",
+      "action": "busca",
+      "detail": "dragon ball",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 08:33:43 (MS)",
       "action": "busca",
       "detail": "dragon",
@@ -467,5 +474,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797078816911
+  "updatedAt": 1797078819282
 }
