@@ -299,10 +299,10 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 2864,
+      "currentTime": 2869,
       "duration": 6082,
       "progressPct": 47,
-      "updatedAt": 1797083456059
+      "updatedAt": 1797083461080
     },
     {
       "id": "filme-39108",
@@ -342,6 +342,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 09:51:02 (MS)",
+      "action": "progresso",
+      "detail": "Cara-de-Barro  (47%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-12 09:50:57 (MS)",
       "action": "progresso",
@@ -661,5 +667,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083456059
+  "updatedAt": 1797083461080
 }
