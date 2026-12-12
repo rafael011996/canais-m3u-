@@ -30,13 +30,19 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 5,
+      "currentTime": 9,
       "duration": 6082,
       "progressPct": 0,
-      "updatedAt": 1797046993157
+      "updatedAt": 1797046997347
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-11 23:43:19 (MS)",
+      "action": "progresso",
+      "detail": "Cara-de-Barro  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-11 23:43:15 (MS)",
       "action": "progresso",
@@ -50,5 +56,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797046993157
+  "updatedAt": 1797046997348
 }
