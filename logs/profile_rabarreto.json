@@ -5,7 +5,9 @@
     "rd_fmodia1005",
     "serie-312359"
   ],
-  "searchHistory": [],
+  "searchHistory": [
+    "dragon"
+  ],
   "recentWatched": [
     {
       "id": "serie-153312",
@@ -323,6 +325,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 09:45:21 (MS)",
+      "action": "busca",
+      "detail": "dragon",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 08:40:53 (MS)",
       "action": "assistiu",
       "detail": "Tulsa King (serie)",
@@ -527,5 +535,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797079247010
+  "updatedAt": 1797083119486
 }
