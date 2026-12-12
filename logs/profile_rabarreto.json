@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "serie-153312",
+      "title": "Tulsa King",
+      "cleanTitle": "Tulsa King",
+      "type": "serie",
+      "year": "2022",
+      "poster": "https://image.tmdb.org/t/p/w342/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg",
+      "rating": "8.3",
+      "category": "Crime",
+      "url": "https://nixplay.lat/series/saimo-vods/221097/153312/1/1.mp4",
+      "watchedAt": 1797079247010
+    },
+    {
       "id": "filme-39108",
       "title": "Dragon Ball Z O Ataque do Dragão (1995)",
       "cleanTitle": "Dragon Ball Z O Ataque do Dragão",
@@ -269,17 +281,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/Sport%20TV%2B%20TV/index.m3u8",
       "watchedAt": 1796818567517
-    },
-    {
-      "id": "ch_sportvopcao3",
-      "cleanTitle": "SporTV (Opção 3)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://img.faz-o-eli.online/sportv.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/SporTV%20HD%20TV/index.m3u8",
-      "watchedAt": 1796818559111
     }
   ],
   "continueWatching": [
@@ -321,6 +322,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 08:40:53 (MS)",
+      "action": "assistiu",
+      "detail": "Tulsa King (serie)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 08:40:42 (MS)",
       "action": "busca",
@@ -520,5 +527,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797079236067
+  "updatedAt": 1797079247010
 }
