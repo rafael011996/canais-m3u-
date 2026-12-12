@@ -5,9 +5,7 @@
     "rd_fmodia1005",
     "serie-312359"
   ],
-  "searchHistory": [
-    "dragon ball"
-  ],
+  "searchHistory": [],
   "recentWatched": [
     {
       "id": "serie-312359",
@@ -326,6 +324,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 09:46:42 (MS)",
+      "action": "busca",
+      "detail": "dragon ball",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 09:46:34 (MS)",
       "action": "assistiu",
       "detail": "Dragon Ball Super Beerus Legendado (serie)",
@@ -572,5 +576,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083192350
+  "updatedAt": 1797083201244
 }
