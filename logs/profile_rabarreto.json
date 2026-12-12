@@ -17,7 +17,7 @@
       "rating": "7.7",
       "category": "Terror",
       "url": "https://nixplay.lat/movie/saimo-vods/221097/1400940.mp4",
-      "watchedAt": 1797083443730
+      "watchedAt": 1797083445741
     },
     {
       "id": "serie-312359",
@@ -343,6 +343,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 09:50:47 (MS)",
+      "action": "assistiu",
+      "detail": "Cara-de-Barro (filme)",
+      "device": "iPhone"
+    },
+    {
       "when": "2026-12-12 09:50:45 (MS)",
       "action": "assistiu",
       "detail": "Cara-de-Barro (filme)",
@@ -643,5 +649,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083443730
+  "updatedAt": 1797083445741
 }
