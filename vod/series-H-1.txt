@@ -866,18 +866,6 @@
 2	11	dub	19:58811/2/11
 2	12	dub	19:58811/2/12
 2	13	dub	19:58811/2/13
-@Hell&#039;s Paradise
-1	14	dub	19:117465/1/14
-1	15	dub	19:117465/1/15
-1	16	dub	19:117465/1/16
-1	17	dub	19:117465/1/17
-1	18	dub	19:117465/1/18
-1	19	dub	19:117465/1/19
-1	20	dub	19:117465/1/20
-1	21	dub	19:117465/1/21
-1	22	dub	19:117465/1/22
-1	24	dub	19:117465/1/24
-1	25	dub	19:117465/1/25
 @Hell Girl
 1	1	dub	https://nsrv.classotaku.app/file/classgg/9026/1.mp4
 1	1	leg	https://nsrv.classotaku.app/file/classgg/5073/1.mp4
@@ -3923,3 +3911,14 @@
 4	6	dub	23:208380,27:208380,25:208380,33:65664,33:65712,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2907253.mp4
 4	7	dub	23:208381,27:208381,25:208381,33:65665,33:65713,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2907254.mp4
 4	8	dub	23:208382,27:208382,25:208382,33:65666,33:65715,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2907255.mp4
+@High School Musical: A Série: O Musical: Cante Com A Gente
+1	1	dub	19:105157/1/1
+1	2	dub	19:105157/1/2
+1	3	dub	19:105157/1/3
+1	4	dub	19:105157/1/4
+1	5	dub	19:105157/1/5
+1	6	dub	19:105157/1/6
+1	7	dub	19:105157/1/7
+1	8	dub	19:105157/1/8
+1	9	dub	19:105157/1/9
+1	10	dub	19:105157/1/10

@@ -373,8 +373,7 @@ Devil Survivor 2 The Animation		3	13
 Devilman Crybaby		3	7
 Devils		3	18
 Devils	2020	3	18
-Devils&#039; Crest		3	2
-Devils' Crest		3	5
+Devils' Crest		3	6
 Devils Line		3	9
 Devolva-me a Vida		3	60
 Devs		3	8
@@ -398,7 +397,7 @@ Diário das Fadas	2023	3	28
 Diário de Horrores		3	22
 Diário de Pilar		3	26
 Diário de um Confinado		3	6
-Diário de um Gigolô		4	10
+Diário de um Gigolô		3	10
 Diario de um Jovem Medico		4	8
 Diário de Uma Futura Presidente		4	20
 Diário de uma Garota que Coleciona Foras		4	7
@@ -498,7 +497,7 @@ Divida de Vida - Can Borcu		4	28
 Divina Christina		4	4
 Divisão Criminal		4	109
 Divisão Palermo		4	14
-Divisão Palermo	2023	5	14
+Divisão Palermo	2023	4	14
 Divorce		5	24
 Divorciados		5	50
 Dix pour cent		5	18
@@ -598,7 +597,7 @@ Dona de Mim		5	218
 Dona de Mim	2025	5	217
 Donas de Casa Desesperadas		5	180
 Dongjae: entre o bem e o mal		5	10
-Dont Give Up		6	24
+Dont Give Up		5	24
 Dont Look Deeper		6	14
 Donzelas Intankaveis		6	13
 Doogie Kamealoha: Doutora Precoce		6	20
@@ -698,7 +697,7 @@ Dragon Ball GT	1996	6	64
 Dragon Ball Heroes		6	20
 Dragon Ball Super	2015	6	131
 Dragon Ball Super: Beerus	2026	6	8
-Dragon Ball Super Beerus Legendado		7	1
+Dragon Ball Super Beerus Legendado		6	1
 Dragon Ball Z	1989	7	405
 Dragon Ball Z Kai	2009	7	243
 Dragon Drive		7	38

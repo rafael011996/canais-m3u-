@@ -607,8 +607,8 @@ Focinho de Outro 4K	dub=32:306258
 Focus	dub=22:385790,22:385789,26:385790,26:385789,24:385790,24:385789,32:308103,32:308122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800256.mp4	leg=32:308122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799840.mp4
 Fogaréu	dub=18:764516,22:193074,26:193074,24:193074,32:38255,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781138.mp4
 Fogg	dub=18:667155	leg=18:667155.mp4?lang=leg
-Fogo &amp; Chama: Um Amor Proibido	dub=18:561605
-Fogo & Chama Um Amor Proibido	dub=22:405837,22:405836,26:405837,26:405836,24:405837,24:405836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084967.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085022.mp4
+Fogo & Chama Um Amor Proibido	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084967.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085022.mp4
+Fogo & Chama: Um Amor Proibido	dub=18:561605,22:405837,22:405836,26:405837,26:405836,24:405837,24:405836
 Fogo Contra Fogo	dub=32:3717,32:308160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800051.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803917.mp4	leg=32:308123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799870.mp4
 Fogo Contra Fogo (2023)	dub=18:949,22:385815,22:385814,26:385815,26:385814,24:385815,24:385814
 Fogo Cruzado	dub=22:314002,22:314001,26:314002,26:314001,24:314002,24:314001,32:3729,32:72754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803967.mp4	leg=32:72754,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788830.mp4

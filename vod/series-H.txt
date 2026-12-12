@@ -129,7 +129,6 @@ Heidi		1	39
 Heidi, Bem-Vinda à Casa		1	60
 Helck		1	24
 Helix	2014	1	26
-Hell&#039;s Paradise		1	11
 Hell Girl		1	51
 Hell Mode: The Hardcore Gamer Dominates in Another World with Garbage Balancing		1	24
 Hell Motel		1	8
@@ -198,7 +197,7 @@ High Guardian Spice (2021)		1	12
 High Maintenance		1	25
 High School DxD	2012	1	53
 High School Musical: A Série: O Musical	2019	1	38
-High School Musical: A Série: O Musical: Cante Com A Gente		2	10
+High School Musical: A Série: O Musical: Cante Com A Gente		1	10
 High School of the Dead	2010	2	10
 High Score		2	6
 Highlander: A Série		2	3
@@ -298,7 +297,7 @@ Homem de Ferro e seus Amigos Incríveis	2025	2	7
 Homem de Ferro: Série Animada		2	52
 Homem do Lixo - Cop Adam		2	30
 Homem em Chamas	2026	2	7
-Homem Formiga Curtas		3	6
+Homem Formiga Curtas		2	6
 Homem Interior		3	4
 Homem-Pipa: Já É!	2024	3	10
 Homem x Abelha: A Batalha		3	9
@@ -398,7 +397,7 @@ House of Lies Casa de Mentiras		3	58
 House of Ninjas		3	8
 House of Ninjas	2024	3	8
 House of the Owl		3	7
-House of the Owl	2024	4	5
+House of the Owl	2024	3	5
 HouseBroken		4	30
 Houseki no Kuni		4	9
 Housing Complex C	2022	4	4

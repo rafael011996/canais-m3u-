@@ -1,10 +1,3 @@
-@Homem Formiga Curtas
-1	1	dub	23:345893,27:345893,25:345893,33:65765,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2984382.mp4
-1	2	dub	23:345894,27:345894,25:345894,33:65766,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2984383.mp4
-1	3	dub	23:345895,27:345895,25:345895,33:65767,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2984384.mp4
-1	4	dub	23:345896,27:345896,25:345896,33:65768,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2984385.mp4
-1	5	dub	23:345897,27:345897,25:345897,33:65770,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2984386.mp4
-1	6	dub	23:345898,27:345898,25:345898,33:65771,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2984387.mp4
 @Homem Interior
 1	1	dub	19:121710/1/1
 1	2	dub	19:121710/1/2
@@ -2412,3 +2405,9 @@
 1	6	leg	33:83225,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2893635.mp4
 1	7	dub	23:262744,27:262744,25:262744,33:83227
 1	7	leg	33:83227,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2893636.mp4
+@House of the Owl	2024
+1	1	dub	21:236971
+1	2	dub	21:236968
+1	3	dub	21:236967
+1	4	dub	21:236969
+1	5	dub	21:236970

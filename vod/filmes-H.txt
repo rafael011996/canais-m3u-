@@ -114,8 +114,8 @@ Happy Feet - O Pinguim (2006)	dub=18:9836,22:110816,26:110816,24:110816,32:9591,
 Happy Hour - Verdades e Consequências	dub=22:26387,26:26387,24:26387,32:15490,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775838.mp4
 Happy Hour - Verdades e Consequências (2018)	dub=20:154252
 Happy Patel Khatarnak Jasoos	dub=22:374337,26:374337,24:374337,32:253301	leg=32:253301,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795131.mp4
-Haps: Crime Doesn&#039;t Pay	leg=18:1300258.mp4?lang=leg
-Haps Crime Doesn't Pay	dub=22:406108,26:406108,24:406108	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085025.mp4
+Haps Crime Doesn't Pay	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085025.mp4
+Haps: Crime Doesn't Pay	dub=22:406108,26:406108,24:406108	leg=18:1300258.mp4?lang=leg
 Haq	dub=22:359295,26:359295,24:359295,32:74158	leg=18:58478.mp4?lang=leg,32:74158,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789205.mp4
 Harbinger Down - Terror no Gelo	dub=18:296130
 Hard Home (2024)	dub=18:1281532

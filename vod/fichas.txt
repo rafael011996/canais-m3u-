@@ -4154,7 +4154,7 @@ f	Antares de la Luz Uma Seita Apocalíptica		/n51gQ3x8nTgHOGnHb2MJpOnCJzd.jpg
 f	Antares de la Luz: Uma Seita Apocalíptica (2024)		/n51gQ3x8nTgHOGnHb2MJpOnCJzd.jpg	
 f	Antebellum	627290	/yjNvyKZ3T3nqkZJH9EGFTbRaUJH.jpg	Terror
 f	Antena da Raça	741799	/7tlQPPtRy56eT3ENHH7u38BKzZT.jpg	Documentário
-f	Antes D&#039;eu Era Nós		/uTvLiZATslhrUaBKRWmG0uRJlrh.jpg	
+f	Antes D'eu Era Nós		/uTvLiZATslhrUaBKRWmG0uRJlrh.jpg	
 f	Antes da Dinastia	1032194	/jLJchs0WUBDlH2yIh7zBHxtTd1g.jpg	Drama,Romance,Suspense
 f	Antes da Dinastia (2023)	1032194	/jLJchs0WUBDlH2yIh7zBHxtTd1g.jpg	Drama,Romance,Suspense
 f	Antes da Lua Cheia (2025)	1468417	/xQoPtYbs3GB5In2xZnV3qNQFvu5.jpg	Terror,Suspense
@@ -10957,7 +10957,7 @@ f	Focinho de Outro	1327819	/1ixjQv1TzT96WDzvh6YywlHlZPx.jpg	Aventura,Animação,
 f	Focus	256591	/obLLUR92vv2fr5JC0YrGXRu4c7k.jpg	Romance,Comédia,Crime
 f	Fogaréu	764516	/yFFufzySPbs7ntuGWCfGUO0eF35.jpg	Drama
 f	Fogg	667155	/3O14EoAAQYZqZ6P2lmrDF49Qwi1.jpg	Suspense
-f	Fogo &amp; Chama: Um Amor Proibido		/kpsf12d432MRYEZxxagGuIrVJxi.jpg	
+f	Fogo & Chama: Um Amor Proibido		/kpsf12d432MRYEZxxagGuIrVJxi.jpg	
 f	Fogo Contra Fogo	949	/fv2mQTMJxjMY5EKG3epvjuVUVKJ.jpg	Crime,Drama,Ação
 f	Fogo Contra Fogo (2023)	949	/fv2mQTMJxjMY5EKG3epvjuVUVKJ.jpg	Crime,Drama,Ação
 f	Fogo Cruzado	176948	/xJ3RrkzTfJrgx6q6nOEAYNupLNE.jpg	Drama
@@ -11958,7 +11958,7 @@ f	Happy Feet 2 - O Pinguim (2011)	65759	/kp8ADtdIyNDUqEQRBxtUgj5zefz.jpg	Animaç
 f	Happy Hour - Verdades e Consequências	555768	/1zc0pHgfYZ1JcB5H2xA37j9pbTr.jpg	Comédia,Drama
 f	Happy Hour - Verdades e Consequências (2018)	555768	/1zc0pHgfYZ1JcB5H2xA37j9pbTr.jpg	Comédia,Drama
 f	Happy Patel Khatarnak Jasoos	1282440	/vsCkxiY2c26C6y4RyTVkpdXIfCW.jpg	Comédia,Ação,Romance
-f	Haps: Crime Doesn&#039;t Pay		/xDwUcnE75QXShaV2HnWB6DBM6ot.jpg	
+f	Haps: Crime Doesn't Pay		/xDwUcnE75QXShaV2HnWB6DBM6ot.jpg	
 f	Haq	58478	/ppRsgHJ2rp7zCb7JorX49k8k5Sg.jpg	
 f	Harbinger Down - Terror no Gelo	296130	/50bS7CWuV5Ia7AWm8zXUks1ygX1.jpg	Terror,Ficção científica
 f	Hard Home (2024)	1281532	/a2zwexsQINEY2X3XQv6KCzBrvIH.jpg	Suspense,Terror
@@ -21244,7 +21244,7 @@ f	Para Todos os Garotos que Já Amei (2018)	466282	/clbkaZ7uy6mdBjrWWPBfnzF8sQP.
 f	Para Todos os Garotos: Agora e Para Sempre (2021)	614409	/zZ6rR0kXKlBRXGYjOTJx8j82sqs.jpg	Romance,Comédia,Drama
 f	Para Todos os Garotos: P.S. Ainda Amo Você (2020)	565426	/tpdtbzeEImp5eT5wmwhVHhbklAk.jpg	Romance,Comédia
 f	Para Viver Um Grande Amor		/tVW0gX8qAetG1RaUd1qpP2DSUWF.jpg	
-f	Para&#039;í		/sM8RqCoEaNIDeRYKbWTLWvwzXFb.jpg	
+f	Para'í		/sM8RqCoEaNIDeRYKbWTLWvwzXFb.jpg	
 f	Parabéns a Você (2019)	651451	/w462t2q6FYLEJdDH8l4YemzHvZC.jpg	
 f	Parabéns Para o Meu Ex!		/h8aqayDloEkC16rT7WYhzpcDAF5.jpg	
 f	Parachute (2024)	953713	/aGwFRwsqkCX1eMsMZCD0tgGA8Fr.jpg	Drama,Romance
@@ -25455,7 +25455,7 @@ f	Terra à Deriva 2: Destino (2023)		/7IkA9n9bkGb8fp4A4H9idYGpYWy.jpg
 f	Terras de Sangue (2014)	279968	/4AiVGJDX5EMwa84QgTCDPWeFLk8.jpg	Mistério,Suspense,Terror
 f	Terras do Norte	46192	/lObNNhouQ3gJQu6gDlE3RuneEbr.jpg	Aventura,Romance,Faroeste
 f	Terras Perigosas	522466	/5TupAiDFjDW2XjVgnIx1X1SdBG1.jpg	Suspense,Ação,Drama,Faroeste
-f	Terrell &amp; T.O.		/tur8rRYXYeWN7Kq2CWEPC5PiJr0.jpg	
+f	Terrell & T.O.		/tur8rRYXYeWN7Kq2CWEPC5PiJr0.jpg	
 f	Terremoto (2018)	11123	/xQDikp5WAUu9UqSTfCTL0RvGBJd.jpg	Ação,Drama,Suspense
 f	Terremoto [416194]		/conlM8JWEaHnIPiBqTg7ciiiLLX.jpg	
 f	Terremoto em Lisboa	1297784	/fjrjLxfruP3dxFP2Oc6OGJab5bM.jpg	Drama,Ficção científica
@@ -32298,7 +32298,7 @@ s	Devil Survivor 2 The Animation	54933	/yYErEL2GpFMGYHXS7kU1MCPqgJ4.jpg	Animaç�
 s	Devilman Crybaby	75208	/vFIk26CGrhDrWgYkTdVqp6dZc48.jpg	
 s	Devils	99741	/l4Pl7APWpRANULCirWTrcMPfdIl.jpg	Drama
 s	Devils Line	78462	/ots5hAy2vwmqu9b6R1DbTqG5oMs.jpg	
-s	Devils&#039; Crest	328010	/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg	
+s	Devils' Crest	328010	/kimx6VeIKhNQH0sqyT2OXfWUO07.jpg	
 s	Devolva-me a Vida		/oD9LhXvRW7wQtJtELLV2wq20nbK.jpg	
 s	Devs	81349	/uv63iNWOh69bSJYJQZjiX6n8B3m.jpg	Ficção e fantasia,Drama,Mistério
 s	Dexter	1405	/f1nV5NBIFwfQLw5g8FVrdt90FAy.jpg	Crime,Drama,Mistério
@@ -33649,7 +33649,7 @@ s	Helck	157571	/cfNKSyXZHEFcMmib93sNmIZ3w6z.jpg	Animação,Comédia,Ação e ave
 s	Helix	58811	/fCi9XbFkuMKsMkto2L3tJWPTsVo.jpg	Drama,Ficção e fantasia
 s	Hell Girl	8974	/cuxFxP9QxHcnCUyLkWmFR7NGACT.jpg	Animação,Drama,Mistério,Ficção e fantasia
 s	Hell on Wheels	1401	/xu1LmA6fwFQDeQxJEHpIvziAZgA.jpg	Ação e aventura,Drama,Faroeste
-s	Hell&#039;s Paradise	117465	/fusvI9NECr7T97JpRwV50BKTk9p.jpg	
+s	Hell's Paradise	117465	/fusvI9NECr7T97JpRwV50BKTk9p.jpg	
 s	Hell's Paradise	117465	/fusvI9NECr7T97JpRwV50BKTk9p.jpg	Animação,Ação e aventura,Ficção e fantasia
 s	Hello Kitty Super Style	215806	/7UHhvqLFmCwIAxDh7acMFInA0B2.jpg	Infantil,Animação
 s	Hello Ladies	53300	/2jUOzE8pcwn0bDGfbX7GtTqSqsT.jpg	Comédia
@@ -35588,10 +35588,10 @@ s	My Brilliant Friend	78154	/9gtjWDaWe6IffKHQuCs4Il7kw5C.jpg	Drama
 s	My Daemon	211051	/xN3i6kH84Z0100AWWmitvmnFqCH.jpg	Animação,Ficção e fantasia,Ação e aventura,Drama
 s	My Dear Donavan		/2XgCA5a3M9dg4MszbMkCiou4VY9.jpg	
 s	My Dress-Up Darling	123249	/yDry50KhVrNJyS0Cjzv6auNJ0cx.jpg	
-s	My Ex&#039;s Wedding	323506	/wrrcWyNRlOuT0OhZPVD1JQ3DIFC.jpg	
+s	My Ex's Wedding	323506	/wrrcWyNRlOuT0OhZPVD1JQ3DIFC.jpg	
 s	My First Girlfriend is a Gal	72296	/qGXd58PIikQdX5vDXecAMgns6w6.jpg	
 s	My Gift Lvl 9999 Unlimited Gacha	278635	/lFOtbsKfbrEixJXhHZLeoUtqUIn.jpg	Animação,Ação e aventura,Ficção e fantasia,Drama
-s	My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I&#039;m Out for Revenge!	278635	/lFOtbsKfbrEixJXhHZLeoUtqUIn.jpg	
+s	My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I'm Out for Revenge!	278635	/lFOtbsKfbrEixJXhHZLeoUtqUIn.jpg	
 s	My Happy End	233277	/nj2HjjwjnrkVH3xgehUF9VRsVv.jpg	Mistério,Drama
 s	My Hero Academia	65930	/cfESQ8y8oNAeLuRbs7NkW7Qjwhy.jpg	Ação e aventura,Animação,Ficção e fantasia
 s	My Hero Academia: Vigilantes	280110	/3INu3n1sUa9K3O5OTPrqvJOetbd.jpg	Animação,Ação e aventura,Drama,Ficção e fantasia
@@ -39267,7 +39267,7 @@ s	The Witcher	71912	/uJ1kQWTY1nElMcrrbHtDitbV85K.jpg	Ficção e fantasia,Drama,A
 s	The Witcher: A Origem	106541	/mlgUWds7UXHFQx4bealSnn4Ib7A.jpg	Ficção e fantasia,Ação e aventura,Drama
 s	The World Ends With You The Animation	105249	/apHvxqMVuxIGDOL9lLOyA9q2a3z.jpg	Animação,Drama,Mistério,Ação e aventura
 s	The World of GOLDEN EGGS	42944	/r3bhAfTenebLmKrVNEJPJE30PK0.jpg	
-s	The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat	118821	/8AnfDEm1ARkde8ZNIUwuvXNTycN.jpg	
+s	The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat	118821	/8AnfDEm1ARkde8ZNIUwuvXNTycN.jpg	
 s	The World's Strongest Witch	321518	/lsvgBC8lyMhiyK6UorRWgkjFRoM.jpg	Animação,Comédia,Ação e aventura,Ficção e fantasia
 s	The Wrong Way to Use Healing Magic	131365	/qG55US4mp1OzLjMp9qB0H8WCdCP.jpg	Animação,Comédia,Ação e aventura,Ficção e fantasia
 s	The Yakuza Boss’s Beloved	295893	/gjlm61hM3stjhCGS3ioihNiFXFY.jpg	Drama
@@ -40063,7 +40063,7 @@ s	Will Trent: Agente Especial	208569	/6Xgx6gO6nISLJfdsP2e5ougbdJa.jpg	Crime,Dram
 s	Will You Be My Manager	307674	/xJKF8yEFRNcdgqGbMMOIaRbHj9m.jpg	Drama
 s	Willow	111837	/lw4n5CBlLR62nogy46FyJaIFziH.jpg	Ficção e fantasia,Ação e aventura,Drama
 s	WIND BREAKER	223500	/c2wfIKUPcQY0tiyiOmY7ItHtNO9.jpg	
-s	Wise Man&#039;s Grandchild	85844	/q2C2vqq98TY84lhBgmzXKwrd0C2.jpg	Animação,Comédia,Ação e aventura,Ficção e fantasia
+s	Wise Man's Grandchild	85844	/q2C2vqq98TY84lhBgmzXKwrd0C2.jpg	Animação,Comédia,Ação e aventura,Ficção e fantasia
 s	Wish You Sua Melodia Em Meu Coracao	114195	/grdJIbG59M3msvuYHZvYSx0YRgs.jpg	Drama
 s	Wishing Upon the Shooting Stars	244189	/wMWznx8VFo2ru4438oCgy8o8m6o.jpg	Drama,Ficção e fantasia
 s	Wisting	88358	/Ac9S0Y7yHSM39F7CAs1dNIjlcAp.jpg	Drama,Crime

@@ -4405,7 +4405,7 @@ Antebellum	dub=18:627290,22:73265,26:73265,24:73265,32:64328	leg=32:64328,http:/
 Antebellum (2022) (2022)	leg=20:154083
 Antebellum: A Escolhida (2020)	dub=20:73543
 Antena da Raça	dub=18:741799,22:196714,26:196714,24:196714
-Antes D&#039;eu Era Nós	dub=18:1575986
+Antes D'eu Era Nós	dub=18:1575986
 Antes da Dinastia	dub=22:261107,22:261106,26:261107,26:261106,24:261107,24:261106,32:23734,32:64339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777860.mp4	leg=32:64339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786938.mp4
 Antes da Dinastia (2023)	dub=20:239694,20:237741
 Antes da Lua Cheia (2025)	dub=18:1468417,22:354135,22:354134,26:354135,26:354134,24:354135,24:354134,32:287,32:64334,20:279547	leg=32:64334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786912.mp4

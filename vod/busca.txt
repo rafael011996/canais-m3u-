@@ -5991,7 +5991,7 @@ Antebellum	f	A
 Antebellum (2022) (2022)	f	A
 Antebellum: A Escolhida (2020)	f	A
 Antena da Raça	f	A
-Antes D&#039;eu Era Nós	f	A
+Antes D'eu Era Nós	f	A
 Antes da Dinastia	f	A
 Antes da Dinastia (2023)	f	A
 Antes da Lua Cheia (2025)	f	A
@@ -13249,7 +13249,7 @@ Devil's Peak (2023)	f	D
 Devilman Crybaby	s	D
 Devils	s	D
 Devils Line	s	D
-Devils&#039; Crest	s	D
+Devils' Crest	s	D
 Devious Nanny	f	D
 DEVO	f	D
 DEVOCAO ARDENTE	f	D
@@ -16705,7 +16705,7 @@ Fog Hill of Five Elements	s	F
 Fogaréu	f	F
 Fogg	f	F
 Fogo & Chama Um Amor Proibido	f	F
-Fogo &amp; Chama: Um Amor Proibido	f	F
+Fogo & Chama: Um Amor Proibido	f	F
 Fogo Ardente	s	F
 Fogo Contra Fogo	f	F
 Fogo Contra Fogo (2023)	f	F
@@ -18304,7 +18304,7 @@ Happy Tree Friends	s	H
 Happy Valley	s	H
 HAPPYish	s	H	2015
 Haps Crime Doesn't Pay	f	H
-Haps: Crime Doesn&#039;t Pay	f	H
+Haps: Crime Doesn't Pay	f	H
 Haq	f	H
 Harbinger Down - Terror no Gelo	f	H
 Hard	s	H
@@ -18451,7 +18451,7 @@ Hell House LLC II: The Abaddon Hotel (2018)	f	H
 Hell House LLC III: Lake of Fire (2019)	f	H
 HELL HOUSE LLC: A HERANÇA	f	H
 Hell on Wheels	s	H
-Hell&#039;s Paradise	s	H
+Hell's Paradise	s	H
 Hell's Paradise	s	H
 Hellbender (2021)	f	H
 Hellblazers - O Inferno na Terra (2022)	f	H
@@ -25228,13 +25228,13 @@ My Christmas Guide	f	M
 My Daemon	s	M
 My Dear Donavan	s	M
 My Dress-Up Darling	s	M	2022
-My Ex&#039;s Wedding	s	M
+My Ex's Wedding	s	M
 My First Film	f	M
 My First Girlfriend is a Gal	s	M
 My First Love	f	M
 My First Summer	f	M
 My Gift Lvl 9999 Unlimited Gacha	s	M
-My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I&#039;m Out for Revenge!	s	M
+My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I'm Out for Revenge!	s	M
 My Gigolo Alpha	f	M
 My Grandfather Charles Manson	f	M
 My Happy End	s	M
@@ -32295,7 +32295,7 @@ Para Todos os Garotos: Agora e Para Sempre (2021)	f	P
 Para Todos os Garotos: P.S. Ainda Amo Você (2020)	f	P
 PARA VINGAR MEU EX CASEI-ME COM UM ESTRANHO	f	P
 Para Viver Um Grande Amor	f	P
-Para&#039;í	f	P
+Para'í	f	P
 Para'í	f	P
 Parabéns a Você (2019)	f	P
 Parabéns Para o Meu Ex!	f	P
@@ -39019,7 +39019,7 @@ Terras Ferteis - Bereketli Topraklar	s	T
 Terras Perigosas	f	T
 Terras sem Lei - Kanunsuz Topraklar	s	T
 Terrell & T.O.	f	T
-Terrell &amp; T.O.	f	T
+Terrell & T.O.	f	T
 Terremoto (2018)	f	T
 Terremoto [416194]	f	T
 Terremoto em Lisboa	f	T
@@ -40145,7 +40145,7 @@ The World Ends With You The Animation	s	T
 The World of GOLDEN EGGS	s	T
 The World Will Tremble	f	T
 The World Will Tremble (2025)	f	T
-The World&#039;s Finest Assassin Gets Reincarnated in Another World as an Aristocrat	s	T
+The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat	s	T
 The World's Strongest Witch	s	T	2026
 The Wrath of Becky (2023)	f	T
 The Wretched	f	T
@@ -43937,7 +43937,7 @@ Wintertide	f	W
 Winx Club O Mistério do Abismo	f	W
 Winx Club O Segredo do Reino Perdido	f	W
 Wired Shut (2021)	f	W
-Wise Man&#039;s Grandchild	s	W
+Wise Man's Grandchild	s	W
 Wish You Sua Melodia Em Meu Coracao	s	W
 Wish You Were Here	f	W
 Wish: O Poder dos Desejos (2023)	f	W
@@ -45614,7 +45614,6 @@ Destinado a Te Amar	s	D
 Desvendando a America Central	s	D
 Detectives These Days Are Crazy!	s	D
 Deusa dos Golpes	s	D
-Devils' Crest	s	D
 DI Ray	s	D
 Diabo do Desemprego	s	D
 Diario de um Jovem Medico	s	D
@@ -46933,7 +46932,6 @@ Mussolini o Primeiro Facista	s	M
 MVI - Mentoria Virando Investidor Carlos Magno	s	M
 My Bias, My Boss (2026)	s	M
 My Dearest	s	M
-My Ex's Wedding (2026)	s	M
 My Fellow Citizens!	s	M
 My Friends Little Sister Has It In for Me	s	M
 My Heroic Husband	s	M

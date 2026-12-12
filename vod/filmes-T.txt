@@ -346,8 +346,7 @@ Terra Violenta (2016)	dub=18:291356,22:187557,26:187557,24:187557,32:35295,20:23
 Terras de Sangue (2014)	dub=18:279968
 Terras do Norte	dub=18:46192
 Terras Perigosas	dub=18:522466,22:353744,22:353743,26:353744,26:353743,24:353744,24:353743,32:1176,32:90927,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805047.mp4	leg=32:90927,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793020.mp4
-Terrell &amp; T.O.	leg=18:1480158.mp4?lang=leg
-Terrell & T.O.	dub=22:403227,26:403227,24:403227	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802905.mp4
+Terrell & T.O.	dub=22:403227,26:403227,24:403227	leg=18:1480158.mp4?lang=leg
 Terremoto [416194]	dub=18:416194
 Terremoto (2018)	dub=20:65222
 Terremoto: A Falha de San Andreas (2015)	dub=18:254128,22:395282,22:20251,26:395282,26:20251,24:395282,24:20251,32:7483,20:239668,20:2167

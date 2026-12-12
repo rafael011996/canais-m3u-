@@ -272,7 +272,6 @@ Par Perfeito	dub=32:6479,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o
 Par Perfeito [526437]	dub=18:526437,32:6479
 Par Perfeito (2010)	dub=18:37821,22:122888,22:20188,26:122888,26:20188,24:122888,24:20188
 Par Perfeito (2018)	dub=20:2058
-Para&#039;í	dub=18:555788
 Para Aqueles que Amamos	dub=18:1009784,22:359042,22:359041,26:359042,26:359041,24:359042,24:359041,32:993,32:85766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795913.mp4	leg=32:85766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791944.mp4
 Para Garotas de Cor (2010)	dub=18:44944
 Para'í	dub=22:404795,26:404795,24:404795,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806778.mp4

@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 12/12/2026 às 09:40:15 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 4955 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 12/12/2026 às 09:27:08 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 4955 Séries | 0 Doramas | 1523 Animes
@@ -6538,23 +6551,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Unnamed Memory
 + [ANIME] Urara Meirochou
 + [ANIME] Ursos Sem Curso
-+ [ANIME] Usagi Drop
-+ [ANIME] Ushinawareta Mirai Wo Motomete
-+ [ANIME] Utawarerumono
-+ [ANIME] Uzaki-chan wa Asobitai!
-+ [ANIME] VINLAND SAGA
-+ [ANIME] Vampire Dormitory
-+ [ANIME] Vampire Knight
-+ [ANIME] Vampire Princess Miyu
-+ [ANIME] Vanitas no Carte
-+ [ANIME] Vatican Kiseki Chousakan
-+ [ANIME] Velozes e Furiosos: Espiões do Asfalto
-+ [ANIME] Vertex Force
-+ [ANIME] Viewtiful Joe
-+ [ANIME] Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord
-+ [ANIME] Violet Evergarden
-+ [ANIME] Viral Hit
-+ [ANIME] Vivy: Fluorite Eye’s Song
-+ [ANIME] W: Wish
-+ [ANIME] WANDANCE
-+ [ANIME]
++ 
