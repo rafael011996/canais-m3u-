@@ -299,10 +299,10 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 591,
+      "currentTime": 594,
       "duration": 3110,
       "progressPct": 19,
-      "updatedAt": 1797078853753
+      "updatedAt": 1797078857041
     },
     {
       "id": "serie-312359",
@@ -324,6 +324,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 08:34:23 (MS)",
+      "action": "progresso",
+      "detail": "Dragon Ball Z O Ataque do Dragão  (19%)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 08:34:20 (MS)",
       "action": "progresso",
@@ -511,5 +517,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797078853753
+  "updatedAt": 1797078857041
 }
