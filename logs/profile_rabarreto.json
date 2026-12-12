@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "serie-312359",
+      "title": "Dragon Ball Super Beerus Legendado",
+      "cleanTitle": "Dragon Ball Super Beerus Legendado",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
+      "watchedAt": 1797083378506
+    },
+    {
       "id": "filme-438631",
       "title": "Duna",
       "cleanTitle": "Duna",
@@ -18,18 +30,6 @@
       "category": "Ficção científica",
       "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/144947.mp4",
       "watchedAt": 1797083324840
-    },
-    {
-      "id": "serie-312359",
-      "title": "Dragon Ball Super Beerus Legendado",
-      "cleanTitle": "Dragon Ball Super Beerus Legendado",
-      "type": "serie",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
-      "watchedAt": 1797083192350
     },
     {
       "id": "serie-dragonballheroes",
@@ -325,6 +325,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 09:49:40 (MS)",
+      "action": "assistiu",
+      "detail": "Dragon Ball Super Beerus Legendado (serie)",
+      "device": "iPhone"
+    },
+    {
       "when": "2026-12-12 09:48:46 (MS)",
       "action": "assistiu",
       "detail": "Duna (serie)",
@@ -583,5 +589,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083324840
+  "updatedAt": 1797083378506
 }
