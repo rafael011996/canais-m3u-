@@ -478,6 +478,49 @@ function resumeFromContinueWatching(cwEntry) {
 }
 
 /* =========================================================
+   CONTROLE DE IFRAME EMBED (REDEFLIXAPI) VS PLAYER NATIVO (SAIMO)
+   ========================================================= */
+function isEmbedPlayerUrl(url) {
+  const u = String(url || '').toLowerCase();
+  return /redeflixapi\.my\/(?:serie|filme|reel)\//.test(u);
+}
+
+function setEmbedIframeUrl(url) {
+  const box = document.getElementById('videoBoxWrap');
+  const video = document.getElementById('videoPlayer');
+  const hud = document.getElementById('playerHudOverlay');
+  if (!box || !video) return;
+
+  let iframe = document.getElementById('embedIframePlayer');
+  if (!url) {
+    if (iframe) {
+      iframe.src = 'about:blank';
+      iframe.classList.add('hidden');
+    }
+    video.classList.remove('hidden');
+    if (hud) hud.classList.remove('hidden');
+    return;
+  }
+
+  if (!iframe) {
+    iframe = document.createElement('iframe');
+    iframe.id = 'embedIframePlayer';
+    iframe.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;z-index:12;';
+    iframe.setAttribute('allowfullscreen', 'true');
+    iframe.setAttribute('allow', 'autoplay; fullscreen; encrypted-media; picture-in-picture');
+    box.appendChild(iframe);
+  }
+
+  video.pause();
+  video.removeAttribute('src');
+  video.classList.add('hidden');
+  if (hud) hud.classList.add('hidden');
+
+  iframe.classList.remove('hidden');
+  iframe.src = url;
+}
+
+/* =========================================================
    TELA DE DETALHES CINEMATOGRÁFICA + SPLIT VIEW (VOD)
    ========================================================= */
 function resolvePlayableVodItem(item) {
@@ -538,7 +581,6 @@ async function fetchTmdbRichDetails(item) {
     if (!resp.ok) return null;
     const data = await resp.json();
 
-    // Se pertence a uma coleção, busca todos os filmes da coleção
     let collectionParts = [];
     if (data.belongs_to_collection && data.belongs_to_collection.id) {
       try {
@@ -562,7 +604,8 @@ function closeVodDetails() {
   const screen = document.getElementById('vodDetailScreen');
   if (!screen || screen.classList.contains('hidden')) return;
 
-  // Para qualquer vídeo que esteja rodando dentro do stage
+  setEmbedIframeUrl(null);
+
   const video = document.getElementById('videoPlayer');
   if (video && !video.paused) {
     savePlaybackProgress(video.currentTime, video.duration);
@@ -573,7 +616,6 @@ function closeVodDetails() {
     state.hls = null;
   }
 
-  // Devolve #videoBoxWrap para #playerOverlay para manter canais ao vivo intactos
   const dock = document.getElementById('playerOverlay');
   const videoBox = document.getElementById('videoBoxWrap');
   if (dock && videoBox && videoBox.parentElement !== dock) {
@@ -601,6 +643,7 @@ function handleHudBack() {
 }
 
 function exitDetailPlayingToHero() {
+  setEmbedIframeUrl(null);
   const video = document.getElementById('videoPlayer');
   if (video) {
     savePlaybackProgress(video.currentTime, video.duration);
@@ -627,7 +670,6 @@ async function openVodDetails(rawItem, autoPlay = false) {
     return;
   }
 
-  // Fecha player de canal se estava aberto
   const dock = document.getElementById('playerOverlay');
   if (dock) dock.classList.add('hidden');
 
@@ -649,14 +691,12 @@ async function openVodDetails(rawItem, autoPlay = false) {
   document.getElementById('mainContent').classList.add('hidden');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 
-  // Render inicial imediato com dados locais
   renderVodDetailBaseUI(item, null);
 
   if (autoPlay) {
     startVodPlaybackFromDetail(false);
   }
 
-  // Busca metadados ricos no TMDB em segundo plano (backdrop, elenco, direção, trailer, coleção, similares)
   const tmdbData = await fetchTmdbRichDetails(item);
   if (state.detailItem && String(state.detailItem.id) === String(item.id) && tmdbData) {
     state.detailTmdb = tmdbData;
@@ -671,7 +711,6 @@ function renderVodDetailBaseUI(item, tmdb) {
   document.getElementById('vdBreadcrumb').textContent = `${typeLabel} • ${(item.category || 'CATÁLOGO').toUpperCase()}${favLabel}`;
   document.getElementById('vdTitle').textContent = item.cleanTitle || item.title;
 
-  // Backdrop & pôster flutuante
   const backdropEl = document.getElementById('vdHeroBackdrop');
   const backdropUrl = (tmdb && tmdb.backdrop_path)
     ? `https://image.tmdb.org/t/p/original${tmdb.backdrop_path}`
@@ -684,7 +723,6 @@ function renderVodDetailBaseUI(item, tmdb) {
   const floatPoster = document.getElementById('vdFloatingPoster');
   floatPoster.innerHTML = posterUrl ? `<img src="${posterUrl}" alt="${item.cleanTitle}">` : '';
 
-  // Chips de metadados (Ano, Nota, Gêneros)
   const chipsEl = document.getElementById('vdMetaChips');
   const ratingVal = (tmdb && tmdb.vote_average) ? Number(tmdb.vote_average).toFixed(1) : (item.rating || '7.5');
   const genresList = (tmdb && Array.isArray(tmdb.genres) && tmdb.genres.length)
@@ -697,13 +735,11 @@ function renderVodDetailBaseUI(item, tmdb) {
     ${genresList.slice(0, 4).map(g => `<span class="vd-chip">${g}</span>`).join('')}
   `;
 
-  // Sinopse
   const synopsisText = (tmdb && tmdb.overview && tmdb.overview.trim().length > 15)
     ? tmdb.overview
     : (item.synopsis || `${item.cleanTitle} disponível no catálogo TvCampão.`);
   document.getElementById('vdSynopsis').textContent = synopsisText;
 
-  // Direção & Elenco
   const creditsBox = document.getElementById('vdCreditsBox');
   const dirRow = document.getElementById('vdDirectorRow');
   const castRow = document.getElementById('vdCastRow');
@@ -735,7 +771,6 @@ function renderVodDetailBaseUI(item, tmdb) {
     creditsBox.classList.add('hidden');
   }
 
-  // Áudio Dublado / Legendado
   const hasDub = Boolean(item.url_dub || (Array.isArray(item.episodes) && item.episodes.some(e => e.url_dub || e.url)));
   const hasLeg = Boolean(item.url_leg || (Array.isArray(item.episodes) && item.episodes.some(e => e.url_leg)));
   const audioBox = document.getElementById('vdAudioToggle');
@@ -743,7 +778,6 @@ function renderVodDetailBaseUI(item, tmdb) {
   document.getElementById('vdBtnDub').classList.toggle('active', state.audioMode === 'dub');
   document.getElementById('vdBtnLeg').classList.toggle('active', state.audioMode === 'leg');
 
-  // Trailer YouTube
   const trailerBtn = document.getElementById('vdTrailerBtn');
   state.detailTrailerKey = '';
   if (tmdb && tmdb.videos && Array.isArray(tmdb.videos.results)) {
@@ -756,7 +790,6 @@ function renderVodDetailBaseUI(item, tmdb) {
   }
   trailerBtn.classList.toggle('hidden', !state.detailTrailerKey);
 
-  // Favorito
   const favBtn = document.getElementById('vdFavBtn');
   favBtn.textContent = isFav(item.id) ? '♥' : '♡';
   favBtn.classList.toggle('is-fav', isFav(item.id));
@@ -995,7 +1028,6 @@ function renderVodDetailSimilar(item, tmdb) {
     }
   }
 
-  // Completa com títulos do mesmo gênero/categoria do catálogo
   if (matchedItems.length < 8) {
     const sameCat = state.vod.filter(v =>
       String(v.id) !== String(item.id) &&
@@ -1052,7 +1084,6 @@ function renderDetailStageFooter(item, activeUrl) {
   sfFav.textContent = isFav(item.id) ? '♥' : '♡';
   sfFav.classList.toggle('is-fav', isFav(item.id));
 
-  // Pílulas de servidores / versões disponíveis
   const pillsRow = document.getElementById('vdServerPills');
   pillsRow.innerHTML = '';
 
@@ -1134,7 +1165,6 @@ function startVodPlaybackFromDetail(fromBeginning = false, keepCurrentTime = fal
 
   state.currentMedia = item;
 
-  // Caso seja série/anime com episódios
   if (Array.isArray(item.episodes) && item.episodes.length > 0) {
     const parsedEps = item.episodes.map((ep, idx) => parseEpisodeMeta(ep, idx));
     let targetEp = parsedEps[0];
@@ -1145,7 +1175,6 @@ function startVodPlaybackFromDetail(fromBeginning = false, keepCurrentTime = fal
     return;
   }
 
-  // Filme
   state.currentEpisode = null;
   const chosenUrl = state.audioMode === 'leg'
     ? (item.url_leg || item.url_dub)
@@ -1774,14 +1803,23 @@ function startStream({ id, title, subtitle, url, altUrls = [] }, isEmbeddedInDet
     overlay.classList.add('hidden');
   }
 
-  showPlayerHud(true);
-  statusBanner.classList.remove('hidden');
-  statusBanner.textContent = 'Conectando ao stream...';
-
   if (state.hls) {
     state.hls.destroy();
     state.hls = null;
   }
+
+  // Abre player embed da RedeflixAPI via iframe
+  if (isEmbedPlayerUrl(url)) {
+    statusBanner.classList.add('hidden');
+    setEmbedIframeUrl(url);
+    return;
+  }
+
+  // Limpa iframe e usa player nativo/HLS para Saimo e streams diretos
+  setEmbedIframeUrl(null);
+  showPlayerHud(true);
+  statusBanner.classList.remove('hidden');
+  statusBanner.textContent = 'Conectando ao stream...';
 
   const applyResumeSeek = () => {
     if (state.pendingResumeTime > 5 && isFinite(video.duration) && state.pendingResumeTime < video.duration - 10) {
@@ -1820,6 +1858,11 @@ function startStream({ id, title, subtitle, url, altUrls = [] }, isEmbeddedInDet
         state.altIndex = nextIdx;
         const nextUrl = state.altUrls[nextIdx];
         state.currentUrl = nextUrl;
+        if (isEmbedPlayerUrl(nextUrl)) {
+          statusBanner.classList.add('hidden');
+          setEmbedIframeUrl(nextUrl);
+          return;
+        }
         statusBanner.classList.remove('hidden');
         statusBanner.textContent = `Tentando servidor alternativo (${nextIdx + 1}/${state.altUrls.length})...`;
         video.src = nextUrl;
@@ -1872,6 +1915,7 @@ function startStream({ id, title, subtitle, url, altUrls = [] }, isEmbeddedInDet
 })();
 
 function closePlayer() {
+  setEmbedIframeUrl(null);
   const video = document.getElementById('videoPlayer');
   savePlaybackProgress(video.currentTime, video.duration);
 
