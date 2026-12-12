@@ -325,6 +325,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-12 09:45:24 (MS)",
+      "action": "busca",
+      "detail": "dragon",
+      "device": "Windows PC"
+    },
+    {
       "when": "2026-12-12 09:45:21 (MS)",
       "action": "busca",
       "detail": "dragon",
@@ -535,5 +541,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083119486
+  "updatedAt": 1797083122962
 }
