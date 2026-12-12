@@ -287,6 +287,24 @@
   ],
   "continueWatching": [
     {
+      "id": "filme-1400940",
+      "title": "Cara",
+      "cleanTitle": "Cara",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
+      "rating": "7.7",
+      "category": "Terror",
+      "season": null,
+      "episode": null,
+      "epCode": "",
+      "audioMode": "dub",
+      "currentTime": 5,
+      "duration": 5499,
+      "progressPct": 0,
+      "updatedAt": 1797083414492
+    },
+    {
       "id": "filme-39108",
       "title": "Dragon Ball Z O Ataque do Dragão (1995)",
       "cleanTitle": "Dragon Ball Z O Ataque do Dragão",
@@ -324,6 +342,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 09:50:16 (MS)",
+      "action": "progresso",
+      "detail": "Cara  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-12 09:50:06 (MS)",
       "action": "assistiu",
@@ -595,5 +619,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083404632
+  "updatedAt": 1797083414492
 }
