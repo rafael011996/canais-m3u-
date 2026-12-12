@@ -1307,68 +1307,53 @@ def _parsear_bloco_series(bloco, dados_series, dados_doramas, fichas, animes_nor
                     destino[atual_serie][v_key][temp].append((ep, poster, fontes))
 
 def extrair_series_e_doramas_banco(destaques, fichas, animes_norm):
-    """Baixa TODAS as séries (#, 0-9, A-Z) e doramas da base com retentativas e fallback pelos destaques."""
+    """Baixa TODAS as séries (#..Z) e doramas testando os padrões da base."""
     print("Processando banco completo de Séries (#..Z) e Doramas...")
     letras = ["#"] + [chr(c) for c in range(ord("a"), ord("z") + 1)]
     dados_series = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
     dados_doramas = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
 
     letras_ok = []
-    letras_falha = []
 
     for letra in letras:
         letra_enc = "%23" if letra == "#" else letra
-        url_indice_letra = f"{BASE_FILMES}series-{letra_enc}.txt"
-        conteudo_letra = baixar_texto(url_indice_letra, tentativas=3, timeout=25)
-        if not conteudo_letra:
-            letras_falha.append(letra)
-            continue
+        conteudo_letra = baixar_texto(f"{BASE_FILMES}series-{letra_enc}.txt", tentativas=2, timeout=15)
 
-        letras_ok.append(letra)
-        pedacos = set()
-        for l in conteudo_letra.splitlines():
-            cols = l.split("\t")
-            if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
-                pedacos.add(int(cols[2].strip()))
+        if conteudo_letra:
+            letras_ok.append(letra)
+            pedacos = set()
+            for l in conteudo_letra.splitlines():
+                cols = l.split("\t")
+                if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
+                    pedacos.add(int(cols[2].strip()))
 
-        if not pedacos:
-            _parsear_bloco_series(conteudo_letra, dados_series, dados_doramas, fichas, animes_norm)
+            if not pedacos:
+                _parsear_bloco_series(conteudo_letra, dados_series, dados_doramas, fichas, animes_norm)
+            else:
+                urls_pedacos = [f"{BASE_FILMES}series-{letra_enc}-{p}.txt" for p in sorted(pedacos)]
+                with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+                    resultados_sub = list(ex.map(lambda u: baixar_texto(u, tentativas=2, timeout=20), urls_pedacos))
+                for sub in resultados_sub:
+                    if sub:
+                        _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
         else:
-            urls_pedacos = [f"{BASE_FILMES}series-{letra_enc}-{p}.txt" for p in sorted(pedacos)]
-            with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-                resultados_sub = list(ex.map(lambda u: baixar_texto(u, tentativas=3, timeout=25), urls_pedacos))
-            for sub in resultados_sub:
-                if sub:
-                    _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
+            # Tenta pedaços diretos (series-a-1.txt, series-a-2.txt...) caso não exista arquivo índice
+            encontrou_pedaco = False
+            for p in range(1, 30):
+                sub = baixar_texto(f"{BASE_FILMES}series-{letra_enc}-{p}.txt", tentativas=1, timeout=12)
+                if not sub:
+                    break
+                encontrou_pedaco = True
+                _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
+            if encontrou_pedaco:
+                letras_ok.append(letra)
 
-    print(f"Letras de séries carregadas ({len(letras_ok)}/27): {', '.join(letras_ok)}")
-    if letras_falha:
-        print(f"Aviso: Letras sem resposta ({len(letras_falha)}): {', '.join(letras_falha)}")
+    # Tenta também arquivo único de séries no diretório redeflix, se existir
+    raw_redeflix_series = baixar_texto(f"{BASE_FILMES}redeflix/links-series.txt", tentativas=2, timeout=20)
+    if raw_redeflix_series:
+        _parsear_bloco_series(raw_redeflix_series, dados_series, dados_doramas, fichas, animes_norm)
 
-    # Garante que nenhuma série dos destaques fique de fora caso alguma letra tenha falhado
-    filas_series_destaque = ["Séries em alta", "Séries novas de 2026"]
-    pedacos_destaque = set()
-    for fila in filas_series_destaque:
-        for item in destaques.get(fila, []):
-            letra_d = (item.get("letra") or "").strip().lower()
-            if not letra_d:
-                continue
-            letra_enc = "%23" if letra_d == "#" else letra_d
-            if letra_d in letras_ok:
-                continue
-            ind = baixar_texto(f"{BASE_FILMES}series-{letra_enc}.txt", tentativas=3, timeout=25)
-            if ind:
-                for l in ind.splitlines():
-                    cols = l.split("\t")
-                    if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
-                        pedacos_destaque.add((letra_enc, int(cols[2].strip())))
-                if not any((le == letra_enc) for le, _ in pedacos_destaque):
-                    _parsear_bloco_series(ind, dados_series, dados_doramas, fichas, animes_norm)
-
-    for letra_enc, p in sorted(pedacos_destaque):
-        sub = baixar_texto(f"{BASE_FILMES}series-{letra_enc}-{p}.txt", tentativas=3, timeout=25)
-        if sub:
-            _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
+    print(f"Letras de séries carregadas ({len(letras_ok)}/27): {', '.join(letras_ok) if letras_ok else 'nenhuma'}")
 
     # Complementa com URL_DORAMAS caso esteja ativo na base
     raw_doramas = baixar_texto(URL_DORAMAS, tentativas=2, timeout=20)
