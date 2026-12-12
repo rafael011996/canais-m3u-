@@ -1,4 +1,1660 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 12/12/2026 às 08:10:05 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 97 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +1597 adicionado(s) | -48 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
++ [SÉRIE] #Amor
++ [SÉRIE] #blackAF
++ [SÉRIE] (Des)encanto
++ [SÉRIE] 011ZE: Nova Geração
++ [SÉRIE] 1 Contra Todos
++ [SÉRIE] 100 Code
++ [SÉRIE] 100 Coisas para Fazer Antes de Virar Zumbi
++ [SÉRIE] 100 Days Wild
++ [SÉRIE] 100 Dias de Mentiras
++ [SÉRIE] 100 Dias para Morar Começando do Zero
++ [SÉRIE] 100 Humanos
++ [SÉRIE] 100 Memórias
++ [SÉRIE] 100 Namoradas Que Te Amam Muuuuuito
++ [SÉRIE] 100% Lobo: A Lenda da Pedra da Lua
++ [SÉRIE] 100-man No Inochi No Ue Ni Ore Wa Tatteiru
++ [SÉRIE] 100-man no Inochi no Ue ni Ore wa Tatte Iru
++ [SÉRIE] 11.22.63
++ [SÉRIE] 12 12 12
++ [SÉRIE] 12 Monkeys
++ [SÉRIE] 12-sai.: Chiccha na Mune no Tokimeki
++ [SÉRIE] 13 Reasons Why
++ [SÉRIE] 1670
++ [SÉRIE] 18 Outra Vez
++ [SÉRIE] 1883
++ [SÉRIE] 1899
++ [SÉRIE] 19-2
++ [SÉRIE] 190: Inteligência Contra o Crime
++ [SÉRIE] 190: O Assassino Ligou
++ [SÉRIE] 1923
++ [SÉRIE] 1971: O Ano em Que a Música Mudou o Mundo
++ [SÉRIE] 1995: No Tempo dos Bad Boys
++ [SÉRIE] 2 Cachorros Bobos
++ [SÉRIE] 2 Garotas em Apuros
++ [SÉRIE] 20 Dakika
++ [SÉRIE] 2002: Uma História Marcante
++ [SÉRIE] 2020 - Japão Submerso
++ [SÉRIE] 20th Century Boy and Girl
++ [SÉRIE] 22 7
++ [SÉRIE] 220 Volts
++ [SÉRIE] 24 Horas
++ [SÉRIE] 24 Horas pra Redecorar
++ [SÉRIE] 24 em 24: O Último Chef de Pé
++ [SÉRIE] 25 Anos de Você
++ [SÉRIE] 28 Dias Assombrados
++ [SÉRIE] 3 Palavrinhas
++ [SÉRIE] 3 Tonelada$: Assalto ao Banco Central
++ [SÉRIE] 3 Toneladas Assalto ao Banco Central
++ [SÉRIE] 3%
++ [SÉRIE] 30 Moedas
++ [SÉRIE] 30 Segundos
++ [SÉRIE] 32 Horas - Seddülbahir 32 Saat
++ [SÉRIE] 365 Days To The Wedding
++ [SÉRIE] 365 Repita o Ano
++ [SÉRIE] 3D Kanojo: Real Girl
++ [SÉRIE] 3Hz
++ [SÉRIE] 3x Artico O Alerta do Gelo
++ [SÉRIE] 4 Contra o Apocalipse
++ [SÉRIE] 4 Elements The Water
++ [SÉRIE] 4 Minutes
++ [SÉRIE] 4 Mulheres e 1 Marido
++ [SÉRIE] 40m
++ [SÉRIE] 42 Dias de Escuridão
++ [SÉRIE] 44 Gatos
++ [SÉRIE] 4x4 Sob Medida
++ [SÉRIE] 50 Segundos: O Caso Fernando Báez Sosa
++ [SÉRIE] 50M
++ [SÉRIE] 56 Dias
++ [SÉRIE] 5x Comédia
++ [SÉRIE] 60 Dias Infiltrados na Prisão
++ [SÉRIE] 7 Seeds
++ [SÉRIE] 7Seeds
++ [SÉRIE] 8 Days
++ [SÉRIE] 8 Dias
++ [SÉRIE] 8 Regrinhas Básicas... para Namorar Minhas Filhas Adolescentes
++ [SÉRIE] 8 em Istambul
++ [SÉRIE] 8 em Istambul - Bir Baskadir
++ [SÉRIE] 86
++ [SÉRIE] 86 EIGHTY-SIX
++ [SÉRIE] 9-1-1
++ [SÉRIE] 9-1-1: Lone Star
++ [SÉRIE] 9-1-1: Nashville
++ [SÉRIE] 90 Dias Na Cama: Tô na Caça
++ [SÉRIE] 90 Dias Para Casar
++ [SÉRIE] 90 Dias Para Casar Reino Unido
++ [SÉRIE] 90 Dias Para Casar: A Última Chance
++ [SÉRIE] 90 Dias Para Casar: Seguindo Jorge e Anfisa
++ [SÉRIE] 90 Dias Para Ficar Milionário
++ [SÉRIE] 90 Dias na Cozinha
++ [SÉRIE] 90 Dias para Casar Antes dos 90 Dias
++ [SÉRIE] 90 Dias para Casar: Do Outro Lado
++ [SÉRIE] 90 Dias: De Volta Pra Pista
++ [SÉRIE] 90 Dias: Tô na Caça!
++ [SÉRIE] 90 Minutos
++ [SÉRIE] 900 Dias Sem Anabel
++ [SÉRIE] 911 Nashville
++ [SÉRIE] 9mm: São Paulo
++ [SÉRIE] Маэстро
++ [ANIME] (Des)encanto
++ [ANIME] 100 Coisas para Fazer Antes de Virar Zumbi
++ [ANIME] 100 Namoradas Que Te Amam Muuuuuito
++ [ANIME] 100-man No Inochi No Ue Ni Ore Wa Tatteiru
++ [ANIME] 12-sai.: Chiccha na Mune no Tokimeki
++ [ANIME] 2020 - Japão Submerso
++ [ANIME] 22 7
++ [ANIME] 365 Days To The Wedding
++ [ANIME] 3D Kanojo: Real Girl
++ [ANIME] 4 Contra o Apocalipse
++ [ANIME] 7 Seeds
++ [ANIME] 7O3X Fastest Finger First
++ [ANIME] 86 EIGHTY-SIX
++ [ANIME] A Casa Coruja
++ [ANIME] A Casa Mágica da Gabby
++ [ANIME] A Certain Magical Index
++ [ANIME] A Certain Scientific Accelerator
++ [ANIME] A Certain Scientific Railgun
++ [ANIME] A Chama de Recca
++ [ANIME] A Concierge Pokémon
++ [ANIME] A Condition Called Love
++ [ANIME] A Couple of Cuckoos
++ [ANIME] A Cozinha de Fermat
++ [ANIME] A Fúria de Bahamut
++ [ANIME] A Gentle Noble s Vacation Recommendation
++ [ANIME] A Ilha da Caveira
++ [ANIME] A Ilha das Sombras
++ [ANIME] A Journey Through Another World Raising Kids While Adventuring
++ [ANIME] A Ladeira Tingida de Rubro
++ [ANIME] A Lei de Ueki
++ [ANIME] A Lenda de Korra
++ [ANIME] A Lenda de Vox Machina
++ [ANIME] A Livid Lady's Guide to Getting Even: How I Crushed My Homeland with My Mighty Grimoires
++ [ANIME] A Luz do Futuro
++ [ANIME] A MELHOR FAMÍLIA FELIZ DOS EUA
++ [ANIME] A Mangakas Weirdly Wonderful Workplace
++ [ANIME] A Misanthrope Teaches a Class for Demi Humans
++ [ANIME] A Missão da Família Yozakura
++ [ANIME] A Ninja and an Assassin Under One Roof
++ [ANIME] A Pequena Sereia
++ [ANIME] A Place Further Than the Universe
++ [ANIME] A Promessa do Golfe
++ [ANIME] A Returners Magic Should Be Special
++ [ANIME] A Saga Wingfeather
++ [ANIME] A Sign of Affection
++ [ANIME] A Sombra do Batman
++ [ANIME] A Tia é Top
++ [ANIME] A Turma do Charlie Brown e Snoopy
++ [ANIME] A Veterana Pitica da Firma
++ [ANIME] A Vida de Dug
++ [ANIME] A Wild Last Boss Appeared
++ [ANIME] A Árvore Familiar dos Croods
++ [ANIME] AHO-GIRL
++ [ANIME] AI Girl
++ [ANIME] AKB0048
++ [ANIME] ATRI -My Dear Moments-
++ [ANIME] AYAKA
++ [ANIME] AZUR LANE
++ [ANIME] Abominável e a Cidade Escondida
++ [ANIME] Academia Unicórnio: Segredos Revelados
++ [ANIME] Acampamento Mágico
++ [ANIME] Ace Attorney
++ [ANIME] Acro Trip
++ [ANIME] Action Heroine Cheer Fruits
++ [ANIME] Adolepeixes
++ [ANIME] Afterschool Hanakokun
++ [ANIME] Agente P. Disfarçado
++ [ANIME] Agents of the Four Seasons Dance of Spring
++ [ANIME] Aggretsuko
++ [ANIME] Agora Exploro a Masmorra
++ [ANIME] Ai Yori Aoshi
++ [ANIME] Aika
++ [ANIME] Aikatsu!
++ [ANIME] Aishiteruze Baby
++ [ANIME] Ajin
++ [ANIME] Akagi
++ [ANIME] Akame ga Kill
++ [ANIME] Akane-banashi
++ [ANIME] Akanesasu Shoujo
++ [ANIME] Akibas Trip The Animation
++ [ANIME] Akikan
++ [ANIME] Akkun to Kanojo
++ [ANIME] Akudama Drive
++ [ANIME] Akuma kun
++ [ANIME] Akuyaku Reijou nanode Last Boss wo Kattemimashita
++ [ANIME] Alice or Alice: Siscon Niisan to Futago no Imouto
++ [ANIME] Alma chan Wants to Be a Family
++ [ANIME] Always a Catch
++ [ANIME] Alya Sometimes Hides Her Feelings in Russian
++ [ANIME] Amagami SS
++ [ANIME] Amagi Brilliant Park
++ [ANIME] American Dad!
++ [ANIME] Among Us
++ [ANIME] Amphibia
++ [ANIME] An Adventurer s Daily Grind at Age 29
++ [ANIME] An Archdemon's Dilemma: How to Love Your Elf Bride
++ [ANIME] An Observation Log of My Fiancee Who Calls Herself a Villainess
++ [ANIME] Angolmois: Genkou Kassenki
++ [ANIME] Anima Yell!
++ [ANIME] Animaniacs
++ [ANIME] Anitore! EX
++ [ANIME] Anne Shirley
++ [ANIME] Ano Natsu de Matteru
++ [ANIME] Anyway, I'm Falling in Love with You.
++ [ANIME] Ao no Orchestra
++ [ANIME] Ao-chan Can't Study!
++ [ANIME] Aoashi
++ [ANIME] Aoki Hagane no Arpeggio: Ars Nova
++ [ANIME] Apenas um Show / Regular Show
++ [ANIME] Apenas um Show: As Fitas Perdidas
++ [ANIME] Apocalypse Hotel
++ [ANIME] Aqua Teen: Esquadrão Força Total
++ [ANIME] Aquaman: Rei de Atlântida
++ [ANIME] Aquarion Evol
++ [ANIME] Arakawa Under the Bridge
++ [ANIME] Arata Kangatari
++ [ANIME] Arcana Famiglia
++ [ANIME] Arcane
++ [ANIME] Area no Kishi
++ [ANIME] Argento Soma
++ [ANIME] Aria The Animation
++ [ANIME] Arifureta Shokugyou de Sekai Saikyou
++ [ANIME] Ars no Kyojuu
++ [ANIME] As Aventuras de Jackie Chan
++ [ANIME] As Aventuras de Tom e Jerry
++ [ANIME] As Aventuras do Gato de Botas
++ [ANIME] As Crônicas de Usagi: O Coelho Samurai
++ [ANIME] As Irmãs Grimm
++ [ANIME] As Novas Aventuras de Jonny Quest
++ [ANIME] As Novas Aventuras do Batman
++ [ANIME] As Novas Aventuras do Ursinho Puff
++ [ANIME] As Terríveis Aventuras de Billy e Mandy
++ [ANIME] As Trigêmeas
++ [ANIME] As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World
++ [ANIME] Ascendance of a Bookworm
++ [ANIME] Ashita No Nadja
++ [ANIME] Asobi Asobase - workshop of fun -
++ [ANIME] Assassination Classroom
++ [ANIME] Assim Falava Kishibe Rohan
++ [ANIME] Asterix e Obelix: O Combate dos Chefes
++ [ANIME] Astro Note
++ [ANIME] Asura Cryin
++ [ANIME] Atelier Escha & Logy Alchemists Of The Dusk Sky
++ [ANIME] Atelier Ryza: Ever Darkness & the Secret Hideout The Animation
++ [ANIME] Atom: The Beginning
++ [ANIME] Avatar: Os Sete Refúgios
++ [ANIME] Ayakashi Triangle
++ [ANIME] AzurLane: Slow Ahead!
++ [ANIME] B Daman Crossfire
++ [ANIME] B Gata H Kei
++ [ANIME] B-PROJECT
++ [ANIME] BAKI-DOU: O Samurai Invencível
++ [ANIME] BASTARD!!
++ [ANIME] BBK/BRNK
++ [ANIME] BLACK TORCH
++ [ANIME] BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense.
++ [ANIME] BULLBUSTER
++ [ANIME] BULLET/BULLET
++ [ANIME] BURN THE WITCH
++ [ANIME] Babanba Banban Vampire
++ [ANIME] Baby Looney Tunes
++ [ANIME] Back Street Girls Gokudolls
++ [ANIME] BackFlip
++ [ANIME] Baki Hanma
++ [ANIME] Bakuman
++ [ANIME] Bakumatsu
++ [ANIME] Bakumatsu Kikansetsu Irohanihoheto
++ [ANIME] Bakuretsu Hunters
++ [ANIME] Bamboo Blade
++ [ANIME] BanG Dream!
++ [ANIME] BanG Dream! It's MyGO!!!!!
++ [ANIME] Banana Fish
++ [ANIME] Bananya
++ [ANIME] Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside
++ [ANIME] Barakamon
++ [ANIME] Barbie: Dreamhouse Adventures
++ [ANIME] Barbie: It Takes Two
++ [ANIME] Barbie: Life in the Dreamhouse
++ [ANIME] Batman do Futuro
++ [ANIME] Batman: A Série Animada
++ [ANIME] Batman: Cruzado Encapuzado
++ [ANIME] Batman: Os Bravos e Destemidos
++ [ANIME] Beast Tamer
++ [ANIME] Beatless
++ [ANIME] Beavis e Butt-Head
++ [ANIME] Beelzebub
++ [ANIME] Beheneko The Elf Girls Cat is Secretly an S Ranked Monster
++ [ANIME] Ben 10
++ [ANIME] Ben 10: Força Alienígena
++ [ANIME] Ben 10: Omniverse
++ [ANIME] Ben 10: Supremacia Alienígena
++ [ANIME] Ben-To
++ [ANIME] Bernard-jou Iwaku.
++ [ANIME] Berserk
++ [ANIME] Betrothed to My Sister's Ex
++ [ANIME] Between the Sky and Sea
++ [ANIME] Beyblade
++ [ANIME] Beyblade Burst
++ [ANIME] Beyblade X
++ [ANIME] Beyblade: Metal Fusion
++ [ANIME] Beyond the Boundary
++ [ANIME] Big Mouth
++ [ANIME] Bikini Warriors
++ [ANIME] Binbou Shimai Monogatari
++ [ANIME] Binbougami Ga!
++ [ANIME] Binchou-tan
++ [ANIME] Birdgirl
++ [ANIME] Black Blood Brothers
++ [ANIME] Black Butler
++ [ANIME] Black Cat
++ [ANIME] Black Dynamite
++ [ANIME] Black Rock Shooter: Amanhecer
++ [ANIME] Black Summoner
++ [ANIME] Blade of the Immortal
++ [ANIME] Blend S
++ [ANIME] Blood
++ [ANIME] Blood Blockade Battlefront
++ [ANIME] Blood Lad
++ [ANIME] Blue Archive The Animation
++ [ANIME] Blue Box
++ [ANIME] Blue Exorcist
++ [ANIME] Blue Gender
++ [ANIME] Blue Lock
++ [ANIME] Blue Miburo
++ [ANIME] Bluey
++ [ANIME] BoJack Horseman
++ [ANIME] Boa Noite Mundo
++ [ANIME] Bob Zoom
++ [ANIME] Bob's Burgers
++ [ANIME] Boku no Kokoro no Yabai Yatsu
++ [ANIME] Boku wa Tomodachi ga Sukunai
++ [ANIME] Bokura ga Ita
++ [ANIME] Bokutachi no Remake
++ [ANIME] Boogiepop wa Warawanai
++ [ANIME] Boondocks
++ [ANIME] Botan Kamiina Fully Blossoms When Drunk
++ [ANIME] Bounen No Xamdou
++ [ANIME] Brave 10
++ [ANIME] Bravos Guerreiros
++ [ANIME] Brickleberry
++ [ANIME] Brotherhood
++ [ANIME] Bucchigiri
++ [ANIME] Bucky
++ [ANIME] Bungo Stray Dogs
++ [ANIME] Bungo Stray Dogs WAN!
++ [ANIME] Buscando a Lua Cheia
++ [ANIME] Busou Renkin
++ [ANIME] Busou Shinki
++ [ANIME] Butlers X Battlers
++ [ANIME] Buzzer BeateR
++ [ANIME] Bye Bye, Earth
++ [ANIME] CITY THE ANIMATION
++ [ANIME] Campfire Cooking in Another World with My Absurd Skill
++ [ANIME] Can a Boy-Girl Friendship Survive?
++ [ANIME] Canaan
++ [ANIME] Cannon Busters
++ [ANIME] Capitão Fall
++ [ANIME] Capitão Planeta
++ [ANIME] Captain Tsubasa
++ [ANIME] Cardcaptor Sakura / Sakura Card Captors: Clear Card
++ [ANIME] Carmen Sandiego
++ [ANIME] Carnival Phantasm
++ [ANIME] Carol e o Fim do Mundo
++ [ANIME] Carros na Estrada
++ [ANIME] Casshern Sins
++ [ANIME] Castlevania
++ [ANIME] Cat's Eye
++ [ANIME] Cats Eye
++ [ANIME] Caverna do Dragão
++ [ANIME] Caçadores de Bugs
++ [ANIME] Caçadores de Trolls
++ [ANIME] Cestvs: The Roman Fighter
++ [ANIME] Chaika -The Coffin Princess-
++ [ANIME] Chainsmoker Cat
++ [ANIME] Champignon Witch
++ [ANIME] Chaos Dragon
++ [ANIME] Chaotic
++ [ANIME] Chapolin e Os Colorados
++ [ANIME] Charlotte
++ [ANIME] Chaves Em Desenho Animado
++ [ANIME] Cheating Craft
++ [ANIME] Chihayafuru
++ [ANIME] Chillin in Another World with Level 2 Super Cheat Powers
++ [ANIME] Chios School Road
++ [ANIME] Chitose Is in the Ramune Bottle
++ [ANIME] Chobits
++ [ANIME] Choujigen Game Neptune: The Animation
++ [ANIME] Chrno Crusade
++ [ANIME] Chronos Ruler
++ [ANIME] Cidade de Fantasmas
++ [ANIME] Clarêncio, O Otimista
++ [ANIME] Classic Stars
++ [ANIME] Classroom of the Elite
++ [ANIME] Claymore
++ [ANIME] Clevatess
++ [ANIME] Como Raeliana Foi Parar na Mansão do Duque
++ [ANIME] Conan O Menino do Futuro
++ [ANIME] Conception
++ [ANIME] Cop Craft
++ [ANIME] Coppelion
++ [ANIME] Coragem, o Cão Covarde
++ [ANIME] Cordélicos
++ [ANIME] Corrida Maluca
++ [ANIME] Cowboy Bebop
++ [ANIME] Crônicas de um Aristocrata em Outro Mundo
++ [ANIME] Cube x Cursed x Curious (C³)
++ [ANIME] Cultural Exchange with a Game Centre Girl
++ [ANIME] Cyberpunk: Mercenários
++ [ANIME] Círculo de Fogo: The Black
++ [ANIME] D4DJ
++ [ANIME] DAN DA DAN
++ [ANIME] DARLING in the FRANXX
++ [ANIME] DEMON LORD
++ [ANIME] DON'T TOY WITH ME, MISS NAGATORO
++ [ANIME] DOTA: Dragon's Blood
++ [ANIME] Dad is a Hero Mom is a Spirit Im a Reincarnator
++ [ANIME] Daemons do Reino das Sombras
++ [ANIME] Dahlia in Bloom Crafting a Fresh Start with Magical Tools
++ [ANIME] Daily Lives of High School Boys
++ [ANIME] DanMachi: É Errado Tentar Pegar Garotas em uma Masmorra?
++ [ANIME] Dance Dance Danseur
++ [ANIME] Dance with Devils
++ [ANIME] Danchigai
++ [ANIME] Dang!
++ [ANIME] Danny Phantom
++ [ANIME] Dara-san of the Reiwa Era
++ [ANIME] Dark Moon The Blood Altar
++ [ANIME] Darkwing Duck
++ [ANIME] Darwin's Game
++ [ANIME] Date A Live
++ [ANIME] Days with My Stepsister
++ [ANIME] De Caipira a Mestre Espadachim
++ [ANIME] Dead Account
++ [ANIME] Dead Mount Death Play
++ [ANIME] Dealing with Mikadono Sisters Is a Breeze
++ [ANIME] Deltora Quest
++ [ANIME] Delusional Monthly Magazine
++ [ANIME] Denki Gai no Honya san
++ [ANIME] Dente-de-Leão
++ [ANIME] Departamento de Conspirações
++ [ANIME] Depois da Chuva
++ [ANIME] Detective Conan
++ [ANIME] Detetive da Mesa de Jantar
++ [ANIME] Devil May Cry
++ [ANIME] Devil Survivor 2 The Animation
++ [ANIME] Diabolik Lovers
++ [ANIME] Diamond no Ace
++ [ANIME] Dies Irae
++ [ANIME] Digimon
++ [ANIME] Digimon Adventure
++ [ANIME] Digimon Adventure: 20 Shuunen Memorial Story
++ [ANIME] Digimon Beatbreak
++ [ANIME] Digimon Data Squad
++ [ANIME] Digimon Frontier
++ [ANIME] Digimon Tamers
++ [ANIME] Digimon Xros Wars
++ [ANIME] Dinastia de Jade
++ [ANIME] Dinoarmaduras
++ [ANIME] Dinossauro Rei
++ [ANIME] Disney Twisted Wonderland A Serie
++ [ANIME] Diário das Fadas
++ [ANIME] Diários de uma Apotecária
++ [ANIME] Do You Love Your Mom and Her TwoHit MultiTarget Attacks
++ [ANIME] Dog Days
++ [ANIME] Dogeza de Tanondemita
++ [ANIME] Dokidoki! Precure
++ [ANIME] Domestic Girlfriend
++ [ANIME] Donzelas Intankaveis
++ [ANIME] Dorei-ku The Animation
++ [ANIME] Dorohedoro
++ [ANIME] Dororo
++ [ANIME] Doug
++ [ANIME] Dr. Stone
++ [ANIME] Dragon Age: Absolvição
++ [ANIME] Dragon Drive
++ [ANIME] Dragon Striker
++ [ANIME] Dragon's Dogma
++ [ANIME] Dragonar Academy
++ [ANIME] Dragons of Wonderhatch
++ [ANIME] Dragões: A Série
++ [ANIME] Dragões: Os Nove Reinos
++ [ANIME] Draw This, Then Die!
++ [ANIME] Dreamland
++ [ANIME] Drug Store in Another World The Slow Life of a Cheat Pharmacist
++ [ANIME] Du, Dudu e Edu
++ [ANIME] Duck Dodgers
++ [ANIME] DuckTales: Os Caçadores de Aventuras
++ [ANIME] Duncanville
++ [ANIME] Dungeon Meshi
++ [ANIME] Durarara!!
++ [ANIME] EF - A Tale of Memories
++ [ANIME] Easygoing Territory Defense by the Optimistic Lord
++ [ANIME] Eden of the East
++ [ANIME] Ei Arnold!
++ [ANIME] Eikyuu Shounen: Eternal Boys
++ [ANIME] Elegant Yokai Apartment Life
++ [ANIME] Elena de Avalor
++ [ANIME] Endride
++ [ANIME] Ensemble Stars!
++ [ANIME] Entrelinhas Pontilhadas
++ [ANIME] Equipe de Resgate
++ [ANIME] Erementar Gerad
++ [ANIME] Eren the Southpaw
++ [ANIME] Espadas e Poder
++ [ANIME] Esquadrilha Parafuso
++ [ANIME] Esquadrão Suicida: Isekai
++ [ANIME] Esquadrão de Heróis
++ [ANIME] Eu S2 Arlo
++ [ANIME] Eu e Mickey
++ [ANIME] Even a Replica Can Fall in Love
++ [ANIME] Extreme Hearts
++ [ANIME] Eyeshield 21
++ [ANIME] F is for Family
++ [ANIME] FAIRY TAIL 100 YEARS QUEST
++ [ANIME] FARMAGIA
++ [ANIME] FLCL
++ [ANIME] FX Fighter Kurumi-chan
++ [ANIME] Fairfax
++ [ANIME] Fairy Gone
++ [ANIME] Fairy Tail
++ [ANIME] Fate/stay night
++ [ANIME] Fatekaleid liner Prisma Illya
++ [ANIME] Fera Sagrada
++ [ANIME] Fight League Gear Gadget Generators
++ [ANIME] Final Space
++ [ANIME] Fire Force
++ [ANIME] Firefly Wedding (2026)
++ [ANIME] Fist of the North Star: Hokuto no Ken
++ [ANIME] Flip Flappers
++ [ANIME] Flower and Asura
++ [ANIME] Fluffy Paradise
++ [ANIME] Flying Witch
++ [ANIME] Folha Mágica
++ [ANIME] For You in Full Blossom
++ [ANIME] Fora de Órbita
++ [ANIME] Força-Queer
++ [ANIME] Francesca
++ [ANIME] Frango Robô
++ [ANIME] Frankenstein Jr. e Os Impossíveis
++ [ANIME] Freakazoid: Alto Forte e Maluco
++ [ANIME] Free!
++ [ANIME] Frieren e a Jornada para o Além
++ [ANIME] From Bureaucrat to Villainess: Dad's Been Reincarnated!
++ [ANIME] From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage
++ [ANIME] From The New World
++ [ANIME] Fruits Basket
++ [ANIME] Fudêncio e Seus Amigos
++ [ANIME] Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!
++ [ANIME] Fumetsu no Anata e
++ [ANIME] Futakoi
++ [ANIME] Futurama
++ [ANIME] Fuuto Tantei
++ [ANIME] GARO: HONOO NO KOKUIN
++ [ANIME] GET JIRO
++ [ANIME] GHOST CONCERT Missing Songs
++ [ANIME] GJ-bu
++ [ANIME] GNOSIA
++ [ANIME] GRANBELM
++ [ANIME] GaReiZero
++ [ANIME] Gachiakuta
++ [ANIME] Gaikotsu Shotenin Honda san
++ [ANIME] Gakuen Basara: Samurai High School
++ [ANIME] Gakuen Handsome
++ [ANIME] Gakuen Utopia Manabi Straight!
++ [ANIME] Galilei Donna
++ [ANIME] Gals Cant Be Kind to Otaku
++ [ANIME] Gamera: O Renascimento
++ [ANIME] Gangsta.
++ [ANIME] Ganhar ou Perder
++ [ANIME] Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real
++ [ANIME] Gantz
++ [ANIME] Gargantia on the Verdurous Planet
++ [ANIME] Garota Mágica .Com
++ [ANIME] Garota da Lua e o Dinossauro Demônio
++ [ANIME] Gasaraki
++ [ANIME] Gatchaman Crowds
++ [ANIME] Genei wo Kakeru Taiyou
++ [ANIME] Genjitsu Shugi Yuusha no Oukoku Saikenki
++ [ANIME] Genshiken
++ [ANIME] Ghost Hound
++ [ANIME] Ghost in the Shell SAC
++ [ANIME] Ghost in the Shell: Stand Alone Complex
++ [ANIME] Gintama
++ [ANIME] Gintama Mr Ginpachis Zany Class
++ [ANIME] Girlfriend Girlfriend
++ [ANIME] Girlish Number
++ [ANIME] Girls Bravo
++ [ANIME] Girls und Panzer
++ [ANIME] Girly Air Force
++ [ANIME] Given
++ [ANIME] Glasslip
++ [ANIME] Gleipnir
++ [ANIME] Go For It, Nakamura-kun!!
++ [ANIME] Go! Go! Loser Ranger!
++ [ANIME] Goblin Slayer
++ [ANIME] God Eater
++ [ANIME] Gods Game We Play
++ [ANIME] Godzilla Singular Point
++ [ANIME] Gokushufudou: Tatsu Imortal
++ [ANIME] Golden Kamuy
++ [ANIME] Goodbye, Lara
++ [ANIME] Gosick
++ [ANIME] Granblue Fantasy The Animation
++ [ANIME] Gravity Falls: Um Verão de Mistérios
++ [ANIME] Gray
++ [ANIME] Great Pretender
++ [ANIME] Green Green
++ [ANIME] Grisaia Phantom Trigger
++ [ANIME] Grow Up Show
++ [ANIME] Gundam Build Fighters
++ [ANIME] Gungrave
++ [ANIME] Gurren Lagann
++ [ANIME] Gárgulas
++ [ANIME] HAIGAKURA
++ [ANIME] HAIKYU!!
++ [ANIME] HAKYU HOSHIN ENGI
++ [ANIME] HIGH CARD
++ [ANIME] HOTEL TASOKARE
++ [ANIME] Hachigatsu no Cinderella Nine
++ [ANIME] Hagure Yuusha no Aesthetica
++ [ANIME] Haiyore Nyaruko san
++ [ANIME] Hajime no Ippo
++ [ANIME] Hakenshimasu!
++ [ANIME] Hakkenden: Eight Dogs of the East
++ [ANIME] Hakumei to Mikochi
++ [ANIME] Hanabi-chan wa Okuregachi
++ [ANIME] Hanako kun e os Misterios do Colegio Kamome
++ [ANIME] Hanaori-san Still Wants to Fight in the Next Life
++ [ANIME] Hanbun no Tsuki ga Noboru Sora
++ [ANIME] Handa-kun
++ [ANIME] Hands off Sawaranaide Kotesashi kun
++ [ANIME] Harukana Receive
++ [ANIME] Hataraku Maou-sama!
++ [ANIME] Hatena☆Illusion
++ [ANIME] Hayate No Gotoku
++ [ANIME] He-Man e Os Defensores do Universo
++ [ANIME] He-Man e os Mestres do Universo
++ [ANIME] Headspace - Guia para Dormir Melhor
++ [ANIME] Heaven's Lost Property
++ [ANIME] Helck
++ [ANIME] Hell Girl
++ [ANIME] Hell's Paradise
++ [ANIME] Hellsing
++ [ANIME] Helluva Boss
++ [ANIME] Hero Mask
++ [ANIME] Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!
++ [ANIME] Hibike Euphonium
++ [ANIME] Hidan No Aria
++ [ANIME] High School DxD
++ [ANIME] High School of the Dead
++ [ANIME] High Score
++ [ANIME] Hiiro no Kakera
++ [ANIME] Hikaru no Go
++ [ANIME] Hikikomari Kyuuketsuki no Monmon
++ [ANIME] Himegoto
++ [ANIME] Histórias de Fantasmas
++ [ANIME] Hitorijime My Hero
++ [ANIME] Hokuto no Ken - Legends of the Dark King -
++ [ANIME] Homem-Aranha: A Nova Série Animada
++ [ANIME] Homem-Aranha: A Série Animada
++ [ANIME] Homem-Pipa: Já É!
++ [ANIME] Honey Lemon Soda
++ [ANIME] Hoops
++ [ANIME] Hora de Aventura com Fionna e Cake
++ [ANIME] Hora de Aventura: Terras Distantes
++ [ANIME] Hora do Recreio
++ [ANIME] Horimiya
++ [ANIME] Horimiya: Piece
++ [ANIME] Hotel Assombrado
++ [ANIME] Hotel Hazbin
++ [ANIME] Housing Complex C
++ [ANIME] How Not to Summon a Demon Lord
++ [ANIME] Hyouka
++ [ANIME] I Want to End This Love Game
++ [ANIME] I Want to Love You Till Your Dying Day
++ [ANIME] I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability
++ [ANIME] I'm Getting Married to a Girl I Hate in My Class
++ [ANIME] I'm Quitting Heroing
++ [ANIME] I'm the Evil Lord of an Intergalactic Empire!
++ [ANIME] I've Been Killing Slimes For 300 Years And Maxed Out My Level
++ [ANIME] INVENCÍVEL
++ [ANIME] IS: Infinite Stratos
++ [ANIME] IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas
++ [ANIME] Ice
++ [ANIME] Ichigo 100%
++ [ANIME] Ichigo Mashimaro
++ [ANIME] Idol Jihen
++ [ANIME] Idolls!
++ [ANIME] Idoly Pride
++ [ANIME] Ikoku Meiro no Croisée
++ [ANIME] In Another World With My Smartphone
++ [ANIME] In the Land of Leadale
++ [ANIME] Inari,Konkon,Koi Iroha.
++ [ANIME] Ingress The Animation
++ [ANIME] Innocent Venus
++ [ANIME] Inu to Hasami wa Tsukaiyou
++ [ANIME] Inu x Boku SS
++ [ANIME] InuYasha
++ [ANIME] Invasor Zim
++ [ANIME] Is the Order a Rabbit?
++ [ANIME] Isekai Cheat Magician
++ [ANIME] Isekai Kizoku ni Tensei suru
++ [ANIME] Isekai Nonbiri Nouka
++ [ANIME] Ishura
++ [ANIME] Isshuukan Friends.
++ [ANIME] Itazura na Kiss
++ [ANIME] Iwájú
++ [ANIME] Izetta: The Last Witch
++ [ANIME] Izumo: Takeki Tsurugi no Senki
++ [ANIME] I★Chu: Halfway Through the Idol
++ [ANIME] Jaadugar: A Witch in Mongolia
++ [ANIME] Jack of All Trades Party of None
++ [ANIME] Jake Long: O Dragão Ocidental
++ [ANIME] Jaku Chara Tomozaki kun
++ [ANIME] Jane
++ [ANIME] Jentry Chau contra O Submundo
++ [ANIME] Jingai-san no Yome
++ [ANIME] Jinki Extend
++ [ANIME] Jinrui wa Suitai Shimashita
++ [ANIME] Jinsei
++ [ANIME] JoJo's Bizarre Adventure
++ [ANIME] Johnny Bravo
++ [ANIME] Jormungand
++ [ANIME] Joshi Kausei
++ [ANIME] Joshikousei no Mudazukai
++ [ANIME] Joukamachi no Dandelion
++ [ANIME] Journal with Witch
++ [ANIME] Jovem Diaba
++ [ANIME] Junji Ito: Histórias Macabras do Japão
++ [ANIME] Junjo Romantica
++ [ANIME] Jurassic World: Acampamento Jurássico
++ [ANIME] Jurassic World: Teoria do Caos
++ [ANIME] Just Because!
++ [ANIME] Juuni Taisen
++ [ANIME] K-ON!
++ [ANIME] KAIJU GIRL CARAMELISE
++ [ANIME] KAMITSUBAKI CITY UNDER CONSTRUCTION
++ [ANIME] KILL BLUE
++ [ANIME] KING OF PRISM -Shiny Seven Stars-
++ [ANIME] KND: A Turma do Bairro
++ [ANIME] KOKKOKU
++ [ANIME] KONOSUBA -An Explosion on This Wonderful World!
++ [ANIME] KOWLOON GENERIC ROMANCE
++ [ANIME] Kageki Shojo!!
++ [ANIME] Kaiba
++ [ANIME] Kaibutsu Oujo
++ [ANIME] Kaiji
++ [ANIME] Kaiju No. 8
++ [ANIME] Kakegurui
++ [ANIME] Kakegurui Twin
++ [ANIME] Kakumeiki Valvrave
++ [ANIME] Kakushigoto
++ [ANIME] Kakushite Makina san
++ [ANIME] Kami Kuzu Idol
++ [ANIME] KamiErabi GOD.app
++ [ANIME] Kamisama Hajimemashita
++ [ANIME] Kamisama no Memochou
++ [ANIME] Kampfer
++ [ANIME] Kanojo Okarishimasu
++ [ANIME] Kanokon
++ [ANIME] Kanon
++ [ANIME] Karin
++ [ANIME] Karneval
++ [ANIME] Kashimashi: Girl Meets Girl
++ [ANIME] Kawaii dake ja Nai Shikimori-san
++ [ANIME] Kaze No Stigma
++ [ANIME] Keep Your Hands Off Eizouken
++ [ANIME] Keijo!!!!!!!!
++ [ANIME] Kelp: o Unicórnio-do-Mar
++ [ANIME] Kengan Ashura
++ [ANIME] Kenka Banchou Otome: Girl Beats Boys
++ [ANIME] Kid Cosmic
++ [ANIME] Kidou Senshi Gundam AGE
++ [ANIME] Kill Me Baby
++ [ANIME] Kill la Kill
++ [ANIME] Killing Bites
++ [ANIME] Kim Possible
++ [ANIME] Kimi Ga Aruji De Shitsuji Ga Ore De
++ [ANIME] Kimi wa Houkago Insomnia
++ [ANIME] KimiKiss Pure Rouge
++ [ANIME] Kingdom
++ [ANIME] Kino's Journey
++ [ANIME] Kipo e os Animonstros
++ [ANIME] Kiss Dum: Engage Planet
++ [ANIME] Kiss Him,Not Me
++ [ANIME] Kiss x Sis
++ [ANIME] Kobato.
++ [ANIME] Kodomo No Jikan
++ [ANIME] Koi Kaze
++ [ANIME] Koi To Uso
++ [ANIME] Koi wa Sekai Seifuku no Ato de
++ [ANIME] Kokoro Connect
++ [ANIME] Komi San Wa Comyushou Desu
++ [ANIME] Komori-san Wa Kotowarenai!
++ [ANIME] Kono Minikuku Mo Utsukushii Sekai
++ [ANIME] Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado
++ [ANIME] Kore wa Zombie Desu ka?
++ [ANIME] Kotaro Vai Morar Sozinho
++ [ANIME] Kotoura-san
++ [ANIME] Koukaku no Regios
++ [ANIME] Koutetsushin Jeeg
++ [ANIME] Krypto Salva o Dia!
++ [ANIME] Kujima Why Sing When You Can Warble
++ [ANIME] Kuma Miko
++ [ANIME] Kung Fu Panda: Lendas do Dragão Guerreiro
++ [ANIME] Kunoichi Tsubaki no Mune no Uchi
++ [ANIME] Kunon the Sorcerer Can See
++ [ANIME] Kure-nai
++ [ANIME] Kurokami the Animation
++ [ANIME] Kuroko's Basketball
++ [ANIME] Kyoshiro to Towa no Sora
++ [ANIME] Kyou Kara Maou!
++ [ANIME] Kyoukai no Rinne
++ [ANIME] Kyouryuu Shoujo Gauko
++ [ANIME] Kyousou Giga
++ [ANIME] LIAR GAME
++ [ANIME] LOVE♥LOVE?
++ [ANIME] Laid Back Camp
++ [ANIME] Lamune
++ [ANIME] Larva: Ilhados
++ [ANIME] Lazarus
++ [ANIME] Legend of Mana -The Teardrop Crystal-
++ [ANIME] Les Miserables
++ [ANIME] Let's Go Karaoke!
++ [ANIME] Level E
++ [ANIME] Leviata
++ [ANIME] Levius
++ [ANIME] Libra of Nil Admirari
++ [ANIME] Lilo e Stitch: A Série
++ [ANIME] Link Click
++ [ANIME] Little Busters!
++ [ANIME] Locker Diaries: Phineas And Ferb
++ [ANIME] Log Horizon
++ [ANIME] Long Riders
++ [ANIME] Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note
++ [ANIME] Lord of Mysteries
++ [ANIME] Lost Song
++ [ANIME] Lostorage Incited WIXOSS
++ [ANIME] Love All Play
++ [ANIME] Love Stage!!
++ [ANIME] Love To-LIE-Angle
++ [ANIME] Love Tyrant
++ [ANIME] Love Unseen Beneath the Clear Night Sky
++ [ANIME] Love,Chunibyo & Other Delusions!
++ [ANIME] Loveless
++ [ANIME] Lovely Complex
++ [ANIME] Luluzinha
++ [ANIME] Lupin III
++ [ANIME] Lupin the Third: The Woman Called Fujiko Mine
++ [ANIME] Lycoris Recoil
++ [ANIME] MAO
++ [ANIME] MARIA OLHA POR NOS
++ [ANIME] MARRIAGETOXIN
++ [ANIME] MASHLE: MAGIA E MÚSCULOS
++ [ANIME] MAYONAKA PUNCH
++ [ANIME] MF GHOST
++ [ANIME] MYSTERIA Friends
++ [ANIME] Maburaho
++ [ANIME] Machine-Doll wa Kizutsukanai
++ [ANIME] Made in Abyss
++ [ANIME] Maebashi Witches
++ [ANIME] Magi
++ [ANIME] Magi: As Aventuras de Sinbad
++ [ANIME] Magia Record Puella Magi Madoka Magica Side Story
++ [ANIME] Magic Kaito 1412
++ [ANIME] Magic Maker How to Make Magic in Another World
++ [ANIME] Magic-Kyun Renaissance
++ [ANIME] Magical Explorer
++ [ANIME] Magical Girl Lyrical Nanoha EXCEEDS Gun Blaze Vengeance
++ [ANIME] Magical Girl Ore
++ [ANIME] Magimoji Rurumo
++ [ANIME] Magos: Contos da Arcadia
++ [ANIME] Mahoromatic
++ [ANIME] Mahou Sensou
++ [ANIME] Mahou Shoujo Ikusei Keikaku
++ [ANIME] Mahou Shoujo Lyrical Nanoha
++ [ANIME] Mahou Shoujo ni Akogarete
++ [ANIME] Mahou no Shimai Lulutto Lilly
++ [ANIME] Mahoutsukai Reimeiki
++ [ANIME] Mai Otome
++ [ANIME] Major
++ [ANIME] Malevolent Spirits: Mononogatari
++ [ANIME] Manda-Chuva
++ [ANIME] Mangaka-san to Assistant-san to
++ [ANIME] Mangirl!
++ [ANIME] Manyu Scroll
++ [ANIME] Marmalade Boy
++ [ANIME] Marvel Anime: Wolverine
++ [ANIME] Marvel Disk Wars: The Avengers
++ [ANIME] Marvel Zumbis
++ [ANIME] Marvel's M.O.D.O.K.
++ [ANIME] Masamune-kun no Revenge
++ [ANIME] Masha e o Urso
++ [ANIME] Master Keaton
++ [ANIME] Matchbox Adventures
++ [ANIME] Mating Season
++ [ANIME] Mawaru Penguindrum
++ [ANIME] May I Ask for One Final Thing
++ [ANIME] Maya e os 3 Guerreiros
++ [ANIME] Mayoi Neko Overrun
++ [ANIME] Mayonaka no Occult Koumuin
++ [ANIME] Me Apaixonei pela Vila
++ [ANIME] Mebius Dust
++ [ANIME] Medabots
++ [ANIME] Medalist
++ [ANIME] Megalo Box
++ [ANIME] Meganebu!
++ [ANIME] Meikyuu Black Company
++ [ANIME] Mekakucity Actors
++ [ANIME] Merc StoriA: The Apathetic Boy and the Girl in a Bottle
++ [ANIME] Mestres do Universo: A Revolução
++ [ANIME] Mestres do Universo: Salvando Eternia
++ [ANIME] Metallic Rouge
++ [ANIME] Meu Casamento Feliz
++ [ANIME] Meu Trabalho no Café Yuri
++ [ANIME] Meu irmão, o Minotauro
++ [ANIME] Miami Guns
++ [ANIME] Mieruko-chan
++ [ANIME] Migi to Dali
++ [ANIME] Mikakunin De Shinkoukei
++ [ANIME] Minami-ke
++ [ANIME] Minha Amiga Nokotan é um Cervo
++ [ANIME] Minha Crush Esqueceu os Óculos
++ [ANIME] Minha História de Amor com Yamada-kun Nível 999
++ [ANIME] Minha Mana Apelona
++ [ANIME] Miraculous: As Aventuras de Ladybug
++ [ANIME] Miss KUROITSU from the Monster Development Department
++ [ANIME] Miss Kobayashis Dragon Maid
++ [ANIME] Miss Monochrome
++ [ANIME] Mistress Kanan is Devilishly Easy
++ [ANIME] Mistérios da Barbie
++ [ANIME] Mob Psycho 100
++ [ANIME] Mobile Suit Gundam GQuuuuuuX
++ [ANIME] Mobile Suit Gundam Unicorn RE:0096
++ [ANIME] Mobile Suit Gundam: The Origin
++ [ANIME] Mobile Suit Gundam: The Witch from Mercury
++ [ANIME] Momentary Lily
++ [ANIME] Monkey Wrench
++ [ANIME] Monogatari
++ [ANIME] Mononoke
++ [ANIME] Monster
++ [ANIME] Monster High
++ [ANIME] Monster Musume no Iru Nichijou
++ [ANIME] Monstros no Trabalho
++ [ANIME] More than a Married Couple, but Not Lovers
++ [ANIME] Moshidora
++ [ANIME] Mr. Bean: A Série Animada
++ [ANIME] Mr. Pickles
++ [ANIME] Mugen No Ryvius
++ [ANIME] Muhyo & Roji's Bureau of Supernatural Investigation
++ [ANIME] Murabito A ni Tensei Suru
++ [ANIME] Murai in Love
++ [ANIME] Musashino
++ [ANIME] Mushibugyo
++ [ANIME] Mushoku Tensei: Jobless Reincarnation
++ [ANIME] Mushoku no Eiyuu Betsu ni Skill Nanka Iranakatta n da ga
++ [ANIME] Mutante Rex
++ [ANIME] Muteking the Dancing Hero
++ [ANIME] Muv Luv Alternative Total Eclipse
++ [ANIME] My Awkward Senpai
++ [ANIME] My Dress-Up Darling
++ [ANIME] My Friends Little Sister Has It In for Me
++ [ANIME] My Gift Lvl 9999 Unlimited Gacha
++ [ANIME] My Hero Academia
++ [ANIME] My Hero Academia: Vigilantes
++ [ANIME] My Home Hero
++ [ANIME] My Little Pony: A Amizade é Mágica
++ [ANIME] My Love
++ [ANIME] My Ribdiculous Reincarnation
++ [ANIME] My Status as an Assassin Obviously Exceeds the Heros
++ [ANIME] My Teen Romantic Comedy SNAFU
++ [ANIME] My Wife Has No Emotion
++ [ANIME] NEEDY GIRL OVERDOSE
++ [ANIME] NIPPON SANGOKU: A Guerra das Três Nações
++ [ANIME] Nabari no Ou
++ [ANIME] Nana
++ [ANIME] Nanatsu no Taizai
++ [ANIME] Nani ka
++ [ANIME] Narue No Sekai
++ [ANIME] Natsu No Arashi
++ [ANIME] Natsuiro Kiseki
++ [ANIME] Natsuyuki Rendezvous
++ [ANIME] Nazotokine
++ [ANIME] Needless
++ [ANIME] Nekopara
++ [ANIME] Neon Genesis Evangelion
++ [ANIME] New PANTY & STOCKING with GARTERBELT
++ [ANIME] New Saga
++ [ANIME] NieR:Automata Ver1.1a
++ [ANIME] Night Head 2041
++ [ANIME] Nijuu Mensou No Musume
++ [ANIME] Nina the Starry Bride
++ [ANIME] Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World
++ [ANIME] Ninin ga Shinobuden
++ [ANIME] Ninja Kamui
++ [ANIME] Ninja Slayer From Animation
++ [ANIME] Ninja Vs Gokudo
++ [ANIME] Ninjago: Ascensão dos Dragões
++ [ANIME] Ninjago: Mestres do Spinjitzu
++ [ANIME] No Game, No Life
++ [ANIME] No.6
++ [ANIME] Nobunagun
++ [ANIME] Nodame Cantabile
++ [ANIME] Nogizaka Haruka No Himitsu
++ [ANIME] Non Non Biyori
++ [ANIME] Noragami
++ [ANIME] Nourin
++ [ANIME] Nukitashi the Animation
++ [ANIME] Nyaight of the Living Cat
++ [ANIME] Nyanko Days
++ [ANIME] Não Tem Dinheiro que Pague
++ [ANIME] Nível Secreto
++ [ANIME] O Berserker da Gula
++ [ANIME] O Chefinho: De Volta ao Berço
++ [ANIME] O Chefinho: De Volta aos Negócios
++ [ANIME] O Curioso Mundo de James
++ [ANIME] O Desconhecido Mundo Animal
++ [ANIME] O Futuro
++ [ANIME] O Incidente de Darwin
++ [ANIME] O Incrível Circo Digital / The Amazing Digital Circus
++ [ANIME] O Incrível Mundo de Gumball
++ [ANIME] O Livro de Amigos de Natsume
++ [ANIME] O Marinheiro Popeye
++ [ANIME] O Meu Pai é um Caçador de Recompensas!
++ [ANIME] O Mundo Maravilhosamente Estranho de Gumball
++ [ANIME] O Mundo Maravilhoso de Mickey Mouse
++ [ANIME] O Mundo [Sem Filtro] de Any Malu
++ [ANIME] O Mundo dos Centauros
++ [ANIME] O Pequeno Scooby-Doo
++ [ANIME] O Pequeno Urso
++ [ANIME] O Príncipe Dragão
++ [ANIME] O Sangue de Zeus
++ [ANIME] O Segundo Melhor Hospital da Galáxia
++ [ANIME] O Tio de Outro Mundo
++ [ANIME] O Vazio
++ [ANIME] O Verão em que Hikaru Morreu
++ [ANIME] ONI: A Lenda do Deus do Trovão
++ [ANIME] ONIMAI: I'm Now Your Sister!
++ [ANIME] ORESUKI: Are you the only one who loves me?
++ [ANIME] OS DOOMIES
++ [ANIME] OSHI NO KO
++ [ANIME] Ochikobore Fruit Tart
++ [ANIME] Oda Cinnamon Nobunaga
++ [ANIME] Odd Taxi
++ [ANIME] Oedo Fire Slayer The Legend of Phoenix
++ [ANIME] Oh Boy, Was I Wrong About Her
++ [ANIME] Oh Suddenly Egyptian God
++ [ANIME] Oi Tonbo
++ [ANIME] Ok, K.O.! Vamos Ser Heróis
++ [ANIME] Okusama wa Mahou Shoujo
++ [ANIME] Olhos de Wakanda
++ [ANIME] Omae wa Mada Gunma wo Shiranai
++ [ANIME] Omamori Himari
++ [ANIME] One Punch Man
++ [ANIME] Onee-chan ga Kita
++ [ANIME] Onegai Twins
++ [ANIME] Onigiri
++ [ANIME] Onimusha
++ [ANIME] Onmyo Kaiten Re Birth Verse
++ [ANIME] Onmyoji
++ [ANIME] Onyx Equinox
++ [ANIME] Ookami Shoujo to Kuro Ouji
++ [ANIME] Ookami-san to Shichinin no Nakama-tachi
++ [ANIME] Ookiku Furikabutte
++ [ANIME] Orange
++ [ANIME] Orbe Sobre os Movimentos da Terra
++ [ANIME] Oreimo
++ [ANIME] Orient
++ [ANIME] Os Apuros de Penélope Charmosa
++ [ANIME] Os Cavaleiros do Zodiaco
++ [ANIME] Os Cavaleiros do Zodiaco Alma de Ouro
++ [ANIME] Os Cavaleiros do Zodiaco Omega
++ [ANIME] Os Cavaleiros do Zodíaco: A Saga de Hades
++ [ANIME] Os Cavaleiros do Zodíaco: Saint Seiya
++ [ANIME] Os Cavaleiros do Zodíaco: The Lost Canvas
++ [ANIME] Os Flintstones
++ [ANIME] Os Jetsons
++ [ANIME] Os Jovens Titãs em Ação!
++ [ANIME] Os Oblongs
++ [ANIME] Os Padrinhos Mágicos
++ [ANIME] Os Pinguins de Madagascar
++ [ANIME] Os Reinos da Ruina
++ [ANIME] Os Sete Pecados Capitais
++ [ANIME] Os Sete Pecados Capitais - Nanatsu no Taizai
++ [ANIME] Os Simpsons
++ [ANIME] Os Super Patos
++ [ANIME] Os Vingadores: A Série
++ [ANIME] Os Vingadores: Os Super-Heróis Mais Poderosos da Terra
++ [ANIME] Oshiete! Galko-chan
++ [ANIME] Otona no Bouguya-san
++ [ANIME] Our Last Crusade or the Rise of a New World
++ [ANIME] Ouran High School Host Club
++ [ANIME] Ousama Ranking
++ [ANIME] Ousama Ranking: Yuuki no Takarabako
++ [ANIME] Overgeared
++ [ANIME] Overlord
++ [ANIME] PERSONA -trinity soul-
++ [ANIME] PLUTO
++ [ANIME] PSYREN
++ [ANIME] Pandora Hearts
++ [ANIME] Pandora In The Crimson Shell
++ [ANIME] Papa no Iukoto wo Kikinasai!
++ [ANIME] Paradise Kiss
++ [ANIME] Paradise Police
++ [ANIME] Paradox Live THE ANIMATION
++ [ANIME] Parasyte -the maxim-
++ [ANIME] Parede de Gelo
++ [ANIME] Pass the Monster Meat Milady
++ [ANIME] Patrulha Canina
++ [ANIME] Paw & Palaces
++ [ANIME] Peach Girl
++ [ANIME] Peixonauta
++ [ANIME] Pelo Prisma do Amor
++ [ANIME] Perninha em Obras
++ [ANIME] Petals of Reincarnation
++ [ANIME] Petit
++ [ANIME] Phantasy Star Online 2: Episode Oracle
++ [ANIME] Phantom in the Twilight
++ [ANIME] Phantom: Requiem for the Phantom
++ [ANIME] Phi Brain: Kami no Puzzle
++ [ANIME] Phineas e Ferb
++ [ANIME] Piano
++ [ANIME] Ping Pong: The Animation
++ [ANIME] Pingu
++ [ANIME] Pinky e o Cérebro
++ [ANIME] Planet With
++ [ANIME] Planeta dos Abutres
++ [ANIME] Planetes
++ [ANIME] Platinum End
++ [ANIME] Play It Cool,Guys
++ [ANIME] Please Excuse My Younger Brothers
++ [ANIME] Plus sized Misadventures in Love
++ [ANIME] Pokemon
++ [ANIME] Pon no Michi
++ [ANIME] Possibly the Greatest Alchemist of All Time
++ [ANIME] Presidente Curtis
++ [ANIME] Primal
++ [ANIME] Primavera Azul
++ [ANIME] Prince of Stride: Alternative
++ [ANIME] Princess Lover!
++ [ANIME] Princess Principal
++ [ANIME] Prison School
++ [ANIME] Problem Children are Coming from Another World,aren't they?
++ [ANIME] Project Scard Praeter no Kizu
++ [ANIME] Promise of Wizard
++ [ANIME] Pseudo Harem
++ [ANIME] Psycho-Pass
++ [ANIME] Puella Magi Madoka Magica
++ [ANIME] Pupa
++ [ANIME] Puraore! Pride of Orange
++ [ANIME] Que Chegue a Você: Kimi ni Todoke
++ [ANIME] Que Legal, Scooby-Doo!
++ [ANIME] Queen's Blade
++ [ANIME] R-15
++ [ANIME] RDG: Red Data Girl
++ [ANIME] RILAKKUMA
++ [ANIME] ROLL OVER AND DIE I Will Fight for an Ordinary Life with My Love and Cursed Sword
++ [ANIME] RWBY: Ice Queendom
++ [ANIME] Ragna Crimson
++ [ANIME] Ragnarok
++ [ANIME] Rainbow: Nisha Rokubou No Shichinin
++ [ANIME] Ramen Akaneko
++ [ANIME] Ranma ½
++ [ANIME] Ranma1/2
++ [ANIME] Rave Master
++ [ANIME] Re Monster
++ [ANIME] Re:CREATORS
++ [ANIME] Re:ZERO -Starting Life in Another World-
++ [ANIME] ReBoot
++ [ANIME] Reborn
++ [ANIME] Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!
++ [ANIME] Recommendations from Mr. Iwamoto
++ [ANIME] Record of Grancrest War
++ [ANIME] Record of Ragnarok
++ [ANIME] Recovery of an MMO Junkie
++ [ANIME] Recursos Humanos
++ [ANIME] Red River
++ [ANIME] Rei Demônio Daimao
++ [ANIME] Rei Lobo
++ [ANIME] Reincarnated as a Dragon Hatchling
++ [ANIME] Release the Spyce
++ [ANIME] Renai Flops
++ [ANIME] Resident Evil: No Escuro Absoluto
++ [ANIME] Restaurant to Another World
++ [ANIME] Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School
++ [ANIME] Rick e Morty/Rick and Morty
++ [ANIME] Ridley Jones: A Guardiã do Museu
++ [ANIME] Ririsa, Uma Garota em 2.5D
++ [ANIME] Rizelmine
++ [ANIME] Ro-Kyu-Bu!
++ [ANIME] RobiHachi
++ [ANIME] RoboGobo
++ [ANIME] Robotics;Notes
++ [ANIME] Romantic Killer
++ [ANIME] Romelia War Chronicle
++ [ANIME] Ron Kamonohashi's Forbidden Deductions
++ [ANIME] Room Camp
++ [ANIME] Rooster Fighter
++ [ANIME] Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu
++ [ANIME] Rozen Maiden
++ [ANIME] Rugrats: Os Anjinhos
++ [ANIME] Rumble Garanndoll
++ [ANIME] Ruri Rocks
++ [ANIME] Rurouni Kenshin
++ [ANIME] SAKAMOTO DAYS
++ [ANIME] SAND LAND A SERIE
++ [ANIME] SANDA
++ [ANIME] SHIBOYUGI: Jogos Mortais para Colocar Comida na Mesa
++ [ANIME] SHIMONETA A Boring World Where the Concept of Dirty Jokes Doesnt Exist
++ [ANIME] SHOSHIMIN: How to Become Ordinary
++ [ANIME] SHY
++ [ANIME] SI VIS The Sound of Heroes
++ [ANIME] SK8 the Infinity
++ [ANIME] SNOWBALL EARTH
++ [ANIME] SPRIGGAN
++ [ANIME] SWORDGAI: The Animation
++ [ANIME] Saber Marionette J
++ [ANIME] Sabiiro no Armor Reimei
++ [ANIME] Sabikui Bisco
++ [ANIME] Sacred Seven
++ [ANIME] Saga of Tanya the Evil
++ [ANIME] Saihate no Paladin
++ [ANIME] Saiki Kusuo no Psi-nan: Reativado
++ [ANIME] Saikyou Onmyouji no Isekai Tenseiki
++ [ANIME] Sailor Moon
++ [ANIME] Sakugan
++ [ANIME] Sakuna: Of Rice and Ruin
++ [ANIME] Sakura Quest
++ [ANIME] Sakura Trick
++ [ANIME] Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru
++ [ANIME] Sala de Aula dos Heróis
++ [ANIME] Salaryman’s Club
++ [ANIME] Samurai 7
++ [ANIME] Samurai Girls
++ [ANIME] Samurai Warriors
++ [ANIME] Samurai X
++ [ANIME] Samurai de Olhos Azuis
++ [ANIME] Sankarea
++ [ANIME] Sarazanmai
++ [ANIME] Sasaki and Miyano
++ [ANIME] Sasaki and Peeps
++ [ANIME] Sasameki Koto
++ [ANIME] Sasayaku You ni Koi wo Utau
++ [ANIME] School Days
++ [ANIME] Science Fell in Love, So I Tried to Prove it
++ [ANIME] Scooby-Doo e Scooby-Loo
++ [ANIME] Scooby-Doo, Cadê Você?
++ [ANIME] Scooped Up by an S-Rank Adventurer!
++ [ANIME] Scott Pilgrim A Serie
++ [ANIME] Scrapped Princess
++ [ANIME] Scum of the Brave
++ [ANIME] Secrets of the Silent Witch
++ [ANIME] See You Tomorrow at the Food Court
++ [ANIME] Seijo no Maryoku wa Bannou Desu
++ [ANIME] Seikon no Qwaser
++ [ANIME] Seiren
++ [ANIME] Sekai de Ichiban Tsuyoku Naritai!
++ [ANIME] Sekaiichi Hatsukoi
++ [ANIME] Sekirei
++ [ANIME] Selection Project
++ [ANIME] Sem Asas Para Voar
++ [ANIME] Sem Saída
++ [ANIME] Sengoku Basara
++ [ANIME] Sengoku Otome: Momoiro Paradox
++ [ANIME] Sengoku Youko
++ [ANIME] Senjou no Valkyria
++ [ANIME] Senjuushi
++ [ANIME] Senki Zesshou Symphogear
++ [ANIME] Senryuu Shoujo
++ [ANIME] Sentenced to Be a Hero
++ [ANIME] Servant x Service
++ [ANIME] Seto no Hanayome
++ [ANIME] Seu Amigão da Vizinhança: Homem-Aranha
++ [ANIME] Shadows House
++ [ANIME] Shadowverse Flame
++ [ANIME] Shakugan No Shana
++ [ANIME] Shaman King
++ [ANIME] Shaman King Flowers
++ [ANIME] Shangri-La Frontier
++ [ANIME] Shark Academy - Canções para crianças
++ [ANIME] She Professed Herself Pupil of the Wise Man
++ [ANIME] She-Ra e as Princesas do Poder
++ [ANIME] Shigurui
++ [ANIME] Shikkakumon no Saikyou Kenja
++ [ANIME] Shin Ikki Tousen
++ [ANIME] Shin Sakura Taisen the Animation
++ [ANIME] Shine Post
++ [ANIME] Shining Tears X Wind
++ [ANIME] Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei
++ [ANIME] Shinkon Gattai Godannar
++ [ANIME] Shinmai Renkinjutsushi no Tenpo Keiei
++ [ANIME] Shinobi no Ittoki
++ [ANIME] Shinrei Tantei Yakumo
++ [ANIME] Shoujo Kakumei Utena
++ [ANIME] Shoujo-tachi wa Kouya wo Mezasu
++ [ANIME] Shoukoku no Altair
++ [ANIME] Shoumetsu Toshi
++ [ANIME] Shounen Maid
++ [ANIME] Show By Rock
++ [ANIME] Shuffle!
++ [ANIME] Shurato
++ [ANIME] Silver Spoon
++ [ANIME] Skeleton Knight in Another World
++ [ANIME] Sket Dance
++ [ANIME] Skip Beat
++ [ANIME] Skip and Loafer
++ [ANIME] Slam Dunk
++ [ANIME] Slayers
++ [ANIME] Smile Precure
++ [ANIME] Smoking Behind the Supermarket with You
++ [ANIME] Snack Basue
++ [ANIME] Snoopy e Sua Turma
++ [ANIME] Snow White with the Red Hair
++ [ANIME] So Ra No Wo To
++ [ANIME] Sociedade da Virtude: A Série
++ [ANIME] Solar Opposites
++ [ANIME] Solo Camping for Two
++ [ANIME] Sonic Boom
++ [ANIME] Sonic Prime
++ [ANIME] Sonic X
++ [ANIME] Sora no Method
++ [ANIME] Soredemo Machi Wa Mawatteiru
++ [ANIME] Soul Eater
++ [ANIME] Soul Eater Not!
++ [ANIME] Soushin Shoujo Matoi
++ [ANIME] South Park
++ [ANIME] Space Dandy
++ [ANIME] Special A
++ [ANIME] Speed Grapher
++ [ANIME] Spiral Suiri No Kizuna
++ [ANIME] Spirit - Cavalgando Livre
++ [ANIME] Squid Girl
++ [ANIME] Sr. Crocodilo
++ [ANIME] Stand My Heroes Piece of Truth
++ [ANIME] Star Driver: Kagayaki No Takuto
++ [ANIME] Star Trek: Prodigy
++ [ANIME] Star Wars: A Resistência
++ [ANIME] Star Wars: Aventuras dos Jovens Jedi
++ [ANIME] Star Wars: Ewoks
++ [ANIME] Star Wars: Histórias do Submundo
++ [ANIME] Star Wars: Histórias dos Jedi
++ [ANIME] Star Wars: Maul - Lorde das Sombras
++ [ANIME] Star Wars: Rebels
++ [ANIME] Star Wars: The Bad Batch
++ [ANIME] Star Wars: Visions
++ [ANIME] Star Wars: Visions Apresenta — A Nona Jedi
++ [ANIME] Star vs. As Forças do Mal
++ [ANIME] Steel Angel Kurumi
++ [ANIME] Steins;Gate
++ [ANIME] Stranger Things: Histórias de 85
++ [ANIME] Street Fighter II Victory
++ [ANIME] Strike the Blood
++ [ANIME] StuGo: Acampamento de Verão
++ [ANIME] Sugar Apple Fairy Tale
++ [ANIME] Sugar Sugar Rune
++ [ANIME] Sumomomo Momomo: Chijou Saikyou no Yome
++ [ANIME] Super Amigos
++ [ANIME] Super Campeoes Road To
++ [ANIME] Super Choque
++ [ANIME] Super Crooks
++ [ANIME] Super Lovers
++ [ANIME] Super Onze: Ares no Tenbin
++ [ANIME] Supergatinhos
++ [ANIME] Superstar
++ [ANIME] Suzuka
++ [ANIME] Sword Art Online
++ [ANIME] TENGOKU-DAIMAKYO: ILUSÃO CELESTIAL
++ [ANIME] THE GHOST IN THE SHELL
++ [ANIME] THE NEW GATE
++ [ANIME] THE iDOLM@STER SHINY COLORS
++ [ANIME] TONIKAWA: Over The Moon For You
++ [ANIME] TSUKIMICHI Moonlit Fantasy
++ [ANIME] Tada-kun Wa Koi Wo Shinai
++ [ANIME] Tadaima,Okaeri
++ [ANIME] Takopi's Original Sin
++ [ANIME] Takt Op. Destiny
++ [ANIME] Takunomi
++ [ANIME] Tales of Wedding Rings
++ [ANIME] Talking Tom and Friends
++ [ANIME] Tamako Market
++ [ANIME] Tamon's B-Side
++ [ANIME] Tari Tari
++ [ANIME] Tasogare Otome x Amnesia
++ [ANIME] Tatsuki Fujimoto 17-26
++ [ANIME] Tearmoon Empire
++ [ANIME] Teenage Euthanasia
++ [ANIME] Tegami Bachi
++ [ANIME] TenPuru
++ [ANIME] Tenchi Muyo!
++ [ANIME] Tenchi Muyo! War on Geminar
++ [ANIME] Tensai Ouji no Akaji Kokka Saisei Jutsu
++ [ANIME] Tensei Shitara Slime Datta Ken
++ [ANIME] Teogonia
++ [ANIME] That Time I Got Reincarnated as a Slime
++ [ANIME] The Ancient Magus' Bride
++ [ANIME] The Beginning After the End
++ [ANIME] The Betrayal Knows My Name (Uragiri wa Boku no Namae wo Shitteiru)
++ [ANIME] The Boys Apresenta: Diabólicos
++ [ANIME] The Brilliant Healer's New Life in the Shadows
++ [ANIME] The Cat and the Dragon
++ [ANIME] The Cleveland Show
++ [ANIME] The Daily Life of a Part Time Torturer
++ [ANIME] The Drops of God
++ [ANIME] The Duke of Death and His Maid
++ [ANIME] The Elusive Samurai
++ [ANIME] The Eminence in Shadow
++ [ANIME] The Exiled Heavy Knight Knows How to Game the System
++ [ANIME] The Fable
++ [ANIME] The File of Young Kindaichi Returns
++ [ANIME] The Fire
++ [ANIME] The Food Diary of Miss Maid
++ [ANIME] The Gene of AI
++ [ANIME] The God of High School
++ [ANIME] The Gorilla God's Go-To Girl
++ [ANIME] The Great North
++ [ANIME] The Helpful Fox Senko-san
++ [ANIME] The Hidden Dungeon Only I Can Enter
++ [ANIME] The Iceblade Sorcerer Shall Rule the World
++ [ANIME] The Insipid Prince's Furtive Grab for the Throne
++ [ANIME] The Irregular at Magic High School
++ [ANIME] The Klutzy Class Monitor and the Girl with the Short Skirt
++ [ANIME] The Liberator
++ [ANIME] The Loud House
++ [ANIME] The Master of Ragnarok & Blesser of Einherjar
++ [ANIME] The Midnight Gospel
++ [ANIME] The Mighty Nein
++ [ANIME] The Misfit of Demon King Academy
++ [ANIME] The Morose Mononokean
++ [ANIME] The Oblivious Saint Can't Contain Her Power
++ [ANIME] The Promised Neverland
++ [ANIME] The Rising of the Shield Hero
++ [ANIME] The Sacred Blacksmith
++ [ANIME] The Shiunji Family Children
++ [ANIME] The Shy Hero and the Assassin Princesses
++ [ANIME] The Silver Guardian
++ [ANIME] The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser
++ [ANIME] The Strongest Magician in the Demon Lord's Army Was a Human
++ [ANIME] The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-
++ [ANIME] The Unaware Atelier Meister
++ [ANIME] The Unwanted Undead Adventurer
++ [ANIME] The Vermilion Mask
++ [ANIME] The Villager of Level 999
++ [ANIME] The Villainess Is Adored by the Prince of the Neighbor Kingdom
++ [ANIME] The Water Magician
++ [ANIME] The Weakest Tamer Began a Journey to Pick Up Trash
++ [ANIME] The World Ends With You The Animation
++ [ANIME] The World's Strongest Witch
++ [ANIME] The Wrong Way to Use Healing Magic
++ [ANIME] Thermae Romae Novae
++ [ANIME] Though I Am an Inept Villainess
++ [ANIME] Thunder 3
++ [ANIME] ThunderCats
++ [ANIME] Tico e Teco: Defensores da Lei
++ [ANIME] Tico e Teco: Vida no Parque
++ [ANIME] Time Patrol Bon
++ [ANIME] Timão e Pumba
++ [ANIME] Tis Time for Torture Princess
++ [ANIME] Titã Simbiônico
++ [ANIME] Todo Mundo Ainda Odeia o Chris
++ [ANIME] Tohai Ura Rate Mahjong Tohai Roku
++ [ANIME] Tojima Wants to Be a Kamen Rider
++ [ANIME] Tokko
++ [ANIME] Tokyo Ghoul
++ [ANIME] Tokyo Magnitude 8.0
++ [ANIME] Tokyo Majin Gakuen Kenpucho: Tou
++ [ANIME] Tokyo Override
++ [ANIME] Tokyo Ravens
++ [ANIME] Tokyo Revengers
++ [ANIME] Tokyo Underground
++ [ANIME] Tomb Raider King
++ [ANIME] Tomo-chan Is a Girl!
++ [ANIME] Tomodachi Game
++ [ANIME] Tonagura
++ [ANIME] Tonari no Kyuuketsuki-san
++ [ANIME] Toriko
++ [ANIME] Tougen Anki
++ [ANIME] Tower of God
++ [ANIME] Trailer Park Boys: A Série Animada
++ [ANIME] Train to the End of the World
++ [ANIME] Transformers: War for Cybertron: O Cerco
++ [ANIME] Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs
++ [ANIME] Trickster
++ [ANIME] Trigun
++ [ANIME] Trigun Stampede
++ [ANIME] True Tears
++ [ANIME] Três Espiãs Demais!
++ [ANIME] Tsugumomo
++ [ANIME] Tsukigakirei
++ [ANIME] Tsukumogami Kashimasu
++ [ANIME] Tsuredure Children
++ [ANIME] Tsurune
++ [ANIME] Tubacão
++ [ANIME] Turma da Mônica
++ [ANIME] Turma da Mônica Jovem
++ [ANIME] Twilight Out of Focus
++ [ANIME] Twin Star Exorcists
++ [ANIME] Tying the Knot with an Amagami Sister
++ [ANIME] UFO Princess Valkyrie
++ [ANIME] UNDER NINJA
++ [ANIME] Uchi no Maid ga Uzasugiru!
++ [ANIME] Uchi no Shishou wa Shippo ga Nai
++ [ANIME] Udon no Kuni no Kiniro Kemari
++ [ANIME] Ueno san wa Bukiyou
++ [ANIME] Ultimate Homem-Aranha
++ [ANIME] Ultraman
++ [ANIME] Ulysses: Jeanne d'Arc and the Alchemist Knight
++ [ANIME] Um Conto Sombrio dos Grimm
++ [ANIME] Uma Estrela Mais Radiante Que o Sol
++ [ANIME] Uma Família da Pesada
++ [ANIME] Uma Vizinha de Outro Mundo
++ [ANIME] Umamusume: Cinderella Gray
++ [ANIME] Uncle's Obsession with Cute Things
++ [ANIME] Undead Girl Murder Farce
++ [ANIME] Undead Unluck
++ [ANIME] Undone
++ [ANIME] Unicorn: Warriors Eternal
++ [ANIME] Unnamed Memory
++ [ANIME] Urara Meirochou
++ [ANIME] Ursos Sem Curso
++ [ANIME] Usagi Drop
++ [ANIME] Ushinawareta Mirai Wo Motomete
++ [ANIME] Utawarerumono
++ [ANIME] Uzaki-chan wa Asobitai!
++ [ANIME] VINLAND SAGA
++ [ANIME] Vampire Dormitory
++ [ANIME] Vampire Knight
++ [ANIME] Vampire Princess Miyu
++ [ANIME] Vanitas no Carte
++ [ANIME] Vatican Kiseki Chousakan
++ [ANIME] Velozes e Furiosos: Espiões do Asfalto
++ [ANIME] Vertex Force
++ [ANIME] Viewtiful Joe
++ [ANIME] Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord
++ [ANIME] Violet Evergarden
++ [ANIME] Viral Hit
++ [ANIME] Vivy: Fluorite Eye’s Song
++ [ANIME] W: Wish
++ [ANIME] WANDANCE
++ [ANIME] WIND BREAKER
++ [ANIME] WITCH WATCH
++ [ANIME] WONDER EGG PRIORITY
++ [ANIME] Wakfu
++ [ANIME] Wangan Midnight
++ [ANIME] Wedding Peach
++ [ANIME] Welcome to Demon School! Iruma-kun
++ [ANIME] Welcome to the Outcast's Restaurant!
++ [ANIME] What If...?
++ [ANIME] White Album
++ [ANIME] Why the hell are you here,Teacher!?
++ [ANIME] Wistoria Wand and Sword
++ [ANIME] Witch Hat Atelier
++ [ANIME] Witch Hunter Robin
++ [ANIME] With You Our Love Will Make It Through
++ [ANIME] With You and the Rain
++ [ANIME] Wizard Barristers: Benmashi Cecil
++ [ANIME] Wylde Pak
++ [ANIME] X-Men
++ [ANIME] X-Men '97
++ [ANIME] X-Men: Evolution
++ [ANIME] YAIBA: Samurai Legend
++ [ANIME] YOUR FORMA
++ [ANIME] Yagate Kimi Ni Naru
++ [ANIME] Yakitori: Soldados do Desastre
++ [ANIME] Yami To Boushi To Hon No Tabibito
++ [ANIME] Yami no Matsuei
++ [ANIME] Yamishibai Japanese Ghost Stories
++ [ANIME] Yashahime Princess Half Demon
++ [ANIME] Yasuke
++ [ANIME] Yatogame-chan Kansatsu Nikki
++ [ANIME] Yin Yang Yo!
++ [ANIME] Yo Kai Watch
++ [ANIME] Yoroi Shinden Samurai Troopers
++ [ANIME] Yoru no Kurage wa Oyogenai
++ [ANIME] You and I Are Polar Opposites
++ [ANIME] You are Ms Servant
++ [ANIME] Young Ladies Don't Play Fighting Games
++ [ANIME] Yu Yu Hakusho
++ [ANIME] Yu-Gi-Oh!
++ [ANIME] Yu-Gi-Oh! Sevens
++ [ANIME] Yugo The Negotiator
++ [ANIME] Yumekui Merry
++ [ANIME] Yurikuma Arashi
++ [ANIME] YuruYuri
++ [ANIME] Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita
++ [ANIME] ZENSHU
++ [ANIME] Zankyou no Terror
++ [ANIME] Zatch Bell!
++ [ANIME] Zenki
++ [ANIME] Zero kara Hajimeru Mahou no Sho
++ [ANIME] Zero no Tsukaima
++ [ANIME] Zig e Sharko
++ [ANIME] Zootopia+
++ [ANIME] elDLIVE
++ [ANIME] exception
++ [ANIME] mar
++ [ANIME] mono
++ [ANIME] xxxHOLiC
++ [ANIME] Übel Blatt
++ [ANIME] Ōoku: Por Dentro do Castelo
++ [ANIME] 百日成王
+
+REMOVIDOS:
+- [SÉRIE] A Casa do Dragão
+- [SÉRIE] A Hora do Diabo
+- [SÉRIE] A Imperatriz Se Casou Novamente
+- [SÉRIE] A Lei de Alicia
+- [SÉRIE] A Madrasta
+- [SÉRIE] A Nobreza do Amor
+- [SÉRIE] Aprendendo a Lição
+- [SÉRIE] Bad Monkey
+- [SÉRIE] CIA
+- [SÉRIE] Cabo do Medo
+- [SÉRIE] Campus Drivers
+- [SÉRIE] Coração Acelerado
+- [SÉRIE] Dexter: Ressurreição
+- [SÉRIE] Diários de uma Apotecária
+- [SÉRIE] Firefly Wedding (2026)
+- [SÉRIE] Fool Night
+- [SÉRIE] I Want to Love You Till Your Dying Day
+- [SÉRIE] JoJo's Bizarre Adventure
+- [SÉRIE] Lanternas
+- [SÉRIE] Marshals: Uma História de Yellowstone
+- [SÉRIE] Maxton Hall - O mundo entre nós
+- [SÉRIE] O Cavaleiro dos Sete Reinos
+- [SÉRIE] O Corpo
+- [SÉRIE] O Segredo de Widow's Bay
+- [SÉRIE] Off Campus: Amores Improváveis
+- [SÉRIE] Only Murders in the Building
+- [SÉRIE] Origem
+- [SÉRIE] Os Simpsons
+- [SÉRIE] Overgeared
+- [SÉRIE] Parede de Gelo
+- [SÉRIE] Pelo Prisma do Amor
+- [SÉRIE] Percy Jackson e os Olimpianos
+- [SÉRIE] Pride and Prejudice
+- [SÉRIE] Quem Ama Cuida
+- [SÉRIE] Rancho Dutton
+- [SÉRIE] Scrubs
+- [SÉRIE] Signal
+- [SÉRIE] South Park
+- [SÉRIE] Spider-Noir
+- [SÉRIE] Star Detective Precure
+- [SÉRIE] Stick
+- [SÉRIE] Stranger Things
+- [SÉRIE] Terra da Máfia
+- [SÉRIE] The Chosen: Os Escolhidos
+- [SÉRIE] The Rookie
+- [SÉRIE] Tulsa King
+- [SÉRIE] VisionQuest
+- [SÉRIE] Yellowjackets
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 11/12/2026 às 20:56:04 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 475 Canais | 28079 Filmes | 48 Séries | 0 Doramas | 23 Animes
