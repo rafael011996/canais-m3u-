@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "serie-64840",
+      "title": "Signal",
+      "cleanTitle": "Signal",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg",
+      "rating": "8.1",
+      "category": "Crime",
+      "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/237727.mp4",
+      "watchedAt": 1797046934070
+    },
+    {
       "id": "serie-312359",
       "title": "Dragon Ball Super: Beerus",
       "cleanTitle": "Dragon Ball Super: Beerus",
@@ -18,18 +30,6 @@
       "category": "Animação",
       "url": "https://nsrv.classotaku.app/file/classgg/9168/1.mp4",
       "watchedAt": 1797021352123
-    },
-    {
-      "id": "serie-64840",
-      "title": "Signal",
-      "cleanTitle": "Signal",
-      "type": "serie",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/xURGDl0GdHVdoKbxwh3HmZKPilR.jpg",
-      "rating": "8.1",
-      "category": "Crime",
-      "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/237727.mp4",
-      "watchedAt": 1797020907594
     },
     {
       "id": "filme-1400940",
@@ -303,6 +303,12 @@
   ],
   "activityLog": [
     {
+      "when": "2026-12-11 23:42:15 (MS)",
+      "action": "assistiu",
+      "detail": "Signal (serie)",
+      "device": "iPhone"
+    },
+    {
       "when": "2026-12-11 16:35:54 (MS)",
       "action": "assistiu",
       "detail": "Dragon Ball Super: Beerus (serie)",
@@ -435,5 +441,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797021352123
+  "updatedAt": 1797046934071
 }
