@@ -58,12 +58,12 @@ def eh_fonte_desativada(url):
 # Caminhos
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, ".."))
-OUTPUT_M3U = os.path.join(REPO_ROOT, "canais.m3u")           # Unificada
-OUTPUT_AOVIVO = os.path.join(REPO_ROOT, "aovivo.m3u")       # Somente canais ao vivo
-OUTPUT_VOD = os.path.join(REPO_ROOT, "vod.m3u")             # Filmes e Series
-OUTPUT_RESTRITOS = os.path.join(REPO_ROOT, "restritos.txt") # Canais Adultos +18 (com senha)
-OUTPUT_ADULTOS = os.path.join(REPO_ROOT, "adultos.m3u")     # Lista M3U Adulto separada
-OUTPUT_FICHAS = os.path.join(REPO_ROOT, "fichas.txt")       # Fichas salvas localmente
+OUTPUT_M3U = os.path.join(REPO_ROOT, "canais.m3u")              # Unificada
+OUTPUT_AOVIVO = os.path.join(REPO_ROOT, "aovivo.m3u")          # Somente canais ao vivo
+OUTPUT_VOD = os.path.join(REPO_ROOT, "vod.m3u")                # Filmes e Series
+OUTPUT_RESTRITOS = os.path.join(REPO_ROOT, "restritos.txt")    # Canais Adultos +18 (com senha)
+OUTPUT_ADULTOS = os.path.join(REPO_ROOT, "adultos.m3u")        # Lista M3U Adulto separada
+OUTPUT_FICHAS = os.path.join(REPO_ROOT, "fichas.txt")          # Fichas salvas localmente
 OUTPUT_CHANGELOG = os.path.join(REPO_ROOT, "atualizacoes.txt") # Relatório legível de novidades/removidos
 SNAPSHOT_PATH = os.path.join(REPO_ROOT, "data", "snapshot_catalogo.json")
 FILMES_M3U_IN = os.path.join(REPO_ROOT, "filmes.m3u")
@@ -103,21 +103,33 @@ def _ler_resposta_texto(resp, max_bytes=None):
             pass
     return raw.decode("utf-8", errors="ignore")
 
-def baixar_texto(url):
-    try:
-        req = urllib.request.Request(
-            url,
-            headers={
-                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
-                "Accept": "*/*",
-                "Accept-Encoding": "gzip, identity",
-            },
-        )
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            return _ler_resposta_texto(resp)
-    except Exception as e:
-        print(f"Aviso ao baixar {url}: {e}")
-        return ""
+def baixar_texto(url, tentativas=3, timeout=20):
+    """Baixa texto HTTP com retentativas e backoff para evitar falhas pontuais ou rate-limit."""
+    for tentativa in range(1, tentativas + 1):
+        try:
+            req = urllib.request.Request(
+                url,
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+                    "Accept": "*/*",
+                    "Accept-Encoding": "gzip, identity",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return _ler_resposta_texto(resp)
+        except urllib.error.HTTPError as he:
+            if he.code == 404:
+                return ""
+            if tentativa < tentativas:
+                time.sleep(0.6 * tentativa)
+            else:
+                print(f"Aviso ao baixar {url}: HTTP {he.code}")
+        except Exception as e:
+            if tentativa < tentativas:
+                time.sleep(0.6 * tentativa)
+            else:
+                print(f"Aviso ao baixar {url}: {e}")
+    return ""
 
 def normalizar_texto(texto):
     t = unicodedata.normalize("NFD", texto.strip().lower())
@@ -1209,117 +1221,12 @@ def extrair_filmes_banco(destaques, fichas):
     print(f"Filmes online coletados: {len(titulos_coletados)} filmes ({total_links} links).")
     return filmes_por_grupo, titulos_coletados
 
-def extrair_series_e_doramas_banco(fichas):
-    """Baixa TODAS as séries e doramas da base (series-0..z + links-doramas.txt) sem limitar aos destaques."""
-    print("Processando banco completo de Séries e Doramas...")
-    letras = ["#"] + [chr(c) for c in range(ord("a"), ord("z") + 1)]
-    dados_series = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
-    dados_doramas = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
-
-    animes_ignorar = {
-        "one piece", "dragon ball super: beerus", "black clover", "bleach",
-        "hunter x hunter", "hunter x hunter (2011)"
-    }
-
-    for letra in letras:
-        letra_enc = "%23" if letra == "#" else letra
-        conteudo_letra = baixar_texto(f"{BASE_FILMES}series-{letra_enc}.txt")
-        if not conteudo_letra:
-            continue
-
-        pedacos = set()
-        for l in conteudo_letra.splitlines():
-            cols = l.split("\t")
-            if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
-                pedacos.add(int(cols[2].strip()))
-
-        blocos = [conteudo_letra] if not pedacos else []
-        for p in sorted(pedacos):
-            sub = baixar_texto(f"{BASE_FILMES}series-{letra_enc}-{p}.txt")
-            if sub:
-                blocos.append(sub)
-
-        for bloco in blocos:
-            atual_serie = None
-            for l in bloco.splitlines():
-                l = l.strip()
-                if not l:
-                    continue
-                if l.startswith("@"):
-                    atual_serie = limpar_titulo_m3u(l[1:].split("\t")[0])
-                    if not atual_serie:
-                        atual_serie = None
-                elif atual_serie:
-                    if atual_serie.lower() in animes_ignorar:
-                        continue
-                    parts = l.split("\t")
-                    if len(parts) >= 4:
-                        try:
-                            temp = int(parts[0])
-                            ep = int(parts[1])
-                        except ValueError:
-                            continue
-                        v_code = parts[2].strip().lower()
-                        urls = [u.strip() for u in parts[3].split(",") if u.strip()]
-                        fontes = ordenar_fontes_contingencia(urls)
-                        if not fontes:
-                            continue
-
-                        v_key = "dub" if v_code.startswith("dub") else "leg"
-                        ficha = fichas.get(normalizar_texto(atual_serie)) or buscar_ficha(fichas, atual_serie)
-                        poster = ficha["poster"] if ficha else ""
-                        generos_low = [g.lower() for g in (ficha.get("generos", []) if ficha else [])]
-
-                        eh_dorama = any(k in g for g in generos_low for k in ["dorama", "k-drama", "kdrama", "corean"])
-                        destino = dados_doramas if eh_dorama else dados_series
-                        eps_existentes = {x[0] for x in destino[atual_serie][v_key][temp]}
-                        if ep not in eps_existentes:
-                            destino[atual_serie][v_key][temp].append((ep, poster, fontes))
-
-    # Complementa com URL_DORAMAS caso esteja ativo na base
-    raw_doramas = baixar_texto(URL_DORAMAS)
-    if raw_doramas:
-        atual_dorama = None
-        poster_dorama = ""
-        for line in raw_doramas.splitlines():
-            line = line.strip()
-            if not line:
-                continue
-            if line.startswith("@"):
-                tit = limpar_titulo_m3u(line[1:].split("\t")[0])
-                atual_dorama = tit if tit else None
-                if atual_dorama:
-                    ficha = fichas.get(normalizar_texto(atual_dorama)) or buscar_ficha(fichas, atual_dorama)
-                    poster_dorama = ficha["poster"] if ficha else ""
-            elif atual_dorama:
-                parts = line.split("\t")
-                if len(parts) >= 4:
-                    try:
-                        temp = int(parts[0])
-                        ep = int(parts[1])
-                    except ValueError:
-                        continue
-                    v_code = parts[2].strip().lower()
-                    urls = [u.strip() for u in parts[3].split(",") if u.strip()]
-                    fontes = ordenar_fontes_contingencia(urls)
-                    if not fontes:
-                        continue
-                    v_key = "dub" if v_code.startswith("dub") else "leg"
-                    eps_existentes = {x[0] for x in dados_doramas[atual_dorama][v_key][temp]}
-                    if ep not in eps_existentes:
-                        dados_doramas[atual_dorama][v_key][temp].append((ep, poster_dorama, fontes))
-
-    linhas_series, n_dub, n_leg = formatar_agrupamento_temporadas(dados_series, "série", fichas)
-    linhas_doramas, d_dub, d_leg = formatar_agrupamento_temporadas(dados_doramas, "dorama", fichas)
-    print(f"Séries processadas: {len(dados_series)} ({n_dub} dub, {n_leg} leg) | Doramas: {len(dados_doramas)} ({d_dub} dub, {d_leg} leg).")
-    return linhas_series, set(dados_series.keys()), linhas_doramas, set(dados_doramas.keys())
-
 def extrair_todos_animes_banco(fichas):
-    """Baixa TODOS os animes disponíveis em links-animes.txt sem filtrar apenas pelos destaques."""
+    """Baixa TODOS os animes disponíveis em links-animes.txt."""
     print("Processando banco completo de Animes...")
     raw = baixar_texto(URL_ANIMES)
     if not raw:
-        return [], set()
+        return [], set(), set()
 
     dados_animes = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
     atual_anime = None
@@ -1355,8 +1262,151 @@ def extrair_todos_animes_banco(fichas):
                     dados_animes[atual_anime][v_key][temp].append((ep, poster_anime, fontes))
 
     linhas_animes, n_dub, n_leg = formatar_agrupamento_temporadas(dados_animes, "anime", fichas)
-    print(f"Animes processados: {len(dados_animes)} animes ({n_dub} itens dublados, {n_leg} itens legendados).")
-    return linhas_animes, set(dados_animes.keys())
+    titulos_animes = set(dados_animes.keys())
+    animes_norm = {normalizar_texto(re.sub(r'\s*\(\d{4}\)\s*$', '', t)) for t in titulos_animes}
+    print(f"Animes processados: {len(titulos_animes)} animes ({n_dub} itens dublados, {n_leg} itens legendados).")
+    return linhas_animes, titulos_animes, animes_norm
+
+def _parsear_bloco_series(bloco, dados_series, dados_doramas, fichas, animes_norm):
+    atual_serie = None
+    for l in bloco.splitlines():
+        l = l.strip()
+        if not l:
+            continue
+        if l.startswith("@"):
+            atual_serie = limpar_titulo_m3u(l[1:].split("\t")[0])
+            if not atual_serie:
+                atual_serie = None
+        elif atual_serie:
+            chave_norm = normalizar_texto(re.sub(r'\s*\(\d{4}\)\s*$', '', atual_serie))
+            if chave_norm in animes_norm:
+                continue
+
+            parts = l.split("\t")
+            if len(parts) >= 4:
+                try:
+                    temp = int(parts[0])
+                    ep = int(parts[1])
+                except ValueError:
+                    continue
+                v_code = parts[2].strip().lower()
+                urls = [u.strip() for u in parts[3].split(",") if u.strip()]
+                fontes = ordenar_fontes_contingencia(urls)
+                if not fontes:
+                    continue
+
+                v_key = "dub" if v_code.startswith("dub") else "leg"
+                ficha = fichas.get(normalizar_texto(atual_serie)) or buscar_ficha(fichas, atual_serie)
+                poster = ficha["poster"] if ficha else ""
+                generos_low = [g.lower() for g in (ficha.get("generos", []) if ficha else [])]
+
+                eh_dorama = any(k in g for g in generos_low for k in ["dorama", "k-drama", "kdrama", "corean"])
+                destino = dados_doramas if eh_dorama else dados_series
+                eps_existentes = {x[0] for x in destino[atual_serie][v_key][temp]}
+                if ep not in eps_existentes:
+                    destino[atual_serie][v_key][temp].append((ep, poster, fontes))
+
+def extrair_series_e_doramas_banco(destaques, fichas, animes_norm):
+    """Baixa TODAS as séries (#, 0-9, A-Z) e doramas da base com retentativas e fallback pelos destaques."""
+    print("Processando banco completo de Séries (#..Z) e Doramas...")
+    letras = ["#"] + [chr(c) for c in range(ord("a"), ord("z") + 1)]
+    dados_series = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
+    dados_doramas = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(list)))
+
+    letras_ok = []
+    letras_falha = []
+
+    for letra in letras:
+        letra_enc = "%23" if letra == "#" else letra
+        url_indice_letra = f"{BASE_FILMES}series-{letra_enc}.txt"
+        conteudo_letra = baixar_texto(url_indice_letra, tentativas=3, timeout=25)
+        if not conteudo_letra:
+            letras_falha.append(letra)
+            continue
+
+        letras_ok.append(letra)
+        pedacos = set()
+        for l in conteudo_letra.splitlines():
+            cols = l.split("\t")
+            if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
+                pedacos.add(int(cols[2].strip()))
+
+        if not pedacos:
+            _parsear_bloco_series(conteudo_letra, dados_series, dados_doramas, fichas, animes_norm)
+        else:
+            urls_pedacos = [f"{BASE_FILMES}series-{letra_enc}-{p}.txt" for p in sorted(pedacos)]
+            with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+                resultados_sub = list(ex.map(lambda u: baixar_texto(u, tentativas=3, timeout=25), urls_pedacos))
+            for sub in resultados_sub:
+                if sub:
+                    _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
+
+    print(f"Letras de séries carregadas ({len(letras_ok)}/27): {', '.join(letras_ok)}")
+    if letras_falha:
+        print(f"Aviso: Letras sem resposta ({len(letras_falha)}): {', '.join(letras_falha)}")
+
+    # Garante que nenhuma série dos destaques fique de fora caso alguma letra tenha falhado
+    filas_series_destaque = ["Séries em alta", "Séries novas de 2026"]
+    pedacos_destaque = set()
+    for fila in filas_series_destaque:
+        for item in destaques.get(fila, []):
+            letra_d = (item.get("letra") or "").strip().lower()
+            if not letra_d:
+                continue
+            letra_enc = "%23" if letra_d == "#" else letra_d
+            if letra_d in letras_ok:
+                continue
+            ind = baixar_texto(f"{BASE_FILMES}series-{letra_enc}.txt", tentativas=3, timeout=25)
+            if ind:
+                for l in ind.splitlines():
+                    cols = l.split("\t")
+                    if len(cols) >= 3 and cols[2].strip().isdigit() and not l.startswith("@"):
+                        pedacos_destaque.add((letra_enc, int(cols[2].strip())))
+                if not any((le == letra_enc) for le, _ in pedacos_destaque):
+                    _parsear_bloco_series(ind, dados_series, dados_doramas, fichas, animes_norm)
+
+    for letra_enc, p in sorted(pedacos_destaque):
+        sub = baixar_texto(f"{BASE_FILMES}series-{letra_enc}-{p}.txt", tentativas=3, timeout=25)
+        if sub:
+            _parsear_bloco_series(sub, dados_series, dados_doramas, fichas, animes_norm)
+
+    # Complementa com URL_DORAMAS caso esteja ativo na base
+    raw_doramas = baixar_texto(URL_DORAMAS, tentativas=2, timeout=20)
+    if raw_doramas:
+        atual_dorama = None
+        poster_dorama = ""
+        for line in raw_doramas.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            if line.startswith("@"):
+                tit = limpar_titulo_m3u(line[1:].split("\t")[0])
+                atual_dorama = tit if tit else None
+                if atual_dorama:
+                    ficha = fichas.get(normalizar_texto(atual_dorama)) or buscar_ficha(fichas, atual_dorama)
+                    poster_dorama = ficha["poster"] if ficha else ""
+            elif atual_dorama:
+                parts = line.split("\t")
+                if len(parts) >= 4:
+                    try:
+                        temp = int(parts[0])
+                        ep = int(parts[1])
+                    except ValueError:
+                        continue
+                    v_code = parts[2].strip().lower()
+                    urls = [u.strip() for u in parts[3].split(",") if u.strip()]
+                    fontes = ordenar_fontes_contingencia(urls)
+                    if not fontes:
+                        continue
+                    v_key = "dub" if v_code.startswith("dub") else "leg"
+                    eps_existentes = {x[0] for x in dados_doramas[atual_dorama][v_key][temp]}
+                    if ep not in eps_existentes:
+                        dados_doramas[atual_dorama][v_key][temp].append((ep, poster_dorama, fontes))
+
+    linhas_series, n_dub, n_leg = formatar_agrupamento_temporadas(dados_series, "série", fichas)
+    linhas_doramas, d_dub, d_leg = formatar_agrupamento_temporadas(dados_doramas, "dorama", fichas)
+    print(f"Séries processadas: {len(dados_series)} ({n_dub} dub, {n_leg} leg) | Doramas: {len(dados_doramas)} ({d_dub} dub, {d_leg} leg).")
+    return linhas_series, set(dados_series.keys()), linhas_doramas, set(dados_doramas.keys())
 
 def carregar_filmes_extras():
     caminho_arquivo = os.path.join(REPO_ROOT, "data", "listas_extras.txt")
@@ -2037,13 +2087,13 @@ def main():
         linhas_filmes.extend(linhas_filmes_extras)
         titulos_filmes.update(titulos_filmes_extras)
 
-    # 3 e 4. Todas as Séries e Doramas da base
-    linhas_series, titulos_series, linhas_doramas, titulos_doramas = extrair_series_e_doramas_banco(fichas)
+    # 3. Todos os Animes da base (antes das séries para evitar duplicidade)
+    linhas_animes, titulos_animes, animes_norm = extrair_todos_animes_banco(fichas)
 
-    # 5. Todos os Animes da base
-    linhas_animes, titulos_animes = extrair_todos_animes_banco(fichas)
+    # 4. Todas as Séries e Doramas da base (#..Z + destaques)
+    linhas_series, titulos_series, linhas_doramas, titulos_doramas = extrair_series_e_doramas_banco(destaques, fichas, animes_norm)
 
-    # 6. Grava canais.m3u
+    # 5. Grava canais.m3u
     todas_linhas = cabecalho + linhas_canais
     if linhas_filmes:
         todas_linhas.extend(["\n# ===========================================", "# CATÁLOGO DE FILMES ON DEMAND", "# ===========================================\n"])
@@ -2061,7 +2111,7 @@ def main():
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
         f.write("\n".join(todas_linhas))
 
-    # 7. Grava vod.m3u
+    # 6. Grava vod.m3u
     vod_linhas = ['#EXTM3U name="Filmes, Séries, Doramas e Animes On Demand"', '']
     if linhas_filmes:
         vod_linhas.extend(linhas_filmes)
@@ -2078,14 +2128,14 @@ def main():
     mb_vod = os.path.getsize(OUTPUT_VOD) / (1024 * 1024)
     print(f"Sucesso! vod.m3u gerado ({mb_vod:.2f} MB).")
 
-    # 8. Gera catálogo VOD fatiado (pasta vod/)
+    # 7. Gera catálogo VOD fatiado (pasta vod/)
     try:
         import gerar_vod
         gerar_vod.gerar_vod_fatiado(OUTPUT_VOD)
     except Exception as e:
         print(f"Aviso ao gerar catálogo VOD fatiado: {e}")
 
-    # 9. Registra data da atualização e lista exata de adicionados/removidos em atualizacoes.txt
+    # 8. Registra data da atualização e lista exata de adicionados/removidos em atualizacoes.txt
     registrar_relatorio_atualizacao({
         "canais": nomes_canais_snap,
         "filmes": sorted(list(titulos_filmes)),
