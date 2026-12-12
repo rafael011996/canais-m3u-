@@ -287,6 +287,24 @@
   ],
   "continueWatching": [
     {
+      "id": "filme-39108",
+      "title": "Dragon Ball Z O Ataque do Dragão (1995)",
+      "cleanTitle": "Dragon Ball Z O Ataque do Dragão",
+      "type": "filme",
+      "year": "1995",
+      "poster": "https://image.tmdb.org/t/p/w342/3HKCZmoTK3gwYJAFBTvJETaaDFt.jpg",
+      "rating": "7.5",
+      "category": "Animação",
+      "season": null,
+      "episode": null,
+      "epCode": "",
+      "audioMode": "dub",
+      "currentTime": 591,
+      "duration": 3110,
+      "progressPct": 19,
+      "updatedAt": 1797078853753
+    },
+    {
       "id": "serie-312359",
       "title": "Dragon Ball Super Beerus Legendado",
       "cleanTitle": "Dragon Ball Super Beerus Legendado",
@@ -306,6 +324,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 08:34:20 (MS)",
+      "action": "progresso",
+      "detail": "Dragon Ball Z O Ataque do Dragão  (19%)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 08:34:16 (MS)",
       "action": "assistiu",
@@ -487,5 +511,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797078849889
+  "updatedAt": 1797078853753
 }
