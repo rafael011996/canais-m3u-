@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-438631",
+      "title": "Duna",
+      "cleanTitle": "Duna",
+      "type": "serie",
+      "year": "2024",
+      "poster": "https://image.tmdb.org/t/p/w342/uzERcfV2rSHNhW5eViQiO9hNiA7.jpg",
+      "rating": "7.8",
+      "category": "Ficção científica",
+      "url": "http://4t75eg.cloud/series/enioromano22/Zmd65P/144947.mp4",
+      "watchedAt": 1797083324840
+    },
+    {
       "id": "serie-312359",
       "title": "Dragon Ball Super Beerus Legendado",
       "cleanTitle": "Dragon Ball Super Beerus Legendado",
@@ -271,17 +283,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8",
       "watchedAt": 1796818587968
-    },
-    {
-      "id": "ch_sportvopcao1",
-      "cleanTitle": "SporTV (Opção 1)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://img.faz-o-eli.online/sportv.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://hls.redecanaisby.cv:8443/live/1796746107/0X6sTvS6hirPNTgNzLLAdg/sportv/live.m3u8",
-      "watchedAt": 1796818570103
     }
   ],
   "continueWatching": [
@@ -323,6 +324,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 09:48:46 (MS)",
+      "action": "assistiu",
+      "detail": "Duna (serie)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-12 09:46:42 (MS)",
       "action": "busca",
@@ -576,5 +583,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083201244
+  "updatedAt": 1797083324840
 }
