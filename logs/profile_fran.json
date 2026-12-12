@@ -42,13 +42,19 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 2369,
+      "currentTime": 2374,
       "duration": 5499,
       "progressPct": 43,
-      "updatedAt": 1797047110067
+      "updatedAt": 1797047115094
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-11 23:45:16 (MS)",
+      "action": "progresso",
+      "detail": "Cara  (43%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-11 23:45:11 (MS)",
       "action": "progresso",
@@ -110,5 +116,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797047110067
+  "updatedAt": 1797047115094
 }
