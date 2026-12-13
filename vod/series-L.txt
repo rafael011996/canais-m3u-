@@ -100,6 +100,7 @@ Larva Island		0	26
 Las Bravas F.C		0	16
 Las Bravas FC		1	16
 Last Chance U- Basketball		1	16
+Last Exile		1	12
 Last Light		1	5
 Last Train to North America		1	9
 Last Week Tonight with John Oliver	2014	1	86
@@ -197,7 +198,7 @@ Let's Go Karaoke!		1	4
 Let's Play	2025	1	7
 Let This Grieving Soul Retire		1	24
 Lets Go Karaoke		1	5
-Lets Play		1	12
+Lets Play		2	12
 Leve-me para Onde as Nuvens Nascem		2	36
 Level E		2	13
 Level E	2011	2	22
@@ -297,7 +298,7 @@ Log Horizon		2	58
 Lois & Clark: As Novas Aventuras do Superman		2	87
 Loki	2021	2	12
 LOL: Se Rir, Já Era!		2	30
-LoliRock		2	51
+LoliRock		3	51
 Lolla: A História do Lollapalooza	2024	3	3
 Long Bright River	2025	3	8
 Long Riders		3	12
@@ -317,7 +318,6 @@ Lookism		3	8
 Looney Tunes Cartoons		3	81
 Loopy de Loop		3	48
 Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note		3	12
-Lord Marksman and Vanadis		3	13
 Lord of Mysteries	2025	3	30
 Lord of Vermilion: The Crimson King		3	6
 Lord Xue Ying		3	78
@@ -334,7 +334,7 @@ Lost Girl	2010	3	55
 Lost Song		3	12
 Lost To You		3	12
 Lost To You	2026	3	12
-LOST10		3	7
+LOST10		3	8
 Lostorage Incited WIXOSS		3	12
 Louca Compulsão		3	47
 Louco por Você		3	164
@@ -364,7 +364,6 @@ Love in the Time of Corona	2020	3	4
 Love Is Indivisible by Twins		3	12
 Love is Like a Cat		3	12
 Love is Like a Cat	2024	3	4
-Love is Like a Cocktail		3	13
 Love Island All Stars (2024)		3	72
 Love Island Games		3	19
 Love Life		3	20
@@ -398,7 +397,7 @@ Lovely Complex		3	24
 Lovely Little Farm		3	7
 Lover Merman		3	8
 Lovesick		3	16
-Lovestruck in the City		4	17
+Lovestruck in the City		3	17
 Lu & the Bally Bunch		4	26
 Lua Cheia - Dolunay		4	81
 Lua de Mel Mortal		4	4
@@ -423,7 +422,7 @@ Luna Nera		4	6
 Luna Park		4	6
 Lupi e Baduki		4	13
 Lupin	2021	4	33
-Lupin da Politica	2026	4	7
+Lupin da Politica	2026	4	8
 Lupin III		4	38
 Lupin the 3rd Part 6		4	25
 Lupin the Third: The Woman Called Fujiko Mine		4	13

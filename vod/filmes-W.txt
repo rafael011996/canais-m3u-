@@ -134,7 +134,6 @@ Wicked Parte II	dub=22:359207,22:359206,26:359207,26:359206,24:359207,24:359206,
 Wicked: Parte II (2025)	dub=20:281624
 Wicked Parte II 4K	dub=22:359264,26:359264,24:359264,32:59318
 Wicker	dub=22:406196,26:406196,24:406196	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084997.mp4
-Wife of a Spy (2021)	leg=20:74091
 WiFi Ralph: Quebrando a Internet (2018)	dub=18:404368,22:109092,26:109092,24:109092,32:59323,32:11813,20:41916,20:2894,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786098.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774797.mp4
 Wifi Ralph - Quebrando a Internet 4K	dub=22:21507,26:21507,24:21507,32:59323
 Wig (2019)	dub=22:25116,26:25116,24:25116,20:40847
@@ -174,7 +173,6 @@ Winter Thaw	dub=22:394801,22:394800,26:394801,26:394800,24:394801,24:394800,32:3
 Wintertide	dub=22:246955,26:246955,24:246955,32:96122	leg=32:96122,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793885.mp4
 Winx Club O Mistério do Abismo	dub=18:290841
 Winx Club O Segredo do Reino Perdido	dub=18:80797
-Wired Shut (2021)	leg=20:74092
 Wish: O Poder dos Desejos (2023)	dub=18:1022796,22:255264,22:252797,26:255264,26:252797,24:255264,24:252797,32:59328,32:11811,20:239624	leg=32:96105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793821.mp4
 Wish O Poder dos Desejos 4K	dub=22:255265,26:255265,24:255265,32:59328
 Wish You Were Here	dub=22:310111,26:310111,24:310111,32:96110	leg=32:96110,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793853.mp4
@@ -194,7 +192,7 @@ Wolf Hound	leg=18:542196.mp4?lang=leg
 Wolf King	dub=18:844596
 Wolf Pack: Unidade de Combate (2019)	dub=18:662894,22:136806,22:136768,26:136806,26:136768,24:136806,24:136768,32:8180,32:96139,20:272787	leg=32:96139,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793995.mp4
 Wolfgang: O Chef Celebridade	dub=18:674419
-Wolfwalkers (2020)	dub=18:441130,22:89606,26:89606,24:89606,32:8184,20:42579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804914.mp4
+Wolfwalkers (2020)	dub=18:441130,22:89606,26:89606,24:89606,32:8184,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804914.mp4
 Wolverine: Imortal (2013)	dub=18:76170,22:93058,22:20289,26:93058,26:20289,24:93058,24:20289,32:59333,32:8188,20:41917
 Wolverine Imortal 4K	dub=22:95899,26:95899,24:95899,32:59333
 Wolves	dub=18:1527451,32:33253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780170.mp4	leg=32:96128,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793958.mp4
@@ -209,7 +207,7 @@ Women & the Wind	dub=22:380994,26:380994,24:380994,32:301284	leg=32:301284,http:
 Wonder Woman (1984)	dub=22:90757,26:90757,24:90757,32:96154	leg=32:96154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794299.mp4
 Wonderland (2024)	dub=18:635996,22:276117,22:276116,26:276117,26:276116,24:276117,24:276116,32:36738,32:96162,20:245001	leg=32:96162,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793765.mp4
 Wonderland Recoil (2023)	dub=20:148693
-Wonka (2023)	dub=18:787699,22:241913,22:241911,26:241913,26:241911,24:241913,24:241911,32:59338,32:20948,20:239424	leg=32:96167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793796.mp4
+Wonka (2023)	dub=18:787699,22:241913,22:241911,26:241913,26:241911,24:241913,24:241911,32:59338,32:20948,20:218818	leg=32:96167,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793796.mp4
 Wonka 4K	dub=22:241912,26:241912,24:241912,32:59338
 Working Girls	dub=22:102483,26:102483,24:102483,32:96200	leg=32:96200,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794095.mp4
 Working Girls (2010)	leg=20:29001

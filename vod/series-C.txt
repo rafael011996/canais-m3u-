@@ -230,7 +230,7 @@ Casa Feia Nunca Mais!		2	11
 Casa Kalimann		2	13
 Casada, mas		2	12
 Casadas e Caçadoras		2	16
-Casadas e Caçadoras	2025	2	8
+Casadas e Caçadoras	2025	2	16
 Casados		2	24
 Casados com o Inimigo		2	12
 Casados com o Inimigo	2023	2	6
@@ -241,7 +241,8 @@ Casamento à Moda Judaica		2	8
 Casamento Arranjado		2	10
 Casamento às Cegas		2	142
 Casamento às Cegas	2020	2	104
-Casamento às Cegas: África do Sul		2	6
+Casamento às Cegas: África do Sul		2	8
+Casamento às Cegas: África do Sul	2026	2	6
 Casamento às Cegas: Alemanha		2	20
 Casamento às Cegas: Alemanha	2025	2	10
 Casamento às Cegas: Argentina		2	15
@@ -297,7 +298,7 @@ Casshern Sins		2	24
 Castelo Ra Tim Bum		2	91
 Castle		2	173
 Castle Rock	2018	2	20
-Castlevania	2017	2	32
+Castlevania	2017	3	32
 Castlevania: Noturno		3	16
 Castlevania: Noturno	2023	3	16
 Casual		3	10
@@ -397,7 +398,7 @@ Chasing Monsters		3	12
 Chaves		3	280
 Chaves	1973	3	221
 Chaves Em Desenho Animado	2006	3	135
-Cheaters: Amor e Traição		3	6
+Cheaters: Amor e Traição		4	6
 Cheating Craft		4	12
 Check In to You	2026	4	6
 Cheer Up		4	28
@@ -470,9 +471,9 @@ Chiquititas	2013	4	545
 Chiruran Shinsengumi Requiem		4	1
 Chitaozinho e Xororo Uma Historia de Sucesso		4	5
 Chitose Is in the Ramune Bottle		4	13
-Chivalry of a Failed Knight		4	12
 Chloe		4	6
 Chobits		4	25
+Choboraunyopomi Gekijou Ai Mai Mii		4	37
 Chocolate (2019)		4	16
 Chocolate com Pimenta		4	209
 Chocolate com Pimenta	2003	4	209
@@ -497,10 +498,9 @@ Chucky	2021	4	24
 Chucky A Série		4	24
 Chuhai Lips		4	4
 Chumbak		4	8
-Churchill em Guerra		4	4
+Churchill em Guerra		5	4
 Churrasqueiros do Texas		5	8
 Chuteira Preta		5	13
-Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara.		5	11
 Chuva Negra		5	10
 CIA	2026	5	20
 Ciao House: A Competição		5	18
@@ -510,7 +510,7 @@ Cidade Cruel - Cruel Istambul - Zalim Istanbul		5	140
 Cidade Cruel - Zalim Istanbul		5	39
 Cidade das Esmeraldas		5	10
 Cidade das Estrelas	2026	5	8
-Cidade de Deus: A Luta Não Para	2024	5	11
+Cidade de Deus: A Luta Não Para	2024	5	12
 Cidade de Fantasmas	2021	5	6
 Cidade de Sangue		5	8
 Cidade de Sangue	2026	5	8
@@ -754,6 +754,7 @@ Confeiteiros em Acao Desafios de Pascoa		7	5
 Confess		7	7
 Confidencial - Gizli Sakli		7	8
 Confie em Mim		7	6
+Confie em Mim [73199]		7	10
 Confie em Mim	2022	7	8
 Confie em Mim: O Falso Profeta		7	4
 Confinada		7	6
@@ -797,7 +798,7 @@ Constelação	2024	7	8
 Construções que Mudaram o Mundo		7	8
 Construções Remotas		7	7
 Construindo a Justiça		7	33
-Construindo no Alasca		7	99
+Construindo no Alasca		8	99
 Consumidas pelo Fogo		8	8
 Contagem Regressiva		8	13
 Contagem Regressiva	2025	8	13
@@ -897,7 +898,7 @@ Corpo Humano: Nosso Mundo Interior		8	6
 Corpos	2023	8	8
 Corpos Extraordinários		8	4
 Corpos no Porão		8	3
-Corpse Party: Tortured Souls		8	2
+Corpse Party: Tortured Souls		9	2
 Corre, Compra e Cozinha		9	39
 Corre, Compra e Cozinha	2019	9	39
 Corregidora: A Noite Mais Negra do Futebol Mexicano		9	3
@@ -997,7 +998,7 @@ Crisálida		9	4
 Crise em Seis Cenas		9	6
 Cristóbal Balenciaga		9	6
 Critter Fixers: Hospital Veterinário		9	20
-Cromañon: A Noite do Incêndio		9	8
+Cromañon: A Noite do Incêndio		10	8
 Cromañon: A Noite do Incêndio	2024	10	8
 Cronicas da Deusa Gato		10	13
 Crônicas de Arthdal		10	18
@@ -1058,10 +1059,10 @@ Cuspirei Em Seus Túmulos		10	60
 Cuspirei Em Seus Túmulos	2024	10	60
 Custe o que Custar	2026	10	8
 Cute High Earth Defense Club LOVE!		10	30
-Cutie Honey		10	9
 Cyberchase: A Corrida do Espaço	2002	10	46
 Cyberpunk: Mercenários	2022	10	20
 Cycle of Sin		10	10
+Cyclops Shoujo Saipuu		10	12
 O Capelão do Aeroporto (2026)		10	8
 O Casamento Proibido		10	12
 O Caso Ashley Madison		10	3
@@ -1081,6 +1082,7 @@ The Challenge UK		10	5
 The Challenge USA		10	11
 The Chelsea Detective		10	6
 The Circle: França		10	12
+The Classroom of a Black Cat and a Witch		10	23
 The Cold Sato-san is Only Sweet to Me (2026)		10	8
 The Copenhagen Test		10	8
 The Crazy Ones		10	22

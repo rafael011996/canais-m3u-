@@ -203,6 +203,7 @@ Não Estamos Sós (2016)	dub=18:408268,22:329333,22:329332,26:329333,26:329332,2
 Não Estamos Sós (2021)	dub=20:282345
 Não Estou Sozinha (2024)	dub=18:1137205,22:349002,22:349001,26:349002,26:349001,24:349002,24:349001,32:50034,32:80753,20:275372	leg=32:80753,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790807.mp4
 Nao eu nao Aceito Amor Toxico	dub=32:303408	leg=32:303408,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799209.mp4
+Não Existem Anjos Negros	dub=18:1876051
 Não Faça o Que Eu Faço	dub=32:17294,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776271.mp4
 Não Faça Tempestade em Copo D'Água A Vida de Kristine	dub=18:885658,22:399675,26:399675,24:399675	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802118.mp4
 Não Fale com Estranhos (2021)	dub=18:1015261,22:283260,22:283259,26:283260,26:283259,24:283260,24:283259,32:50027,32:80758,20:247363	leg=32:80758,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790838.mp4
@@ -310,11 +311,9 @@ Napoli-New York	dub=22:341768,26:341768,24:341768,32:79929	leg=32:79929,http://e
 Naquele Fim de Semana (2022)	dub=18:840882,22:150719,22:150718,26:150719,26:150718,24:150719,24:150718,32:5223,32:79935,20:113103	leg=32:79935,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790371.mp4
 Narciso e Goldmund	dub=18:644852,22:85120,26:85120,24:85120,32:28283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779160.mp4
 Narciso em Ferias (2020)	dub=18:728127,22:72651,26:72651,24:72651
-Naruto: Guardiões do Reino da Lua Crescente	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=18861&versao=dub
-Naruto: O Confronto Ninja no País da Neve (2004)	dub=18:16907,https://embedplayer2.xyz/cdn/hls/ea5ee9c87ee38c9de9b2c823b8ce9a1f/master.txt,https://passing-melinda-onomed1-d0cbec40.koyeb.app/stream/53389?hash=1bb7896a1ec878996ba40333	leg=https://embedplayer2.xyz/cdn/hls/329abd0f7df96f9164ddfb2c2c143faf/master.txt
-Naruto Shippuden: O Filme (2007)	dub=18:20982,https://embedplayer2.xyz/cdn/hls/661eb9be0f900d4e7afcd8ff84d54dab/master.txt	leg=https://embedplayer2.xyz/cdn/hls/8c1d4544ed86f161456dd801c1e22258/master.txt
+Naruto: O Confronto Ninja no País da Neve (2004)	dub=18:16907,https://passing-melinda-onomed1-d0cbec40.koyeb.app/stream/53389?hash=1bb7896a1ec878996ba40333
+Naruto Shippuden: O Filme (2007)	dub=18:20982
 Naruto Shippuden O Filme: A Torre Perdida	dub=18:50723
-Naruto Shippuden O Filme: Caminho do Ninja	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=118406&versao=dub
 Naruto Shippuden O Filme: Laços	dub=18:17581
 Naruto Shippuden the Movie Blood Prison	dub=18:75624
 Naruto to Boruto: The Live 2019 (2019)	dub=18:638566,22:127463,26:127463,24:127463
@@ -410,6 +409,7 @@ Natal na Montanha Blue Ridge	dub=22:192112,22:192087,26:192112,26:192087,24:1921
 Natal na Realeza (2014)	dub=18:299582,22:33391,26:33391,24:33391,32:40018,20:71621,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781521.mp4
 Natal nas Montanhas Rochosas	dub=18:491761,22:141550,26:141550,24:141550,32:40023,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781556.mp4
 Natal Negro	dub=18:9656
+Natal no Chalé	dub=18:1173912
 Natal no Cine Drive-In (2022)	dub=18:1026941,22:230298,22:230275,26:230298,26:230275,24:230298,24:230275,32:40027,32:80141,20:209226	leg=32:80141,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790412.mp4
 Natal no Hotel Plaza	dub=18:630916,22:141427,22:140791,26:141427,26:140791,24:141427,24:140791,32:40032,32:80112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781608.mp4	leg=32:80112,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790679.mp4
 Natal no Interior	dub=18:971503,22:230290,22:230280,26:230290,26:230280,24:230290,24:230280,32:40036,32:80102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781635.mp4	leg=32:80102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790612.mp4
@@ -454,7 +454,7 @@ Naufrágio O Pesadelo do Costa Concordia 4K	dub=22:401591,22:386874,26:401591,26
 Náufrago (2000)	dub=18:8358,22:21049,26:21049,24:21049,32:28307,20:671,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778875.mp4
 Náufragos em Luta	dub=18:71805,22:341797,26:341797,24:341797,32:12042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774789.mp4
 Nauru	dub=18:690581,22:373386,26:373386,24:373386,32:251718,32:254780,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795062.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796348.mp4
-Nausicaä do Vale do Vento (1984)	dub=18:81	leg=https://embedplayer2.xyz/cdn/hls/e6b1686579e9e1881afb411e3849ebe9/master.txt
+Nausicaä do Vale do Vento (1984)	dub=18:81
 Navalny	dub=22:257780,26:257780,24:257780,32:80175	leg=32:80175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790633.mp4
 Navio da Xuxa (2023)	dub=18:1105577,22:190583,26:190583,24:190583,20:151395
 Navio de Sangue	dub=22:231343,22:231342,26:231343,26:231342,24:231343,24:231342,32:45045,32:80191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782602.mp4	leg=32:80191,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790368.mp4
@@ -759,6 +759,7 @@ Noelle (2019)	dub=20:40737
 Nóis por Nóis (2018)	dub=18:498989,22:341798,26:341798,24:341798,32:38694,20:283663,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781241.mp4
 Noitários de Arrepiar (2021)	dub=18:739990,22:128629,22:128617,26:128629,26:128617,24:128629,24:128617,32:57206,32:34253,20:64813.mkv	leg=32:80507,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790460.mp4
 Noitários de Arrepiar 4K	dub=22:190985,26:190985,24:190985,32:57206
+Noite Ainda Mais Infeliz	dub=18:1078446
 NOITE ARDENTE, NO MEU ABRACO	dub=32:301539,32:302013,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797707.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797796.mp4
 Noite Brutal (2026)	dub=18:1453407,20:308736,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802559.mp4
 Noite Brutal 4K	dub=22:401234,26:401234,24:401234
@@ -972,6 +973,7 @@ Novo no Pedaço (2002)	dub=18:10985,22:350930,26:350930,24:350930,32:17271,20:28
 Novocaine: À Prova de Dor (2025)	dub=18:1195506,22:318440,22:318438,26:318440,26:318438,24:318440,24:318438,32:57237,32:5315,20:258652	leg=32:80667,20:261419,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790716.mp4
 Novocaine À Prova de Dor 4K	dub=22:318439,26:318439,24:318439,32:57237
 Novos Ricos (2023)	dub=18:1034940,22:227418,22:227409,26:227418,26:227409,24:227418,24:227409,32:17276,32:80663,20:169611	leg=32:80663,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790693.mp4
+Now or Never	dub=18:1411452
 Noxious 2: Cold Case	leg=18:845829.mp4?lang=leg
 Noz Pecã	dub=18:1263407
 Nu (2017)	dub=18:433251,22:380572,22:380571,26:380572,26:380571,24:380572,24:380571,32:290774	leg=32:290774,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796591.mp4

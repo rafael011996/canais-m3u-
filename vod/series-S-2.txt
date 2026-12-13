@@ -1,21 +1,3 @@
-@Se as Flores Falassem	2025
-1	1	dub	21:256900
-1	2	dub	21:256914
-1	3	dub	21:256911
-1	4	dub	21:256918
-1	5	dub	21:256899
-1	6	dub	21:256901
-@Se Avexe Nao
-1	1	dub	23:320994,27:320994,25:320994,33:154788,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860144.mp4
-1	2	dub	23:320995,27:320995,25:320995,33:154789,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860145.mp4
-1	3	dub	23:320996,27:320996,25:320996,33:154790,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860146.mp4
-1	4	dub	23:320997,27:320997,25:320997,33:154791,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860147.mp4
-1	5	dub	23:320998,27:320998,25:320998,33:154792,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860148.mp4
-1	6	dub	23:320999,27:320999,25:320999,33:154793,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860149.mp4
-1	7	dub	23:321000,27:321000,25:321000,33:154794,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860150.mp4
-1	8	dub	23:321001,27:321001,25:321001,33:154795,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860151.mp4
-1	9	dub	23:321002,27:321002,25:321002,33:154796,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860152.mp4
-1	10	dub	23:321003,27:321003,25:321003,33:154797,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860153.mp4
 @Se Der um Biscoito a um Rato	2015
 1	1	dub	19:75646/1/1
 1	2	dub	19:75646/1/2
@@ -1584,8 +1566,8 @@
 1	11	dub	33:281514
 1	11	leg	33:281514
 @Segredos das Abelhas
-1	1	dub	19:218274/1/1,23:372477,27:372477,25:372477,33:251057,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025848.mp4
-1	2	dub	19:218274/1/2,23:372478,27:372478,25:372478,33:251058,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3025849.mp4
+1	1	dub	19:218274/1/1,23:372477,27:372477,25:372477,33:251057
+1	2	dub	19:218274/1/2,23:372478,27:372478,25:372478,33:251058
 @Segredos das Bases Nazistas
 1	1	dub	23:314487,27:314487,25:314487,33:55448,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837342.mp4
 1	2	dub	23:314488,27:314488,25:314488,33:55449,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837343.mp4
@@ -1707,8 +1689,8 @@
 1	2	dub	19:289123/1/2,23:321536,27:321536,25:321536,33:154821,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860190.mp4
 1	3	dub	19:289123/1/3,23:321537,27:321537,25:321537,33:154822,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860191.mp4
 @Segredos e Crimes de Jimmy Savile
-1	1	dub	19:196122/1/1,23:157495,27:157495,25:157495,33:154832,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860322.mp4
-1	2	dub	19:196122/1/2,23:157496,27:157496,25:157496,33:154833,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860323.mp4
+1	1	dub	19:196122/1/1,23:157495,27:157495,25:157495,33:154832
+1	2	dub	19:196122/1/2,23:157496,27:157496,25:157496,33:154833
 @Segredos em Sulphur Springs	2021
 1	1	dub	19:114547/1/1,23:111514,27:111514,25:111514,33:72959,21:225006,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2912297.mp4
 1	2	dub	19:114547/1/2,23:111515,27:111515,25:111515,33:72960,21:225030,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2912298.mp4
@@ -1748,8 +1730,8 @@
 1	3	dub	21:271810
 1	4	dub	21:271811
 @Segredos Sordidos Dean Corll e John Wayne Gacy
-1	1	dub	23:146698,27:146698,25:146698,33:55476,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837645.mp4
-1	2	dub	23:146699,27:146699,25:146699,33:55477,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2837646.mp4
+1	1	dub	23:146698,27:146698,25:146698,33:55476
+1	2	dub	23:146699,27:146699,25:146699,33:55477
 @Seguidores
 1	1	dub	23:36702,27:36702,25:36702,33:154823,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860324.mp4,21:117563
 1	2	dub	23:36703,27:36703,25:36703,33:154824,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2860325.mp4,21:117564
@@ -2214,7 +2196,8 @@
 1	3	dub	19:287450/1/3
 @Segurança Nacional	2026
 1	1	dub	23:405467,27:405467,25:405467,21:309903
-1	2	dub	23:406665,27:406665,25:406665
+1	2	dub	23:406665,27:406665,25:406665,21:310483
+1	3	dub	21:310484
 @Segure meu Coração - Dayan Yuregim
 1	1	dub	33:281491
 1	1	leg	33:281491
@@ -2306,20 +2289,19 @@
 2	12	leg	19:115236/2/12.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/1678/12.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3016957.mp4
 @Seiken Gakuin no Makentsukai
 1	1	dub	23:237077,27:237077,25:237077
-1	1	leg	19:136840/1/1.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=1&versao=leg
+1	1	leg	19:136840/1/1.mp4?lang=leg
 1	2	dub	23:237078,27:237078,25:237078
-1	2	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=2&versao=leg
 1	3	dub	23:237079,27:237079,25:237079
-1	3	leg	19:136840/1/3.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=3&versao=leg
+1	3	leg	19:136840/1/3.mp4?lang=leg
 1	4	dub	23:237080,27:237080,25:237080
-1	4	leg	19:136840/1/4.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=4&versao=leg
+1	4	leg	19:136840/1/4.mp4?lang=leg
 1	5	dub	23:237081,27:237081,25:237081
-1	5	leg	19:136840/1/5.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=5&versao=leg
-1	6	leg	19:136840/1/6.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=6&versao=leg
-1	7	leg	19:136840/1/7.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=7&versao=leg
-1	8	leg	19:136840/1/8.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=8&versao=leg
+1	5	leg	19:136840/1/5.mp4?lang=leg
+1	6	leg	19:136840/1/6.mp4?lang=leg
+1	7	leg	19:136840/1/7.mp4?lang=leg
+1	8	leg	19:136840/1/8.mp4?lang=leg
 1	9	dub	23:237082,27:237082,25:237082
-1	9	leg	19:136840/1/9.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=136840&s=1&e=9&versao=leg
+1	9	leg	19:136840/1/9.mp4?lang=leg
 1	10	dub	23:237083,27:237083,25:237083
 1	11	dub	23:237084,27:237084,25:237084
 1	11	leg	19:136840/1/11.mp4?lang=leg
@@ -2611,3 +2593,21 @@
 1	6	dub	33:128276,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2969049.mp4
 1	7	dub	33:128277,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2969050.mp4
 1	8	dub	33:128278,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2969051.mp4
+@Seis Não É Demais	2024
+1	1	dub	23:259051,27:259051,25:259051,21:236939
+1	2	dub	23:259052,27:259052,25:259052,21:236949
+1	3	dub	23:259053,27:259053,25:259053,21:236941
+1	4	dub	23:259054,27:259054,25:259054,21:236944
+1	5	dub	23:261488,27:261488,25:261488
+1	6	dub	23:261489,27:261489,25:261489
+1	7	dub	23:261490,27:261490,25:261490
+1	8	dub	23:261491,27:261491,25:261491
+@Seis Punhos
+1	1	dub	19:93953/1/1,21:117615
+1	2	dub	19:93953/1/2,21:117616
+1	3	dub	19:93953/1/3,21:117617
+1	4	dub	19:93953/1/4,21:117618
+1	5	dub	19:93953/1/5,21:117619
+1	6	dub	19:93953/1/6,21:117620
+1	7	dub	19:93953/1/7,21:117621
+1	8	dub	19:93953/1/8,21:117622

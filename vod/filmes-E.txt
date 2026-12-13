@@ -102,6 +102,7 @@ Edison: Poder e Corrupção	dub=18:10064
 Eduardo e Mônica (2022)	dub=18:540734,22:159834,26:159834,24:159834,32:41888,20:125185,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781948.mp4
 Educacao	dub=18:24684,22:106824,26:106824,24:106824,32:25555,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778147.mp4
 Educação Americana: Fraude E Privilégio (2021)	dub=18:799555,20:17461	leg=20:154824
+Educação Presente para o Futuro	dub=18:1033560
 Edward Maos de Tesoura	dub=18:162,22:112928,22:21235,26:112928,26:21235,24:112928,24:21235,32:33839,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780152.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780206.mp4
 Edward Mãos de Tesoura (1990)	dub=20:73054
 Edwin Boyd A Lenda do Crime	dub=18:92493,22:379457,26:379457,24:379457,32:256461,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796737.mp4
@@ -409,6 +410,8 @@ Em Nome da Lei	dub=18:359806,22:21615,26:21615,24:21615,32:44464,http://encontre
 Em Nome da Razão	dub=22:340433,26:340433,24:340433
 EM NOME DAS FICHAS	dub=32:302558	leg=32:302558,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798822.mp4
 Em Nome de Deus	dub=18:8094
+Em Nome de Outro	dub=18:1623160
+Em Nome de Outro (2026)	dub=20:310507
 Em Nome do Mal	dub=18:967027,22:399924,22:399922,26:399924,26:399922,24:399924,24:399922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802189.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802271.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801951.mp4
 Em Nome do Pai	dub=18:471156,22:128534,22:128505,26:128534,26:128505,24:128534,24:128505,32:3491,32:71194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803462.mp4	leg=32:71194,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788692.mp4
 Em Nome do Pai (1993)	dub=18:7984
@@ -416,6 +419,7 @@ Em Nome do Pai (2020)	dub=18:770428	leg=20:154861,20:154852
 Em Nome do Rei 2 Entre Dois Mundos	dub=18:80410,22:376313,22:376312,26:376313,26:376312,24:376313,24:376312,32:253409,32:253425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804611.mp4	leg=32:253425,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795514.mp4
 Em Nome do Rei (2007)	dub=18:2312,20:303796
 Em Nome do Rei: A Última Missão (2014)	dub=18:252360,20:303797
+Em Ondas	leg=18:947502.mp4?lang=leg
 Em Orbita	dub=18:1653339
 Em Outra Vida (2014)	dub=18:302036,22:133077,26:133077,24:133077,32:41913,20:284600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782107.mp4
 Em Outras Dimensões	dub=18:1124509,22:406382,22:406381,26:406382,26:406381,24:406382,24:406381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085597.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085612.mp4
@@ -1170,6 +1174,7 @@ Eu Mesmo & Irene	dub=32:15076,32:301092,http://encontreaquix.org:80/movie/3llohw
 Eu, Meu Irmão e Nossa Namorada (2007)	dub=18:7211
 Eu Minha Mulher e Minhas Copias (1996)	dub=18:9304
 Eu Não Faço a Menor Ideia do Que Eu Tô Fazendo com a Minha Vida	dub=18:228198,22:329609,26:329609,24:329609,32:25947,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778338.mp4
+Eu Não Me Calo	dub=18:1122240
 Eu Não Posso Esperar	dub=22:399651,22:399650,26:399651,26:399650,24:399651,24:399650,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802072.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802223.mp4
 EU NAO QUERO O DIVORCIO - NAO CHORA AMOR, EU NAO QUERO O DIVORCIO! - MARIDO TROCADO ERRO CONSERTADO	dub=32:301678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797651.mp4
 Eu Não Sou Seu Negro	dub=18:411019	leg=18:411019.mp4?lang=leg
@@ -1184,7 +1189,7 @@ Eu Odeio o Orkut	dub=18:82761
 EU ODEIO VOCE EU QUERO VOCE	dub=32:301950	leg=32:301950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797753.mp4
 Eu os Declaro Marido e... Larry (2007)	dub=18:3563,22:387048,22:387047,26:387048,26:387047,24:387048,24:387047,32:15086,32:308824,20:2597	leg=32:308824,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799970.mp4
 EU POSSO INVOCAR OS DEUSES!	dub=32:302600	leg=32:302600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798620.mp4
-Eu Posso Ouvir o Oceano (1993)	dub=18:21057	leg=https://embedplayer2.xyz/cdn/hls/3f57e57fbecfdfaa94aec023946af2ce/master.txt,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/59933?hash=240209c70f609f611149a5d1
+Eu Posso Ouvir o Oceano (1993)	dub=18:21057	leg=https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/59933?hash=240209c70f609f611149a5d1
 Eu Posso Ouvir Sua Voz	dub=32:303403	leg=32:303403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799035.mp4
 Eu, Que Te Amei	leg=18:1383266.mp4?lang=leg
 EU QUERIA QUE FOSSE VOCE	dub=32:302229	leg=32:302229,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798117.mp4
@@ -1235,7 +1240,8 @@ Eu Sou Todas as Meninas	dub=22:106468,26:106468,24:106468,32:3622,http://encontr
 Eu Sou Todas as Meninas (2021)	dub=20:21487	leg=20:154907
 EU SOU TUDO O QUE TENHO - NAO SOU SANTO SACRIFICIO	dub=32:301882	leg=32:301882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797872.mp4
 Eu Sou Vanessa Guillen	dub=18:1030323,22:180313,22:180300,26:180313,26:180300,24:180313,24:180300,32:72030	leg=32:72030,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788559.mp4
-Eu Te Amo (2006)	dub=18:16538,32:15090,20:287061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775680.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802609.mp4
+Eu Te Amo	dub=32:15090,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775680.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802609.mp4
+Eu Te Amo (2006)	dub=18:16538,20:287061
 Eu Te Amo, Beth Cooper	dub=22:338624,22:338623,26:338624,26:338623,24:338624,24:338623
 Eu te amo, Bressan	dub=22:373817,22:372117,26:373817,26:372117,24:373817,24:372117
 Eu Te Amo é no Sol (2022)	dub=18:931521,22:347664,22:347663,26:347664,26:347663,24:347664,24:347663,32:38226,32:72041,20:284644	leg=32:72041,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788632.mp4
@@ -1273,7 +1279,6 @@ Eureka Seven Hi-Evolution 2: Anemone	dub=18:550080
 Eurotrip: Passaporte para a Confusão (2004)	dub=18:9352,22:20616,26:20616,24:20616,32:15095,20:285403,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775719.mp4
 Eva, um Novo Começo (2011)	dub=18:77561,22:138846,26:138846,24:138846,20:282367
 Evanescence: Rock am Ring (2012)	dub=20:64798
-Evangelion: 3.0+1.0 A Esperança (2021)	dub=18:283566,https://embedplayer2.xyz/cdn/hls/c343d48954c19e1dd9a2f86e59cf61b0/master.txt
 Evangelion 3.0+1.01 A Esperança	dub=22:120678,22:120661,26:120678,26:120661,24:120678,24:120661,32:9491,32:72057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774154.mp4	leg=32:72057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788721.mp4
 Evangelion Death	dub=18:857862,32:9495,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774188.mp4	leg=32:72068,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788776.mp4
 Evangelion: Death	dub=18:857862,32:9495	leg=32:72068

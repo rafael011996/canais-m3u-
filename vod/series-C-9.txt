@@ -1,3 +1,6 @@
+@Corpse Party: Tortured Souls
+1	1	dub	19:61178/1/1
+1	2	dub	19:61178/1/2
 @Corre, Compra e Cozinha
 1	1	dub	23:238961,27:238961,25:238961,33:49238,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2832527.mp4
 1	2	dub	23:238962,27:238962,25:238962,33:49240,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2832528.mp4
@@ -457,7 +460,7 @@
 1	13	dub	19:86838/1/13
 1	14	dub	19:86838/1/14
 @Council of Dads: Lembranças do Meu Pai
-1	1	dub	23:88001,27:88001,25:88001,33:207802,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934240.mp4
+1	1	dub	23:88001,27:88001,25:88001,33:207802
 @Counterpart: Mundo Paralelo
 1	1	dub	19:63646/1/1,23:48528,27:48528,25:48528,33:207782,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934241.mp4
 1	2	dub	19:63646/1/2,23:48529,27:48529,25:48529,33:207783,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2934242.mp4
@@ -2311,12 +2314,3 @@
 3	10	dub	23:170096,27:170096,25:170096,33:61830,33:61857,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2904356.mp4
 3	11	dub	23:170097,27:170097,25:170097,33:61832,33:61858,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2904357.mp4
 3	12	dub	23:170098,27:170098,25:170098,33:61833,33:61859,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2904358.mp4
-@Cromañon: A Noite do Incêndio
-1	1	dub	23:294203,27:294203,25:294203,33:6624,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869884.mp4
-1	2	dub	23:294204,27:294204,25:294204,33:6625,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869885.mp4
-1	3	dub	23:294205,27:294205,25:294205,33:6626,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869886.mp4
-1	4	dub	23:294206,27:294206,25:294206,33:6628,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869887.mp4
-1	5	dub	23:294207,27:294207,25:294207,33:6629,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869888.mp4
-1	6	dub	23:294208,27:294208,25:294208,33:6630,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869889.mp4
-1	7	dub	23:294209,27:294209,25:294209,33:6632,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869890.mp4
-1	8	dub	23:294210,27:294210,25:294210,33:6633,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869891.mp4

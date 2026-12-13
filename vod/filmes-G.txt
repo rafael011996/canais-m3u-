@@ -74,7 +74,7 @@ Ganhei O Presidente	dub=22:389554,26:389554,24:389554
 Ganito, Ganyan, Ganoon	dub=22:392423,22:392422,26:392423,26:392422,24:392423,24:392422
 Ganoon	dub=32:311936,32:311950,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800772.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800876.mp4	leg=32:311941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801022.mp4
 Gantz (2010)	dub=20:259131
-GANTZ:O (2016)	dub=18:396263,22:21297,26:21297,24:21297,32:33907,https://embedplayer2.xyz/cdn/hls/b1e8602562f43f9c1137f2d8060ced5a/master.txt,20:259132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780278.mp4
+GANTZ:O (2016)	dub=18:396263,22:21297,26:21297,24:21297,32:33907,20:259132,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780278.mp4
 Garantia de Morte (1990)	dub=18:17466,22:106827,26:106827,24:106827,32:3877,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803797.mp4
 Garcia & Garcia	dub=22:289606,22:289605,26:289606,26:289605,24:289606,24:289605,32:15311,32:73396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775731.mp4	leg=32:73396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789019.mp4
 Garcia & Garcia (2021)	dub=20:249100
@@ -313,7 +313,7 @@ Gisaku e a Chave do Tempo	dub=18:50007,22:372756,22:372755,26:372756,26:372755,2
 Give Me Liberty	dub=22:47416,26:47416,24:47416,32:73632	leg=32:73632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789275.mp4
 Give Me Liberty (2019)	leg=20:155073
 Given Movie Hiiragi Mix	dub=18:1230477	leg=32:73620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789203.mp4
-Given Movie: Hiiragi Mix	dub=18:1230477,22:300634,26:300634,24:300634,32:73620	leg=18:1230477.mp4?lang=leg,32:73620
+Given Movie: Hiiragi Mix	dub=18:1230477,22:300634,26:300634,24:300634,32:73620	leg=32:73620
 Given On The Other Hand	dub=22:363191,26:363191,24:363191,32:73621	leg=32:73621,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789224.mp4
 Gladiador 2 (2024)	dub=18:558449,22:300645,22:300644,26:300645,26:300644,24:300645,24:300644,32:56059,32:3909,20:254300	leg=32:73637,20:261262,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789308.mp4
 Gladiador 2 4K	dub=22:300648,26:300648,24:300648,32:56059
@@ -355,7 +355,7 @@ Godzilla	dub=22:100383,26:100383,24:100383,32:3913,http://encontreaquix.org:80/m
 Godzilla (1998)	dub=18:929
 Godzilla 2 Rei dos Monstros (2019)	dub=18:373571
 Godzilla (2014)	dub=18:124905,20:1933
-Godzilla: Cidade no Limiar da Batalha (2018)	dub=18:492719,https://embedplayer2.xyz/cdn/hls/937a65037b90acf598770d3e9a8a6760/master.txt
+Godzilla: Cidade no Limiar da Batalha (2018)	dub=18:492719
 Godzilla e Kong: O Novo Império (2024)	dub=18:823464,22:260576,22:260574,26:260576,26:260574,24:260576,24:260574,32:56067,32:35877,20:239699	leg=32:73692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789236.mp4
 Godzilla e Kong O Novo Império 4K	dub=22:260575,26:260575,24:260575,32:56067
 Godzilla II Rei dos Monstros	dub=22:100384,26:100384,24:100384,32:56071,32:3917,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785424.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803614.mp4
@@ -511,7 +511,6 @@ Grease 2: Os Tempos da Brilhantina Voltaram (1982)	dub=18:9037,22:317460,22:3174
 Grease: Ao Vivo (2016)	dub=18:348089,22:105243,26:105243,24:105243,32:15424,20:285420,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775786.mp4
 Grease - Nos Tempos da Brilhantina (1978)	dub=18:621,22:21569,26:21569,24:21569,32:42049,20:1033,20:91355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781884.mp4
 Great Freedom (2021)	leg=20:155087
-GREAT PRETENDER razbliuto (2024)	dub=18:1220441	leg=https://embedplayer2.xyz/cdn/hls/42de6b0936e88178bc55ab2eda483a91/master.txt
 Great White	dub=22:108306,26:108306,24:108306,32:73832	leg=32:73832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789303.mp4
 Great White (1998)	leg=20:155088
 Great White Serial Killer Sea of Blood	dub=18:1326790,22:335696,22:335695,26:335696,26:335695,24:335696,24:335695,32:73842	leg=32:73842,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788953.mp4
@@ -545,14 +544,12 @@ Greyhound	dub=22:62504,26:62504,24:62504,32:73873	leg=32:73873,http://encontreaq
 Greyhound - Na Mira do Inimigo (2020)	dub=18:516486,22:62503,26:62503,24:62503,32:3933,20:41980,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803781.mp4
 Greyhounds (2012)	leg=20:155544
 Greystoke: A Lenda de Tarzan,o Rei da Selva (1984)	dub=18:11002,22:130220,26:130220,24:130220
-Gridman Universe	dub=18:915403,22:292862,26:292862,24:292862,32:73878	leg=18:915403.mp4?lang=leg,32:73878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789170.mp4
+Gridman Universe	dub=22:292862,26:292862,24:292862,32:73878	leg=18:915403.mp4?lang=leg,32:73878,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789170.mp4
 Griffin in Summer	dub=22:350370,26:350370,24:350370,32:73883	leg=18:1275974.mp4?lang=leg,32:73883,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789195.mp4
 Gringa	dub=22:284547,22:284545,26:284547,26:284545,24:284547,24:284545,32:56095,32:15451,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785160.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775959.mp4	leg=32:73888,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789217.mp4
 Gringa (2023)	dub=18:801787,20:248151
 Gringa 4K	dub=22:284546,26:284546,24:284546,32:56095
 Gringo: Vivo ou Morto (2018)	dub=18:340022,22:333435,22:333434,26:333435,26:333434,24:333435,24:333434,32:15446,32:73893,20:285426	leg=32:73893,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789251.mp4
-Grisaia: Phantom Trigger The Animation	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=601980&versao=dub
-Grisaia: Phantom Trigger The Animation - Stargazer	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=601980&versao=dub
 GRISALHA A VISTOSA, AMOR A CINZA	dub=32:302254	leg=32:302254,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798265.mp4
 Grite, Grite Outra Vez (1970)	dub=18:42594
 Grito da Terra	dub=18:341863,22:397906,26:397906,24:397906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801847.mp4
@@ -641,7 +638,7 @@ Guerra Sem Regras (2024)	dub=18:799583,22:276028,22:276026,26:276028,26:276026,2
 Guerra Sem Regras 4K	dub=22:276027,26:276027,24:276027,32:56115
 Guerra Sob a Terra (2021)	dub=18:810413,22:142434,22:142429,26:142434,26:142429,24:142434,24:142429,32:26545,32:73982,20:282319	leg=32:73982,20:155548,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788981.mp4
 Guerras de Drones	dub=18:429524
-Guerras de Verão	dub=18:28874,22:374295,22:374294,26:374295,26:374294,24:374295,24:374294,32:253289,32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795262.mp4	leg=32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795083.mp4
+Guerras de Verão	dub=22:374295,22:374294,26:374295,26:374294,24:374295,24:374294,32:253289,32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795262.mp4	leg=32:253583,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795083.mp4
 Guerreira De Sangue	dub=22:20037,26:20037,24:20037,32:3976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803684.mp4
 Guerreiras do Ar (2024)	dub=18:598997,22:355550,22:355549,26:355550,26:355549,24:355550,24:355549,32:547,32:73971,20:280039	leg=32:73971,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789357.mp4
 Guerreiras do K-Pop (2025)	dub=18:803796,22:341310,22:341309,26:341310,26:341309,24:341310,24:341309,32:9583,32:73985,20:264124	leg=32:73985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789011.mp4

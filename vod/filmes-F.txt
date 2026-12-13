@@ -57,7 +57,7 @@ Fahrenheit 451 (2018)	dub=18:401905,22:335759,22:335758,26:335759,26:335758,24:3
 Fahrenheit 451 4K	dub=22:334694,26:334694,24:334694,32:55845
 Failure - We Are Hallucinations (2022)	dub=22:212429,26:212429,24:212429,32:72266	leg=18:1061832.mp4?lang=leg,32:72266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788683.mp4
 Fair Rain (2025)	leg=20:261441
-Fairy Tail: Dragon Cry (2017)	dub=18:433422	leg=https://embedplayer2.xyz/cdn/hls/63e186d76f1829bc296a33fd40a319cb/master.txt
+Fairy Tail: Dragon Cry (2017)	dub=18:433422
 Fairyland	dub=22:393727,26:393727,24:393727,32:313365	leg=32:313365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800960.mp4
 Faith Hope And Love	dub=22:44557,26:44557,24:44557,32:72271	leg=32:72271,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788705.mp4
 Fake Famous Uma Experiência Surreal nas Redes	dub=32:72276	leg=32:72276,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788724.mp4
@@ -216,8 +216,6 @@ Fatal Ties	leg=18:1554824.mp4?lang=leg
 Fatale	dub=22:105240,22:91454,26:105240,26:91454,24:105240,24:91454,32:3682,32:72395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803468.mp4	leg=32:72395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788855.mp4
 Fatale (2020)	dub=18:549514,20:42318
 Fatale Déliss	dub=18:1094685
-Fate/Grand Order: Shinsei Entaku Ryouiki Camelot 1 - Wandering; Agateram	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=637202&versao=dub
-Fate/Grand Order: Shinsei Entaku Ryouiki Camelot 2 - Paladin; Agateram	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=637202&versao=dub
 Fate/stay night: Heaven's Feel I. Presage Flower	leg=18:283984.mp4?lang=leg
 Fate/stay night: Heaven's Feel II. Lost Butterfly	leg=18:390634.mp4?lang=leg
 Fate/stay night: Heaven's Feel III. Spring Song	leg=18:390635.mp4?lang=leg
@@ -1055,7 +1053,7 @@ Fundo do Poço 4K	dub=22:393752,26:393752,24:393752,32:313322
 Fungos Teia da Vida	dub=22:340108,26:340108,24:340108,32:73159	leg=18:1108815.mp4?lang=leg,32:73159,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788910.mp4
 Funmilayo Ransome-Kuti	dub=22:348299,26:348299,24:348299,32:73154	leg=18:1255192.mp4?lang=leg,32:73154,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788889.mp4
 Furacão A Luta Interna	dub=22:180578,22:180577,26:180578,26:180577,24:180578,24:180577,32:26331,32:73160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778435.mp4	leg=32:73160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788934.mp4
-Fureru (2024)	dub=18:1214138,22:362582,26:362582,24:362582,32:73170	leg=18:1214138.mp4?lang=leg,32:73170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789091.mp4
+Fureru (2024)	dub=22:362582,26:362582,24:362582,32:73170	leg=18:1214138.mp4?lang=leg,32:73170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789091.mp4
 Furia [828846]	dub=18:828846
 Fúria	dub=22:403801,22:403800,26:403801,26:403800,24:403801,24:403800,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806005.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805988.mp4
 Fúria (2014)	dub=18:242310
@@ -1095,7 +1093,6 @@ Furiosa Uma Saga Mad Max 4K	dub=22:266649,26:266649,24:266649,32:55983
 Furioso	dub=18:379926
 Furioza 2 (2025)	dub=18:1072699,22:348301,22:348300,26:348301,26:348300,24:348301,24:348300,32:3825,32:73178,20:275131	leg=32:73178,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789154.mp4
 Furioza (2021)	dub=18:866678,22:157428,22:157427,26:157428,26:157427,24:157428,24:157427,32:26344,32:73181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778516.mp4	leg=32:73181,20:155042,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789123.mp4
-Fushigi no Umi no Nadia: Original Movie	dub=18:121139
 Futebol em Apuros (2022)	dub=18:1037858,22:179775,22:179752,26:179775,26:179752,24:179775,24:179752,32:9542,32:73213,20:145660	leg=32:73213,20:155044,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789206.mp4
 Futebol em Apuros LEG (2022)	leg=20:145939
 Futni mentem	dub=22:406354,22:406353,26:406354,26:406353,24:406354,24:406353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085579.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085078.mp4
@@ -1106,7 +1103,7 @@ Futurama - O Jogo de Bender	dub=18:13253,22:398520,22:398519,26:398520,26:398519
 Future Brilliant	dub=18:1197718,22:373378,22:373377,26:373378,26:373377,24:373378,24:373377,32:251716,32:254746,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794999.mp4	leg=32:251697,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795315.mp4
 Futuro Futuro	dub=18:1293202,22:403353,26:403353,24:403353,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805915.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805972.mp4
 Futuro Futuro (2026)	dub=20:309044
-Fuuto PI The Portrait of Kamen Rider Skull	dub=18:1310672,22:352706,26:352706,24:352706,32:73192	leg=32:73192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789229.mp4
+Fuuto PI The Portrait of Kamen Rider Skull	dub=22:352706,26:352706,24:352706,32:73192	leg=32:73192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789229.mp4
 Fuzileiro do Amor (1956)	dub=18:232471,20:62626
 FX 2 - Ilusão Fatal	dub=18:16820,22:138843,26:138843,24:138843,32:3821,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803718.mp4
 Fyre	dub=22:103537,26:103537,24:103537,32:73186	leg=32:73186,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788852.mp4

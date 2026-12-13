@@ -118,7 +118,6 @@ Makai Ouji: Devils and Realist		1	10
 Makanai: Cozinhando para A Casa Maiko		1	9
 Make Me Tingle		1	10
 MAKE MY DAY		1	8
-Makeine: Too Many Losing Heroines!		1	12
 Maken-ki!		1	17
 Mako Mermaids		1	68
 Mal de Amores		1	7
@@ -198,7 +197,7 @@ Manual de Assassinato para Boas Garotas	2024	1	12
 Manual do Presidiário		1	16
 Manyu Scroll		1	12
 MAO	2026	1	26
-Mão de Deus	2014	2	20
+Mão de Deus	2014	1	20
 Mão de Ferro		2	8
 Mão de Ferro	2024	2	8
 Mao Mao: Heróis de Coração Puro		2	40
@@ -239,7 +238,6 @@ Maria, a Caprichosa	2026	2	64
 Maria do Bairro		2	185
 Maria e o Cangaço	2025	2	6
 Maria Esperança	2007	2	97
-Maria Holic		2	12
 María Madalena		2	60
 María Marta: O Assassinato no Country Clube		2	8
 Maria Mercedes		2	98
@@ -298,15 +296,14 @@ Mary & Mike		2	6
 Masaba Masaba		2	6
 Masamune-kun no Revenge		2	24
 Masamune-kun's Revenge		2	12
-Máscaras de Oxigênio Não Cairão Automaticamente		3	5
-Máscaras de Oxigênio Não Cairão Automaticamente	2025	3	5
+Máscaras de Oxigênio Não Cairão Automaticamente		2	5
+Máscaras de Oxigênio Não Cairão Automaticamente	2025	2	5
 Mascotes Extraordinários		3	6
 MASH		3	249
 Masha e o Urso	2009	3	53
 MASHLE: MAGIA E MÚSCULOS	2023	3	48
 Mask Girl		3	7
 Masmorras e Batatas		3	13
-Masou Gakuen HxH		3	17
 Massacre na Escola - A Tragédia das Meninas de Realengo		3	4
 Massacre na Escola - A Tragédia das Meninas de Realengo	2023	3	4
 Massacre of the Mormons		3	2
@@ -394,12 +391,13 @@ Mecânica em Família		3	8
 Mechanical Marie		3	12
 Med Cezir Vidas Alheias		3	146
 Medabots	1999	3	129
+Medaka Box		3	23
 Medaka Kuroiwa is Impervious to My Charms		3	12
 Medalha de Honra		3	8
 Medalist	2025	3	22
 MedCezir	2013	3	85
-Medcezir: Vidas Alheias		4	30
-Medici: Mestres de Florença		4	16
+Medcezir: Vidas Alheias		3	30
+Medici: Mestres de Florença		3	16
 Medicina do Amanhã		4	3
 Medicina do Amanhã	2017	4	3
 Medico em Outra Vida - Doktor Baska Hayatta		4	6
@@ -441,7 +439,7 @@ Mel Brooks: The 99 Year Old Man!		4	2
 Melancholia	2021	4	16
 Melancia Cintilante		4	16
 Melania - A Série		4	2
-Melania Rea		4	1
+Melania Rea		4	4
 Melhor!		4	161
 Melhores Cachorros		4	22
 Melissa Etheridge Im Not Broken		4	2
@@ -498,8 +496,8 @@ Merteuil Jogos de Seducao		4	6
 Mesacast BBB		4	9
 Mesmo assim - As Formas do Amor		4	8
 Mesmo assim - As Formas do Amor	2024	4	7
-Messi nos Estados Unidos		5	6
-Messiah		5	10
+Messi nos Estados Unidos		4	6
+Messiah		4	10
 Mestre do Sabor		5	37
 Mestre em Tempo Integral		5	72
 Mestres da Air Fryer		5	8
@@ -598,8 +596,8 @@ Meu Primeiro Amigo é um Tapado		5	13
 Meu Querido Guardião		5	40
 Meu Querido Nêmesis		5	12
 Meu Querido Zelador	2022	5	32
-Meu Romance Secreto	2017	6	14
-Meu Sangue Ferve por Você: A Série		6	4
+Meu Romance Secreto	2017	5	14
+Meu Sangue Ferve por Você: A Série		5	4
 Meu Secretario Perfeito		6	12
 Meu Segredinho		6	33
 Meu time e a Colombia (2022)		6	6
@@ -683,7 +681,6 @@ Minha Estranha Obsessão: Como Eles Estão Agora?		6	6
 Minha Estrela Problemática		6	12
 Minha Família em Jogo		6	10
 Minha Família em Jogo	2022	6	6
-Minha Filha Saiu de Casa e Voltou como uma Aventureira Rank-S		6	13
 Minha Garota Unicórnio		6	24
 Minha Habilidade Única Me Deixa Invencível no Nível 1		6	12
 Minha História de Amor com Yamada-kun Nível 999	2023	6	13
@@ -698,9 +695,9 @@ Minha Mana Apelona		6	12
 Minha Menina		6	92
 Minha Menina	2018	6	91
 Minha Menina - Kizim		6	92
-Minha Menina - Querida Filha - Kizim		7	25
-Minha Nada Mole Vida		7	23
-Minha Namorada é o Cara!		7	12
+Minha Menina - Querida Filha - Kizim		6	25
+Minha Nada Mole Vida		6	23
+Minha Namorada é o Cara!		6	12
 Minha Página nos Anos 90		7	18
 Minha Patria - Vatanım Sensin		7	59
 Minha Querida Jornada		7	1
@@ -729,7 +726,6 @@ MIRU Paths to My Future		7	5
 Mirzapur		7	29
 Misericordia - Merhamet		7	44
 Miss Austen		7	4
-Miss Caretaker of Sunohara-sou		7	12
 Miss Hammurabi		7	16
 Miss Kobayashi's Dragon Maid		7	22
 Miss Kobayashis Dragon Maid		7	22
@@ -789,7 +785,6 @@ Misty Hearts		7	4
 Misty Hearts	2026	7	4
 Mito e Magnata: John Delorean		7	3
 Mix Tape		7	4
-Mnemosyne		7	6
 Mo		7	8
 Mob Psycho 100	2016	7	37
 Mobile Suit Gundam GQuuuuuuX	2025	7	12
@@ -798,11 +793,11 @@ Mobile Suit Gundam: Requiem for Vengeance		7	6
 Mobile Suit Gundam: Requiem for Vengeance	2024	7	6
 Mobile Suit Gundam SEED		7	8
 Mobile Suit Gundam: The Origin		7	13
-Mobile Suit Gundam- The Witch from Mercury		8	24
-Mobile Suit Gundam Unicorn RE:0096		8	22
-Mobius		8	16
-Mocro Maffia		8	8
-Modernos de Meia Idade		8	10
+Mobile Suit Gundam- The Witch from Mercury		7	24
+Mobile Suit Gundam Unicorn RE:0096		7	22
+Mobius		7	16
+Mocro Maffia		7	8
+Modernos de Meia Idade		7	10
 Mohi El Deen Ibn Arabi		8	30
 Molang		8	130
 Molly McGee e o Fantasma		8	40
@@ -898,12 +893,13 @@ Motorheads: Velozes e Apaixonados	2025	8	10
 Motorvalley		8	6
 Motorvalley	2026	8	6
 Motos Sagradas		8	6
-Mou Ippon!		9	13
-MOURINHO		9	3
-Mouse		9	20
-Move		9	5
-Movidos a Diesel		9	74
+Mou Ippon!		8	13
+MOURINHO		8	3
+Mouse		8	20
+Move		8	5
+Movidos a Diesel		8	74
 Movidos a Diesel	2016	9	74
+Moyashimon		9	19
 Mr. Bean		9	14
 Mr. Bean A Série		9	14
 Mr. Bean: A Série Animada	2002	9	128
@@ -924,7 +920,7 @@ Mr. Plankton	2024	9	10
 Mr. Robot	2015	9	45
 Mr. Sunshine - Um Raio de Sol		9	24
 Mr Unlucky Has No Choice but to Kiss		9	8
-Mr. Villain's Day Off		9	12
+Mr. Villain's Day Off		9	11
 Mr Villains Day Off		9	12
 Mrs. America		9	9
 Mrs. America	2020	9	9
@@ -998,10 +994,10 @@ MUSHI-SHI		9	46
 Mushibugyo		9	26
 Mushikago no Cagaster		9	7
 Mushoku no Eiyuu Betsu ni Skill Nanka Iranakatta n da ga		9	12
-Mushoku Tensei: Jobless Reincarnation	2021	10	63
-Mushoku Tensei Jobless Reincarnation Dublado		10	21
-Music Box		10	1
-Mussolini o Primeiro Facista		10	2
+Mushoku Tensei: Jobless Reincarnation	2021	9	63
+Mushoku Tensei Jobless Reincarnation Dublado		9	21
+Music Box		9	1
+Mussolini o Primeiro Facista		9	2
 Mutante Rex	2010	10	58
 Muteking the Dancing Hero		10	12
 Muteking the Dancing Hero	2021	10	12
@@ -1050,7 +1046,7 @@ My New Boss is Goofy		10	12
 My Next Life as a Villainess: All Routes Lead to Doom!		10	19
 My Only Sunshine		10	16
 My Ribdiculous Reincarnation		10	11
-My Rival and Me		10	9
+My Rival and Me		10	10
 My Royal Nemesis		10	14
 My Royal Nemesis	2026	10	14
 My Runway		10	6

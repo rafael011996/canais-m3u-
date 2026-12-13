@@ -33,9 +33,9 @@
 1	8	leg	33:254379
 @4 Minutes
 1	1	dub	23:318647,27:318647,25:318647,33:76893
-1	1	leg	33:76893,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2888499.mp4
+1	1	leg	33:76893
 1	2	dub	23:318648,27:318648,25:318648,33:76894
-1	2	leg	33:76894,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2888500.mp4
+1	2	leg	33:76894
 @4 Mulheres e 1 Marido
 1	1	dub	23:333021,27:333021,25:333021,33:114644,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2958853.mp4
 1	2	dub	23:333022,27:333022,25:333022,33:114645,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2958854.mp4

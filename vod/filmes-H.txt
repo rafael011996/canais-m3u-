@@ -244,7 +244,7 @@ Hello Kitty e Amigos: Vamos Aprender (2017)	dub=18:835192,22:230148,26:230148,24
 Hello Kitty e Amigos: Vamos Brincar (2019)	dub=18:835188,22:230147,26:230147,24:230147,32:9613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774335.mp4
 Hello Ladies O Filme	dub=18:303623,22:400048,22:382990,26:400048,26:382990,24:400048,24:382990,32:306310,32:301109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799376.mp4	leg=32:301109,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796910.mp4
 Hello, Love, Again	dub=18:1292359,22:311097,26:311097,24:311097
-Hello World	dub=18:604605	leg=18:604605.mp4?lang=leg
+Hello World	dub=18:604605
 Hellraiser 3 - Inferno na Terra (1992)	dub=18:11569
 Hellraiser 9 - Revelacoes (2011)	dub=18:70584
 Hellraiser II: Renascido das Trevas (1988)	dub=18:9064,22:349045,22:349044,26:349045,26:349044,24:349045,24:349044,32:49107,32:49109,20:152999	leg=32:74274,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789115.mp4
@@ -337,7 +337,7 @@ Herói por Encomenda	dub=22:254652,22:254651,26:254652,26:254651,24:254652,24:25
 Herói por Encomenda (2023)	dub=20:239605,20:227966
 Herói por Encomenda 4K	dub=22:254658,26:254658,24:254658,32:56175
 Heróico (2023)	dub=22:246195,26:246195,24:246195,32:74361	leg=18:958182.mp4?lang=leg,32:74361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789312.mp4
-Heroína	dub=18:121961,22:338672,26:338672,24:338672,32:74339	leg=18:1356670.mp4?lang=leg,32:74339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789177.mp4
+Heroína	dub=22:338672,26:338672,24:338672,32:74339	leg=32:74339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789177.mp4
 Heróis	dub=32:35920,32:74370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780930.mp4	leg=32:74370,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789370.mp4
 Heróis 2	leg=18:740531.mp4?lang=leg
 Heróis (2009)	dub=18:13455,22:320229,22:320228,26:320229,26:320228,24:320229,24:320228,20:282350
@@ -351,11 +351,11 @@ Heróis do Amanhecer (2024)	dub=18:981063,22:320256,22:320255,26:320256,26:32025
 Heróis do Ar	dub=32:4051,32:74385,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803881.mp4	leg=18:84208.mp4?lang=leg,32:74385,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789016.mp4
 Heróis do Ar (2020)	dub=18:666180,22:122945,22:122943,26:122945,26:122943,24:122945,24:122943,20:42139	leg=20:155592,20:155590
 Heróis modestos: Cinema de Curtas da Ponoc	dub=18:514710
-Heróis Pokémon: Latios & Latias (2002)	dub=18:33875,22:77629,26:77629,24:77629,32:9622,https://embedplayer2.xyz/cdn/hls/3833525da7d8fe3b9a2b68199886d9ea/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774397.mp4
+Heróis Pokémon: Latios & Latias (2002)	dub=18:33875,22:77629,26:77629,24:77629,32:9622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774397.mp4
 Hex - Salto Mortal	dub=18:988233,22:235127,22:235125,26:235127,26:235125,24:235127,24:235125,32:49163,32:74390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783757.mp4	leg=32:74390,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789048.mp4
 Hey Arnold! Na Selva – O Filme	dub=22:69941,26:69941,24:69941,32:15506,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775955.mp4
 Hey Arnold! O Filme	dub=18:17710,22:69942,26:69942,24:69942,32:15515,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775983.mp4
-Hibike! Euphonium: Ensemble Contest-hen (2023)	dub=22:264990,26:264990,24:264990,32:74395	leg=18:1108306.mp4?lang=leg,32:74395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789082.mp4
+Hibike! Euphonium: Ensemble Contest-hen (2023)	dub=22:264990,26:264990,24:264990,32:74395	leg=32:74395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789082.mp4
 Hibike! Euphonium Movie 3 Chikai no Finale	dub=22:263146,26:263146,24:263146,32:9629,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774454.mp4
 Híbrido	dub=18:69270
 Hidden Murder Island	dub=22:363612,26:363612,24:363612,32:53629,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784675.mp4
@@ -694,8 +694,8 @@ Hungria: A Escolha de um Sonho 4K	dub=22:404529,26:404529,24:404529
 Hunted	dub=22:92578,26:92578,24:92578,32:74787	leg=32:74787,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789556.mp4
 Hunted (2022)	leg=20:155632
 Hunter Hunter	dub=22:92006,26:92006,24:92006,32:74784	leg=32:74784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789396.mp4
-Hunter x Hunter: A Última Missão (2013)	dub=18:239523,https://embedplayer2.xyz/cdn/hls/3415649bba580fa577d957cd981f27c8/master.txt	leg=https://embedplayer2.xyz/cdn/hls/0ad3ec9d9aa0392959ce1cb77ea0ba64/master.txt
-Hunter x Hunter: Fantasma Vermelho (2013)	dub=18:211755,https://embedplayer2.xyz/cdn/hls/2da576ac270c52341eb36505407c065c/master.txt	leg=https://embedplayer2.xyz/cdn/hls/07f4875e1dba3918bc464ae959121901/master.txt
+Hunter x Hunter: A Última Missão (2013)	dub=18:239523
+Hunter x Hunter: Fantasma Vermelho (2013)	dub=18:211755
 Hunting Games	dub=22:284329,26:284329,24:284329,32:74792	leg=32:74792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789591.mp4
 Hunting Grounds	leg=32:74797,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789623.mp4
 Hunting Grounds [29706]	dub=22:334600,26:334600,24:334600,32:74797	leg=18:29706.mp4?lang=leg

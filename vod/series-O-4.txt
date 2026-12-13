@@ -1695,11 +1695,11 @@
 1	8	dub	23:352751,27:352751,25:352751,21:278101
 @O Mundo Ainda e Belo
 1	1	dub	19:60818/1/1,23:313184,27:313184,25:313184
-1	1	leg	19:60818/1/1.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=60818&s=1&e=1&versao=leg
+1	1	leg	19:60818/1/1.mp4?lang=leg
 1	2	dub	19:60818/1/2,23:313185,27:313185,25:313185
-1	2	leg	19:60818/1/2.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=60818&s=1&e=2&versao=leg
+1	2	leg	19:60818/1/2.mp4?lang=leg
 1	3	dub	23:313186,27:313186,25:313186
-1	3	leg	19:60818/1/3.mp4?lang=leg,https://saimo-tv.pages.dev/api/stream?tipo=series&id=60818&s=1&e=3&versao=leg
+1	3	leg	19:60818/1/3.mp4?lang=leg
 1	4	dub	19:60818/1/4
 1	5	dub	19:60818/1/5
 1	6	dub	19:60818/1/6

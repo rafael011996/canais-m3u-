@@ -84,7 +84,7 @@ Saint Clare	dub=18:1026222,22:406291,22:406289,26:406291,26:406289,24:406291,24:
 Saint Maud	dub=22:94161,26:94161,24:94161,32:88683	leg=32:88683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792363.mp4
 Saint Omer (2022)	leg=20:158336
 SAKAMOTO DAYS	dub=22:401795,26:401795,24:401795	leg=18:1548708.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802699.mp4
-Sakura Card Captors: A Carta Selada (2000)	dub=18:31347,22:256644,26:256644,24:256644,32:11111,https://embedplayer2.xyz/cdn/hls/86b414d3b681bbbcfae4509f70b6fe8a/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774763.mp4
+Sakura Card Captors: A Carta Selada (2000)	dub=18:31347,22:256644,26:256644,24:256644,32:11111,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774763.mp4
 Sakura Card Captors: O Filme	dub=18:26945
 Sala de Espionagem (2022)	dub=18:921360,22:178836,22:178795,26:178836,26:178795,24:178836,24:178795,32:7094,32:88690,20:145399	leg=32:88690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792415.mp4
 Sala de Fuga	dub=22:21463,26:21463,24:21463,32:7103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804700.mp4
@@ -937,7 +937,6 @@ Sherlock Holmes	dub=22:20232,26:20232,24:20232,32:7284,http://encontreaquix.org:
 Sherlock Holmes (2009)	dub=20:2136
 Sherlock Holmes O Jogo de Sombras	dub=18:58574,22:20233,26:20233,24:20233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806544.mp4
 Sherlock Holmes O Jogo de Sombras (2011)	dub=32:7285,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804563.mp4,20:2137
-Shiboyugi: Playing Death Games to Put Food on the Table 44: Cloudy Beach	leg=18:1659338.mp4?lang=leg
 Shifter	dub=22:67502,26:67502,24:67502,32:89428	leg=32:89428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792601.mp4
 Shiki Oriori - O Sabor da Juventude	dub=18:513347
 Shimmer Lake (2017)	dub=18:457962,22:392625,22:392624,26:392625,26:392624,24:392625,24:392624,32:312033,32:312027,20:304604	leg=32:312027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800768.mp4
@@ -1090,6 +1089,8 @@ Sinfonia do Mal 4K	dub=32:58587
 Sing 2 (2021)	dub=18:438695,22:150717,22:150702,26:150717,26:150702,24:150717,24:150702,32:19473,32:89584,20:113102	leg=32:89584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792816.mp4
 Sing A Um Passo da Fama	dub=22:403837,22:403836,26:403837,26:403836,24:403837,24:403836,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805990.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805971.mp4
 Sing Geetham	dub=22:389875,26:389875,24:389875,32:310629	leg=32:310629,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800741.mp4
+Sing: Holiday Dance-Off	dub=18:1866031
+Sing: Holiday Dance-Off (2026)	dub=20:310511
 Sing - Quem Canta Seus Males Espanta (2016)	dub=18:335797,22:20449,26:20449,24:20449,32:11278,20:2874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774844.mp4
 Sing Sing	dub=22:317312,22:317311,26:317312,26:317311,24:317312,24:317311,32:58517,32:31654,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785728.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779788.mp4	leg=32:89589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792848.mp4
 Sing Sing (2024)	dub=20:258512	leg=20:261393
@@ -1358,7 +1359,7 @@ Sol Ardente (2016)	dub=18:336226,22:336830,22:336829,26:336830,26:336829,24:3368
 Sol da Meia-noite (2018)	dub=18:419478,22:21588,26:21588,24:21588,32:42954,20:2358,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782231.mp4
 Sol de Inverno	dub=18:1267822,22:346844,26:346844,24:346844,32:89895	leg=32:89895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792839.mp4
 Sol Levante	leg=18:688900.mp4?lang=leg
-Sol Lunar (2023)	dub=18:1132008,22:236322,22:236321,26:236322,26:236321,24:236322,24:236321,32:42957,32:89900,20:239433	leg=32:89900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792871.mp4
+Sol Lunar (2023)	dub=18:1132008,22:236322,22:236321,26:236322,26:236321,24:236322,24:236321,32:42957,32:89900,20:217475	leg=32:89900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792871.mp4
 Sol Vermelho	dub=18:11842,22:311153,26:311153,24:311153,32:35267,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780446.mp4
 Soldado Anonimo 2 Campo Em Chamas (2014)	dub=18:285423
 Soldado Anônimo (2005)	dub=18:25,22:21165,26:21165,24:21165,32:31712,20:724,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779740.mp4
@@ -1484,7 +1485,7 @@ Sonhos Rebeldes (2020)	dub=18:482273,22:402004,22:402003,26:402004,26:402003,24:
 Sonhos Roubados	dub=22:310760,22:259077,26:310760,26:259077,24:310760,24:259077,32:11291,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774964.mp4
 Sonhos Roubados (2009)	dub=18:45170,20:283671
 Sonhos S.A. (2020)	dub=18:586742,22:102565,26:102565,24:102565,32:11299,20:42524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775000.mp4
-Sonic 2: O Filme (2022)	dub=18:675353,22:160440,22:160420,26:160440,26:160420,24:160440,24:160420,32:58597,32:7348,20:239312	leg=32:89989,20:158379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792555.mp4
+Sonic 2: O Filme (2022)	dub=18:675353,22:160440,22:160420,26:160440,26:160420,24:160440,24:160420,32:58597,32:7348,20:257755	leg=32:89989,20:158379,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792555.mp4
 Sonic 2 O Filme 4K	dub=22:160605,26:160605,24:160605,32:58597
 Sonic 3 - O Filme (2024)	dub=18:939243,22:306702,22:305586,26:306702,26:305586,24:306702,24:305586,32:58614,32:7357,20:254295	leg=32:90000,20:261286,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792615.mp4
 Sonic 3 - O Filme 4K	dub=22:306849,26:306849,24:306849,32:58614
@@ -1534,7 +1535,6 @@ Soul Land O Mestre da Espada	dub=22:343569,26:343569,24:343569,32:90043	leg=18:1
 Soul Surfer: Coragem de Viver (2011)	dub=18:43959,22:275424,26:275424,24:275424,32:31784,20:288284,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779828.mp4
 Soulm8te (2026)	dub=18:1307118,22:399336,22:399335,26:399336,26:399335,24:399336,24:399335,20:307407,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801999.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801926.mp4	leg=18:1307118.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801814.mp4
 Soulm8te 4K	dub=22:399359,26:399359,24:399359
-Sound! Euphonium: Ensemble Contest	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1108306&versao=dub
 Sound! Euphonium the Movie – Our Promise: A Brand New Day	dub=18:528225
 Sour	dub=18:804261	leg=18:804261.mp4?lang=leg
 Sour Grapes	dub=22:322837,26:322837,24:322837,32:90047	leg=32:90047,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792884.mp4
@@ -1852,7 +1852,7 @@ Subway	dub=18:10656,22:354273,22:354272,26:354273,26:354272,24:354273,24:354272,
 Sucesso Acima de Tudo (2015)	dub=20:2700
 Sucker Punch: Mundo Surreal (2011)	dub=18:23629,22:20245,26:20245,24:20245,32:7409,20:2161,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804865.mp4
 Suçuarana	dub=18:1359248,22:403362,26:403362,24:403362,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805906.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805950.mp4
-Sueño Florianópolis (2018)	dub=18:534366,22:114387,26:114387,24:114387,32:31854,20:42681,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779910.mp4
+Sueño Florianópolis (2018)	dub=18:534366,22:114387,26:114387,24:114387,32:31854,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779910.mp4
 SUGA: Road to D-DAY (2023)	dub=18:1106732
 Sugar Baby	dub=22:400323,22:400322,26:400323,26:400322,24:400323,24:400322,32:31863,32:90410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779778.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802199.mp4	leg=32:90410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792919.mp4
 Sugar Baby (2018)	dub=18:513919,32:301257,20:248133	leg=32:301257,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797048.mp4
@@ -1864,7 +1864,7 @@ Sugar Dead - A Baby teve um Baby!	dub=18:1428752,22:345482,26:345482,24:345482,3
 Sugarcane (2024)	dub=18:1158874,22:298126,22:298124,26:298126,26:298124,24:298126,24:298124,32:58669,32:90421,20:251688	leg=32:90421,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792972.mp4
 Sugarcane 4K	dub=22:298125,26:298125,24:298125,32:58669
 Sugarplum: A Especialista em Natal (2024)	dub=18:1359060,22:353762,22:353761,26:353762,26:353761,24:353762,24:353761,32:1163,32:90416,20:281193	leg=32:90416,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792945.mp4
-Suite Francesa (2015)	dub=18:271674,20:239608
+Suite Francesa (2015)	dub=18:271674
 Sujando as Mãos (2024)	dub=18:1300963,22:402991,22:402990,26:402991,26:402990,24:402991,24:402990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805583.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802760.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802745.mp4
 Sujeito Oculto	dub=22:382673,26:382673,24:382673,32:301334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797123.mp4
 Sujo (2024)	dub=18:1214508,22:316311,26:316311,24:316311,32:90426	leg=32:90426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792563.mp4
@@ -1875,13 +1875,13 @@ Sumala	dub=22:310107,26:310107,24:310107,32:90433	leg=32:90433,http://encontreaq
 Sumido!	dub=32:1164,32:90443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796003.mp4	leg=32:90443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792656.mp4
 Summer	dub=18:25311
 Summer: Descobrindo O Meu Lugar (2018)	dub=18:464862,22:22090,26:22090,24:22090,32:31868,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779805.mp4
-Summer Ghost	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=798544&versao=dub	leg=18:798544.mp4?lang=leg
+Summer Ghost	leg=18:798544.mp4?lang=leg
 Summer of 69	dub=22:328517,26:328517,24:328517,32:90438	leg=32:90438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792682.mp4
 Summer Of 85	dub=22:89325,26:89325,24:89325,32:90454	leg=32:90454,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792731.mp4
 Summer of Soul (...ou, Quando a Revolução Não Pôde Ser Televisionada)	dub=18:776527,22:112977,26:112977,24:112977
 Summer of Soul (...ou, Quando a Revolução Não Pôde Ser Televisionada) (2021)	dub=20:42643
 Summerland	dub=18:734460
-Suncoast (2024)	dub=18:1014209,22:247290,22:247288,26:247290,26:247288,24:247290,24:247288,32:58674,32:31877,20:239507	leg=32:90448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792706.mp4
+Suncoast (2024)	dub=18:1014209,22:247290,22:247288,26:247290,26:247288,24:247290,24:247288,32:58674,32:31877,20:220094	leg=32:90448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792706.mp4
 Suncoast 4K	dub=22:247289,26:247289,24:247289,32:58674
 Sundown	dub=22:231331,22:231315,26:231331,26:231315,24:231331,24:231315,32:31882,32:90465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779869.mp4	leg=32:90465,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792757.mp4
 Sundown (2022)	dub=20:209335
@@ -1902,11 +1902,11 @@ Super-Heróis: A Liga da Injustiça	dub=18:13805
 Super-Heróis do Oeste	dub=18:41841
 Super/Man: A História de Christopher Reeve (2024)	dub=22:294175,26:294175,24:294175	leg=20:252803
 Super Mario Bros.	dub=18:9607
-Super Mario Bros O Filme (2023)	dub=18:502356,32:58680,32:11391	leg=18:502356.mp4?lang=leg,32:90468
-Super Mario Bros.: O Filme (2023)	dub=18:502356,22:195154,22:195152,26:195154,26:195152,24:195154,24:195152,32:58680,32:11391,20:239352	leg=32:90468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792849.mp4
+Super Mario Bros O Filme (2023)	dub=18:502356,32:58680,32:11391	leg=32:90468
+Super Mario Bros.: O Filme (2023)	dub=18:502356,22:195154,22:195152,26:195154,26:195152,24:195154,24:195152,32:58680,32:11391,20:152018	leg=32:90468,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792849.mp4
 Super Mario Bros.: O Filme (2023) (2023)	dub=20:151595
 Super Mario Bros. O Filme 4K	dub=22:195153,26:195153,24:195153,32:58680
-Super Mario Galaxy O Filme (2026)	dub=18:1226863,32:256155,32:255741,https://embedplayer2.xyz/cdn/hls/99c1ba25f4d3a0f298b0cf2c31f91a81/master.txt	leg=32:254237
+Super Mario Galaxy O Filme (2026)	dub=18:1226863,32:256155,32:255741	leg=32:254237
 Super Mario Galaxy: O Filme (2026)	dub=18:1226863,22:378724,22:378723,26:378724,26:378723,24:378724,24:378723,32:256155,32:255741,20:297424	leg=18:1226863.mp4?lang=leg,32:254237,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795601.mp4
 Super Mario Galaxy O Filme 4K	dub=22:378749,26:378749,24:378749,32:256155
 Super Monstros Salvam o Natal (2019)	dub=18:643533,22:31436,26:31436,24:31436,32:11395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774837.mp4
@@ -2003,12 +2003,12 @@ Suspeito X (2023)	dub=22:216027,22:216024,26:216027,26:216024,24:216027,24:21602
 Suspeito Zero (2004)	dub=18:8080
 Suspiria	dub=18:11906
 Suspiria: A Danca do Medo (2018)	dub=18:361292,22:24945,26:24945,24:24945,32:52133,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784261.mp4
-Sussurros do Coração (1995)	dub=18:37797,https://embedplayer2.xyz/cdn/hls/fa56390c02eff4b3b6e579c1db788440/master.txt	leg=18:37797.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/19b01b292752662317e1742fb24664a3/master.txt
+Sussurros do Coração (1995)	dub=18:37797
 SUSSURROS DO FUTURO A ESPOSA DO GENERAL	dub=32:301817	leg=32:301817,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797575.mp4
 Suzane von Richthofen O que o Tempo Não Apaga	dub=18:1664682,22:404041,22:404040,26:404041,26:404040,24:404041,24:404040,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806456.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806463.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806392.mp4
 Suzane von Richthofen: O Que o Tempo Não Apaga (2026)	dub=20:309356,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806281.mp4
 Suzanna Andler - Sob O Sol Da Riviera	dub=18:660005,22:197423,22:197422,26:197423,26:197422,24:197423,24:197422,32:31892,32:90573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779919.mp4	leg=32:90573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792705.mp4
-Suzume (2022)	dub=18:916224,22:255994,22:255993,26:255994,26:255993,24:255994,24:255993,32:58692,32:11424,20:169616	leg=18:916224.mp4?lang=leg,32:90578,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792730.mp4
+Suzume (2022)	dub=18:916224,22:255994,22:255993,26:255994,26:255993,24:255994,24:255993,32:58692,32:11424,20:169616	leg=32:90578,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792730.mp4
 Suzume 4K	dub=22:233481,26:233481,24:233481,32:58692
 Sweeney Todd: O Barbeiro Demoníaco da Rua Fleet (2007)	dub=18:13885,22:97213,26:97213,24:97213,32:52138,20:286188,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784288.mp4
 Sweet River	dub=22:290766,22:290765,26:290766,26:290765,24:290766,24:290765,32:52143,32:90584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784318.mp4	leg=32:90584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792762.mp4
@@ -2027,9 +2027,8 @@ Swingers Os Limites do Amor	dub=22:391874,26:391874,24:391874,32:311893	leg=32:3
 Swingers - Troca de Casais	dub=18:615617,22:264992,22:264991,26:264992,26:264991,24:264992,24:264991,32:19649,32:90596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776878.mp4	leg=32:90596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792855.mp4
 Swiped Arrasando Coracoes	dub=32:19658,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776926.mp4
 Swiped: Arrasando Corações (2018)	dub=22:25101,26:25101,24:25101,20:287143
-Sword Art Online: Ordinal Scale	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=413594&versao=dub
-Sword Art Online Progressive: Ária de uma Noite Sem Estrelas (2021)	dub=18:761898,https://embedplayer2.xyz/cdn/hls/8ef07ef7cdc3ed5246bc949693f9ce15/master.txt
-Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)	dub=18:893712,22:247956,22:247955,26:247956,26:247955,24:247956,24:247955,32:11429,32:90602,https://embedplayer2.xyz/cdn/hls/e818ad9818479b7867f0d3e3cfd96b96/master.txt	leg=32:90602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792917.mp4
+Sword Art Online Progressive: Ária de uma Noite Sem Estrelas (2021)	dub=18:761898
+Sword Art Online Progressive: Scherzo do Crepúsculo Sombrio (2022)	dub=18:893712,22:247956,22:247955,26:247956,26:247955,24:247956,24:247955,32:11429,32:90602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774624.mp4	leg=32:90602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792917.mp4
 Sword of the Stranger	leg=18:13980.mp4?lang=leg
 Sympathy for the Devil	dub=22:208324,26:208324,24:208324,32:90600	leg=32:90600,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792886.mp4
 Synchronic (2020)	dub=18:549294,22:92678,26:92678,24:92678,32:90697	leg=32:90697,20:158396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792637.mp4

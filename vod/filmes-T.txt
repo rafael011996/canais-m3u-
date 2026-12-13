@@ -142,7 +142,6 @@ Team America - Detonando o Mundo	dub=18:3989,22:112969,26:112969,24:112969,32:11
 Team Hot Wheels A Mega Corrida (2015)	dub=18:382260,22:370363,26:370363,24:370363,32:249176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794938.mp4
 Team Hot Wheels Acelerar para Detonar (2015)	dub=18:388940,22:370364,26:370364,24:370364,32:249177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794484.mp4
 Team Hot Wheels: Mandando Bem	dub=18:289081
-Teasing Master Takagi-san: The Movie	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=938567&versao=dub
 Tebusan Dosa	dub=18:1263885
 Teca e Tuti Uma Noite na Biblioteca	dub=22:381808,26:381808,24:381808,32:301414,32:306297,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797427.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799439.mp4
 Technoboys	dub=22:285157,22:285156,26:285157,26:285156,24:285157,24:285156,32:19727,32:90710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776920.mp4	leg=32:90710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792736.mp4
@@ -268,7 +267,7 @@ Teoria da Conspiração (1997)	dub=18:8834,22:354275,22:354274,26:354275,26:3542
 Teoria de Tudo	dub=22:371946,22:371945,26:371946,26:371945,24:371946,24:371945,32:250828,32:250498,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795366.mp4	leg=32:250498,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794898.mp4
 Teoria do Caos	dub=18:12912,22:131022,26:131022,24:131022,32:19785,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776874.mp4
 Teoria Mortal	dub=18:19237
-Tequila Repasado (2023)	dub=18:736554,22:238570,22:238569,26:238570,26:238569,24:238570,24:238569,32:19789,32:90861,20:239432	leg=32:90861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793036.mp4
+Tequila Repasado (2023)	dub=18:736554,22:238570,22:238569,26:238570,26:238569,24:238570,24:238569,32:19789,32:90861,20:217761	leg=32:90861,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793036.mp4
 Tequilas e Algumas Mentiras	dub=32:58734,32:19781,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785735.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776847.mp4	leg=32:90872,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793083.mp4
 Tequilas e Algumas Mentiras 4K	dub=32:58734
 TER PREFERENCIA APENAS POR ELA - ONLY FAVORED HER	dub=32:302160	leg=32:302160,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798217.mp4
@@ -445,7 +444,7 @@ Thank You, Next (2023)	dub=20:251626
 That's Amor (2022)	dub=18:1005835,22:198722,22:169726,26:198722,26:169726,24:198722,24:169726,32:43015,32:91067,20:129948	leg=32:91067,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793096.mp4
 Thất Sơn Tâm Linh	dub=18:593751	leg=18:593751.mp4?lang=leg
 That Time I Get Reincarnated as a Slime O Filme	dub=22:210196,22:210194,26:210196,26:210194,24:210196,24:210194,32:11473,32:91061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774955.mp4	leg=32:91061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793047.mp4
-That Time I Got Reincarnated as a Slime o Filme: Lágrimas do mar azul-celeste (2026)	dub=18:1363974,22:391875,22:389887,26:391875,26:389887,24:391875,24:389887,32:310625,32:310641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800488.mp4	leg=32:310631,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800800.mp4
+That Time I Got Reincarnated as a Slime o Filme: Lágrimas do mar azul-celeste (2026)	dub=22:391875,22:389887,26:391875,26:389887,24:391875,24:389887,32:310625,32:310641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800488.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800620.mp4	leg=32:310631,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800800.mp4
 The 1066 Hastings Campaign	dub=18:389360
 The 24Th	dub=22:68466,26:68466,24:68466,32:91058	leg=32:91058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793073.mp4
 The 24th (2020)	leg=20:158417
@@ -499,7 +498,7 @@ The Birdcatcher	dub=22:62567,26:62567,24:62567,32:91171	leg=32:91171,http://enco
 The Birth of H. Teixeira	dub=18:1361306,22:345450,26:345450,24:345450
 The Birthday Gift	dub=22:401885,22:401882,26:401885,26:401882,24:401885,24:401882,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802427.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802485.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802757.mp4
 The Birthday Gift (2026)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805610.mp4
-The Black Book (2021)	dub=18:879600	leg=20:74109
+The Black Book (2021)	dub=18:879600
 The Blackening (2023)	dub=18:1008392,22:223879,22:223878,26:223879,26:223878,24:223879,24:223878,32:52248,32:91182,20:160312	leg=32:91182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793037.mp4
 The Blackmist Group	dub=18:811229
 The Blackout	dub=22:369449,22:369448,26:369449,26:369448,24:369449,24:369448,32:99352,32:91176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794777.mp4	leg=32:91176,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793016.mp4
@@ -554,7 +553,7 @@ The Collective	dub=22:208320,26:208320,24:208320,32:91240	leg=32:91240,http://en
 The Colour Room (2021)	dub=18:807351,22:164238,22:164237,26:164238,26:164237,24:164238,24:164237,32:32085,32:91243,20:126997	leg=32:91243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793021.mp4
 The Coma	dub=22:48276,26:48276,24:48276,32:91248	leg=32:91248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793189.mp4
 The Complex	dub=18:728497
-The Concierge	dub=18:1117609,22:299626,26:299626,24:299626,32:91255	leg=18:1117609.mp4?lang=leg,32:91255,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793269.mp4
+The Concierge	dub=22:299626,26:299626,24:299626,32:91255	leg=18:1117609.mp4?lang=leg,32:91255,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793269.mp4
 The Conductor	dub=22:68467,26:68467,24:68467,32:91252	leg=32:91252,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793233.mp4
 The Conductor (2020)	leg=20:158426
 The Conjuring: Annabelle Turns 16	dub=18:1321905
@@ -736,12 +735,11 @@ The Last Days of American Crime (2020)	dub=22:48214,26:48214,24:48214,20:40822
 The Last Descent	dub=18:412605,22:313308,26:313308,24:313308,32:91571	leg=32:91571,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793163.mp4
 The Last Frontier (2020)	dub=18:4938,22:106845,26:106845,24:106845,32:91580	leg=32:91580,20:28890,20:158437,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793221.mp4
 The Last GunFight	dub=22:358050,22:358049,26:358050,26:358049,24:358050,24:358049,32:1183,32:91574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805071.mp4	leg=32:91574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793192.mp4
-The Last House on the Street (2021)	leg=20:74028
 The Last Kingdom Seven Kings Must Die	dub=22:368829,22:368828,26:368829,26:368828,24:368829,24:368828,32:7504,32:91591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804863.mp4	leg=32:91591,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793255.mp4
 The Last Kiss	leg=18:1318467.mp4?lang=leg
 The Last Mountain	dub=22:224985,22:224975,26:224985,26:224975,24:224985,24:224975,32:91599	leg=32:91599,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793286.mp4
 The Last Mountain (2022)	dub=20:163888
-The Last: Naruto O Filme (2014)	dub=18:317442,22:127460,26:127460,24:127460,32:11481,https://embedplayer2.xyz/cdn/hls/c1204f76a46157c426e92ecf43b23a32/master.txt,20:260582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774532.mp4
+The Last: Naruto O Filme (2014)	dub=18:317442,22:127460,26:127460,24:127460,32:11481,20:260582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774532.mp4
 The Last Possession	leg=18:494442.mp4?lang=leg
 The Last Redemption (2024)	dub=20:249065
 The Last Rifleman	dub=18:763144,22:282124,22:282123,26:282124,26:282123,24:282124,24:282123,32:37177,32:91605,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781200.mp4	leg=32:91605,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793318.mp4
@@ -795,7 +793,7 @@ The Mill Killers (2024)	dub=18:1263763
 The Mimic	dub=18:680885
 The Mission	dub=32:58773,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786120.mp4	leg=32:91696,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792991.mp4
 The Mission [1583374]	dub=18:1583374,32:91696
-The Mission (2023)	dub=18:1117644,22:233785,22:233784,26:233785,26:233784,24:233785,24:233784,20:239431,20:216771
+The Mission (2023)	dub=18:1117644,22:233785,22:233784,26:233785,26:233784,24:233785,24:233784,20:216771
 The Mistletoe Secret	dub=18:631420,22:138845,22:138836,26:138845,26:138836,24:138845,24:138836,32:43030,32:91699,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782232.mp4	leg=32:91699,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793013.mp4
 The Moment	dub=22:372960,22:372959,26:372960,26:372959,24:372960,24:372959,32:251208,32:254838,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795295.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796316.mp4	leg=32:251245,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795161.mp4
 The Moment (2026)	dub=20:293681
@@ -824,7 +822,6 @@ The Night They Knocked (2020)	dub=18:762832,22:90754,26:90754,24:90754,32:91755	
 The Nightingale (2018)	leg=20:28904
 The Nightingale Legendado	leg=22:30582,26:30582,24:30582,32:91738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793235.mp4
 The Non-Actor	dub=18:1396608,22:386928,26:386928,24:386928,32:308763	leg=32:308763,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800214.mp4
-The Nowhere Inn (2021)	leg=20:74029
 The Observance	leg=18:1575534.mp4?lang=leg
 The Old Guard 2	dub=32:58783,32:7525,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785711.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804991.mp4	leg=32:91746,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793301.mp4
 The Old Guard 2 (2025)	dub=22:330517,22:330516,26:330517,26:330516,24:330517,24:330516,20:265991
@@ -861,7 +858,6 @@ The Phantom of the Open LEG (2022)	leg=20:145970
 The Phantom of the Opera (1991)	dub=20:2364
 The Photograph	dub=22:46155,26:46155,24:46155,32:91804	leg=32:91804,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793257.mp4
 The Photograph (2020)	leg=20:28912
-The Pit (2021)	leg=20:74030
 The Pod Generation	dub=22:239804,22:239803,26:239804,26:239803,24:239804,24:239803,32:36607,32:91809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780778.mp4	leg=32:91809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793289.mp4
 The Pod Generation (2023)	dub=20:217757
 The Point Men	dub=18:606400
@@ -894,7 +890,6 @@ The Raven	leg=18:1552525.mp4?lang=leg
 The Real Me	dub=18:399186
 The Real Red Tails	dub=22:276112,22:276111,26:276112,26:276111,24:276112,24:276111,32:91848	leg=32:91848,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793078.mp4
 The Real Red Tails (2024)	dub=20:245003
-The Rebels of PT-218 (2021)	leg=20:74031
 The Reckoning (2009)	dub=18:587130,22:94238,26:94238,24:94238,32:91850	leg=32:91850,20:28919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793101.mp4
 The Red Book Ritual (2022)	leg=20:158444
 The Red Book Ritual: Gates of Hell	leg=18:1499885.mp4?lang=leg
@@ -936,7 +931,7 @@ The Secrets We Keep	dub=22:77617,26:77617,24:77617,32:91916	leg=32:91916,http://
 The Secrets We Keep (2020)	leg=20:28927
 The Seed	leg=18:831438.mp4?lang=leg
 The Seeding	dub=22:252795,26:252795,24:252795,32:91927	leg=32:91927,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793179.mp4
-The Seven Deadly Sins: Fúria de Edimburgo – Parte 1	dub=18:1064835	leg=18:1064835.mp4?lang=leg
+The Seven Deadly Sins: Fúria de Edimburgo – Parte 1	dub=18:1064835
 The Seven Deadly Sins Fúria de Edimburgo – Parte 2	dub=18:1064835,32:11494,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774630.mp4	leg=32:91922,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793153.mp4
 The Seven Deadly Sins: Fúria de Edimburgo – Parte 2	dub=22:312956,22:312955,26:312956,26:312955,24:312956,24:312955,32:11494,32:91922	leg=32:91922
 The Severed Sun (2025)	dub=22:340159,26:340159,24:340159,32:91941	leg=18:1231010.mp4?lang=leg,32:91941,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793271.mp4
@@ -974,7 +969,6 @@ The Tangle	dub=18:513326
 The Tax Collector	dub=22:87126,26:87126,24:87126,32:91992	leg=32:91992,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793162.mp4
 The Tax Collector (2020)	leg=20:28931
 The Taylor Hawkins Tributo	dub=22:202244,26:202244,24:202244
-The Tent (2021)	leg=20:74032
 The Terminators	dub=18:26342
 The Thicket	dub=22:334613,22:334612,26:334613,26:334612,24:334613,24:334612,32:35290,32:92003,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780664.mp4	leg=32:92003,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793217.mp4
 The Thinking Game	dub=22:367426,26:367426,24:367426,32:98376	leg=32:98376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794752.mp4
@@ -986,7 +980,7 @@ The Tomorrow Man (2019)	leg=20:28933
 The Tomorrow Man Legendado	leg=22:29114,26:29114,24:29114,32:91998,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793190.mp4
 The Trap	dub=22:386295,22:386294,26:386295,26:386294,24:386295,24:386294,32:308343,32:308393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799905.mp4	leg=32:308393,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800078.mp4
 The Trip	dub=32:7537,32:92015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804509.mp4	leg=32:92015,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793316.mp4
-The Trip (2021)	dub=18:760747,22:133784,22:133758,26:133784,26:133758,24:133784,24:133758,20:74550	leg=20:158449
+The Trip (2021)	dub=18:760747,22:133784,22:133758,26:133784,26:133758,24:133784,24:133758	leg=20:158449
 The Truth vs. Alex Jones	dub=22:255025,26:255025,24:255025,32:92010	leg=18:1242397.mp4?lang=leg,32:92010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793283.mp4
 The Turning	dub=22:43817,26:43817,24:43817,32:92020	leg=32:92020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793350.mp4
 The Turning (2020)	leg=20:28934
@@ -1076,7 +1070,6 @@ This Is Me... Now: Uma Historia de Amor (2024)	dub=18:1217343,22:248848,26:24884
 This Is Not a Test	dub=22:371185,26:371185,24:371185,32:250101	leg=32:250101,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794763.mp4
 This Is the Night	dub=22:161991,22:161990,26:161991,26:161990,24:161991,24:161990,32:32166,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779949.mp4
 This Is the Night (2022)	dub=20:126130
-This Is the Year (2021)	leg=20:74037
 Thomas and Friends - Really Helpful Engines (2026)	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802771.mp4
 Thomas Crown A Arte do Crime (1999)	dub=18:913,22:250617,26:250617,24:250617,32:32162,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779927.mp4
 Thomas e Seus Amigos - Aventura de Coragem - O Filme (2014)	dub=18:292821,20:2878
@@ -1097,7 +1090,6 @@ Those Who Wish Me Dead	dub=22:109039,26:109039,24:109039,32:92180	leg=32:92180,h
 Those Who Wish Me Dead (2021)	leg=20:28951
 Thoughts and Prayers	dub=22:387315,26:387315,24:387315,32:309014	leg=32:309014,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800153.mp4
 Three Months	dub=22:157458,22:157453,26:157458,26:157453,24:157458,24:157453,32:32170,32:92172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779979.mp4	leg=32:92172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793100.mp4
-Threshold (2021)	leg=20:74038
 Thriller 40	dub=22:246980,26:246980,24:246980,32:92185	leg=32:92185,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793182.mp4
 Thunderbirds: A Elite da Força Aérea dos EUA (2025)	dub=18:1457515,22:322804,22:322803,26:322804,26:322803,24:322804,24:322803,32:311001,32:92190,20:261203	leg=32:92190,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793210.mp4
 Thunderbirds A Elite da Força Aérea dos EUA 4K	dub=22:390301,26:390301,24:390301,32:311001
@@ -1114,8 +1106,6 @@ Tico e Teco: Defensores da Lei (2022)	dub=18:420821,22:160449,22:160448,26:16044
 Tide & Oar	dub=32:301263	leg=32:301263,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797551.mp4
 Tieta do Agreste (1996)	dub=18:65140,22:378066,22:318571,26:378066,26:318571,24:378066,24:318571,32:39371,20:283686,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781695.mp4
 Tiger	dub=18:458414
-Tiger & Bunny Movie 1: The Beginning	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=178592&versao=dub
-Tiger & Bunny Movie 2: The Rising	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=258807&versao=dub
 Tigerland - A Caminho da Guerra	dub=18:10687,22:406478,22:406477,26:406478,26:406477,24:406478,24:406477,32:37182,32:92222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781225.mp4	leg=32:92222,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793403.mp4
 Tigrão – O Filme (2000)	dub=18:15655,20:21110
 Tigre	dub=22:258026,26:258026,24:258026,32:92228	leg=32:92228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793441.mp4
@@ -1297,7 +1287,7 @@ Todos Menos Você 4K	dub=22:252075,26:252075,24:252075,32:58886
 Todos Nós Desconhecidos	dub=22:251188,26:251188,24:251188,32:92366	leg=32:92366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793362.mp4
 Todos os Cães Merecem o Céu (1989)	dub=18:11497
 Todos os Cães Merecem o Céu 2	dub=18:19042,22:358904,22:358903,26:358904,26:358903,24:358904,24:358903,32:52854,32:92381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784339.mp4	leg=32:92381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793440.mp4
-Todos Os Caminhos Até Pearla (2019)	dub=18:576727,22:349868,22:349867,26:349868,26:349867,24:349868,24:349867,32:32217,32:92376,20:240085	leg=32:92376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793418.mp4
+Todos Os Caminhos Até Pearla (2019)	dub=18:576727,22:349868,22:349867,26:349868,26:349867,24:349868,24:349867,32:32217,32:92376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779944.mp4	leg=32:92376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793418.mp4
 Todos os Caminhos Levam a Roma	dub=22:382438,22:382437,26:382438,26:382437,24:382438,24:382437,32:301265	leg=32:301265,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797611.mp4
 Todos os Corações do Mundo	dub=18:494881,22:371950,26:371950,24:371950
 Todos os Deuses do Céu (2019)	dub=20:40826
@@ -1305,7 +1295,7 @@ Todos os Homens do Presidente	dub=18:891,22:353944,22:353943,26:353944,26:353943
 Todos os Meus Amigos Estão Mortos	dub=32:19982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776967.mp4
 Todos os Meus Amigos Estão Mortos (2020)	dub=18:780154,22:94222,26:94222,24:94222,20:42545
 Todos os Meus Amigos Estão Mortos (2024)	dub=20:283171
-Todos os Mortos (2020)	dub=18:655289,22:94739,26:94739,24:94739,32:32226,20:42546,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780002.mp4
+Todos os Mortos (2020)	dub=18:655289,22:94739,26:94739,24:94739,32:32226,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780002.mp4
 Todos os Tipos de Amor (2022)	dub=18:944737,22:387085,22:387084,26:387085,26:387084,24:387085,24:387084,32:308812,32:308834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800036.mp4	leg=32:308834,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800272.mp4
 Todos por Uma	dub=18:788413
 Toen ik je zag	dub=22:405340,22:405339,26:405340,26:405339,24:405340,24:405339,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084601.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084607.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084615.mp4
@@ -1412,7 +1402,7 @@ Tortura Selvagem - A Grade	dub=18:360338,22:320246,26:320246,24:320246,32:7652,h
 Torturada Pelo Próprio Pai	dub=22:141504,26:141504,24:141504,32:7656,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805052.mp4
 Torturada Pelo Próprio Pai (2021)	dub=20:74132	leg=20:158463
 Torturado (2008)	dub=18:13390
-Torturado por Cristo (2018)	dub=18:512186,22:43818,26:43818,24:43818,20:6100
+Torturado por Cristo (2018)	dub=18:512186,22:43818,26:43818,24:43818
 Torturados	dub=22:369451,22:369450,26:369451,26:369450,24:369451,24:369450,32:99759,32:99677,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794654.mp4	leg=32:99677,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794615.mp4
 Toscana (2022)	dub=18:859585,22:160432,22:160414,26:160432,26:160414,24:160432,24:160414,32:20000,32:92473,20:125311	leg=32:92473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793082.mp4
 Totalmente Kubrick	dub=18:13802
@@ -1494,6 +1484,7 @@ Transação Perigosa	dub=22:282127,22:282126,26:282127,26:282126,24:282127,24:28
 Transação Perigosa 2 (2025)	dub=18:1149167,22:405164,22:405163,26:405164,26:405163,24:405164,24:405163,20:309832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807025.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807116.mp4	leg=18:1149167.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2807019.mp4
 Transação Perigosa (2024)	dub=20:247365
 Transação Perigosa 3	dub=18:1458215
+Transação Perigosa 3 (2026)	dub=20:310513
 Transamazonia	dub=32:39400,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781541.mp4
 Transamazonia [646980]	dub=18:646980,22:262186,26:262186,24:262186,32:39400
 Transamérica	dub=18:546
@@ -1627,7 +1618,7 @@ Trickster Mundo de Sonhos	dub=18:603904,22:202733,22:202732,26:202733,26:202732,
 Trigemeos da Chefe Atrevida da Mamae	dub=32:303391	leg=32:303391,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799067.mp4
 Triggered	dub=18:554100,22:137603,22:137598,26:137603,26:137598,24:137603,24:137598,32:52317,32:92678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784258.mp4	leg=32:92678,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793391.mp4
 Trigonal: Lutando Por Justiça	dub=18:550593
-Trigun: Badlands Rumble (2010)	dub=18:51859	leg=https://embedplayer2.xyz/cdn/hls/cac358034f395463de61f9b40474e6c4/master.txt
+Trigun: Badlands Rumble (2010)	dub=18:51859
 Trilha da Justiça	dub=32:35300,32:92695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780905.mp4	leg=32:92695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793457.mp4
 Trilha da Justiça (2023)	dub=22:284051,22:284050,26:284051,26:284050,24:284051,24:284050,20:247469
 Trilha de Sangue (2021)	dub=18:729577,22:202009,22:202006,26:202009,26:202006,24:202009,24:202006,32:35305,32:92689,20:153196	leg=32:92689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793437.mp4
@@ -1646,10 +1637,10 @@ Tripla Ameaça (2019)	dub=18:449985,22:281097,22:281096,26:281097,26:281096,24:2
 Triple 9: Polícia em Poder da Máfia (2016)	dub=18:146198,22:378070,22:378069,26:378070,26:378069,24:378070,24:378069,32:255359,32:255396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804927.mp4	leg=32:255396,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796221.mp4
 TRIPLE LIFE COM MEU CRUSH BILIONARIO	dub=32:302352	leg=32:302352,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798407.mp4
 Triplo X 2	dub=22:20259,26:20259,24:20259,32:7714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804932.mp4
-Triplo X (2002)	dub=18:7451.mkv,18:7451,22:20261,26:20261,24:20261,32:7710,20:239686,20:2182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804905.mp4
+Triplo X (2002)	dub=18:7451.mkv,18:7451,22:20261,26:20261,24:20261,32:7710,20:2182,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804905.mp4
 Triplo X 3	dub=22:20260,26:20260,24:20260,32:7719,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804522.mp4
 Tripped Up	dub=22:247960,22:247959,26:247960,26:247959,24:247960,24:247959,32:20040,32:92715,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776904.mp4	leg=32:92715,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793148.mp4
-Tripped Up (2023)	dub=18:1180799,20:239531,20:220523
+Tripped Up (2023)	dub=18:1180799,20:220523
 Tristão & Isolda	dub=18:9044,22:311871,22:311870,26:311871,26:311870,24:311871,24:311870,32:32311,32:92710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779698.mp4	leg=32:92710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793122.mp4
 Tristeza do Jeca (1961)	dub=18:192915,22:384253,22:379133,26:384253,26:379133,24:384253,24:379133,32:256237,20:62638,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796402.mp4
 Triunfantes em Deus	dub=18:429100,22:337596,22:337595,26:337596,26:337595,24:337596,24:337595,32:32321,32:92722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779757.mp4	leg=32:92722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793176.mp4
@@ -1681,7 +1672,7 @@ Troll 2	dub=18:26914
 Troll Uma Aventura Mágica	dub=18:475351,22:336682,26:336682,24:336682,32:11603,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774606.mp4
 Trolls 2 (2020)	dub=18:446893,22:92565,26:92565,24:92565,32:58946,32:11611,20:41899,20:42549,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785774.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774672.mp4	leg=20:158469
 Trolls 2 4K	dub=22:92564,26:92564,24:92564,32:58946
-Trolls (2016)	dub=18:136799,22:20467,26:20467,24:20467,32:11607,20:239324,20:2885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774640.mp4
+Trolls (2016)	dub=18:136799,22:20467,26:20467,24:20467,32:11607,20:2885,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774640.mp4
 Trolls 3 - Juntos Novamente (2023)	dub=18:901362,22:230892,22:230881,26:230892,26:230881,24:230892,24:230881,32:58950,32:11615,20:209216	leg=32:92777,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793121.mp4
 Trolls 3 - Juntos Novamente 4K	dub=22:231319,26:231319,24:231319,32:58950
 Trolls: Vamos Festejar (2017)	dub=18:484510,20:2886
@@ -1782,7 +1773,6 @@ Tudo é Possível 4K	dub=22:167510,26:167510,24:167510,32:58971
 Tudo e Todas as Coisas (2017)	dub=18:417678,22:21180,26:21180,24:21180,32:32356,20:2193,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779940.mp4
 Tudo em Família	dub=22:267107,22:267106,26:267107,26:267106,24:267107,24:267106,32:58969,32:43058,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785970.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782397.mp4	leg=32:92930,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793130.mp4
 Tudo em Familia (2005)	dub=18:9043
-Tudo em Família (2024)	dub=20:239951
 Tudo em Família 4K	dub=22:270277,26:270277,24:270277,32:58969
 Tudo em Todo Lugar ao Mesmo Tempo (2022)	dub=20:125304
 Tudo em Todo o Lugar ao Mesmo Tempo (2022)	dub=18:545611,22:169146,22:162387,26:169146,26:162387,24:169146,24:162387,32:250915,32:7773,20:128734	leg=32:92934,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793156.mp4
@@ -1878,14 +1868,14 @@ Turma da Mônica em Cine Gibi 3: Planos Infalíveis	dub=18:86138
 Turma da Mônica em Uma Aventura no Tempo	dub=18:51137
 Turma da Mônica Jovem Incertezas	dub=18:1505419,22:405057,26:405057,24:405057,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806788.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806814.mp4
 Turma da Mônica Jovem: Incertezas (2025)	dub=20:309608,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806750.mp4
-Turma da Mônica Jovem: Reflexos do Medo (2024)	dub=18:1056437,22:251784,26:251784,24:251784,32:39450,20:239575,20:222998,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781503.mp4
+Turma da Mônica Jovem: Reflexos do Medo (2024)	dub=18:1056437,22:251784,26:251784,24:251784,32:39450,20:222998,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781503.mp4
 Turma da Mônica: Laços (2019)	dub=18:459670,22:28751,26:28751,24:28751,32:39455,20:40831,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781525.mp4
 Turma da Mônica: Lições (2021)	dub=18:662745,22:152005,26:152005,24:152005,32:32402,20:113143,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779882.mp4
 Turma Reunida no Natal	dub=18:1028537,22:219660,22:219659,26:219660,26:219659,24:219660,24:219659,32:40321,32:93038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781962.mp4	leg=32:93038,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793427.mp4
 Turning Point: Generation 9/11	dub=22:394951,22:394950,26:394951,26:394950,24:394951,24:394950
 Turning Point Generation 911	dub=32:314681,32:314588,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801556.mp4	leg=32:314588,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801384.mp4
 Turno Maldito	dub=32:52369,32:93020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784567.mp4	leg=32:93020,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793306.mp4
-Turno Maldito (2023)	dub=18:829038,22:263728,22:263727,26:263728,26:263727,24:263728,24:263727,20:239743,20:238624
+Turno Maldito (2023)	dub=18:829038,22:263728,22:263727,26:263728,26:263727,24:263728,24:263727,20:238624
 Turtles All the Way Down	dub=22:259071,22:259069,26:259071,26:259069,24:259071,24:259069,32:58976,32:43082,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786035.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782161.mp4	leg=32:93026,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793339.mp4
 Turtles All the Way Down 4K	dub=22:259070,26:259070,24:259070,32:58976
 Tusk	dub=18:717750

@@ -108,6 +108,8 @@ Jay Kelly (2025)	dub=18:1069905,22:355562,22:355561,26:355562,26:355561,24:35556
 Jayne Mansfield, Minha Mãe	dub=22:330418,26:330418,24:330418
 JCVD: A Maior Luta de Sua Vida	dub=18:13672
 Je Suis Karl (2021)	dub=18:683641,22:129591,22:129588,26:129591,26:129588,24:129591,24:129588,32:26984,32:75747,20:73771	leg=32:75747,20:155722,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789660.mp4
+Jean-Michel Basquiat	dub=18:1158642
+Jean-Michel Basquiat (2026)	dub=20:310505
 Jean Valjean	dub=18:1376439.m3u8
 Jeca Contra o Capeta (1976)	dub=18:147619,20:62624
 Jeca e Seu Filho Preto (1978)	dub=18:144050,22:320894,26:320894,24:320894,32:38380,20:62623,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781547.mp4
@@ -488,7 +490,7 @@ Juice WRLD: Into the Abyss (2021)	leg=18:888491.mp4?lang=leg,20:155891
 Juiz Arqueiro	dub=18:264518
 Juízo	dub=18:151401
 Juízo Final	dub=18:13460,22:406429,26:406429,24:406429,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085570.mp4
-Jujutsu Kaisen 0: O Filme (2021)	dub=18:810693,22:174618,22:174617,26:174618,26:174617,24:174618,24:174617,32:9718,32:76105,https://embedplayer2.xyz/cdn/hls/274c0492fb72a1f142bb41e2ad8a560f/master.txt	leg=18:810693.mp4?lang=leg,32:76105,https://embedplayer2.xyz/cdn/hls/bec00ddbed1a4e2ce5b006c47b1b3405/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789478.mp4
+Jujutsu Kaisen 0: O Filme (2021)	dub=18:810693,22:174618,22:174617,26:174618,26:174617,24:174618,24:174617,32:9718,32:76105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774459.mp4	leg=18:810693.mp4?lang=leg,32:76105,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789478.mp4
 JUJUTSU KAISEN: Execução	leg=18:1539104.mp4?lang=leg
 JUJUTSU KAISEN Hidden Inventory Premature Death - The Movie	dub=22:381788,26:381788,24:381788,32:301123	leg=32:301123,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796956.mp4
 Julgamento	dub=18:105516

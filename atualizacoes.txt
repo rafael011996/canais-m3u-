@@ -1,4 +1,35 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 13/12/2026 às 17:00:08 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4960 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +13 adicionado(s) | -7 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
++ [CANAL] ESPN 3
++ [SÉRIE] Aníkúlápó: A Ascensão do Espírito
++ [SÉRIE] Bakuten!!
++ [SÉRIE] Do You Love Your Mom and Her TwoHit MultiTarget Attacks
++ [SÉRIE] GaReiZero
++ [SÉRIE] Higashi No Eden
++ [SÉRIE] I Hear The Sunspot
++ [SÉRIE] Narenare -Cheer for you!
++ [SÉRIE] Nosso Universo
++ [SÉRIE] Os Irmãos Tate: Império Tóxico
++ [SÉRIE] SIX: Esquadrão Antiterrorista
++ [SÉRIE] Sr. Mercedes
++ [SÉRIE] Wintertime
+
+REMOVIDOS:
+- [SÉRIE] BackFlip
+- [SÉRIE] Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?
+- [SÉRIE] Eden of the East
+- [SÉRIE] Ga-Rei Zero
+- [SÉRIE] Mr. Mercedes
+- [SÉRIE] Narenare -Cheer for you!-
+- [SÉRIE] Punky, a Levada da Breca
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 12/12/2026 às 19:28:38 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 475 Canais | 28067 Filmes | 4955 Séries | 0 Doramas | 1523 Animes
@@ -6509,42 +6540,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Tokko
 + [ANIME] Tokyo Ghoul
 + [ANIME] Tokyo Magnitude 8.0
-+ [ANIME] Tokyo Majin Gakuen Kenpucho: Tou
-+ [ANIME] Tokyo Override
-+ [ANIME] Tokyo Ravens
-+ [ANIME] Tokyo Revengers
-+ [ANIME] Tokyo Underground
-+ [ANIME] Tomb Raider King
-+ [ANIME] Tomo-chan Is a Girl!
-+ [ANIME] Tomodachi Game
-+ [ANIME] Tonagura
-+ [ANIME] Tonari no Kyuuketsuki-san
-+ [ANIME] Toriko
-+ [ANIME] Tougen Anki
-+ [ANIME] Tower of God
-+ [ANIME] Trailer Park Boys: A Série Animada
-+ [ANIME] Train to the End of the World
-+ [ANIME] Transformers: War for Cybertron: O Cerco
-+ [ANIME] Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs
-+ [ANIME] Trickster
-+ [ANIME] Trigun
-+ [ANIME] Trigun Stampede
-+ [ANIME] True Tears
-+ [ANIME] Três Espiãs Demais!
-+ [ANIME] Tsugumomo
-+ [ANIME] Tsukigakirei
-+ [ANIME] Tsukumogami Kashimasu
-+ [ANIME] Tsuredure Children
-+ [ANIME] Tsurune
-+ [ANIME] Tubacão
-+ [ANIME] Turma da Mônica
-+ [ANIME] Turma da Mônica Jovem
-+ [ANIME] Twilight Out of Focus
-+ [ANIME] Twin Star Exorcists
-+ [ANIME] Tying the Knot with an Amagami Sister
-+ [ANIME] UFO Princess Valkyrie
-+ [ANIME] UNDER NINJA
-+ [ANIME] Uchi no Maid ga Uzasugiru!
-+ [ANIME] Uchi no Shishou wa Shippo ga Nai
-+ [ANIME] Udon no Kuni no Kiniro Kemari
-+ [ANI
++

@@ -1,3 +1,8 @@
+@Churchill em Guerra
+1	1	dub	19:275571/1/1,23:298196,27:298196,25:298196,33:137017,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843191.mp4
+1	2	dub	19:275571/1/2,23:298197,27:298197,25:298197,33:137018,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843192.mp4
+1	3	dub	19:275571/1/3,23:298198,27:298198,25:298198,33:137019,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843193.mp4
+1	4	dub	19:275571/1/4,23:298199,27:298199,25:298199,33:137020,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843194.mp4
 @Churrasqueiros do Texas
 1	1	dub	23:240045,27:240045,25:240045,33:5486,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869318.mp4
 1	2	dub	23:240046,27:240046,25:240046,33:5488,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869319.mp4
@@ -21,18 +26,6 @@
 1	11	dub	23:107015,27:107015,25:107015,33:5511,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869296.mp4
 1	12	dub	23:107016,27:107016,25:107016,33:5513,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869297.mp4
 1	13	dub	23:107017,27:107017,25:107017,33:5514,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2869298.mp4
-@Chuuzenji-sensei Mononoke Kougiroku: Sensei ga Nazo wo Hodoite Shimau kara.
-1	1	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=1&versao=leg
-1	2	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=2&versao=leg
-1	3	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=3&versao=leg
-1	4	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=4&versao=leg
-1	5	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=5&versao=leg
-1	6	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=6&versao=leg
-1	7	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=7&versao=leg
-1	8	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=8&versao=leg
-1	9	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=9&versao=leg
-1	10	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=10&versao=leg
-1	11	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=275623&s=1&e=11&versao=leg
 @Chuva Negra
 1	1	dub	19:221189/1/1,23:197429,23:190142,27:197429,27:190142,25:197429,25:190142,33:99524,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2817390.mp4
 1	2	dub	19:221189/1/2,23:197430,23:190143,27:197430,27:190143,25:197430,25:190143,33:99525,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2817391.mp4
@@ -503,7 +496,8 @@
 2	2	dub	19:223397/2/2,23:404574,27:404574,25:404574,21:309528,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2960902.mp4
 2	3	dub	19:223397/2/3,23:405466,27:405466,25:405466,21:309904,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3084694.mp4
 2	4	dub	19:223397/2/4,23:406662,27:406662,25:406662,21:310065
-2	5	dub	21:310335
+2	5	dub	19:223397/2/5,21:310335
+2	6	dub	19:223397/2/6
 @Cidade de Fantasmas	2021
 1	1	dub	19:119831/1/1,23:97921,27:97921,25:97921,33:137021,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843195.mp4,21:99259
 1	2	dub	19:119831/1/2,23:97922,27:97922,25:97922,33:137022,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2843196.mp4,21:99260

@@ -121,7 +121,7 @@ Veronica com K	2026	1	8
 Veronica Mars	2004	1	72
 Veronika		1	15
 Versailles		1	30
-Vertex Force		1	10
+Vertex Force		1	11
 Véspera		1	16
 Vestidas de Amor		1	6
 Vestidas de Amor	2023	1	6

@@ -264,7 +264,7 @@ Esconda-se		2	12
 Escondi Você no Meu Coração		2	7
 Escondida - Annemizi Saklarken		2	8
 Escorpiao - Akrep		2	19
-Escrava Isaura		2	71
+Escrava Isaura		2	92
 Escrava Mãe		2	159
 Escrava Mãe	2016	2	159
 Escravos da Fé - Os Arautos do Evangelho		2	3
@@ -341,7 +341,7 @@ Estrada para a Felicidade		3	8
 Estrada sem Saída		3	6
 Estranho Amor		3	5
 Estranho Amor	2024	3	5
-Estranho: Contos de Junji Ito para Noites Intranquilas		3	10
+Estranho: Contos de Junji Ito para Noites Intranquilas		3	11
 Estranho: Contos de Junji Ito para Noites Intranquilas	2026	3	4
 Estranho Poder		3	82
 Estranho Poder	2023	3	17
@@ -418,7 +418,6 @@ Eva, a Coruja		4	9
 Eva Longoria: Em Busca da Espanha		4	8
 Eva Longoria Em busca do Mexico		4	6
 Even a Replica Can Fall in Love		4	13
-Even Given the Worthless		4	1
 Even Given the Worthless Appraiser Class Im Actually the Strongest		4	12
 Even Though I'm a Super Timid Noble Girl, I Accepted the Bet from My Cunning Fiancé (2026)		4	1
 Everlasting Longing		4	30

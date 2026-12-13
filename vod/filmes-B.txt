@@ -103,7 +103,7 @@ Baithi Hai	dub=18:1685113
 Baixio das Bestas	dub=18:46647,22:354209,22:311924,26:354209,26:311924,24:354209,24:311924,32:37778,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781250.mp4
 Baixo Centro	dub=18:496048,22:336820,26:336820,24:336820,32:24135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777767.mp4
 BAKA's Identity	dub=22:363760,26:363760,24:363760,32:65684	leg=32:65684,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787424.mp4
-Baki Hanma x Kengan Ashura (2024)	dub=18:1263421,22:264334,22:264333,26:264334,26:264333,24:264334,24:264333,32:8818,32:65700,https://embedplayer2.xyz/cdn/hls/555e5184f0a12798acebeef3add6163e/master.txt	leg=32:65700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787514.mp4
+Baki Hanma x Kengan Ashura (2024)	dub=18:1263421,22:264334,22:264333,26:264334,26:264333,24:264334,24:264333,32:8818,32:65700,20:239747	leg=32:65700,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787514.mp4
 Bakuage Sentai Boonboomger VS King-Ohger	dub=22:362721,26:362721,24:362721,32:65695	leg=32:65695,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787483.mp4
 Bala de Prata	dub=22:157998,26:157998,24:157998,32:47924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783231.mp4
 Bala de Prata (1985)	dub=20:303299
@@ -336,8 +336,8 @@ Batman Lego: O Filme - Super Heróis Se Unem	dub=18:177271
 Batman: Morte em Família (2020)	dub=18:618353,22:405777,22:405776,26:405777,26:405776,24:405777,24:405776,32:33666,32:65859,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780212.mp4	leg=32:65859,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787339.mp4
 Batman & Mr. Freeze: Abaixo de Zero	dub=18:15805
 Batman & Mr. Freeze: Abaixo de Zero (1998)	dub=20:2763
-Batman Ninja (2018)	dub=18:485942,https://embedplayer2.xyz/cdn/hls/87f01c095388b6049a070099dda9421d/master.txt
-Batman Ninja vs Liga da Yakuza (2025)	dub=18:1297763,32:35564,32:65865,https://embedplayer2.xyz/cdn/hls/accc19dc081ffd3ac49ceea170393ea2/master.txt	leg=18:1297763.mp4?lang=leg,32:65865
+Batman Ninja (2018)	dub=18:485942
+Batman Ninja vs Liga da Yakuza (2025)	dub=18:1297763,32:35564,32:65865	leg=32:65865
 Batman Ninja vs. Liga da Yakuza (2025)	dub=18:1297763,22:315751,22:315750,26:315751,26:315750,24:315751,24:315750,32:35564,20:258135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780637.mp4	leg=32:65865,20:261365,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787392.mp4
 Batman: O Cavaleiro das Trevas (2008)	dub=18:155,22:343046,22:343045,26:343046,26:343045,24:343046,24:343045,32:54861,32:2367,20:41754	leg=18:155.mp4?lang=leg,32:65870,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787420.mp4
 Batman O Cavaleiro das Trevas 4K	dub=22:22498,26:22498,24:22498,32:54861
@@ -501,7 +501,7 @@ Belinda	dub=32:24218,32:66011,http://encontreaquix.org:80/movie/3llohwk4g9/kwf09
 Bellatrix	dub=18:614595,22:329601,26:329601,24:329601
 Belle	dub=22:159958,22:159951,26:159958,26:159951,24:159958,24:159951,32:8939,32:66016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774298.mp4	leg=32:66016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787520.mp4
 Belle (2013)	dub=18:205601
-Belle (2021)	dub=18:776305,18:1182515	leg=18:776305.mp4?lang=leg,20:154451
+Belle (2021)	dub=18:776305	leg=18:776305.mp4?lang=leg,20:154451
 Belle e Sebástian	dub=22:397893,22:397892,26:397893,26:397892,24:397893,24:397892,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805262.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801554.mp4
 Belle e Sebástian: A Aventura Continua	dub=18:334304
 Belle e Sebastian: Amigos para Sempre (2018)	dub=18:434358,22:34230,26:34230,24:34230,32:13497,20:152426,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775513.mp4
@@ -628,8 +628,6 @@ Beyoncé Bowl (2024)	leg=20:261272
 Beyoncé - I Am... World Tour	dub=18:51499
 Beyoncé Rock in Rio (2013)	dub=20:64792
 Beyond Disclosure - The Corey Goode Files	dub=22:404521,26:404521,24:404521	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806555.mp4
-Beyond the Boundary: I'll Be Here – Future LEG (2015)	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=333622&versao=dub
-Beyond the Boundary: I'll Be Here – Past	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=311056&versao=dub
 Beyond the Neon	leg=18:1031918.mp4?lang=leg
 Bezos	dub=22:367404,26:367404,24:367404,32:98312	leg=18:982104.mp4?lang=leg,32:98312,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794269.mp4
 Bhola Shankar	dub=22:357617,26:357617,24:357617,32:66144	leg=32:66144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787440.mp4
@@ -725,7 +723,7 @@ Birdman ou (A Inesperada Virtude da Ignorância)	dub=18:194662,22:323686,22:3236
 Birds in the Earth (2018)	dub=20:152919
 Birds Of Prey And The Fantabulous Emancipation Of One Harley Quinn	dub=22:41848,26:41848,24:41848,32:66214	leg=32:66214,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787513.mp4
 Birthday Wishes	dub=22:393728,26:393728,24:393728,32:313358	leg=32:313358,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801152.mp4
-Birthday Wonderland	dub=22:94148,26:94148,24:94148,32:66224	leg=18:573683.mp4?lang=leg,32:66224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787543.mp4
+Birthday Wonderland	dub=22:94148,26:94148,24:94148,32:66224	leg=32:66224,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787543.mp4
 Birthday Wonderland (2019)	leg=20:154463
 Birthrite	dub=22:383934,22:383932,26:383934,26:383932,24:383934,24:383932,32:306951,32:306952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799369.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799401.mp4	leg=32:306942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799540.mp4
 BISAVO DE 18 ANOS QUE RESTAUROU A FAMILIA	dub=32:301726,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797698.mp4
@@ -744,7 +742,7 @@ Black Beauty (2022)	leg=20:154468
 Black Box	dub=22:395307,26:395307,24:395307,32:314482	leg=32:314482,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801340.mp4
 Black Cab (2024)	dub=18:1286767,22:301055,26:301055,24:301055,32:66289	leg=32:66289,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787561.mp4
 Black Christmas	dub=18:16938,22:42958,26:42958,24:42958,32:66251	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787249.mp4
-Black Clover A Espada do Rei Mago (2023)	dub=18:812225,32:8999,32:66255,https://embedplayer2.xyz/cdn/hls/5abe1b225e4d465f3f29698aea3b513f/master.txt	leg=32:66255
+Black Clover A Espada do Rei Mago (2023)	dub=18:812225,32:8999,32:66255	leg=32:66255
 Black Clover: A Espada do Rei Mago (2023)	dub=18:812225,22:199041,22:199040,26:199041,26:199040,24:199041,24:199040,32:8999,20:152514,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774274.mp4	leg=32:66255,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787276.mp4
 Black Easter (1995)	leg=20:154469
 Black Friday (2021)	dub=18:765869,22:213934,22:213933,26:213934,26:213933,24:213934,24:213933,32:47979,32:66256,20:152807	leg=32:66256,20:154473,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787302.mp4
@@ -804,12 +802,11 @@ Bleach [640282]	dub=18:640282
 Bleach [794004]	dub=18:794004,22:21218,26:21218,24:21218,32:33664
 Bleach- 2 - The Diamond Dust Rebellion (2007)	dub=18:17101
 Bleach: Fade to Black (2008)	dub=18:17165
-Bleach: Memories of Nobody (2006)	dub=18:15575,https://embedplayer2.xyz/cdn/hls/ba0c9c32f38111f5349a3d247c27f15d/master.txt
-Bleach: The DiamondDust Rebellion (2007)	dub=https://embedplayer2.xyz/cdn/hls/f85b07e0d6abe5b903b5670d9113f462/master.txt
+Bleach: Memories of Nobody (2006)	dub=18:15575
 Bleach the Movie Fade to Black	dub=22:337578,26:337578,24:337578,32:9004,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774307.mp4
-Bleach the Movie: Hell Verse (2010)	dub=18:73245,22:337579,26:337579,24:337579,32:9012,https://embedplayer2.xyz/cdn/hls/5abe707eb67d2e47623d62cf264b78dd/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774370.mp4
-Bleach the Movie Memories of Nobody	dub=22:337580,26:337580,24:337580,32:9008,https://embedplayer2.xyz/cdn/hls/ba0c9c32f38111f5349a3d247c27f15d/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774339.mp4
-Bleach the Movie The Diamond Dust Rebellion	dub=22:337581,26:337581,24:337581,32:9016,https://embedplayer2.xyz/cdn/hls/f85b07e0d6abe5b903b5670d9113f462/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774401.mp4
+Bleach the Movie: Hell Verse (2010)	dub=18:73245,22:337579,26:337579,24:337579,32:9012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774370.mp4
+Bleach the Movie Memories of Nobody	dub=22:337580,26:337580,24:337580,32:9008,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774339.mp4
+Bleach the Movie The Diamond Dust Rebellion	dub=22:337581,26:337581,24:337581,32:9016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774401.mp4
 Blecaute	dub=32:44039,32:66324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782852.mp4,20:143560.mkv	leg=32:66324,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787433.mp4
 Blecaute (2019)	dub=22:404002,22:404001,26:404002,26:404001,24:404002,24:404001	leg=20:154484
 Bleeding	dub=22:328468,26:328468,24:328468,32:66334	leg=32:66334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787494.mp4
@@ -838,7 +835,7 @@ Blonde (2022)	dub=18:8835,22:175608,22:175607,26:175608,26:175607,24:175608,24:1
 Blondi (2023)	dub=18:982502,22:201998,22:201996,26:201998,26:201996,24:201998,24:201996,32:13573,32:66358,20:153188	leg=32:66358,20:154487,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787637.mp4
 Blood (2023)	leg=20:154490
 Blood (2023) LEG	leg=20:150868
-Blood-C The Last Dark (2012)	dub=18:171823	leg=https://embedplayer2.xyz/cdn/hls/c73c68d3e7f8e7cbd0f968059864eb24/master.txt
+Blood-C The Last Dark (2012)	dub=18:171823
 Blood in the Water (2022)	leg=18:979591.mp4?lang=leg,20:154489
 Blood Quantum	dub=22:64376,26:64376,24:64376,32:66361	leg=32:66361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787658.mp4
 Blood Shed	dub=18:254126
@@ -936,6 +933,8 @@ Boiúna - Terror no Amazonas (2026)	dub=20:309989
 Bola na Rede (2019)	dub=20:40619
 Bola pra Cima (2026)	dub=18:1084577,22:374349,22:374348,26:374349,26:374348,24:374349,24:374348,32:253608,32:253620,20:294437	leg=32:253319,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795218.mp4
 Bola pra Cima 4K	dub=22:374621,22:374482,26:374621,26:374482,24:374621,24:374482,32:253608,32:253620
+Bolão da Firma	dub=18:1614592
+Bolão da Firma (2026)	dub=20:310504
 Bolas em Pânico	leg=18:9750.mp4?lang=leg
 Bolden - A Sensação do Jazz	dub=22:35979,26:35979,24:35979,32:24328,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777798.mp4
 Bolden - A Sensação do Jazz (2019)	dub=20:40620
@@ -1135,7 +1134,7 @@ Briga Feia Henrique e Juliano	dub=20:102076
 Brigada 49	dub=18:11128,22:109143,26:109143,24:109143,32:24380,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778122.mp4
 Brigada Heróica (2021)	dub=18:889227
 Bright (2017)	dub=18:400106,22:21220,26:21220,24:21220,32:33677,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780307.mp4
-Bright: Alma de Samurai (2021)	dub=18:839100,22:133049,22:133042,26:133049,26:133042,24:133049,24:133042,32:9083,32:66668,https://embedplayer2.xyz/cdn/hls/3c8bf063ceb931558b3805366e7f55c2/master.txt	leg=32:66668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787450.mp4
+Bright: Alma de Samurai (2021)	dub=18:839100,22:133049,22:133042,26:133049,26:133042,24:133049,24:133042,32:9083,32:66668,20:73632	leg=32:66668,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787450.mp4
 Bright Hill Road	dub=18:744168	leg=18:744168.mp4?lang=leg
 Brightburn - Filho das Trevas (2019)	dub=18:531309,22:27655,26:27655,24:27655,32:55018,32:48031,20:772,20:152814,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785081.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783555.mp4
 Brightburn - Filho das Trevas 4K	dub=22:301658,26:301658,24:301658,32:55018
@@ -1207,7 +1206,7 @@ BTS O Reencontro 4K	dub=22:392407,26:392407,24:392407,32:311927
 BTS THE COMEBACK LIVE | ARIRANG (2026)	dub=20:292609	leg=18:1628123.mp4?lang=leg
 BTS Yet To Come	dub=22:402079,26:402079,24:402079	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802844.mp4
 Buba (2022)	dub=18:997703,22:168851,22:168850,26:168851,26:168850,24:168851,24:168850,32:13658,32:66730,20:128347	leg=32:66730,20:154524,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787451.mp4
-Bubble	dub=18:912598,18:793695,32:9086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774022.mp4	leg=32:66739,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787647.mp4
+Bubble	dub=18:912598,32:9086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774022.mp4	leg=32:66739,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787647.mp4
 Bubble [1021304]	dub=18:1021304,22:159311,22:159310,26:159311,26:159310,24:159311,24:159310,32:9086,32:66739
 Bubble (2022)	dub=18:912598,20:121141	leg=20:154521
 Buck, O Encantador de Cavalos (2011)	dub=18:67273

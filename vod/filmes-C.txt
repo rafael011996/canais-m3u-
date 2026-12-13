@@ -788,7 +788,7 @@ Chacina de Sangue (2024)	dub=18:1198754,22:343942,22:343941,26:343942,26:343941,
 Chacrinha: O Velho Guerreiro (2018)	dub=18:510662,22:316301,26:316301,24:316301,32:37947,20:283622,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781106.mp4
 Chaim Yakarim	dub=18:45703
 Chains Terror em Chicago	dub=22:390260,26:390260,24:390260,32:311002,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805177.mp4
-Chainsaw Man – O Filme Arco da Reze (2025)	dub=18:1218925,22:376601,22:376600,26:376601,26:376600,24:376601,24:376600,32:300866,32:55172,https://embedplayer2.xyz/cdn/hls/27d369e3931e0eec57fc2dba34683977/master.txt	leg=32:67421,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787734.mp4
+Chainsaw Man – O Filme Arco da Reze (2025)	dub=18:1218925,22:376601,22:376600,26:376601,26:376600,24:376601,24:376600,32:300866,32:55172,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796710.mp4	leg=32:67421,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787734.mp4
 Chainsaw Man – O Filme Arco da Reze 4K	dub=22:356881,26:356881,24:356881,32:55172
 Chalk It Up	dub=18:385372
 Chama a Bebel (2024)	dub=18:1168414,22:323400,26:323400,24:323400,32:37952,20:283716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781128.mp4
@@ -806,7 +806,7 @@ Chamas da Vingança (2004)	dub=18:9509,32:2769,http://encontreaquix.org:80/movie
 Chamas da Vingança (2022)	dub=32:44135,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782460.mp4,20:127794	leg=20:154576
 Chandramukhi 2: A Vingança	leg=18:987580.mp4?lang=leg
 Chantagem Fatal	dub=18:60505,22:359735,26:359735,24:359735,32:52907,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784704.mp4
-Chão	dub=18:577024,22:401985,22:305213,26:401985,26:305213,24:401985,24:305213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802710.mp4
+Chão	dub=22:401985,22:305213,26:401985,26:305213,24:401985,24:305213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802710.mp4
 Chão (2019)	dub=20:42053
 Chaos Glacier Country	dub=22:404518,26:404518,24:404518	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806556.mp4
 Chaos Walking	dub=22:100919,26:100919,24:100919,32:67436	leg=32:67436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787819.mp4
@@ -918,6 +918,7 @@ Chic Show	dub=22:219668,26:219668,24:219668,32:37956,http://encontreaquix.org:80
 Chic Show (2023)	dub=20:159759
 Chicago	dub=18:1574,22:110839,26:110839,24:110839,32:13890,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775361.mp4
 Chichén Itzá: A Lenda da Caverna	dub=18:743270,22:310591,26:310591,24:310591
+Chick Flick	dub=18:1689950
 Chico: Artista Brasileiro	dub=18:359807
 Chico Bento e a Goiabeira Maraviosa (2025)	dub=18:935766,22:316758,22:316305,26:316758,26:316305,24:316758,24:316305,32:37961,32:67535,20:258159	leg=32:67535,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787695.mp4
 Chico Bon Bon - A Maior Festa do Ano	dub=18:771305
@@ -1042,7 +1043,6 @@ Cilada.com	dub=22:20556,26:20556,24:20556,32:13903,http://encontreaquix.org:80/m
 CINCO ANOS DE AMOR SECRETO, E ELE ME MANDOU O CONVITE DE CASAMENTO	dub=32:301694,32:302299,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797690.mp4	leg=32:302299,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798507.mp4
 Cinco Anos de Noivado	dub=18:72207,22:348146,22:348145,26:348146,26:348145,24:348146,24:348145,32:13907,32:67631,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775447.mp4	leg=32:67631,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788198.mp4
 CINCO BEBES A CAMINHO, PAPAI CHEFE SE RENDA AGORA	dub=32:301852	leg=32:301852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797792.mp4
-Cinco Centímetros por Segundo	dub=18:38142	leg=18:38142.mp4?lang=leg
 Cinco Chances Para Ser Feliz (2024)	dub=18:1231953,22:247311,22:247310,26:247311,26:247310,24:247311,24:247310,32:55207,32:41693,20:239517	leg=32:67641,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2787665.mp4
 Cinco Chances Para Ser Feliz 4K	dub=22:247937,26:247937,24:247937,32:55207
 Cinco Tipos de Medo (2026)	dub=18:1432241,22:389876,26:389876,24:389876,32:310634,32:310636,20:303832,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800295.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800346.mp4
@@ -1952,6 +1952,7 @@ Corrective Measures – Fuga da Prisão LEG (2022)	leg=20:145942
 Corredeira da Morte	dub=18:110570
 Corredor Assombrado	dub=22:22011,26:22011,24:22011,32:48346,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783502.mp4
 Corredora: A Rena que Mudou o Natal	dub=18:1817736
+Corredora: A Rena que Mudou o Natal (2026)	dub=20:310508
 Correndo Atrás	dub=18:499230,22:134039,26:134039,24:134039,32:14153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775469.mp4
 Correndo Atrás de um Pai (2017)	dub=18:354861,22:20566,26:20566,24:20566,32:14149,20:2556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775457.mp4
 Correndo Contra o Tempo (2019)	dub=18:539651,20:40647

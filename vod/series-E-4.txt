@@ -425,8 +425,6 @@
 1	12	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/218937.mp4
 1	13	dub	19:284568/1/13,23:385627,27:385627,25:385627
 1	13	leg	https://nsrv.classotaku.app/file/classtaku/00_lanc/219020.mp4
-@Even Given the Worthless
-1	1	dub	https://saimo-tv.pages.dev/api/stream?tipo=series&id=270474&s=1&e=1&versao=dub
 @Even Given the Worthless Appraiser Class Im Actually the Strongest
 1	1	dub	23:303810,27:303810,25:303810
 1	2	dub	23:304999,27:304999,25:304999

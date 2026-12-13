@@ -463,15 +463,12 @@ Intrusion (2021)	dub=18:785752,22:129581,22:129573,26:129581,26:129573,24:129581
 Intruso	dub=32:56354,32:35942,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785559.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780712.mp4	leg=32:75414,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789461.mp4
 Intruso (2023)	dub=18:760245,22:354225,22:238561,26:354225,26:238561,24:354225,24:238561
 Intruso 4K	dub=22:238560,26:238560,24:238560,32:56354
-Inu-Oh (2022)	dub=18:642538,22:223118,26:223118,24:223118,32:9681,https://embedplayer2.xyz/cdn/hls/f76cdda46082747c0cc7b165ebb4ab62/master.txt,20:160171,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774007.mp4
+Inu-Oh (2022)	dub=18:642538,22:223118,26:223118,24:223118,32:9681,20:160171,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774007.mp4
 iNumber Number: O Ouro de Joanesburgo (2023)	dub=18:1129956,22:199681,22:199680,26:199681,26:199680,24:199681,24:199680,32:4274,32:75419,20:152612	leg=32:75419,20:155693,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789495.mp4
 InuYasha 1: Sentimentos que Transcendem o Tempo	dub=18:42360
-InuYasha 1: Sentimentos que Transcendem o Tempo (2001)	dub=https://embedplayer2.xyz/cdn/hls/eb6496c143a6b9fd5cec5de48294e2ea/master.txt
 InuYasha 2: O Castelo das Ilusões Dentro do Espelho	dub=18:22537
 InuYasha 3: A Espada Dominadora do Mundo	dub=18:34295
-InuYasha 3: A Espada Dominadora do Mundo (2003)	dub=https://embedplayer2.xyz/cdn/hls/458d11dbc1510de6ed56c4fecfe875d6/master.txt	leg=https://embedplayer2.xyz/cdn/hls/9ba32124f6655acf17aab0767bf64626/master.txt
 InuYasha 4: Fogo na Ilha Mística	dub=18:34297
-InuYasha 4: Fogo na Ilha Mística (2004)	dub=https://embedplayer2.xyz/cdn/hls/9d099e1b62a9496ee57fa16fb41b1acd/master.txt
 Invadindo a Sala Secreta do Ceo	dub=32:303175	leg=32:303175,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799331.mp4
 Invasão	leg=32:75434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789586.mp4
 Invasão [1244880]	dub=18:1244880

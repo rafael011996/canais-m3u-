@@ -498,8 +498,7 @@ Um Lobisomem Americano em Paris (1997)	dub=18:9406,22:44469,26:44469,24:44469,32
 Um Lobisomem na Inglaterra (2020)	dub=18:710217,20:167922
 Um Lobo em Pele de Cordeiro 2	dub=22:67504,26:67504,24:67504,32:11653,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774984.mp4
 Um Lobo em Pele de Cordeiro (2016)	dub=20:40891
-Um Lobo Entre Nós (2021)	dub=18:800497,32:52426,32:93575,20:74056,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784502.mp4	leg=32:93575,20:158487,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793446.mp4
-Um Lobo entre Nós (2021) -	dub=22:133034,22:133022,26:133034,26:133022,24:133034,24:133022	leg=20:74057
+Um Lobo Entre Nós (2021)	dub=18:800497,22:133034,22:133022,26:133034,26:133022,24:133034,24:133022,32:52426,32:93575,20:74056	leg=32:93575,20:158487,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793446.mp4
 Um Lobo entre os Cisnes (2025)	dub=18:1256610,22:349708,26:349708,24:349708,32:39513,20:275556,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781457.mp4
 Um Longo Caminho	dub=18:14226,22:127421,26:127421,24:127421,32:32570,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779847.mp4
 Um Looop Eterno	dub=22:149240,22:149239,26:149240,26:149239,24:149240,24:149239,32:7857,32:93581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804737.mp4	leg=32:93581,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793470.mp4
@@ -923,7 +922,6 @@ Uma Cura de Outro Mundo	dub=18:510657	leg=18:510657.mp4?lang=leg
 Uma Dobra no Tempo	dub=22:21368,26:21368,24:21368,32:59096,32:34806,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785843.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780619.mp4
 Uma Dobra no Tempo 4K	dub=22:358165,26:358165,24:358165,32:59096
 Uma Doce Revolução	dub=18:693730,22:193439,22:193438,26:193439,26:193438,24:193439,24:193438,32:32780,32:94242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779943.mp4	leg=32:94242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793511.mp4
-Uma Dragão Carente	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1359607&versao=dub
 Uma Dupla Quase Perfeita (1989)	dub=18:6951
 Uma e Haggen: Mitos (2024)	dub=18:580988,22:301985,22:301984,26:301985,26:301984,24:301985,24:301984,32:11683,32:94253,20:253125	leg=32:94253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793619.mp4
 Uma Emboscada para o Rei (2022)	dub=18:991247,32:251447,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805002.mp4,20:288760
@@ -1066,7 +1064,7 @@ Uma Mulher para Dois	dub=22:352943,22:352942,26:352943,26:352942,24:352943,24:35
 Uma Mulher Sem Filtro (2025)	dub=18:1302318,22:347704,22:347703,26:347704,26:347703,24:347704,24:347703,32:39537,32:94496,20:274521	leg=32:94496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793692.mp4
 Uma Namorada Para Meu Pai	dub=18:754053,22:405810,22:405809,26:405810,26:405809,24:405810,24:405809,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084992.mp4	leg=18:754053.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084990.mp4
 Uma Natureza Violenta	dub=22:304590,22:304589,26:304590,26:304589,24:304590,24:304589,32:52484,32:94501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784477.mp4	leg=32:94501,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793719.mp4
-Uma Noite Alucinante 2 (1987)	dub=18:765,22:128841,26:128841,24:128841,32:52500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784596.mp4,https://husky-denny-fenixflixaddon-ec8e842b.koyeb.app/stream/61209?hash=ad0cc7b082c6e67ef9928edd
+Uma Noite Alucinante 2 (1987)	dub=18:765,22:128841,26:128841,24:128841,32:52500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784596.mp4
 Uma Noite Alucinante 3 (1992)	dub=18:766,22:128870,26:128870,24:128870,32:52489,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784503.mp4
 Uma Noite Alucinante A Morte do Demonio (1981)	dub=18:764,22:379496,22:379495,26:379496,26:379495,24:379496,24:379495,32:52494,32:256497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784529.mp4	leg=32:256497,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796520.mp4
 Uma Noite Apavorante (2020)	dub=18:746157,22:184026,22:184022,26:184026,26:184022,24:184026,24:184022,32:22011,32:94517,20:287585	leg=32:94517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793783.mp4
@@ -1285,7 +1283,6 @@ Under Wraps: Uma Múmia no Halloween (2021)	dub=18:763873,22:133976,22:133975,26
 Under Your Bed	dub=22:306877,26:306877,24:306877,32:94904	leg=32:94904,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793943.mp4
 Undercover Cheerlead (2019)	leg=20:28968
 Undercover Cheerleader	dub=18:631404,22:68472,26:68472,24:68472,32:94909	leg=32:94909,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793963.mp4
-Undergods (2021)	leg=20:74074
 Undergods: Contos do Submundo (2020)	dub=18:714273,22:208883,22:208882,26:208883,26:208882,24:208883,24:208882,32:34824,32:94914,20:155805	leg=32:94914,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793982.mp4
 undertone (2026)	dub=22:383274,22:383273,26:383274,26:383273,24:383274,24:383273,32:306433,32:306447,20:299835,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799477.mp4	leg=18:1480387.mp4?lang=leg,32:289948,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796775.mp4
 Underwater	dub=22:42524,26:42524,24:42524,32:94935	leg=32:94935,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793606.mp4
@@ -1364,7 +1361,6 @@ Upgrade: As Cores do Amor (2024)	dub=18:1014590,22:247293,22:247292,26:247293,26
 Upgrade As Cores do Amor 4K	dub=22:265876,26:265876,24:265876,32:59170
 Upgrade Atualização	dub=22:385045,22:385044,26:385045,26:385044,24:385045,24:385044,32:7952,32:307690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804588.mp4	leg=32:307690,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799793.mp4
 Upgrade: Atualização (2018)	dub=20:65397
-Uploaded (2021)	leg=20:74077
 Uppena	dub=22:102488,26:102488,24:102488,32:95010	leg=32:95010,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793656.mp4
 Uppena (2021)	leg=20:28973
 Upside-Down Magic: Escola de Magia (2020)	dub=20:65118

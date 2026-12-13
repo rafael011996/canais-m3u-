@@ -1,6 +1,7 @@
 A Parasite's Heart		0	28
 A Perfect Planet		0	5
 A Playthrough of a Certain Dudes VRMMO Life		0	12
+A Princesa Oferenda e o Rei das Feras		0	24
 A Promotora (2026)		0	3
 As Primas		0	9
 P.O.L.I.C.I.A		0	52
@@ -97,7 +98,7 @@ Paraíso Tropical		0	179
 Paraíso Tropical	2007	0	179
 Parallel Me		0	8
 Parallel Me	2025	0	8
-Parallel World Pharmacy		0	12
+Parallel World Pharmacy		1	12
 Paranoid	2016	1	8
 Paranormal	2005	1	6
 Paranormal 911		1	6
@@ -136,7 +137,6 @@ Pati		1	12
 Patience		1	13
 Patinando no Amor		1	8
 Patinando no Amor	2026	1	8
-Patlabor: The Mobile Police		1	47
 Patria		1	8
 Pátria Educadora		1	3
 Pátria Educadora	2020	1	3
@@ -316,7 +316,6 @@ Phi Brain: Kami no Puzzle		3	25
 Phineas e Ferb	2007	3	157
 PHOENIX: EDEN17	2023	3	4
 Phoenix Rising: Renascendo das Cinzas		3	2
-Photo Kano		3	13
 Photographer		3	6
 Photographer	2024	3	6
 Physical		3	30
@@ -330,7 +329,6 @@ Pictoline: A Vida Secreta da sua Mente		3	5
 Pierre (2026)		3	2
 Pig Royalty		3	8
 Pijama Party		3	26
-Pilotos de Dragão - Hisone to Masotan		3	12
 Pilula de Farinha O Escandalo que Gerou Vidas		3	3
 Pílula de Farinha: O Escândalo que Gerou Vidas	2025	3	1
 Pindorama		3	5
@@ -389,7 +387,7 @@ Play Park		3	8
 Playback Juntas somos uma		3	20
 Playboy: Fama e Morte		3	19
 Players		3	10
-Please Excuse My Younger Brothers	2026	3	22
+Please Excuse My Younger Brothers	2026	3	23
 Please Like Me		3	31
 Please Put Them On, Takamine-san		3	12
 Plein		3	6
@@ -398,8 +396,8 @@ Plumas e Paetes		3	185
 Plumas & Paetês		3	184
 Plunderer		3	10
 Pluribus	2025	3	9
-Plus-Sized Elf		4	14
-Plus sized Misadventures in Love		4	12
+Plus-Sized Elf		3	14
+Plus sized Misadventures in Love		3	12
 PLUTO		4	12
 PLUTO	2023	4	12
 Pluto	2024	4	12
@@ -422,6 +420,7 @@ Pokémon Crônicas		4	16
 Pokemon Horizontes A Serie		4	101
 Poker Face		4	22
 Poker Face	2023	4	22
+Polar Bear Cafe		4	45
 Polaris Conspiracao Politica		4	9
 Polaris: Conspiração Política	2025	4	9
 Poldark: Herói de Guerra		4	43
@@ -498,7 +497,7 @@ Posso Ajudar?		4	16
 Posso Ajudar?	2022	4	16
 Posso Explicar		4	12
 Posso te Contar um Segredo	2024	4	2
-Post Mortem		5	6
+Post Mortem		4	6
 Post Mortem: Ninguém Morre em Skarnes		5	6
 Pouca Fé	2023	5	6
 Pousando no Amor		5	16
@@ -591,15 +590,14 @@ Private Banker	2025	5	1
 Private Eyes		5	60
 Private Eyes West Coast		5	4
 Private Practice	2007	5	111
-Private Tutor to the Duke's Daughter		5	12
 Private Tutor to the Dukes Daughter		5	13
 Privilegios		5	6
 Privilégios	2026	5	4
 Pro Bono		5	12
 Pro Bono	2025	5	12
 Problem Children are Coming from Another World,aren't they?		5	10
-Procura-se: O Maior Fugitivo das Américas		6	3
-Procura-se: O Maior Fugitivo das Américas	2022	6	3
+Procura-se: O Maior Fugitivo das Américas		5	3
+Procura-se: O Maior Fugitivo das Américas	2022	5	3
 Procurado - A Fuga de Carlos Ghosn	2023	6	4
 Procurados - EUA: O Atentado à Maratona de Boston		6	3
 Procurados - EUA: O.J. Simpson	2025	6	4

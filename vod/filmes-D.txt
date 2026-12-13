@@ -85,6 +85,7 @@ Danger on Party Island	dub=18:1262914	leg=18:1262914.mp4?lang=leg
 Dangerous (2022)	leg=20:154749
 Dangerous Snow Day	leg=18:914827.mp4?lang=leg
 Daniel e a Fornalha Ardente	dub=18:1706702
+Daniel e a Fornalha Ardente (2026)	dub=20:310515
 Daniel Isn't Real	dub=18:537788
 Daniel na Cova dos Leões	dub=18:152801
 Daniela Forever	dub=18:1084440,22:404289,22:404287,26:404289,26:404287,24:404289,24:404287,32:69147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806394.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806419.mp4	leg=18:1084440.mp4?lang=leg,32:69147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788028.mp4
@@ -119,6 +120,7 @@ Darrow & Darrow Assossiados Vestígios de Um Crime	dub=22:128526,22:128500,26:12
 DAS CINZAS DO PASSADO, EU ESCOLHI A MINHA MUSA	dub=32:302434	leg=32:302434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798292.mp4
 Das Lehrerzimmer	dub=22:246179,26:246179,24:246179,32:69213	leg=32:69213,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788018.mp4
 Das Profundezas	dub=22:367037,26:367037,24:367037,32:98055,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794469.mp4
+Dás um Banho, Zé Perri	dub=18:1083598
 Das Verschwinden des Josef Mengele	dub=22:373359,26:373359,24:373359,32:251692	leg=32:251692,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795171.mp4
 Dashcam (2022)	leg=20:154748
 Dasher	dub=22:406575,22:406574,26:406575,26:406574,24:406575,24:406574
@@ -417,8 +419,7 @@ Demolidor: O Homem Sem Medo (2003)	dub=18:9480,22:152000,26:152000,24:152000,32:
 Demon City	dub=32:55478,32:3197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785207.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803374.mp4	leg=32:69545,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788105.mp4
 Demon City (2025)	dub=22:313287,22:313286,26:313287,26:313286,24:313287,24:313286,20:256868	leg=20:257697,20:261333
 Demon City 4K	dub=22:313540,26:313540,24:313540,32:55478
-Demon Slayer Kimetsu no Yaiba Castelo Infinito - 2	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=1311031&versao=dub
-Demon Slayer: Kimetsu no Yaiba Castelo Infinito (2025)	dub=18:1311031,22:389036,22:389035,26:389036,26:389035,24:389036,24:389035,32:310332,32:310338,https://embedplayer2.xyz/cdn/hls/2c03b9d76d7548011d19806502029c45/master.txt	leg=18:1311031.mp4?lang=leg,32:310335,20:279620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800314.mp4
+Demon Slayer: Kimetsu no Yaiba Castelo Infinito (2025)	dub=18:1311031,22:389036,22:389035,26:389036,26:389035,24:389036,24:389035,32:310332,32:310338,20:303723	leg=18:1311031.mp4?lang=leg,32:310335,20:279620,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800314.mp4
 Demon Slayer: Kimetsu no Yaiba -To the Hashira Training-	dub=18:1216221
 Demon Slayer - Mugen Train: O Filme (2020)	dub=18:635302,32:3198
 Demon Slayer: Mugen Train - O Filme (2020)	dub=18:635302,22:128614,26:128614,24:128614,32:3198,20:73674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803403.mp4
@@ -874,6 +875,8 @@ Dia dos Mortos (2008)	dub=18:13613
 Dia dos Mortos (2017)	dub=18:485415,20:152899
 Dia dos Namorados Macabro (2009)	dub=18:14435,22:95909,26:95909,24:95909,32:48526,20:152900,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783753.mp4
 Dia e Noite	dub=18:40619,22:333264,26:333264,24:333264,32:9272,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774261.mp4
+Dia Ruim	dub=18:1515392
+Dia Ruim (2026)	dub=20:310503
 Dia Sem Fim	dub=18:459073
 Diablo	dub=32:3282,32:70099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803574.mp4	leg=32:70099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788231.mp4
 Diablo (2016)	dub=18:362703,22:328509,22:45087,26:328509,26:45087,24:328509,24:45087
@@ -920,6 +923,7 @@ Diario de uma Adolescente (2006)	dub=18:4641
 Diario de uma Louca (2005)	dub=18:16186,22:347143,22:347142,26:347143,26:347142,24:347143,24:347142,32:25376,32:70310,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778406.mp4	leg=32:70310,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788406.mp4
 Diário de uma onça	dub=18:1208769,22:230880,26:230880,24:230880
 Diário de uma Paixão (2004)	dub=18:11036,22:21559,26:21559,24:21559,32:41873,20:71592,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781842.mp4
+Diário de Viagem	dub=18:914929
 Diário Íntimo	dub=22:384663,22:384662,26:384663,26:384662,24:384663,24:384662,32:307424,32:307397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799648.mp4	leg=32:307397,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799760.mp4
 Diario Proibido (2008)	dub=18:19173
 Diários de Intercâmbio (2021)	dub=18:760154,22:121045,26:121045,24:121045,32:14530,20:65513,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775560.mp4
@@ -978,15 +982,13 @@ Diga Quem Sou (2019)	dub=18:627070,20:42705
 DIGA SIM AO AMOR - PERDER E REENCONTRAR - APOS A PRISAO, ME TORNEI A NOIVA SORTUDA	dub=32:301895	leg=32:301895,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797958.mp4
 Digger (2021)	leg=18:656272.mp4?lang=leg,20:154774
 Digimon Adventure 02 O Início	dub=18:872976,32:9281,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774330.mp4
-Digimon Adventure 02: O Início	dub=18:872976,22:340998,26:340998,24:340998,32:9281,https://embedplayer2.xyz/cdn/hls/4dd5ed7b82861abfb5b9ba21a0acd824/master.txt
+Digimon Adventure 02: O Início	dub=18:872976,22:340998,26:340998,24:340998,32:9281
 Digimon Adventure 02 Revenge of Diaboromon	dub=18:36201,32:52806,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784363.mp4	leg=32:70192,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788569.mp4
 Digimon Adventure 02: Revenge of Diaboromon	dub=18:36201,22:359737,22:359736,26:359737,26:359736,24:359737,24:359736,32:52806,32:70192	leg=32:70192
-Digimon Adventure: Last Evolution Kizuna (2020)	dub=18:571265	leg=https://embedplayer2.xyz/cdn/hls/be5851b089fcdf62d21f1bc3c69c8bdd/master.txt
+Digimon Adventure: Last Evolution Kizuna (2020)	dub=18:571265
 Digimon Adventure O Filme	dub=18:97787,32:52808,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784393.mp4	leg=32:70197,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788598.mp4
-Digimon Adventure: O Filme	dub=18:97787,22:359739,22:359738,26:359739,26:359738,24:359739,24:359738,32:52808,32:70197,https://embedplayer2.xyz/cdn/hls/13e85a60136f0f6cc4958492c35f98f6/master.txt	leg=32:70197
+Digimon Adventure: O Filme	dub=18:97787,22:359739,22:359738,26:359739,26:359738,24:359739,24:359738,32:52808,32:70197	leg=32:70197
 Digimon: O Filme	dub=18:20455
-Digimon Tamers: Battle of Adventurers (2001)	dub=18:36200	leg=18:36200.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/b0412b45cd7120024002f04ccbd46dcd/master.txt
-Digimon Tamers: Filme 2 - Bousou Digimon Tokkyuu (2002)	dub=18:36199,https://embedplayer2.xyz/cdn/hls/5a816702426a552746318bd032f8b28e/master.txt	leg=18:36199.mp4?lang=leg
 Dihh Lopes: Sem Maldade	dub=22:35261,26:35261,24:35261
 Din e o Dragão Genial (2021)	dub=18:550205,22:110717,26:110717,24:110717,32:9285,20:66336.mkv,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774361.mp4
 Dina Hashem: Pequenos Sussurros Sombrios	leg=18:1193687.mp4?lang=leg
@@ -1456,41 +1458,40 @@ Dragões: Equipe de Resgate: Em Busca do Dragão Dourado (2020)	dub=22:48259,26:
 Dragões: Equipe de Resgate: Os segredos do Melo-Draco	dub=18:723895
 Dragões: O Presente do Fúria da Noite (2011)	dub=18:91417,22:130268,26:130268,24:130268,32:9401,20:2793,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774379.mp4
 Dragões para Sempre	dub=18:21733
-Dragon Ball: A Bela Adormecida no Castelo do Diabo (1987)	dub=18:39145,https://embedplayer2.xyz/cdn/hls/1767d7be0a64944443f9e08f66c55494/master.txt	leg=https://embedplayer2.xyz/cdn/hls/1bb3bbba8ffe9ef18b6565eaacf26970/master.txt
-Dragon Ball A Caminho do Poder (1996)	dub=18:39148,22:112384,26:112384,24:112384,32:9340,https://embedplayer2.xyz/cdn/hls/5c2267d79a16422bb2a091b43c2eb752/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774315.mp4
-Dragon Ball: A Lenda de Shenlong (1986)	dub=18:39144,22:20343,26:20343,24:20343,32:9349,https://embedplayer2.xyz/cdn/hls/9898dbc5ea616fafabfa6f55c2263c44/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774377.mp4
-Dragon Ball: Em Busca do Poder	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=39148&versao=dub
-Dragon Ball: Episódio de Bardock	dub=18:120475	leg=18:120475.mp4?lang=leg
+Dragon Ball: A Bela Adormecida no Castelo do Diabo (1987)	dub=18:39145
+Dragon Ball A Caminho do Poder (1996)	dub=18:39148,22:112384,26:112384,24:112384,32:9340,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774315.mp4
+Dragon Ball: A Lenda de Shenlong (1986)	dub=18:39144,22:20343,26:20343,24:20343,32:9349,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774377.mp4
+Dragon Ball: Episódio de Bardock	dub=18:120475
 Dragon Ball GT: O Legado de um Herói	dub=18:18095
-Dragon Ball Super: Broly (2018)	dub=18:503314,22:24704,26:24704,24:24704,32:9332,https://embedplayer2.xyz/cdn/hls/e220e04ee39b5439d9b8f78b3760a4dc/master.txt,20:64870,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774246.mp4	leg=https://embedplayer2.xyz/cdn/hls/2fe82965e223554158df7ea33635ef73/master.txt
+Dragon Ball Super: Broly (2018)	dub=18:503314,22:24704,26:24704,24:24704,32:9332,20:64870,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774246.mp4
 Dragon Ball Super Broly Legendado	leg=22:22017,26:22017,24:22017,32:70613,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788581.mp4
-Dragon Ball Super: Super Hero (2022)	dub=18:610150,22:202598,22:182649,26:202598,26:182649,24:202598,24:182649,32:9345,32:70648,https://embedplayer2.xyz/cdn/hls/ae158f864b571578acafea5e0d3a984c/master.txt	leg=32:70648,20:141023,20:146035,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788349.mp4
-Dragon Ball: Uma Aventura Mística (1988)	dub=18:116776,22:398511,22:398510,26:398511,26:398510,24:398511,24:398510,https://embedplayer2.xyz/cdn/hls/6fb8cc867813970590423239ebbb462f/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805268.mp4	leg=https://embedplayer2.xyz/cdn/hls/2bab204f2c072ab27ee3cf451c309a0c/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801825.mp4
-Dragon Ball Z A Árvore do Poder (1990)	dub=18:39101,22:379101,22:131042,26:379101,26:131042,24:379101,24:131042,32:300889,32:9361,https://embedplayer2.xyz/cdn/hls/f88f7524e3155bafe8c0aaf8ad5c7ade/master.txt
-Dragon Ball Z A Batalha dos Deuses (2013)	dub=18:126963,22:340138,22:340137,26:340138,26:340137,24:340138,24:340137,32:300890,32:9357,https://embedplayer2.xyz/cdn/hls/a28fc6ef6f428e58a03655d029dc1775/master.txt	leg=32:70623,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788639.mp4
-Dragon Ball Z A Batalha nos Dois Mundos (1993)	dub=18:39105,32:9353,https://embedplayer2.xyz/cdn/hls/4a8482f0adb028714c2d7c8eb11faa33/master.txt
+Dragon Ball Super: Super Hero (2022)	dub=18:610150,22:202598,22:182649,26:202598,26:182649,24:202598,24:182649,32:9345,32:70648,20:153505	leg=32:70648,20:141023,20:146035,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788349.mp4
+Dragon Ball: Uma Aventura Mística (1988)	dub=18:116776,22:398511,22:398510,26:398511,26:398510,24:398511,24:398510,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805268.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801825.mp4
+Dragon Ball Z A Árvore do Poder (1990)	dub=18:39101,22:379101,22:131042,26:379101,26:131042,24:379101,24:131042,32:300889,32:9361,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797787.mp4
+Dragon Ball Z A Batalha dos Deuses (2013)	dub=18:126963,22:340138,22:340137,26:340138,26:340137,24:340138,24:340137,32:300890,32:9357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797815.mp4	leg=32:70623,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2788639.mp4
+Dragon Ball Z A Batalha nos Dois Mundos (1993)	dub=18:39105,32:9353
 Dragon Ball Z: A Batalha Nos Dois Mundos (1993)	dub=18:39105,22:131048,22:20342,26:131048,26:20342,24:131048,24:20342,32:9353,20:2777,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774411.mp4
-Dragon Ball Z: Bardock, O Pai de Goku (1990)	dub=18:39323,22:20344,26:20344,24:20344,https://embedplayer2.xyz/cdn/hls/61c59554f2fe43049d5548685fb3db34/master.txt,20:2779	leg=https://embedplayer2.xyz/cdn/hls/50390768c64737c4351629e5cb6f8826/master.txt
-Dragon Ball Z Devolva me Gohan (1989)	dub=18:28609,22:131040,26:131040,24:131040,32:9369,https://embedplayer2.xyz/cdn/hls/0b117c2fe3c00b4259d4e7ece2e13a18/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774042.mp4
+Dragon Ball Z: Bardock, O Pai de Goku (1990)	dub=18:39323,22:20344,26:20344,24:20344,20:2779
+Dragon Ball Z Devolva me Gohan (1989)	dub=18:28609,22:131040,26:131040,24:131040,32:9369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774042.mp4
 Dragon Ball Z: Gohan e Trunks - Guerreiros do Futuro (1993)	dub=20:2780
-Dragon Ball Z: Gohan e Trunks, os Guerreiros do Futuro	dub=18:39324,22:297826,26:297826,24:297826,https://embedplayer2.xyz/cdn/hls/b98ae0ff4fc26ba698d83f2bd6387767/master.txt
-Dragon Ball Z Goku o Super Saiyajin (1991)	dub=18:39102,https://embedplayer2.xyz/cdn/hls/1d7598d33f0fd9b9a47ab0a388b36e5d/master.txt
+Dragon Ball Z: Gohan e Trunks, os Guerreiros do Futuro	dub=18:39324,22:297826,26:297826,24:297826
+Dragon Ball Z Goku o Super Saiyajin (1991)	dub=18:39102
 Dragon Ball Z: Goku, o Super Sayajin (1991)	dub=22:131043,22:20350,26:131043,26:20350,24:131043,24:20350,20:2781
-Dragon Ball Z O Ataque do Dragão (1995)	dub=18:39108,22:373816,26:373816,24:373816,32:300891,32:9366,https://embedplayer2.xyz/cdn/hls/b7812eb03692b1f54fd70d8c736b768d/master.txt,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797842.mp4,20:2782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774008.mp4
-Dragon Ball Z O Combate Final - Bio Broly (1994)	dub=18:39106,22:380456,22:131050,26:380456,26:131050,24:380456,24:131050,https://embedplayer2.xyz/cdn/hls/142ed0a9dc6be239025213fb91c257a0/master.txt
-Dragon Ball Z O Homem Mais Forte do Mundo (1990)	dub=18:39100,22:379102,22:131041,26:379102,26:131041,24:379102,24:131041,32:300892,32:9375,https://embedplayer2.xyz/cdn/hls/b9c28a77cd8925b037e2f174b74b7e76/master.txt
-Dragon Ball Z O Poder Invencivel (1993)	dub=18:34433,32:9370,https://embedplayer2.xyz/cdn/hls/913ad5259f30348872b9f04bf31fd4de/master.txt
+Dragon Ball Z O Ataque do Dragão (1995)	dub=18:39108,22:373816,26:373816,24:373816,32:300891,32:9366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797842.mp4,20:2782,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774008.mp4
+Dragon Ball Z O Combate Final - Bio Broly (1994)	dub=18:39106,22:380456,22:131050,26:380456,26:131050,24:380456,24:131050
+Dragon Ball Z O Homem Mais Forte do Mundo (1990)	dub=18:39100,22:379102,22:131041,26:379102,26:131041,24:379102,24:131041,32:300892,32:9375,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796573.mp4
+Dragon Ball Z O Poder Invencivel (1993)	dub=18:34433,32:9370
 Dragon Ball Z: O Poder Invencível (1993)	dub=18:34433,22:131047,26:131047,24:131047,32:9370,20:2784,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774076.mp4
 Dragon Ball Z: O Renascimento de Freeza	dub=18:303857,22:131054,22:20348,26:131054,26:20348,24:131054,24:20348,32:9379
 Dragon Ball Z: O Renascimento de Freeza (2015)	dub=18:303857,32:9379,20:2785,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774144.mp4
-Dragon Ball Z O Retorno de Cooler (1992)	dub=18:39103,32:9384,https://embedplayer2.xyz/cdn/hls/f0bf4cc9089314099adcbcb08c1ef7a3/master.txt
+Dragon Ball Z O Retorno de Cooler (1992)	dub=18:39103,32:9384
 Dragon Ball Z: O Retorno de Cooler (1992)	dub=18:39103,22:131045,26:131045,24:131045,32:9384,20:2786,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774213.mp4
-Dragon Ball Z O Retorno do Guerreiro Lendário (1994)	dub=18:44251,22:380457,22:131049,26:380457,26:131049,24:380457,24:131049,32:300893,32:9381,https://embedplayer2.xyz/cdn/hls/25cd35f63df5df698766eb72454165b8/master.txt
+Dragon Ball Z O Retorno do Guerreiro Lendário (1994)	dub=18:44251,22:380457,22:131049,26:380457,26:131049,24:380457,24:131049,32:300893,32:9381,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796605.mp4
 Dragon Ball Z O Retorno dos Andróides (1992)	dub=18:39104,32:9388
 Dragon Ball Z: O Retorno dos Androides (1992)	dub=18:39104,22:131046,26:131046,24:131046,32:9388,20:2788,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774247.mp4
-Dragon Ball Z Uma Nova Fusao (1995)	dub=18:39107,32:9392,https://embedplayer2.xyz/cdn/hls/3c79770dd47bd8fd4e7b3de98ea113b0/master.txt
+Dragon Ball Z Uma Nova Fusao (1995)	dub=18:39107,32:9392
 Dragon Ball Z: Uma Nova Fusão (1995)	dub=18:39107,22:131051,26:131051,24:131051,32:9392,20:2789,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774282.mp4
-Dragon Ball Z Uma Vingança Para Freeza (1991)	dub=18:24752,32:9397,https://embedplayer2.xyz/cdn/hls/abf7d14f385402a613c2eecfb77ea591/master.txt	leg=https://embedplayer2.xyz/cdn/hls/218bdd80726b62eaeb288a1f51909606/master.txt
+Dragon Ball Z Uma Vingança Para Freeza (1991)	dub=18:24752,32:9397
 Dragon Ball Z: Uma Vingança Para Freeza (1991)	dub=18:24752,22:131044,26:131044,24:131044,32:9397,20:2790,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774349.mp4
 Dragon Fight	dub=22:112961,26:112961,24:112961,32:3373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803498.mp4
 Dragon Quest: Sua História	dub=18:592867

@@ -124,6 +124,7 @@ A Chuva		1	12
 A Cidade e a Lei		1	4
 A Cidade É Nossa		1	6
 A Cidade É Nossa	2022	1	6
+A Cilada do Amor		1	5
 A Clínica		1	6
 A Clínica	2026	1	5
 A Clínica do Dr. Coto		1	22
@@ -189,6 +190,7 @@ A Disputa dos Confeiteiros: Natal		1	21
 A Disputa dos Confeiteiros: Primavera		1	69
 A Divisão		1	20
 A Dog and a Plane	2026	1	10
+A Domadora do Marido		1	34
 A Dona		1	142
 A Dona	2010	1	145
 A Dona da Bola	2025	1	20
@@ -196,8 +198,8 @@ A Dona Do Pedaço		1	161
 A Duquesa		1	6
 A Elite: Rangers do Exército Americano		1	4
 A Elite: Rangers do Exército Americano	2026	1	4
-A Emissária Divina		1	24
-A Enciclopedia de Istambul		1	8
+A Emissária Divina		2	24
+A Enciclopedia de Istambul		2	8
 A Enciclopédia de Istambul	2025	2	8
 A Enciclopédia de Istambul - Istanbul Ansiklopedisi		2	8
 A Entrega		2	10
@@ -296,8 +298,8 @@ A Fuga - Horoub		2	10
 A Funeraria Dinheiro e Cinzas		2	3
 A Fúria de Bahamut		2	12
 A Fúria de Paris	2024	2	8
-A Gaiola Dourada - Altın Kafes		2	4
-A Gangue da Luva Verde		2	16
+A Gaiola Dourada - Altın Kafes		3	4
+A Gangue da Luva Verde		3	16
 A Gangue de Bogotá		3	8
 A Gangue de Bogotá	2023	3	8
 A Garota da Limpeza		3	13
@@ -396,8 +398,8 @@ A Indústria da Cura		3	6
 A Indústria da Cura	2020	3	6
 A Infância de Romeu e Julieta		3	333
 A Infância de Romeu e Julieta	2023	3	150
-A Influenciadora		3	16
-A Influenciadora	2023	3	16
+A Influenciadora		4	16
+A Influenciadora	2023	4	16
 A Inglesa		4	6
 A Inimiga do Povo		4	8
 A Inimiga do Povo	2022	4	8
@@ -427,7 +429,7 @@ A Killer Paradox		4	8
 A Ladeira Tingida de Rubro		4	12
 A Lavagem de Carros do Tom,O Caminhão do Reboque		4	27
 A Lei de Alicia		4	20
-A Lei de Alicia	2026	4	10
+A Lei de Alicia	2026	4	20
 A Lei de Ueki		4	51
 A Lei dos Monstros		4	4
 A Lei E O Crime		4	21
@@ -496,8 +498,8 @@ A MELHOR FAMÍLIA FELIZ DOS EUA	2025	4	8
 A Melhor Irmã		4	8
 A Melhor Irmã	2025	4	8
 A Melhor Pior Funcionária		4	8
-A Melhor Professora		4	10
-A Melhor Professora	2023	4	10
+A Melhor Professora		5	10
+A Melhor Professora	2023	5	10
 A Menina da Janela - Camdaki Kız		5	82
 a Menina das Estrelas		5	13
 A Menina dos Meus Olhos		5	121
@@ -550,7 +552,6 @@ A Negociadora		5	12
 A Neta Escolhida		5	81
 A Neta Escolhida	2021	5	81
 A Ninja and an Assassin Under One Roof		5	12
-A Nobody's Way Up to an Exploration Hero		5	12
 A Nobreza do Amor		5	193
 A Nobreza do Amor	2026	5	193
 A Noite Chegou		5	12
@@ -597,8 +598,8 @@ A Peste		5	12
 A Pior das Bruxas	2017	5	51
 A Pior Vizinhança		5	4
 A Pior Vizinhança	2026	5	4
-A Place Further Than the Universe		5	12
-A Playthrough of a Certain Dude's VRMMO Life		6	12
+A Place Further Than the Universe		6	12
+A Playthrough of a Certain Dude's VRMMO Life		6	11
 A Ponte		6	38
 A Ponte: The Bridge Brasil		6	8
 A Ponte: The Bridge Brasil	2022	6	8
@@ -618,7 +619,6 @@ A Princesa Espanhola	2019	6	16
 A Princesa Guerreira		6	27
 A Princesa Guerreira	2021	6	28
 A Princesa Guerreira - Destan		6	91
-A Princesa Oferenda e o Rei das Feras		6	24
 A Princesa Real		6	40
 A Prisioneira da Beleza		6	36
 À Procura do Amor		6	3
@@ -662,6 +662,7 @@ A Rainha Serpente	2022	6	16
 A Regra do Jogo		6	234
 A Reinvencao do Flamengo		6	4
 A Reinvenção do Palmeiras		6	4
+A Reinvenção do Palmeiras	2026	6	4
 A Reserva	2025	6	6
 A Retaliação		6	8
 A Returner’s Magic Should Be Special		6	20
@@ -695,9 +696,10 @@ A Sogra Que Te Pariu		6	20
 A Sogra Que Te Pariu	2022	6	20
 A Sombra do Batman	2013	6	26
 A Sombra do Passado - La Sombra del Pasado		6	138
+À Sombra do Poder		6	17
 A Sonhada Casa de Campo		6	8
-A Sonhada Casa de Campo	2025	6	3
-A Sonhada Casa de Praia		6	79
+A Sonhada Casa de Campo	2025	7	3
+A Sonhada Casa de Praia		7	79
 A Sonhada Casa do Lago		7	53
 A Sonhadora		7	161
 A Sonhadora	2018	7	161
@@ -796,8 +798,8 @@ A Vida que Nos Une - Bizi Birlestiren Hayat		7	139
 A Vida que Você Queria		7	6
 A Vida que Você Queria	2024	7	6
 A Vida Secreta da Minha Secretária		7	16
-A Vida Secreta dos Animais		7	10
-A Vida Secreta Dos Casais		7	22
+A Vida Secreta dos Animais		8	10
+A Vida Secreta Dos Casais		8	22
 A Vida Secreta dos Chimpanzés		8	6
 A Vida Segundo Ella		8	10
 A Vida Segundo Ella	2022	8	10
@@ -810,7 +812,7 @@ A Vingança das Juanas		8	18
 A Vinganca de Analia		8	123
 A Vinganca de Analia - La Venganza de Analia		8	114
 A Vingança de Kuzgun		8	21
-A Vingança de Yunchu		8	5
+A Vingança de Yunchu		8	10
 A Vingança do Casamento Perfeito		8	12
 A Vingança do Nerd		8	8
 A Vingança do Nerd	2023	8	7
@@ -874,7 +876,7 @@ Acapulco	2021	8	40
 Acapulco Shore		8	13
 Acapulco Shore	2014	8	76
 Ace Attorney		8	47
-Ace of the Diamond		8	199
+Ace of the Diamond		8	200
 Aceleradas		8	10
 Acerto de Contas		8	79
 Acesso Total- Botafogo		8	8
@@ -896,8 +898,8 @@ Action Heroine Cheer Fruits		8	12
 Actors: Songs Connection		8	2
 Acumuladores		8	1
 Acumuladores Compulsivos	2009	8	99
-Acumuladores de Carros		8	12
-Acumuladores de Carros	2014	8	12
+Acumuladores de Carros		9	12
+Acumuladores de Carros	2014	9	12
 Acusado		9	23
 Ad Vitam		9	6
 Ada Batista, cientista		9	20
@@ -943,8 +945,8 @@ After Life: Vocês Vão Ter de Me Engolir		9	18
 After Moving Seats,The Boy Behind Me Has A Crush On Me (2026)		9	8
 After School Doctor		9	10
 After the Rain		9	12
-After War Gundam X		9	39
 Afterglow		9	7
+Afterschool Hanakokun		9	8
 Against the Current	2026	9	47
 Agarre Seu Amor		9	24
 Agate		9	30
@@ -996,11 +998,12 @@ Ah Onde - Ah Nerede		9	7
 Aharen-san wa Hakarenai		9	23
 Ahmet o Ajudante de Cozinheiro - Yamak Ahmet		9	10
 AHO-GIRL		9	12
-Ahsoka		9	8
-Ahsoka	2023	9	8
+Ahsoka		10	8
+Ahsoka	2023	10	8
 AI Girl		10	7
 Ai Yori Aoshi		10	24
 Aika		10	7
+AIKa ZERO		10	2
 Aikatsu!		10	26
 Aile: Laços De Paixão		10	150
 Aile: Laços De Paixão	2023	10	96
@@ -1021,7 +1024,6 @@ Akane-banashi	2026	10	12
 Akanesasu Shoujo		10	12
 Akashic Records of Bastard Magic Instructor	2017	10	12
 AKB0048		10	13
-Akebi's Sailor Uniform		10	12
 Akiba Maid War		10	10
 Akibas Trip The Animation		10	13
 Akif		10	13
@@ -1033,7 +1035,7 @@ Akudama Drive		10	12
 Akudama Drive	2020	10	12
 Akuma kun		10	12
 Akuma-kun	2023	10	12
-Akuma no Riddle		10	13
+Akuma no Riddle		10	12
 Akuyaku Reijou nanode Last Boss wo Kattemimashita		10	12
 Al Hayba		10	147
 Alaca - Cicatrizes da Alma		10	120
@@ -1096,8 +1098,8 @@ Algum Dia, Eu Serei o Amor de Alguém	2022	10	12
 Alias: Codinome Perigo		10	105
 Alias: Codinome Perigo	2001	10	105
 Alias Grace		10	6
-Alice and Steve		10	6
-Alice e Lewis		10	76
+Alice and Steve		11	6
+Alice e Lewis		11	76
 Alice in Borderland	2020	11	22
 Alice na Doceria das Maravilhas		11	25
 Alice or Alice: Siscon Niisan to Futago no Imouto		11	12
@@ -1190,8 +1192,6 @@ Amber Brown	2022	11	10
 Ambição do Amor		11	26
 Ambiciosas, Ricas e Comprometidas	2025	11	8
 Ambient Swim	2021	11	4
-Ame-iro Cocoa		11	12
-Ameku M.D.: Doctor Detective		11	12
 Ameku MD Doctor Detective		11	12
 Amelio O Homem de Verdade		11	13
 Amélio: O Homem de Verdade	2020	11	13
@@ -1266,7 +1266,7 @@ Amor de Mentirinha	2025	12	12
 Amor Disfarçado	2026	12	11
 Amor Disfarçado (2026)		12	12
 Amor Doce Amor		12	10
-Amor, Doce Amor	2026	12	6
+Amor, Doce Amor	2026	12	8
 Amor e Anarquia		12	16
 Amor e Anarquia	2020	12	15
 Amor e Batatas		12	12
@@ -1404,7 +1404,6 @@ Anatomia do Crime		14	30
 Anatomy of a Comeback		14	4
 Ancient Empires		14	3
 And Just Like That... Um Novo Capítulo de Sex and the City	2021	14	33
-And you thought there is never a girl online?		14	12
 Andar na Pedra: A História do Raimundos		14	5
 Andar na Pedra: A História do Raimundos	2026	14	5
 Anderson Spider Silva	2023	14	5
@@ -1447,6 +1446,7 @@ Angry Birds- Summer Madness		14	36
 Angry Young Men		14	3
 Aniela		14	8
 Aniela	2025	14	8
+Aníkúlápó: A Ascensão do Espírito		14	6
 Aníkúlápó: A Ascensão do Espírito	2024	14	6
 Anima Yell!		14	12
 Animacars		14	27
@@ -1764,7 +1764,6 @@ As Novas Aventuras do Batman	1997	17	28
 As Novas Aventuras do Macaco		17	20
 As Novas Aventuras do Superman		17	50
 As Novas Aventuras do Ursinho Puff	1988	17	50
-As Novas Super Gatinhas		17	12
 As Nove Vidas de Chloe King		17	9
 As Panteras		17	99
 As Pequenas Coisas da Vida	2023	17	8
@@ -1798,7 +1797,7 @@ Asas da Ambicao - Kus Ucusu		17	23
 Asas do amor		17	90
 Ascendance of a Bookworm		17	76
 Ascensão ao Seu Lado	2026	17	8
-Ascensão: Império Otomano		18	12
+Ascensão: Império Otomano		17	12
 Ascensão: Império Otomano	2020	18	12
 Aser		18	90
 Ash vs Evil Dead	2015	18	30
@@ -1844,6 +1843,7 @@ Assustadoramente Apaixonados		18	12
 Assustadoramente Apaixonados	2026	18	12
 Asterix e Obelix: O Combate dos Chefes	2025	18	5
 Astra Lost in Space		18	10
+Astro Boy [23022]		18	7
 Astro Note		18	12
 Astronauta	2024	18	6
 Asura		18	7
@@ -1913,13 +1913,13 @@ Avenue 5		19	17
 Avisa Lá Que Eu Vou		19	47
 Avos de Primeira Viagem	2017	19	72
 Away		19	10
-Awkwafina - A Cozinheira Improvável		19	6
+Awkwafina - A Cozinheira Improvável		19	7
 Awkward		19	65
 Awkward - Os pés pelas mãos		19	89
 AYAKA		19	12
 Ayakashi Triangle		19	12
 Ayla y Los Mirror		19	14
-Ayô		19	6
+Ayô	2026	19	6
 Ayse - Ayse Bir Ruh Macerasi		19	10
 Aziz		19	28
 Azize		19	6

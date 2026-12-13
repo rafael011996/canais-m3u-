@@ -9,7 +9,7 @@ O Agente Divino		0	8
 O Agente Noturno	2023	0	30
 O Alienista	2018	0	18
 O Amanhã e Eu		0	4
-O Amante do Ceifador		0	2
+O Amante do Ceifador		0	3
 O Amor Comeca no Mundo do E Se		0	6
 O Amor da Minha Vida - Hayatimin Aski		0	17
 O Amor é Melhor na Segunda Vez		0	6
@@ -341,7 +341,7 @@ O Inferno das Mulheres		3	5
 O Inferno São as Pessoas		3	10
 O Inferno São as Pessoas	2019	3	10
 O Inocente		3	8
-O Instituto	2025	3	13
+O Instituto	2025	3	14
 O Internato: Las Cumbres	2021	3	22
 O Isqueiro e o vestido da Princesa		3	41
 O.J.: Made in America		3	5
@@ -552,7 +552,6 @@ O Presidente da Minha Escola		5	12
 O Pretendente Perfeito		5	36
 O Primo Basilio		5	16
 O Príncipe Dragão	2018	5	63
-O Príncipe Pervertido e o Gato Inexpressivo		5	12
 O Principe - The Prince - Prenz		5	23
 O Privilégio de Amar		5	155
 O Privilégio de Amar	1998	5	155
@@ -598,7 +597,7 @@ O Rato		5	10
 O Rato	2026	5	10
 O Rato Esponja		5	7
 O Rebu		5	36
-O Refugio		6	6
+O Refugio		5	6
 O Refúgio	2022	6	5
 O Refúgio Atômico		6	8
 O Refúgio Atômico	2025	6	8
@@ -698,7 +697,7 @@ O Substituto		6	4
 O Sucesso da Garota Brilhante		6	16
 O Sucessor		6	30
 O Surfista Prateado	1998	6	13
-O Tatuador de Auschwitz		7	6
+O Tatuador de Auschwitz		6	6
 O Tatuador de Auschwitz	2024	7	4
 O Taxista		7	101
 O Taxista	2021	7	16
@@ -798,7 +797,7 @@ Ochikobore Fruit Tart		7	12
 October Faction		7	10
 Octonautas		7	27
 Oda Cinnamon Nobunaga	2020	7	12
-Odd Mom Out		8	30
+Odd Mom Out		7	30
 Odd Taxi	2021	8	13
 Odo		8	13
 Oedo Fire Slayer The Legend of Phoenix		8	12
@@ -828,7 +827,6 @@ Oi Tonbo		8	26
 Ojamajo Doremi		8	55
 Ok, K.O.! Vamos Ser Heróis	2017	8	103
 Ok KO Vamos Ser Herois		8	49
-OKITSURA: Fell in Love with an Okinawan Girl, but I Just Wish I Know What She's Saying		8	11
 OKITSURA Fell in Love with an Okinawan Girl but I Just Wish I Know What Shes Saying		8	11
 Oklahoma City Bombing: One Day in America		8	3
 Oktoberfest: Sangue e Cerveja		8	6
@@ -867,7 +865,6 @@ On My Block	2018	8	38
 On the Edge: World Cup Ski Racing		8	5
 Once Again		8	8
 Once Upon a Time		8	156
-Once Upon a Witch's Death		8	11
 Once Upon a Witchs Death		8	12
 Onda Boa com Ivete		8	5
 Onda de 100 Pés		8	12
@@ -892,17 +889,17 @@ ONE PIECE: A Série – Conteúdo Extra		8	5
 ONE PIECE: A Série – Conteúdo Extra	2026	8	5
 One Piece Log Fish Man Island Saga		8	20
 One Punch Man	2015	8	36
+One Room		8	36
 One Room Angel		8	6
 One Spring Night		8	16
 One Strange Rock		8	10
 One the Woman		8	16
 Onee-chan ga Kita		8	12
 Onegai Teacher		8	10
-Onegai Twins		9	12
-ONI: A Lenda do Deus do Trovão		9	4
+Onegai Twins		8	12
+ONI: A Lenda do Deus do Trovão		8	4
 ONI: A Lenda do Deus do Trovão	2022	9	4
 Onigiri		9	5
-Onii-chan Dakedo Ai sae Areba Kankei nai yo ne		9	12
 ONIMAI: I'm Now Your Sister!		9	12
 ONIMAI Im Now Your Sister		9	12
 Onimusha		9	8
@@ -965,8 +962,6 @@ Orbe Sobre os Movimentos da Terra		9	25
 Ordinary Joe		9	13
 Ordinary Joe	2021	9	13
 Ore dake Haireru Kakushi Dungeon		9	12
-Ore,Twin Tail Ni Narimasu.		9	12
-Ore wa Subete o		9	1
 Ore wa Subete o \"Parry\" Suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Narita		9	12
 Oreimo		9	12
 ORESUKI: Are you the only one who loves me?	2019	9	12
@@ -998,11 +993,11 @@ Os 13 Fantasmas do Scooby-Doo		9	13
 Os 20 dias de Lazaro		9	6
 Os 20 Dias de Lázaro	2022	9	6
 Os 3 Lá Embaixo: Contos da Arcadia		9	26
-Os 39		10	6
-Os 39	2024	10	6
-Os 4 Elementos da Terra		10	16
-Os 4 Elementos da Terra	2026	10	16
-Os 4400		10	45
+Os 39		9	6
+Os 39	2024	9	6
+Os 4 Elementos da Terra		9	16
+Os 4 Elementos da Terra	2026	9	16
+Os 4400		9	45
 Os 7 Ursos		10	10
 Os Abandonados		10	7
 Os Abandonados	2025	10	7
@@ -1064,7 +1059,7 @@ Os Defeituosos		10	8
 Os Desafios de Hailey		10	21
 Os Desajustados de Seul		10	20
 Os Desaparecidos		10	16
-Os Dez Bravos de Sanada	2026	10	6
+Os Dez Bravos de Sanada	2026	10	7
 Os Dez Mandamentos		10	318
 Os Dias Eram Assim		10	88
 Os Dias Eram Assim	2017	10	88
@@ -1098,11 +1093,11 @@ Os Grandiosos Irmãos Robôs		10	10
 Os Guardiões da Nação		10	6
 Os Guardiões da Nação	2025	10	6
 Os Guerreiros Wasabi		10	85
-Os Hassums		11	5
-Os Herculóides		11	18
-Os Herculóides	1967	11	46
-Os Herdeiros da Terra		11	8
-Os Ho-ho-límpicos		11	24
+Os Hassums		10	5
+Os Herculóides		10	18
+Os Herculóides	1967	10	46
+Os Herdeiros da Terra		10	8
+Os Ho-ho-límpicos		10	24
 Os Homens que Venderam a Copa do Mundo		11	2
 Os Homens São de Marte... E é pra Lá que Eu Vou		11	51
 Os Horrores de Dolores Roach	2023	11	8
@@ -1114,6 +1109,7 @@ Os Irmãos Esquizofrênicos	2024	11	4
 Os Irmãos Grimm e as Facetas do Horror		11	5
 Os Irmãos Kaulitz		11	24
 Os Irmãos Tagusari		11	10
+Os Irmãos Tate: Império Tóxico		11	1
 Os Irregulares de Baker Street		11	8
 Os Irregulares de Baker Street	2021	11	8
 Os Jetsons	1962	11	75
@@ -1198,10 +1194,10 @@ Os Sem Nome	2025	11	6
 Os Sete Monstrinhos		11	93
 Os Sete Pecados Capitais	2014	11	96
 Os Sete Pecados Capitais - Nanatsu no Taizai		11	48
-Os Sete Relógios de Agatha Christie	2026	12	3
-Os Simpsons	1989	12	812
-Os Smurfs		12	104
-Os Substitutos		12	21
+Os Sete Relógios de Agatha Christie	2026	11	3
+Os Simpsons	1989	11	812
+Os Smurfs		11	104
+Os Substitutos		11	21
 Os Suburbanos		12	130
 Os Super Patos	1996	12	26
 Os Supercães e Seus Extraordinários Trabalhos		12	5

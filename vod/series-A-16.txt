@@ -1509,9 +1509,9 @@
 1	6	dub	21:245557
 @Arquivando o Amor
 1	1	dub	19:297640/1/1,23:376111,27:376111,25:376111
-1	1	leg	19:297640/1/1.mp4?lang=leg,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027889.mp4,21:300214
+1	1	leg	19:297640/1/1.mp4?lang=leg,21:300214
 1	2	dub	19:297640/1/2,23:376211,27:376211,25:376211
-1	2	leg	19:297640/1/2.mp4?lang=leg,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3027890.mp4,21:300215
+1	2	leg	19:297640/1/2.mp4?lang=leg,21:300215
 1	3	dub	19:297640/1/3,23:377026,27:377026,25:377026
 1	3	leg	21:300216
 1	4	dub	19:297640/1/4,23:377027,27:377027,25:377027
@@ -2545,8 +2545,8 @@
 1	6	dub	19:195928/1/6,23:159385,27:159385,25:159385,33:133844,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840260.mp4
 1	7	dub	19:195928/1/7,23:159386,27:159386,25:159386,33:133845,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2840261.mp4
 @As 93 Vítimas de Samuel Little
-1	1	dub	19:108395/1/1,23:340160,27:340160,25:340160,33:116620,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2958443.mp4
-1	2	dub	19:108395/1/2,23:340161,27:340161,25:340161,33:116621,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2958444.mp4
+1	1	dub	19:108395/1/1,23:340160,27:340160,25:340160,33:116620
+1	2	dub	19:108395/1/2,23:340161,27:340161,25:340161,33:116621
 @As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World
 1	1	dub	https://nsrv.classotaku.app/file/classgg/9166/1.mp4
 1	1	leg	19:237150/1/1.mp4?lang=leg,https://nsrv.classotaku.app/file/classgg/408/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/3000634.mp4

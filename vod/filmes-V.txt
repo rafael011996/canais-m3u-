@@ -60,7 +60,7 @@ Valentes (2022)	dub=18:1014566,22:187887,22:187886,26:187887,26:187886,24:187887
 Valentes 4K	dub=22:187885,26:187885,24:187885,32:59184
 Valentina	dub=32:33006,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780177.mp4
 Valentina (2020)	dub=18:644444,22:133960,26:133960,24:133960
-Valentina Despertando Para Os Sonhos (2021)	dub=18:800817,22:233503,22:233501,26:233503,26:233501,24:233503,24:233501,32:11730,32:95102,20:74551	leg=32:95102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793807.mp4
+Valentina Despertando Para Os Sonhos (2021)	dub=18:800817,22:233503,22:233501,26:233503,26:233501,24:233503,24:233501,32:11730,32:95102,20:215493	leg=32:95102,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793807.mp4
 Valentino - Pode Ser Seu Próprio Herói Ou Vilão (2022)	dub=18:841045,22:173305,22:173304,26:173305,26:173304,24:173305,24:173304,20:132689
 Valerian e a Cidade dos Mil Planetas (2017)	dub=18:339964,22:21372,26:21372,24:21372,32:59180,32:59189,20:41906,20:2205,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785956.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2786019.mp4
 Valerian E A Cidade Dos Mil Planetas 4K	dub=22:34767,22:34753,26:34767,26:34753,24:34767,24:34753,32:59180,32:59189
@@ -186,7 +186,6 @@ Veneza (2021)	dub=18:514801,22:133981,26:133981,24:133981,32:33019,http://encont
 Vengaboys	dub=20:64782
 Venganza	dub=18:1613798,22:374635,22:374634,26:374635,26:374634,24:374635,24:374634,32:253622,32:254852,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796289.mp4	leg=32:253643,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795379.mp4
 Vengeance (2019)	dub=20:40670
-Vengeance is Mine (2021)	leg=20:74127
 Venom	dub=32:59221,32:52602,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785752.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784397.mp4
 Venom (2018)	dub=22:21858,26:21858,24:21858,20:41909,20:2216	leg=18:335983.mp4?lang=leg
 Venom 4K	dub=22:21505,26:21505,24:21505,32:59221
@@ -293,7 +292,7 @@ Viagem Insolita	dub=32:8049,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q
 Viagem Insólita (1987)	dub=22:20284,26:20284,24:20284,20:2218
 Viagem Maldita 2: O Retorno dos Malditos (2007)	dub=20:282284
 Viagem Maldita (2006)	dub=18:9792,20:282283
-Viagem para Agartha (2011)	dub=18:79707,22:357791,22:357614,26:357791,26:357614,24:357791,24:357614,32:1308,32:95296,https://embedplayer2.xyz/cdn/hls/8d1ddc48e12bab8d9ac4c540f021756c/master.txt	leg=32:95296,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793924.mp4
+Viagem para Agartha (2011)	dub=18:79707,22:357791,22:357614,26:357791,26:357614,24:357791,24:357614,32:1308,32:95296,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795901.mp4	leg=32:95296,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793924.mp4
 Viagem Para o Inferno (2018)	dub=18:516604
 Viagem Sem Destino (2002)	dub=18:20312,22:320926,26:320926,24:320926,32:20804,20:287207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777109.mp4
 Viagem Sem Volta	dub=32:46428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782901.mp4
@@ -368,7 +367,7 @@ Vida Vazia Bruno e Marrone	dub=20:102154
 Vidas à Deriva	dub=32:8057,32:254853,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796331.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804895.mp4	leg=32:95438,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793955.mp4
 Vidas à Deriva (2018)	dub=18:429300,22:374623,22:374622,26:374623,26:374622,24:374623,24:374622,32:301282,20:3143,20:2220	leg=32:301282,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797315.mp4
 Vidas à Deriva (2023)	dub=20:296404
-Vidas ao Vento (2013)	dub=18:149870,https://embedplayer2.xyz/cdn/hls/17180f03ededae24c07da7795dcdaa7f/master.txt
+Vidas ao Vento (2013)	dub=18:149870
 Vidas Cruzadas	dub=32:33084,32:95369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780306.mp4	leg=32:95369,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793981.mp4
 Vidas Cruzadas (2019)	dub=18:632937,22:186795,22:186794,26:186795,26:186794,24:186795,24:186794
 Vidas Cruzadas: A Vida Íntima de Pippa Lee (2009)	dub=18:4475,22:309730,22:309729,26:309730,26:309729,24:309730,24:309729,32:20840,32:95374,20:287206	leg=32:95374,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794000.mp4
@@ -539,6 +538,7 @@ Virgin Forest	leg=18:985932.mp4?lang=leg
 Virgin Punk: Clockwork Girl	dub=18:1360829
 Virgínia e Adelaide (2025)	dub=18:1212113,22:347363,22:347362,26:347363,26:347362,24:347363,24:347362,32:39599,32:95601,20:274369	leg=32:95601,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793703.mp4
 Virtuosas	dub=18:1419806
+Virtuosas (2026)	dub=20:310512
 VIRUNGA (2014)	dub=18:263614
 Vírus	dub=32:33210,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780321.mp4	leg=32:306412,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799321.mp4
 Vírus [25769]	dub=18:25769,22:383385,22:383384,26:383385,26:383384,24:383385,24:383384,32:33210,32:306412
@@ -563,7 +563,7 @@ Visões de um Amor 4K	dub=22:394607,26:394607,24:394607,32:313901
 Visões de um Crime (2011)	dub=18:70577,22:98393,26:98393,24:98393,32:46456,20:287586,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783211.mp4
 Visões do Império (2022)	dub=18:833986,20:141021
 Visões do Passado (2015)	dub=18:332704,22:21859,26:21859,24:21859,32:52662,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784374.mp4
-Visões Mortais (2023)	dub=18:1031516,22:239841,22:239837,26:239841,26:239837,24:239841,24:239837,32:52673,32:95628,20:239428	leg=32:95628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793925.mp4
+Visões Mortais (2023)	dub=18:1031516,22:239841,22:239837,26:239841,26:239837,24:239841,24:239837,32:52673,32:95628,20:217751	leg=32:95628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793925.mp4
 Visões - Você Pode Me Ajudar	dub=22:372798,22:372797,26:372798,26:372797,24:372798,24:372797,32:251255,32:251247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794992.mp4	leg=32:251247,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795227.mp4
 Vista Perigosa (2021)	dub=18:691417,22:223882,22:223880,26:223882,26:223880,24:223882,24:223880,32:33154,32:95607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779901.mp4	leg=32:95607,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793731.mp4
 Vita & Virginia (2019)	leg=20:28980

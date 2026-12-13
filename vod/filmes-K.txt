@@ -15,10 +15,10 @@ Kabuki	dub=22:406207,26:406207,24:406207,http://encontreaquix.org:80/movie/3lloh
 Kadaver	dub=18:692969,32:27181,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778724.mp4
 Kadaver [640971]	dub=18:640971,22:79306,26:79306,24:79306,32:27181
 Kagemusha, a Sombra do Samurai	leg=18:11953.mp4?lang=leg
-Kaguya A Princesa Espacial (2026)	dub=18:1575337,32:53508,32:76212,https://embedplayer2.xyz/cdn/hls/1d1c4a8cf28d9c56560f46af5980b03b/master.txt	leg=18:1575337.mp4?lang=leg,32:76212
+Kaguya A Princesa Espacial (2026)	dub=18:1575337,32:53508,32:76212	leg=32:76212
 Kaguya: A Princesa Espacial (2026)	dub=18:1575337,22:363493,22:363492,26:363493,26:363492,24:363493,24:363492,32:53508,20:283008,20:283166	leg=32:76212,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789493.mp4
 Kahit Ayaw Mo Na	dub=22:194178,26:194178,24:194178
-Kaiju No. 8: Missão de Reconhecimento	dub=18:1326106,22:334862,22:334861,26:334862,26:334861,24:334862,24:334861,32:9723,32:76220,https://embedplayer2.xyz/cdn/hls/741c93c40e5473f61c97f7b5e39fbd62/master.txt	leg=32:76220
+Kaiju No. 8: Missão de Reconhecimento	dub=18:1326106,22:334862,22:334861,26:334862,26:334861,24:334862,24:334861,32:9723,32:76220	leg=32:76220
 Kaiju No. 8: Missão de Reconhecimento (2025)	dub=18:1326106,32:9723,20:266889,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774463.mp4	leg=32:76220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789554.mp4
 Kairo	leg=18:27324.mp4?lang=leg
 Kaiser: O Jogador De Futebol Que Nunca Jogou	dub=18:520330,22:185820,26:185820,24:185820
@@ -174,7 +174,7 @@ Kingdom: Ashin of the North (2021)	dub=18:845222,20:73784
 Kingdom IV Return of the Great General	dub=22:305221,26:305221,24:305221,32:76422	leg=18:1241320.mp4?lang=leg,32:76422,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789527.mp4
 Kingdom Reino Ashin do Norte	dub=22:113024,26:113024,24:113024,32:27203,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778871.mp4
 Kings: Los Angeles em Chamas (2017)	dub=18:408873,22:30538,26:30538,24:30538,32:42127,20:71612,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782009.mp4
-Kingsglaive Final Fantasy XV (2016)	dub=18:390734,22:382655,22:382654,26:382655,26:382654,24:382655,24:382654,32:36004,32:76428,https://embedplayer2.xyz/cdn/hls/f43533060dfa61f274e238fca03a6632/master.txt	leg=32:301125,32:76428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797000.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789559.mp4
+Kingsglaive Final Fantasy XV (2016)	dub=18:390734,22:382655,22:382654,26:382655,26:382654,24:382655,24:382654,32:36004,32:76428,20:282358	leg=32:301125,32:76428,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797000.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789559.mp4
 Kingsman O Círculo Dourado	dub=22:109089,26:109089,24:109089,32:4573,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803751.mp4
 Kingsman Serviço Secreto	dub=32:4634,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803749.mp4
 Kingsman: Serviço Secreto (2014)	dub=20:1953,20:3097.mkv
@@ -187,8 +187,9 @@ Kiriku - Os Homens e as Mulheres	dub=18:139649
 Kiss the Cook (2021)	leg=20:155918
 Kissufim	dub=22:282090,26:282090,24:282090,32:76432	leg=18:1225950.mp4?lang=leg,32:76432,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789592.mp4
 Kite	leg=18:18881.mp4?lang=leg
-KIZUMONOGATARI -Koyomi Vamp-	dub=18:1189199,22:299622,26:299622,24:299622,32:76439	leg=18:1189199.mp4?lang=leg,32:76439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789658.mp4
+KIZUMONOGATARI -Koyomi Vamp-	dub=18:1189199,22:299622,26:299622,24:299622,32:76439	leg=32:76439,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789658.mp4
 Klara e o Sol	dub=18:858035
+Klara e o Sol (2026)	dub=20:310510
 Klaus (2019)	dub=18:508965,22:30651,26:30651,24:30651,32:9745,20:293847,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773997.mp4
 Klondike - A Guerra na Ucrânia	leg=18:913760.mp4?lang=leg
 KM17	dub=18:1321549,22:311098,26:311098,24:311098,32:76434	leg=32:76434,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789625.mp4

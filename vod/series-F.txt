@@ -92,12 +92,14 @@ Fate: A Saga Winx		0	13
 Fate/Apocrypha		0	17
 Fate/EXTRA Last Encore		0	10
 Fate/Grand Order Absolute Demonic Front: Babylonia		0	13
+Fate/kaleid liner Prisma☆Illya		0	30
 Fate/stay night [Unlimited Blade Works]		0	36
 Fate/stay night	2006	0	25
 Fate/strange Fake		0	13
 Fate/Zero		0	25
 Fated to Love You		0	20
-Fatih		0	5
+Fatekaleid liner Prisma Illya		1	30
+Fatih		1	5
 Fatih Terim: Lenda do Futebol		1	4
 Fatih Terim: Lenda do Futebol	2022	1	4
 Fatma		1	6
@@ -196,8 +198,8 @@ Fightland		1	8
 Fightland	2026	1	8
 Filhas de Eva		1	12
 Filhas do Sol - Güneşin Kızları		1	39
-Filhinho da Mamãe	2020	1	8
-Filho Pródigo		1	33
+Filhinho da Mamãe	2020	2	8
+Filho Pródigo		2	33
 Filhos da Anarquia	2008	2	92
 Filhos da Liberdade		2	3
 Filhos da Pátria		2	12
@@ -296,8 +298,8 @@ Fome de Loba		2	33
 Fome de Respostas		2	4
 Fome de Respostas	2022	2	4
 Fontes Termais de Outro Mundo Diarios de um entusiasta de termas que foi transportado para um paraiso		2	12
-Food for the Soul		2	12
-Food Truck - A Batalha		2	30
+Food for the Soul		3	12
+Food Truck - A Batalha		3	30
 Food Wars Shokugeki no Soma		3	76
 Food Wars! Shokugeki no Soma	2015	3	86
 Foodie Love		3	8
@@ -396,8 +398,8 @@ Fullmetal Alchemist- Brotherhood		3	64
 Fumetsu no Anata e		3	62
 Fundação	2021	3	30
 Fundamentos do Prazer		3	3
-Funk Doc Popular e Proibido		3	6
-Funk.Doc: Popular & Proibido	2022	3	6
+Funk Doc Popular e Proibido		4	6
+Funk.Doc: Popular & Proibido	2022	4	6
 Funkbol		4	5
 Funkbol	2022	4	18
 Furacao Katrina Corrida Contra o Tempo		4	5
@@ -410,7 +412,6 @@ Futakoi		4	13
 Futebol A Hora da Verdade		4	10
 Futebol de Rua		4	78
 Futsal Boys!!!!!		4	10
-Futsuu no Joshikousei ga Yattemita.		4	15
 Futurama	1999	4	266
 Future Man		4	34
 Future Man	2017	4	34
@@ -420,7 +421,7 @@ Fuufu Ijou, Koibito Miman.		4	12
 Fuuto Tantei		4	12
 Fuzuê		4	173
 Fuzuê	2023	4	88
-FX Fighter Kurumi-chan	2026	4	10
+FX Fighter Kurumi-chan	2026	4	11
 Os Fosters: Família Adotiva		4	104
 The Fall of El Mayo	2026	4	3
 The Famous Five		4	1

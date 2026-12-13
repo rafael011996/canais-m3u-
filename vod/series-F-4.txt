@@ -1,3 +1,17 @@
+@Funk Doc Popular e Proibido
+1	1	dub	23:353777,27:353777,25:353777,33:120969
+1	2	dub	23:353778,27:353778,25:353778,33:120970
+1	3	dub	23:353779,27:353779,25:353779,33:120971
+1	4	dub	23:353780,27:353780,25:353780,33:120972
+1	5	dub	23:353781,27:353781,25:353781,33:120973
+1	6	dub	23:353782,27:353782,25:353782,33:120974
+@Funk.Doc: Popular & Proibido	2022
+1	1	dub	19:208853/1/1,23:180734,27:180734,25:180734,33:120975,33:120981,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962023.mp4
+1	2	dub	19:208853/1/2,23:180735,27:180735,25:180735,33:120976,33:120982,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962024.mp4
+1	3	dub	19:208853/1/3,23:180736,27:180736,25:180736,33:120977,33:120983,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962025.mp4
+1	4	dub	19:208853/1/4,23:180737,27:180737,25:180737,33:120978,33:120984,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962026.mp4
+1	5	dub	19:208853/1/5,23:180738,27:180738,25:180738,33:120979,33:120985,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962027.mp4
+1	6	dub	19:208853/1/6,23:180739,27:180739,25:180739,33:120980,33:120986,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2962028.mp4
 @Funkbol
 1	1	dub	19:211243/1/1,23:177287,27:177287,25:177287,33:228100,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2923170.mp4
 1	2	dub	19:211243/1/2,23:177288,27:177288,25:177288,33:228101,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2923171.mp4
@@ -211,22 +225,6 @@
 1	10	dub	19:94295/1/10
 1	11	dub	19:94295/1/11
 1	12	dub	19:94295/1/12
-@Futsuu no Joshikousei ga Yattemita.
-1	1	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=1&versao=leg
-1	2	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=2&versao=leg
-1	3	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=3&versao=leg
-1	4	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=4&versao=leg
-1	5	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=5&versao=leg
-1	6	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=6&versao=leg
-1	7	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=7&versao=leg
-1	8	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=8&versao=leg
-1	9	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=9&versao=leg
-1	10	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=10&versao=leg
-1	11	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=11&versao=leg
-1	12	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=12&versao=leg
-1	13	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=13&versao=leg
-1	14	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=14&versao=leg
-1	15	leg	https://saimo-tv.pages.dev/api/stream?tipo=series&id=66856&s=1&e=15&versao=leg
 @Futurama	1999
 1	1	dub	19:615/1/1,23:29711,27:29711,25:29711,33:236507,21:210638,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2955657.mp4
 1	2	dub	19:615/1/2,23:29712,27:29712,25:29712,33:236508,21:210641,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2955658.mp4
@@ -918,6 +916,8 @@
 1	9	leg	19:311842/1/9.mp4?lang=leg
 1	10	dub	19:311842/1/10
 1	10	leg	19:311842/1/10.mp4?lang=leg
+1	11	dub	19:311842/1/11
+1	11	leg	19:311842/1/11.mp4?lang=leg
 @Os Fosters: Família Adotiva
 1	1	dub	23:143113,27:143113,25:143113
 1	2	dub	23:143114,27:143114,25:143114

@@ -18,8 +18,7 @@ Hairstyle The Talent Show Brasil		0	6
 Haiyore Nyaruko san		0	12
 Haja Coração		0	176
 Hajime no Ippo		0	129
-Hajime no Ippo	2000	0	126
-Hajime no Ippo: The Fighting!		0	114
+Hajime no Ippo	2000	0	124
 Hakenshimasu!		0	12
 Hakkenden: Eight Dogs of the East		0	13
 Hakozume: Kouban Joshi no Gyakushuu		0	13
@@ -42,7 +41,6 @@ Hanbun no Tsuki ga Noboru Sora		0	6
 Handa-kun		0	12
 Hands off Sawaranaide Kotesashi kun		0	12
 Handyman Saitou in another world		0	12
-Hangyakusei Million Arthur		0	10
 Hanna		0	22
 Hannah Montana	2006	0	101
 Hannibal	2013	0	39
@@ -98,8 +96,8 @@ Hayate No Gotoku		0	46
 He-Man e Os Defensores do Universo		0	130
 He-Man e Os Defensores do Universo	1983	0	130
 He-Man e os Mestres do Universo	2002	0	26
-Headhunted to Another World: From Salaryman to Big Four!		1	12
-Headspace - Guia para Dormir Melhor		1	7
+Headhunted to Another World: From Salaryman to Big Four!		0	12
+Headspace - Guia para Dormir Melhor		0	7
 Headspace - Guia para Dormir Melhor	2021	1	7
 Headspace Meditação Guiada		1	8
 Healer Girl		1	11
@@ -190,6 +188,7 @@ Hidan No Aria		1	12
 Hidan no Aria AA		1	12
 Hierarchy	2024	1	7
 Hierarquia		1	10
+Higashi No Eden		1	11
 HIGH CARD		1	37
 High: Confissões de uma Traficante		1	4
 High Fidelity		1	10
@@ -198,7 +197,7 @@ High Maintenance		1	25
 High School DxD	2012	1	53
 High School Musical: A Série: O Musical	2019	1	38
 High School Musical: A Série: O Musical: Cante Com A Gente		1	10
-High School of the Dead	2010	2	10
+High School of the Dead	2010	1	10
 High Score		2	6
 Highlander: A Série		2	3
 HIGHSPEED Étoile		2	12
@@ -214,7 +213,6 @@ Hillsong: O Escândalo por Trás da Megaigreja		2	4
 Hillsong: O Escândalo por Trás da Megaigreja	2022	2	4
 Himegoto		2	13
 Himouto! Umaru-chan		2	17
-Hinomaruzumou		2	22
 Hip Hop Uncovered		2	6
 Hip Hop Uncovered	2021	2	6
 Hipertensão		2	167
@@ -298,8 +296,8 @@ Homem de Ferro: Série Animada		2	52
 Homem do Lixo - Cop Adam		2	30
 Homem em Chamas	2026	2	7
 Homem Formiga Curtas		2	6
-Homem Interior		3	4
-Homem-Pipa: Já É!	2024	3	10
+Homem Interior		2	4
+Homem-Pipa: Já É!	2024	2	10
 Homem x Abelha: A Batalha		3	9
 Homem X Bebê	2025	3	4
 Homens?		3	16
@@ -359,7 +357,7 @@ Horimiya: Piece	2023	3	13
 Horimiya: The Missing Pieces	2023	3	13
 Horóscopo do Amor		3	10
 Horóscopo do Amor	2022	3	7
-HORROR COLLECTOR		3	9
+HORROR COLLECTOR		3	10
 Hospital Marginal		3	11
 Hospital New Amsterdam		3	89
 Hospital Playlist		3	24
@@ -398,8 +396,8 @@ House of Ninjas		3	8
 House of Ninjas	2024	3	8
 House of the Owl		3	7
 House of the Owl	2024	3	5
-HouseBroken		4	30
-Houseki no Kuni		4	9
+HouseBroken		3	30
+Houseki no Kuni		3	9
 Housing Complex C	2022	4	4
 How a Realist Hero Rebuilt the Kingdom		4	26
 How Heavy Are the Dumbbells You Lift?		4	8

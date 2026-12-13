@@ -1,3 +1,49 @@
+@Gleipnir
+1	1	dub	23:280976,27:280976,25:280976,33:38151,https://nsrv.classotaku.app/file/classgg/3552/1.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884730.mp4
+1	1	leg	https://nsrv.classotaku.app/file/classgg/3551/1.mp4
+1	2	dub	23:280977,27:280977,25:280977,33:38152,https://nsrv.classotaku.app/file/classgg/3552/2.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884731.mp4
+1	2	leg	https://nsrv.classotaku.app/file/classgg/3551/2.mp4
+1	3	dub	23:280978,27:280978,25:280978,33:38153,https://nsrv.classotaku.app/file/classgg/3552/3.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884732.mp4
+1	3	leg	https://nsrv.classotaku.app/file/classgg/3551/3.mp4
+1	4	dub	19:96203/1/4,23:280979,27:280979,25:280979,33:38154,https://nsrv.classotaku.app/file/classgg/3552/4.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884733.mp4
+1	4	leg	https://nsrv.classotaku.app/file/classgg/3551/4.mp4
+1	5	dub	19:96203/1/5,23:280980,27:280980,25:280980,33:38156,https://nsrv.classotaku.app/file/classgg/3552/5.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884734.mp4
+1	5	leg	https://nsrv.classotaku.app/file/classgg/3551/5.mp4
+1	6	dub	19:96203/1/6,23:280981,27:280981,25:280981,33:38157,https://nsrv.classotaku.app/file/classgg/3552/6.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884735.mp4
+1	6	leg	https://nsrv.classotaku.app/file/classgg/3551/6.mp4
+1	7	dub	23:280982,27:280982,25:280982,33:38158,https://nsrv.classotaku.app/file/classgg/3552/7.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884736.mp4
+1	7	leg	https://nsrv.classotaku.app/file/classgg/3551/7.mp4
+1	8	dub	19:96203/1/8,23:280983,27:280983,25:280983,33:38159,https://nsrv.classotaku.app/file/classgg/3552/8.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884737.mp4
+1	8	leg	https://nsrv.classotaku.app/file/classgg/3551/8.mp4
+1	9	dub	19:96203/1/9,23:280984,27:280984,25:280984,33:38161,https://nsrv.classotaku.app/file/classgg/3552/9.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884738.mp4
+1	9	leg	https://nsrv.classotaku.app/file/classgg/3551/9.mp4
+1	10	dub	19:96203/1/10,23:280985,27:280985,25:280985,33:38162,https://nsrv.classotaku.app/file/classgg/3552/10.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884739.mp4
+1	10	leg	https://nsrv.classotaku.app/file/classgg/3551/10.mp4
+1	11	dub	23:280986,27:280986,25:280986,33:38163,https://nsrv.classotaku.app/file/classgg/3552/11.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884740.mp4
+1	11	leg	https://nsrv.classotaku.app/file/classgg/3551/11.mp4
+1	12	dub	19:96203/1/12,23:280987,27:280987,25:280987,33:38165,https://nsrv.classotaku.app/file/classgg/3552/12.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884741.mp4
+1	12	leg	https://nsrv.classotaku.app/file/classgg/3551/12.mp4
+1	13	dub	23:280988,27:280988,25:280988,33:38166,https://nsrv.classotaku.app/file/classgg/3552/13.mp4,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2884742.mp4
+1	13	leg	https://nsrv.classotaku.app/file/classgg/3551/13.mp4
+@Glitch	2015
+1	1	dub	19:63201/1/1,23:30876,27:30876,25:30876,33:140928,21:255053,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846982.mp4
+1	2	dub	19:63201/1/2,23:30877,27:30877,25:30877,33:140929,21:255058,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846983.mp4
+1	3	dub	19:63201/1/3,23:30878,27:30878,25:30878,33:140930,21:255054,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846984.mp4
+1	4	dub	19:63201/1/4,23:30879,27:30879,25:30879,33:140931,21:255052,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846985.mp4
+1	5	dub	19:63201/1/5,23:30880,27:30880,25:30880,33:140932,21:255056,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846986.mp4
+1	6	dub	19:63201/1/6,23:30881,27:30881,25:30881,33:140933,21:255060,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846987.mp4
+2	1	dub	19:63201/2/1,23:30882,27:30882,25:30882,33:140934,21:255059,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846988.mp4
+2	2	dub	19:63201/2/2,23:30883,27:30883,25:30883,33:140935,21:255045,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846989.mp4
+2	3	dub	19:63201/2/3,23:30884,27:30884,25:30884,33:140936,21:255061,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846990.mp4
+2	4	dub	19:63201/2/4,23:30885,27:30885,25:30885,33:140937,21:255046,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846991.mp4
+2	5	dub	19:63201/2/5,23:30886,27:30886,25:30886,33:140938,21:255048,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846992.mp4
+2	6	dub	19:63201/2/6,23:30887,27:30887,25:30887,33:140939,21:255047,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846993.mp4
+3	1	dub	19:63201/3/1,23:30888,27:30888,25:30888,33:140940,21:255051,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846994.mp4
+3	2	dub	19:63201/3/2,23:30889,27:30889,25:30889,33:140941,21:255049,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846995.mp4
+3	3	dub	19:63201/3/3,23:30890,27:30890,25:30890,33:140942,21:255055,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846996.mp4
+3	4	dub	19:63201/3/4,23:30891,27:30891,25:30891,33:140943,21:255062,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846997.mp4
+3	5	dub	19:63201/3/5,23:30892,27:30892,25:30892,33:140944,21:255057,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846998.mp4
+3	6	dub	19:63201/3/6,23:30893,27:30893,25:30893,33:140945,21:255050,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2846999.mp4
 @Glitter e Ganância: A História de Lisa Frank	2024
 1	1	dub	23:382681,27:382681,25:382681,21:252909
 1	1	leg	21:301015
@@ -1238,7 +1284,7 @@
 4	11	dub	23:101725,27:101725,25:101725
 4	12	dub	23:101726,27:101726,25:101726
 @Gone
-1	1	dub	19:306603/1/1,23:46218,27:46218,25:46218,33:211040,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937477.mp4
+1	1	dub	19:306603/1/1,23:46218,27:46218,25:46218,33:211040
 @Good Bye, Dragon Life
 1	1	leg	19:259786/1/1.mp4?lang=leg
 1	2	leg	19:259786/1/2.mp4?lang=leg
@@ -2376,8 +2422,8 @@
 3	49	dub	19:38233/3/49
 3	50	dub	19:38233/3/50
 @Grag Hearts Drag
-1	1	dub	23:226464,27:226464,25:226464,33:211041,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937494.mp4
-1	2	dub	23:227483,27:227483,25:227483,33:211042,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2937495.mp4
+1	1	dub	23:226464,27:226464,25:226464,33:211041
+1	2	dub	23:227483,27:227483,25:227483,33:211042
 @GRANBELM
 1	1	leg	https://nsrv.classotaku.app/file/classgg/4100/1.mp4
 1	2	leg	https://nsrv.classotaku.app/file/classgg/4100/2.mp4
@@ -2600,15 +2646,3 @@
 1	2	dub	23:129641,27:129641,25:129641,33:141299,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2847140.mp4
 1	3	dub	23:129642,27:129642,25:129642,33:141300,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2847141.mp4
 1	4	dub	23:129643,27:129643,25:129643,33:141301,http://encontreaquix.org:80/series/3llohwk4g9/kwf099q30o/2847142.mp4
-@Grandes Jogadas com Shaquille O Neal
-1	1	dub	19:290865/1/1,23:328600,27:328600,25:328600
-1	2	dub	19:290865/1/2,23:328601,27:328601,25:328601
-1	3	dub	19:290865/1/3,23:328602,27:328602,25:328602
-1	4	dub	19:290865/1/4,23:328603,27:328603,25:328603
-1	5	dub	19:290865/1/5,23:328604,27:328604,25:328604
-1	6	dub	19:290865/1/6,23:328605,27:328605,25:328605
-@Grandes Máquinas da História com Dolph Lundgren
-1	1	dub	19:319385/1/1
-1	2	dub	19:319385/1/2
-1	3	dub	19:319385/1/3
-1	4	dub	19:319385/1/4

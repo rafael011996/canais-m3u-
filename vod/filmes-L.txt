@@ -682,7 +682,7 @@ Longe do Paraíso (2024)	dub=18:648464
 Longe dos Homens (2015)	dub=18:283708,22:111593,26:111593,24:111593,32:27446,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779029.mp4
 Longlegs - Vinculo Mortal (2024)	dub=18:1226578,22:290764,22:290762,26:290764,26:290762,24:290764,24:290762,32:56687,32:49546,20:249289	leg=32:77200,20:248492,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789867.mp4
 Longlegs - Vínculo Mortal 4K	dub=22:290763,26:290763,24:290763,32:56687
-Look Back	dub=18:1244492,22:294261,22:294260,26:294261,26:294260,24:294261,24:294260,32:9920,32:77205	leg=18:1244492.mp4?lang=leg,32:77205
+Look Back	dub=18:1244492,22:294261,22:294260,26:294261,26:294260,24:294261,24:294260,32:9920,32:77205	leg=32:77205
 Look Back (2024)	dub=18:1244492,32:9920,20:280491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774461.mp4	leg=32:77205,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789898.mp4
 Looney Tunes: De Volta a Acao (2003)	dub=18:10715,22:20650,26:20650,24:20650,32:16064,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775809.mp4
 Looney Tunes: Fuga dos Coelhos (2015)	dub=18:349045,20:268654
@@ -695,7 +695,7 @@ Looping	dub=18:1652393,22:404611,22:404597,26:404611,26:404597,24:404611,24:4045
 Lord - A lenda da Dinastia (2016)	dub=18:369552,22:41566,26:41566,24:41566,32:9906,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774409.mp4
 Lord of Wolves (2024)	dub=18:1340571
 Lorelei	dub=18:906237
-Lorelei - Amores do Passado (2020)	dub=18:692989,22:214623,22:214622,26:214623,26:214622,24:214623,24:214622,32:27437,32:77221,20:159323	leg=32:77221,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789978.mp4
+Lorelei - Amores do Passado (2020)	dub=18:692989,22:214623,22:214622,26:214623,26:214622,24:214623,24:214622,32:27437,32:77221,20:159323	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789978.mp4
 Lorena, dos pés ligeiros	dub=22:391956,22:391955,26:391956,26:391955,24:391956,24:391955
 Lorne (2026)	dub=18:1634949,22:400713,22:400712,26:400713,26:400712,24:400713,24:400712,20:308739,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802288.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802258.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802505.mp4
 Lorne 4K	dub=22:400740,26:400740,24:400740
@@ -783,7 +783,7 @@ Love Jones	dub=18:27322
 Love Kills (2026)	dub=18:1481626,22:399293,26:399293,24:399293,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801812.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802131.mp4
 Love Letters	dub=22:404306,26:404306,24:404306	leg=18:1119537.mp4?lang=leg,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806382.mp4
 Love Lies Bleeding - O Amor Sangra (2024)	dub=18:948549,22:274995,22:274994,26:274995,26:274994,24:274995,24:274994,32:21530,32:77312,20:242846	leg=32:77312,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790120.mp4
-Love Live! Nijigasaki High School Idol Club NEXT SKY	dub=18:1053075	leg=18:1053075.mp4?lang=leg
+Love Live! Nijigasaki High School Idol Club NEXT SKY	leg=18:1053075.mp4?lang=leg
 Love Me (2025)	dub=18:881415,20:265957
 Love on the Reef (2023)	leg=20:155991
 Love Reset (2023)	dub=22:248846,26:248846,24:248846,32:77322	leg=18:1052433.mp4?lang=leg,32:77322,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789736.mp4
@@ -803,7 +803,6 @@ Low Tide	dub=22:47419,26:47419,24:47419,32:77350	leg=32:77350,http://encontreaqu
 Lowdown Dirty Criminals	dub=18:729090
 Lowlifes	dub=18:1272890,22:282094,26:282094,24:282094,32:77334	leg=32:77334,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789828.mp4
 Lowriders : A Arte nos Carros	dub=18:333384
-Lu Está Livre	dub=https://saimo-tv.pages.dev/api/stream?tipo=movie&id=436120&versao=dub
 Lua Cambará - Nas Escadarias do Palácio	dub=22:384665,22:377235,26:384665,26:377235,24:384665,24:377235,32:254283,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795556.mp4
 Lua Cheia	dub=32:49541,32:77348,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2783802.mp4	leg=32:77348,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789921.mp4
 Lua Cheia (2019)	dub=22:148687,22:148686,26:148687,26:148686,24:148687,24:148686,20:153402
@@ -906,7 +905,6 @@ Lupin III: O Segredo de Mamo	dub=18:30143
 LUPIN III vs. CAT'S EYE	dub=18:1027159
 LUPIN III vs. CAT’S EYE	dub=22:186468,22:186452,26:186468,26:186452,24:186468,24:186452,32:9935,32:77395	leg=32:77395
 LUPIN III vs. CAT’S EYE (2023)	dub=18:1027159,32:9935,20:148712,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774121.mp4	leg=32:77395,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789775.mp4
-Lupin III vs Detetive Conan	dub=18:239529	leg=18:239529.mp4?lang=leg
 Luta de Classes (2025)	dub=18:1242434,22:341816,22:341815,26:341816,26:341815,24:341816,24:341815,32:44820,32:77406,20:271739	leg=32:77406,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789840.mp4
 Luta de Classes em Beverly Hills (1989)	dub=18:60276,22:310753,26:310753,24:310753,32:16171,20:285273,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776228.mp4
 Luta de Garotas	dub=22:104401,26:104401,24:104401,32:4762,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803529.mp4

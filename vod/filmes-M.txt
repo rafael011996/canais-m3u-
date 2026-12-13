@@ -40,7 +40,7 @@ Má Educação 4K	dub=22:196771,26:196771,24:196771,32:57121
 Ma - Ela Vai Cuidar de Você	dub=20:64910
 Má Influência (2025)	dub=18:1323784,22:320772,22:320771,26:320772,26:320771,24:320772,24:320771,32:44992,32:79669,20:260110	leg=32:79669,20:261448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790432.mp4
 Má Terapia (2020)	leg=20:158045
-maboroshi (2023)	dub=18:845387,18:333401,22:241303,22:241302,26:241303,26:241302,24:241303,24:241302,32:9937,32:77499	leg=32:77499,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789922.mp4
+maboroshi (2023)	dub=18:845387,22:241303,22:241302,26:241303,26:241302,24:241303,24:241302,32:9937,32:77499,20:218811	leg=32:77499,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789922.mp4
 Mac & Devin Vao Para a Escola (2012)	dub=18:104859
 Maçã Podre (2026)	dub=18:1198654,22:400928,22:400927,26:400928,26:400927,24:400928,24:400927,20:308740,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802724.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802353.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802412.mp4
 Maçã Podre 4K	dub=22:402597,26:402597,24:402597
@@ -216,6 +216,7 @@ Mais Que Especiais (2019)	dub=20:285454
 Mais Que o Acaso	dub=18:10862
 Mais que Vencedores (2019)	dub=18:527776,22:36003,26:36003,24:36003,32:40872,20:40710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805385.mp4
 Mais um Besteirol ao Extremo	dub=18:15544,22:362863,22:362862,26:362863,26:362862,24:362863,24:362862,32:53523,32:77674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784573.mp4	leg=32:77674,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789780.mp4
+Mais um Dia	dub=18:1478769
 Mais Um Tiro Certo (2024)	dub=18:1214314,22:239813,22:239812,26:239813,26:239812,24:239813,24:239812,32:56732,32:4830,20:252427	leg=32:77680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789813.mp4
 Mais Um Tiro Certo 4K	dub=22:310612,26:310612,24:310612,32:56732
 Mais Um Verão Com Mamãe (2020)	dub=18:578944,22:93064,26:93064,24:93064,32:16277,20:42373,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2775982.mp4
@@ -590,7 +591,7 @@ Marvel Rising: Coração de Ferro (2019)	dub=18:583209,22:30413,26:30413,24:3041
 Marvel Rising: Guerreiros Secretos (2018)	dub=18:491633,22:30414,22:28759,26:30414,26:28759,24:30414,24:28759,32:9976,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773971.mp4
 Marvel Studios' The Fantastic Four: First Steps - World Premiere	dub=18:1516738
 Marvelous and the Black Hole (2022)	leg=20:156055
-Mary e a Flor da Feiticeira (2017)	dub=18:430447,https://embedplayer2.xyz/cdn/hls/5a94307585d03df0412fc9b5c7803f53/master.txt
+Mary e a Flor da Feiticeira (2017)	dub=18:430447
 Mary e Max: Uma Amizade Diferente	dub=18:24238
 Mary J. Blige Minha Vida	dub=18:835860,22:263156,22:263155,26:263156,26:263155,24:263156,24:263155,32:77962	leg=32:77962,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789911.mp4
 Mary Kay Letourneau Faces de Um Escândalo	dub=18:1024572,22:178296,26:178296,24:178296,32:4874,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2803964.mp4
@@ -918,7 +919,6 @@ Memória Sufocada (2021)	dub=18:882950,22:363184,26:363184,24:363184,32:53463
 Memorial Day - Lembranças de uma Guerra	dub=22:139243,26:139243,24:139243,32:255734,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805126.mp4
 Memórias de Amor	dub=18:957607,22:405583,22:405582,26:405583,26:405582,24:405583,24:405582,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084672.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084683.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3084676.mp4
 Memórias de Natal (2022)	dub=18:1027431,22:292270,22:292269,26:292270,26:292269,24:292270,24:292269,32:39872,32:78311,20:249454	leg=32:78311,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789913.mp4
-Memórias de Ontem (1991)	dub=18:15080	leg=https://embedplayer2.xyz/cdn/hls/cfb1200488f4ea44570b6666fbe653d5/master.txt
 Memórias de Um Amor	dub=22:191135,22:191124,26:191135,26:191124,24:191135,24:191124,32:42193,32:78321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782134.mp4	leg=32:78321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789962.mp4
 Memórias de um Amor (2021)	dub=18:586791	leg=20:156084
 Memórias de um Assassino	dub=22:200582,22:200581,26:200582,26:200581,24:200582,24:200581,32:27775,32:78316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778714.mp4	leg=32:78316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789939.mp4
@@ -1092,7 +1092,7 @@ Meu Amigo Robô (2019)	dub=18:579878
 Meu Amigo Robo (2023)	dub=18:838240
 Meu Amigo Sandro	dub=22:402586,22:402584,26:402586,26:402584,24:402586,24:402584,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802902.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802783.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802816.mp4
 Meu Amigo Sandro (2025)	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805587.mp4
-Meu Amigo Totoro (1988)	dub=18:8392,22:309536,22:309535,26:309536,26:309535,24:309536,24:309535,32:10017,32:78536,https://embedplayer2.xyz/cdn/hls/514ab92a5b404d39945fac79ea730dd1/master.txt	leg=32:78536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790057.mp4
+Meu Amigo Totoro (1988)	dub=18:8392,22:309536,22:309535,26:309536,26:309535,24:309536,24:309535,32:10017,32:78536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774344.mp4	leg=32:78536,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790057.mp4
 Meu Amigo Vampiro	dub=18:442056,22:20389,26:20389,24:20389,32:10022,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774374.mp4
 meu amor	dub=32:97751	leg=32:97751,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794185.mp4
 Meu Amor de Verão	dub=18:9709,22:396212,22:396211,26:396212,26:396211,24:396212,24:396211,32:315673,32:315688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801647.mp4	leg=32:315688,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801639.mp4
@@ -1222,6 +1222,7 @@ Meu Nome é Jeeg Robot	dub=18:364433,22:330026,22:330025,26:330026,26:330025,24:
 Meu Nome é Khan	dub=18:26022,22:264150,26:264150,24:264150,32:42207,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782217.mp4
 Meu Nome é Loh Kiwan (2024)	dub=18:1039882,22:251177,22:251176,26:251177,26:251176,24:251177,24:251176,32:312038,32:42220,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801078.mp4	leg=32:78628,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790218.mp4
 Meu Nome é Loh Kiwan 4K	dub=22:392669,26:392669,24:392669,32:312038
+Meu Nome É Maalum	dub=18:1014028
 Meu Nome é Maria	dub=22:324544,26:324544,24:324544,32:78644	leg=32:78644,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790304.mp4
 Meu Nome é Mo'Nique	leg=18:1107041.mp4?lang=leg
 Meu Nome é Ninguém (1973)	dub=18:9474,22:370344,22:20706,26:370344,26:20706,24:370344,24:20706,32:16698,20:63962,20:285274
@@ -1623,7 +1624,7 @@ Miraculous World Tóquio – Força Estelar	dub=18:1147411,22:355669,26:355669,2
 Miraculous World - Xangai, a Lenda de Lady Dragon	dub=22:125648,26:125648,24:125648
 Miraculous World: Xangai, a Lenda de Ladydragon (2021)	dub=18:726684,20:73829
 Mirador (2022)	dub=18:788883,22:336137,22:185847,26:336137,26:185847,24:336137,24:185847,32:28046,20:125366,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2778758.mp4
-Mirai	dub=18:475215,22:370346,22:370345,26:370346,26:370345,24:370346,24:370345,32:249175,32:249227,https://embedplayer2.xyz/cdn/hls/44a5f3f58a2bb7252c8341ba594c2a95/master.txt	leg=32:249227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794666.mp4
+Mirai	dub=18:475215,22:370346,22:370345,26:370346,26:370345,24:370346,24:370345,32:249175,32:249227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794907.mp4	leg=32:249227,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794666.mp4
 Mirante	dub=22:369427,26:369427,24:369427
 Miroirs No. 3	dub=22:358146,26:358146,24:358146,32:78977	leg=32:78977,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2789999.mp4
 Misdirection	dub=22:383135,22:383134,26:383135,26:383134,24:383135,24:383134,32:301351,32:301386,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797167.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797401.mp4	leg=32:301144,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797039.mp4
@@ -1768,7 +1769,6 @@ Moana 2 4K	dub=22:315199,26:315199,24:315199,32:57030
 Moana (2026)	dub=18:1108427,22:400968,22:399258,26:400968,26:399258,24:400968,24:399258,32:310644,20:308448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802326.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802225.mp4
 Moana 4K	dub=22:401027,26:401027,24:401027
 Moana: Um Mar de Aventuras (2016)	dub=18:277834,22:20392,26:20392,24:20392,32:10084,20:2827,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774448.mp4
-Mobile Suit Gundam: Cucuruz Doan's Island	leg=18:883768.mp4?lang=leg
 Mobile Suit Gundam: Cucuruz Doan's Island (2022)	leg=20:156158
 Mobile Suit Gundam Hathaway	dub=18:685274,22:395693,22:112426,26:395693,26:112426,24:395693,24:112426,32:10089
 Mobile Suit Gundam: Hathaway (2021)	dub=18:685274,32:10089,20:42596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2773977.mp4
@@ -2202,11 +2202,9 @@ My Gigolo Alpha	dub=32:302938	leg=32:302938,http://encontreaquix.org:80/movie/3l
 My Grandfather Charles Manson	dub=22:388294,26:388294,24:388294,32:309589	leg=32:309589,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800159.mp4
 My Heart Puppy	dub=22:246435,26:246435,24:246435,32:79624	leg=32:79624,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790576.mp4
 My Hero Academia 2 Heróis - O Filme	dub=22:29098,26:29098,24:29098,32:10177,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774183.mp4
-My Hero Academia Agora e a Sua Vez (2024)	dub=18:1159311,32:10182,32:79634,https://embedplayer2.xyz/cdn/hls/962321b5126d925d16749f86dc7ec184/master.txt	leg=18:1159311.mp4?lang=leg,32:79634
+My Hero Academia Agora e a Sua Vez (2024)	dub=18:1159311,32:10182,32:79634	leg=32:79634
 My Hero Academia: Agora é a Sua Vez (2024)	dub=18:1159311,22:319067,22:312860,26:319067,26:312860,24:319067,24:312860,32:10182,20:258952,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2774223.mp4	leg=32:79634,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2790638.mp4
-My Hero Academia: Missão Mundial de Heróis (2021)	dub=18:768744	leg=18:768744.mp4?lang=leg,https://embedplayer2.xyz/cdn/hls/aa56b4e4d1ace9c67310b463fad1954b/master.txt
-My Hero Academia: O Filme - 2 Heróis (2018)	dub=https://embedplayer2.xyz/cdn/hls/7d4c481ac98ed6e2590a2bf2b3909447/master.txt
-My Hero Academia O Filme Ascensao dos Herois (2019)	dub=https://embedplayer2.xyz/cdn/hls/afbe25d7c03d2546a06ba678c592d8ff/master.txt
+My Hero Academia: Missão Mundial de Heróis (2021)	dub=18:768744	leg=18:768744.mp4?lang=leg
 MY HOCKEY ALPHA	dub=32:303037	leg=32:303037,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799139.mp4
 My Husband's Worst Mistake (2023)	leg=20:154672
 My Little Pony	dub=18:359878
