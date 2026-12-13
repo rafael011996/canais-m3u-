@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 13/12/2026 às 19:18:03 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4960 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 13/12/2026 às 17:00:08 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4960 Séries | 0 Doramas | 1523 Animes
@@ -6522,22 +6535,4 @@ ADICIONADOS NOVOS:
 + [ANIME] The Water Magician
 + [ANIME] The Weakest Tamer Began a Journey to Pick Up Trash
 + [ANIME] The World Ends With You The Animation
-+ [ANIME] The World's Strongest Witch
-+ [ANIME] The Wrong Way to Use Healing Magic
-+ [ANIME] Thermae Romae Novae
-+ [ANIME] Though I Am an Inept Villainess
-+ [ANIME] Thunder 3
-+ [ANIME] ThunderCats
-+ [ANIME] Tico e Teco: Defensores da Lei
-+ [ANIME] Tico e Teco: Vida no Parque
-+ [ANIME] Time Patrol Bon
-+ [ANIME] Timão e Pumba
-+ [ANIME] Tis Time for Torture Princess
-+ [ANIME] Titã Simbiônico
-+ [ANIME] Todo Mundo Ainda Odeia o Chris
-+ [ANIME] Tohai Ura Rate Mahjong Tohai Roku
-+ [ANIME] Tojima Wants to Be a Kamen Rider
-+ [ANIME] Tokko
-+ [ANIME] Tokyo Ghoul
-+ [ANIME] Tokyo Magnitude 8.0
-+
++ [ANIME] The World's Strongest 
