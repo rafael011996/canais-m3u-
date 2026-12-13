@@ -11,14 +11,13 @@
   "recentWatched": [
     {
       "id": "ch-860",
-      "cleanTitle": "UFC Fight Pass (Opção 1)",
       "type": "canal",
       "year": "Ao Vivo",
-      "poster": "https://img.faz-o-eli.online/ufcfightpass.png",
+      "poster": "",
       "rating": "7.5",
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/UFC%20Fight%20Pass%20TV/index.m3u8",
-      "watchedAt": 1797133562724
+      "watchedAt": 1797133579711
     },
     {
       "id": "filme-1400940",
@@ -344,6 +343,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 23:46:23 (MS)",
+      "action": "assistiu",
+      "detail": "undefined (canal)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 23:46:06 (MS)",
       "action": "assistiu",
@@ -687,5 +692,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797133562724
+  "updatedAt": 1797133579711
 }
