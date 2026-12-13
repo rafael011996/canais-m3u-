@@ -10,6 +10,17 @@
   ],
   "recentWatched": [
     {
+      "id": "ch-862",
+      "cleanTitle": "UFC Fight Pass 2",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://pixcdn.cfd/stella/img/3uW3EA/logo.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/UFC%20Fight%20Pass%202%20TV/index.m3u8",
+      "watchedAt": 1797133592838
+    },
+    {
       "id": "ch-860",
       "type": "canal",
       "year": "Ao Vivo",
@@ -273,17 +284,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/Dragon%20Ball%20Super%20TV/index.m3u8",
       "watchedAt": 1796845456329
-    },
-    {
-      "id": "ch_disneycartoon",
-      "cleanTitle": "Disney Cartoon",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://pixcdn.cfd/stella/img/ycwNvm/logo.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/Disney%20Cartoon%20TV/index.m3u8",
-      "watchedAt": 1796844450351
     }
   ],
   "continueWatching": [
@@ -343,6 +343,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 23:46:36 (MS)",
+      "action": "assistiu",
+      "detail": "UFC Fight Pass 2 (canal)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 23:46:23 (MS)",
       "action": "assistiu",
@@ -692,5 +698,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797133579711
+  "updatedAt": 1797133592838
 }
