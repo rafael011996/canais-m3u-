@@ -5,8 +5,21 @@
     "rd_fmodia1005",
     "serie-312359"
   ],
-  "searchHistory": [],
+  "searchHistory": [
+    "ufc"
+  ],
   "recentWatched": [
+    {
+      "id": "ch-860",
+      "cleanTitle": "UFC Fight Pass (Opção 1)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/ufcfightpass.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/UFC%20Fight%20Pass%20TV/index.m3u8",
+      "watchedAt": 1797133562724
+    },
     {
       "id": "filme-1400940",
       "title": "Cara-de-Barro (2026)",
@@ -272,17 +285,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/Disney%20Cartoon%20TV/index.m3u8",
       "watchedAt": 1796844450351
-    },
-    {
-      "id": "ch_paramount4opcao2",
-      "cleanTitle": "Paramount + 4 (Opção 2)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://vipcanais.net/images/paramountplus.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/Paramount%2B%204%20TV/index.m3u8",
-      "watchedAt": 1796818587968
     }
   ],
   "continueWatching": [
@@ -342,6 +344,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-12 23:46:06 (MS)",
+      "action": "assistiu",
+      "detail": "UFC Fight Pass (Opção 1) (canal)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 09:51:10 (MS)",
       "action": "progresso",
@@ -679,5 +687,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797083468866
+  "updatedAt": 1797133562724
 }
