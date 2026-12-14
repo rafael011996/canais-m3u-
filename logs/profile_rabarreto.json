@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-jogosvorazesamanhecernacolheita",
+      "title": "Jogos Vorazes: Amanhecer na Colheita",
+      "cleanTitle": "Jogos Vorazes: Amanhecer na Colheita",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
+      "rating": "7.6",
+      "category": "Catálogo",
+      "url": "https://nixplay.lat/movie/saimo-vods/221097/1300968.mp4",
+      "watchedAt": 1797284773224
+    },
+    {
       "id": "filme-emnomedeoutro",
       "title": "Em Nome de Outro",
       "cleanTitle": "Em Nome de Outro",
@@ -270,18 +282,6 @@
       "category": "Ação e aventura",
       "url": "https://nixplay.lat/series/saimo-vods/221097/44217/1/1.mp4",
       "watchedAt": 1796861843851
-    },
-    {
-      "id": "filme-933260",
-      "title": "A Substância (2024)",
-      "cleanTitle": "A Substância",
-      "type": "filme",
-      "year": "2024",
-      "poster": "https://image.tmdb.org/t/p/w342/vWeOgzlhnP1sS23H3rzctGHB9Nb.jpg",
-      "rating": "7.1",
-      "category": "Terror",
-      "url": "https://saimo-tv.pages.dev/api/stream?tipo=movie&id=933260&versao=dub",
-      "watchedAt": 1796861714662
     }
   ],
   "continueWatching": [
@@ -359,6 +359,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-14 17:46:15 (MS)",
+      "action": "assistiu",
+      "detail": "Jogos Vorazes: Amanhecer na Colheita (filme)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-14 17:45:43 (MS)",
       "action": "sync",
@@ -738,5 +744,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797284741576
+  "updatedAt": 1797284773225
 }
