@@ -298,10 +298,10 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 5,
+      "currentTime": 11,
       "duration": 7727,
       "progressPct": 0,
-      "updatedAt": 1797277291451
+      "updatedAt": 1797277297733
     },
     {
       "id": "filme-1400940",
@@ -359,6 +359,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-14 17:45:43 (MS)",
+      "action": "sync",
+      "detail": "Sincronização automática de dispositivo",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-14 15:41:33 (MS)",
       "action": "progresso",
@@ -732,5 +738,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797277291452
+  "updatedAt": 1797284741576
 }
