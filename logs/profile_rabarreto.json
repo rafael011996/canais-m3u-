@@ -286,6 +286,24 @@
   ],
   "continueWatching": [
     {
+      "id": "filme-jogosvorazesamanhecernacolheita",
+      "title": "Jogos Vorazes: Amanhecer na Colheita",
+      "cleanTitle": "Jogos Vorazes: Amanhecer na Colheita",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
+      "rating": "7.6",
+      "category": "Catálogo",
+      "season": null,
+      "episode": null,
+      "epCode": "",
+      "audioMode": "dub",
+      "currentTime": 5,
+      "duration": 9031,
+      "progressPct": 0,
+      "updatedAt": 1797284786616
+    },
+    {
       "id": "filme-emnomedeoutro",
       "title": "Em Nome de Outro",
       "cleanTitle": "Em Nome de Outro",
@@ -359,6 +377,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-14 17:46:28 (MS)",
+      "action": "progresso",
+      "detail": "Jogos Vorazes: Amanhecer na Colheita  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-14 17:46:15 (MS)",
       "action": "assistiu",
@@ -744,5 +768,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797284773225
+  "updatedAt": 1797284786616
 }
