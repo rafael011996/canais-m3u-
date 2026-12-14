@@ -8,6 +8,17 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "ch-134",
+      "cleanTitle": "Globo RJ (Opção 1)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://img.faz-o-eli.online/globorj.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/GLOBO%20RJ%20HD%20TV/index.m3u8",
+      "watchedAt": 1797284838974
+    },
+    {
       "id": "filme-jogosvorazesamanhecernacolheita",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "cleanTitle": "Jogos Vorazes: Amanhecer na Colheita",
@@ -270,18 +281,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/BAND%20BAHIA%20TV/index.m3u8",
       "watchedAt": 1796870136183
-    },
-    {
-      "id": "serie-44217",
-      "title": "Vikings",
-      "cleanTitle": "Vikings",
-      "type": "serie",
-      "year": "2013",
-      "poster": "https://image.tmdb.org/t/p/w342/bQLrHIRNEkE3PdIWQrZHynQZazu.jpg",
-      "rating": "8.1",
-      "category": "Ação e aventura",
-      "url": "https://nixplay.lat/series/saimo-vods/221097/44217/1/1.mp4",
-      "watchedAt": 1796861843851
     }
   ],
   "continueWatching": [
@@ -377,6 +376,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-14 17:47:20 (MS)",
+      "action": "assistiu",
+      "detail": "Globo RJ (Opção 1) (canal)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-14 17:46:28 (MS)",
       "action": "progresso",
@@ -768,5 +773,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797284786616
+  "updatedAt": 1797284838975
 }
