@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-emnomedeoutro",
+      "title": "Em Nome de Outro",
+      "cleanTitle": "Em Nome de Outro",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
+      "rating": "8.0",
+      "category": "Catálogo",
+      "url": "https://nixplay.lat/movie/saimo-vods/221097/1623160.mp4",
+      "watchedAt": 1797277281758
+    },
+    {
       "id": "ch-3",
       "cleanTitle": "Band Amazonas",
       "type": "canal",
@@ -270,18 +282,6 @@
       "category": "Terror",
       "url": "https://saimo-tv.pages.dev/api/stream?tipo=movie&id=933260&versao=dub",
       "watchedAt": 1796861714662
-    },
-    {
-      "id": "filme-969681",
-      "title": "Homem-Aranha",
-      "cleanTitle": "Homem-Aranha",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/x0nvYzQpyJc5pdT9lMnkMuYAg0O.jpg",
-      "rating": "8.4",
-      "category": "Ficção científica",
-      "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4081.mp4",
-      "watchedAt": 1796846563019
     }
   ],
   "continueWatching": [
@@ -341,6 +341,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-14 15:41:23 (MS)",
+      "action": "assistiu",
+      "detail": "Em Nome de Outro (filme)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-14 09:47:18 (MS)",
       "action": "assistiu",
@@ -702,5 +708,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797256040923
+  "updatedAt": 1797277281758
 }
