@@ -286,6 +286,24 @@
   ],
   "continueWatching": [
     {
+      "id": "filme-emnomedeoutro",
+      "title": "Em Nome de Outro",
+      "cleanTitle": "Em Nome de Outro",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
+      "rating": "8.0",
+      "category": "Catálogo",
+      "season": null,
+      "episode": null,
+      "epCode": "",
+      "audioMode": "dub",
+      "currentTime": 5,
+      "duration": 7727,
+      "progressPct": 0,
+      "updatedAt": 1797277291451
+    },
+    {
       "id": "filme-1400940",
       "title": "Cara-de-Barro (2026)",
       "cleanTitle": "Cara-de-Barro",
@@ -341,6 +359,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-14 15:41:33 (MS)",
+      "action": "progresso",
+      "detail": "Em Nome de Outro  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-14 15:41:23 (MS)",
       "action": "assistiu",
@@ -708,5 +732,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797277281758
+  "updatedAt": 1797277291452
 }
