@@ -8,6 +8,17 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "ch-3",
+      "cleanTitle": "Band Amazonas",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "https://pixcdn.cfd/stella/img/LvET95/logo.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/BAND%20MANAUS%20TV/index.m3u8",
+      "watchedAt": 1797256040923
+    },
+    {
       "id": "ch-862",
       "cleanTitle": "UFC Fight Pass 2",
       "type": "canal",
@@ -271,17 +282,6 @@
       "category": "Ficção científica",
       "url": "http://dbonline.tech-cdn.top:80/movie/ke-vin-0928392083/PZjF6XATTZ/4081.mp4",
       "watchedAt": 1796846563019
-    },
-    {
-      "id": "ch_24hdragonballsuper",
-      "cleanTitle": "24H Dragon Ball Super",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://pixcdn.cfd/stella/img/7Jw2fX/logo.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/Dragon%20Ball%20Super%20TV/index.m3u8",
-      "watchedAt": 1796845456329
     }
   ],
   "continueWatching": [
@@ -341,6 +341,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-14 09:47:18 (MS)",
+      "action": "assistiu",
+      "detail": "Band Amazonas (canal)",
+      "device": "Windows PC"
+    },
     {
       "when": "2026-12-12 23:46:36 (MS)",
       "action": "assistiu",
@@ -696,5 +702,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797256013049
+  "updatedAt": 1797256040923
 }
