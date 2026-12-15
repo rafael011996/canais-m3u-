@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-eusouorocky",
+      "title": "Eu Sou o Rocky",
+      "cleanTitle": "Eu Sou o Rocky",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/798ggYI8xHBiya9evE9HimE79ib.jpg",
+      "rating": "8.3",
+      "category": "Catálogo",
+      "url": "https://nixplay.lat/movie/saimo-vods/221097/1286656.mp4",
+      "watchedAt": 1797358229091
+    },
+    {
       "id": "ch-134",
       "cleanTitle": "Globo RJ (Opção 1)",
       "type": "canal",
@@ -270,17 +282,6 @@
       "category": "Catálogo",
       "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162812.m3u8",
       "watchedAt": 1796870210082
-    },
-    {
-      "id": "ch_bandbahia",
-      "cleanTitle": "Band Bahia",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://pixcdn.cfd/stella/img/twbyWc/logo.webp",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/BAND%20BAHIA%20TV/index.m3u8",
-      "watchedAt": 1796870136183
     }
   ],
   "continueWatching": [
@@ -376,6 +377,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-15 14:10:31 (MS)",
+      "action": "assistiu",
+      "detail": "Eu Sou o Rocky (filme)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-14 17:47:20 (MS)",
       "action": "assistiu",
@@ -773,5 +780,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797284838975
+  "updatedAt": 1797358229091
 }
