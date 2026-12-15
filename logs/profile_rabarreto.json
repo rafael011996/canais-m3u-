@@ -298,10 +298,10 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 5,
+      "currentTime": 9,
       "duration": 7120,
       "progressPct": 0,
-      "updatedAt": 1797358238665
+      "updatedAt": 1797358243456
     },
     {
       "id": "filme-jogosvorazesamanhecernacolheita",
@@ -395,6 +395,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-15 14:10:45 (MS)",
+      "action": "progresso",
+      "detail": "Eu Sou o Rocky  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-15 14:10:41 (MS)",
       "action": "progresso",
@@ -804,5 +810,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797358238665
+  "updatedAt": 1797358243456
 }
