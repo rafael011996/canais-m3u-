@@ -286,6 +286,24 @@
   ],
   "continueWatching": [
     {
+      "id": "filme-eusouorocky",
+      "title": "Eu Sou o Rocky",
+      "cleanTitle": "Eu Sou o Rocky",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/798ggYI8xHBiya9evE9HimE79ib.jpg",
+      "rating": "8.3",
+      "category": "Catálogo",
+      "season": null,
+      "episode": null,
+      "epCode": "",
+      "audioMode": "dub",
+      "currentTime": 5,
+      "duration": 7120,
+      "progressPct": 0,
+      "updatedAt": 1797358238665
+    },
+    {
       "id": "filme-jogosvorazesamanhecernacolheita",
       "title": "Jogos Vorazes: Amanhecer na Colheita",
       "cleanTitle": "Jogos Vorazes: Amanhecer na Colheita",
@@ -377,6 +395,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-15 14:10:41 (MS)",
+      "action": "progresso",
+      "detail": "Eu Sou o Rocky  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-15 14:10:31 (MS)",
       "action": "assistiu",
@@ -780,5 +804,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797358229091
+  "updatedAt": 1797358238665
 }
