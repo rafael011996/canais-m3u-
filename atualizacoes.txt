@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 15/12/2026 às 00:11:22 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4960 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 13/12/2026 às 19:18:03 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4960 Séries | 0 Doramas | 1523 Animes
@@ -6525,14 +6538,4 @@ ADICIONADOS NOVOS:
 + [ANIME] The Shy Hero and the Assassin Princesses
 + [ANIME] The Silver Guardian
 + [ANIME] The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser
-+ [ANIME] The Strongest Magician in the Demon Lord's Army Was a Human
-+ [ANIME] The Strongest Tank's Labyrinth Raids -A Tank with a Rare 9999 Resistance Skill Got Kicked from the Hero's Party-
-+ [ANIME] The Unaware Atelier Meister
-+ [ANIME] The Unwanted Undead Adventurer
-+ [ANIME] The Vermilion Mask
-+ [ANIME] The Villager of Level 999
-+ [ANIME] The Villainess Is Adored by the Prince of the Neighbor Kingdom
-+ [ANIME] The Water Magician
-+ [ANIME] The Weakest Tamer Began a Journey to Pick Up Trash
-+ [ANIME] The World Ends With You The Animation
-+ [ANIME] The World's Strongest 
++ [ANIME] The Strongest
