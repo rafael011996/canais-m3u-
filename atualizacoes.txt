@@ -1,4 +1,33 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 15/12/2026 às 21:59:19 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4972 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +15 adicionado(s) | -3 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
++ [SÉRIE] 5x Machado
++ [SÉRIE] A História do Contrato de Casamento de Park
++ [SÉRIE] Amor Sob Contrato
++ [SÉRIE] As aventuras de Zhan Zhao
++ [SÉRIE] Dennis, o Pimentinha
++ [SÉRIE] Espada e Silêncio
++ [SÉRIE] Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!
++ [SÉRIE] Hit Parade
++ [SÉRIE] Liga do Fogão
++ [SÉRIE] Oxytoxin (Ocitocina)
++ [SÉRIE] Raised by Demons Panda Li
++ [SÉRIE] Recommendations from Mr. Iwamoto
++ [SÉRIE] Rocky & Hudson: Os Caubóis Gays
++ [SÉRIE] Sunshine Girls
++ [SÉRIE] Yolanthe
+
+REMOVIDOS:
+- [SÉRIE] Dennis,O Pimentinha (1993)
+- [SÉRIE] Heroine? Saint? No, I&#039;m an All-Works Maid (And Proud of It)!
+- [SÉRIE] Recommendations from Iwamoto-Senpai
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 15/12/2026 às 00:11:22 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4960 Séries | 0 Doramas | 1523 Animes
@@ -6508,34 +6537,4 @@ ADICIONADOS NOVOS:
 + [ANIME] The Duke of Death and His Maid
 + [ANIME] The Elusive Samurai
 + [ANIME] The Eminence in Shadow
-+ [ANIME] The Exiled Heavy Knight Knows How to Game the System
-+ [ANIME] The Fable
-+ [ANIME] The File of Young Kindaichi Returns
-+ [ANIME] The Fire
-+ [ANIME] The Food Diary of Miss Maid
-+ [ANIME] The Gene of AI
-+ [ANIME] The God of High School
-+ [ANIME] The Gorilla God's Go-To Girl
-+ [ANIME] The Great North
-+ [ANIME] The Helpful Fox Senko-san
-+ [ANIME] The Hidden Dungeon Only I Can Enter
-+ [ANIME] The Iceblade Sorcerer Shall Rule the World
-+ [ANIME] The Insipid Prince's Furtive Grab for the Throne
-+ [ANIME] The Irregular at Magic High School
-+ [ANIME] The Klutzy Class Monitor and the Girl with the Short Skirt
-+ [ANIME] The Liberator
-+ [ANIME] The Loud House
-+ [ANIME] The Master of Ragnarok & Blesser of Einherjar
-+ [ANIME] The Midnight Gospel
-+ [ANIME] The Mighty Nein
-+ [ANIME] The Misfit of Demon King Academy
-+ [ANIME] The Morose Mononokean
-+ [ANIME] The Oblivious Saint Can't Contain Her Power
-+ [ANIME] The Promised Neverland
-+ [ANIME] The Rising of the Shield Hero
-+ [ANIME] The Sacred Blacksmith
-+ [ANIME] The Shiunji Family Children
-+ [ANIME] The Shy Hero and the Assassin Princesses
-+ [ANIME] The Silver Guardian
-+ [ANIME] The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser
-+ [ANIME] The Strongest
++ [ANIME] The Exiled Heavy Knight Knows How
