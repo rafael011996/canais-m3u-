@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 16/12/2026 às 14:29:47 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4972 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 15/12/2026 às 23:18:01 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4972 Séries | 0 Doramas | 1523 Animes
@@ -6518,23 +6531,4 @@ ADICIONADOS NOVOS:
 + [ANIME] TSUKIMICHI Moonlit Fantasy
 + [ANIME] Tada-kun Wa Koi Wo Shinai
 + [ANIME] Tadaima,Okaeri
-+ [ANIME] Takopi's Original Sin
-+ [ANIME] Takt Op. Destiny
-+ [ANIME] Takunomi
-+ [ANIME] Tales of Wedding Rings
-+ [ANIME] Talking Tom and Friends
-+ [ANIME] Tamako Market
-+ [ANIME] Tamon's B-Side
-+ [ANIME] Tari Tari
-+ [ANIME] Tasogare Otome x Amnesia
-+ [ANIME] Tatsuki Fujimoto 17-26
-+ [ANIME] Tearmoon Empire
-+ [ANIME] Teenage Euthanasia
-+ [ANIME] Tegami Bachi
-+ [ANIME] TenPuru
-+ [ANIME] Tenchi Muyo!
-+ [ANIME] Tenchi Muyo! War on Geminar
-+ [ANIME] Tensai Ouji no Akaji Kokka Saisei Jutsu
-+ [ANIME] Tensei Shitara Slime Datta Ken
-+ [ANIME] Teogonia
-+ [ANIME] That Time I Got 
++ [ANIME] Takopi's
