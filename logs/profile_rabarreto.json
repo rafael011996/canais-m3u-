@@ -17,7 +17,7 @@
       "rating": "6.2",
       "category": "Catálogo",
       "url": "https://nixplay.lat/series/saimo-vods/221097/336108/1/1.mp4",
-      "watchedAt": 1797509393688
+      "watchedAt": 1797509401123
     },
     {
       "id": "filme-eusouorocky",
@@ -396,6 +396,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-17 08:10:02 (MS)",
+      "action": "assistiu",
+      "detail": "Rauls (serie)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-17 08:09:55 (MS)",
       "action": "assistiu",
@@ -817,5 +823,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797509393689
+  "updatedAt": 1797509401123
 }
