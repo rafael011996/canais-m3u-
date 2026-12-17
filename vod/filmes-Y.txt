@@ -4,21 +4,21 @@ Y2K O Bug do Milênio	dub=22:320777,22:320776,26:320777,26:320776,24:320777,24:3
 Y2K: O Bug do Milênio (2024)	dub=20:260113	leg=20:261450
 Y2K: O Bug do Milênio 4K	dub=22:401314,26:401314,24:401314
 Ya no quedan junglas	dub=32:307237,32:307360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799547.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2805024.mp4	leg=32:307316,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799551.mp4
-Yaksha: Operação Implacável (2022)	dub=18:606402,22:157430,22:157424,26:157430,26:157424,24:157430,24:157424,32:8243,32:96242,20:263964	leg=32:96242,20:158574,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794284.mp4
+Yaksha: Operação Implacável (2022)	dub=18:606402,22:157430,22:157424,26:157430,26:157424,24:157430,24:157424,32:8243,32:96242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804945.mp4	leg=32:96242,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794284.mp4,20:158574
 Yannick	dub=22:256858,26:256858,24:256858,32:96243	leg=18:1110358.mp4?lang=leg,32:96243,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793733.mp4
 Yaõkwa - Imagem e Memória	dub=18:768220,22:281523,26:281523,24:281523
-Yara (2021)	dub=18:747688,22:136800,22:136773,26:136800,26:136773,24:136800,24:136773,32:33267,32:96248,20:74168.mkv	leg=32:96248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793799.mp4
+Yara (2021)	dub=18:747688,22:136800,22:136773,26:136800,26:136773,24:136800,24:136773,32:33267,32:96248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780293.mp4	leg=32:96248,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793799.mp4
 Yellow Cat	leg=18:728145.mp4?lang=leg
 Yellow Mirror	dub=22:394261,22:394260,26:394261,26:394260,24:394261,24:394260,32:313704,32:313748,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801056.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801074.mp4	leg=32:313728,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800915.mp4
 Yellow Mirror: A Realidade Paralela de Homer (2026)	dub=18:1729723,20:305234
 Yes Mr Knight	dub=32:302990	leg=32:302990,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799058.mp4
-Yesterday (2019)	dub=18:515195,22:30528,26:30528,24:30528,32:20951,20:64994,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777327.mp4	leg=20:158575
+Yesterday (2019)	dub=18:515195,22:30528,26:30528,24:30528,32:20951,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2777327.mp4,20:64994	leg=20:158575
 Yesterday Legendado	leg=22:29642,26:29642,24:29642,32:96264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793764.mp4
 Yiya Murano Muerte a la hora del té	dub=18:1661439,22:375719,22:375718,26:375719,26:375718,24:375719,24:375718,32:253398,32:254856,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2796416.mp4	leg=32:253689,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795603.mp4
-Yo Yo Honey Singh: Famous (2024)	dub=18:1252467,22:300144,26:300144,24:300144,32:96253	leg=32:96253,20:261260,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793832.mp4
+Yo Yo Honey Singh: Famous (2024)	dub=18:1252467,22:300144,26:300144,24:300144,32:96253	leg=32:96253,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793832.mp4,20:261260
 Yoga Teacher Killer: The Kaitlin Armstrong Story (2024)	dub=18:1300110
-YOLO: O Destino de Le Ying (2024)	dub=18:1229349,22:284055,22:284054,26:284055,26:284054,24:284055,24:284054,32:33262,32:96270,20:247466.mkv	leg=32:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793912.mp4
-Yonlu (2018)	dub=18:480252,22:22112,26:22112,24:22112,32:39633,20:283713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781694.mp4
+YOLO: O Destino de Le Ying (2024)	dub=18:1229349,22:284055,22:284054,26:284055,26:284054,24:284055,24:284054,32:33262,32:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2780260.mp4	leg=32:96270,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2793912.mp4
+Yonlu (2018)	dub=18:480252,22:22112,26:22112,24:22112,32:39633,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781694.mp4,20:283713
 Yorimatã	dub=22:371964,26:371964,24:371964,32:250511,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794858.mp4
 Yoroï	dub=22:402257,26:402257,24:402257	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802613.mp4
 You, Always	dub=22:391150,26:391150,24:391150

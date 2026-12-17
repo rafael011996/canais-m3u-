@@ -1,4 +1,43 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 17/12/2026 às 08:30:48 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4999 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +27 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
++ [SÉRIE] Baki - O Campeão
++ [SÉRIE] Big Ang
++ [SÉRIE] Dances with the Dragons
++ [SÉRIE] Grand Blue Dreaming
++ [SÉRIE] Hell Mode: O Gamer Hardcore Domina Outro Mundo com um Balanceamento Lixo S2
++ [SÉRIE] Isekai Quartet S3
++ [SÉRIE] Rent-a-Girlfriend
++ [SÉRIE] Rozen Maiden
++ [SÉRIE] Runway de Waratte
++ [SÉRIE] Sagrada Reset
++ [SÉRIE] Saint☆Oniisan
++ [SÉRIE] Saiyuki
++ [SÉRIE] Sanrio Boys
++ [SÉRIE] Santa Cecilia & Padre Lawrence
++ [SÉRIE] The Classroom of a Black Cat and a Witch
++ [SÉRIE] The Dragon Dentist
++ [SÉRIE] The Forsaken Saintess and Her Foodie Road Trip in Another World
++ [SÉRIE] The Frontier Lord Begins with Zero Subjects
++ [SÉRIE] The Night Beyond the Tricornered Window
++ [SÉRIE] The Ryuo’s Work is Never Done!
++ [SÉRIE] The World Is Dancing
++ [SÉRIE] The World’s Strongest Rearguard
++ [SÉRIE] The Yuzuki Family's Four Sons
++ [SÉRIE] Three Leaves,Three Colors
++ [SÉRIE] Undefeated Bahamut Chronicle
++ [SÉRIE] Under The Gate
++ [SÉRIE] Victoria of Many Faces
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 16/12/2026 às 14:29:47 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4972 Séries | 0 Doramas | 1523 Animes
@@ -6484,51 +6523,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Soushin Shoujo Matoi
 + [ANIME] South Park
 + [ANIME] Space Dandy
-+ [ANIME] Special A
-+ [ANIME] Speed Grapher
-+ [ANIME] Spiral Suiri No Kizuna
-+ [ANIME] Spirit - Cavalgando Livre
-+ [ANIME] Squid Girl
-+ [ANIME] Sr. Crocodilo
-+ [ANIME] Stand My Heroes Piece of Truth
-+ [ANIME] Star Driver: Kagayaki No Takuto
-+ [ANIME] Star Trek: Prodigy
-+ [ANIME] Star Wars: A Resistência
-+ [ANIME] Star Wars: Aventuras dos Jovens Jedi
-+ [ANIME] Star Wars: Ewoks
-+ [ANIME] Star Wars: Histórias do Submundo
-+ [ANIME] Star Wars: Histórias dos Jedi
-+ [ANIME] Star Wars: Maul - Lorde das Sombras
-+ [ANIME] Star Wars: Rebels
-+ [ANIME] Star Wars: The Bad Batch
-+ [ANIME] Star Wars: Visions
-+ [ANIME] Star Wars: Visions Apresenta — A Nona Jedi
-+ [ANIME] Star vs. As Forças do Mal
-+ [ANIME] Steel Angel Kurumi
-+ [ANIME] Steins;Gate
-+ [ANIME] Stranger Things: Histórias de 85
-+ [ANIME] Street Fighter II Victory
-+ [ANIME] Strike the Blood
-+ [ANIME] StuGo: Acampamento de Verão
-+ [ANIME] Sugar Apple Fairy Tale
-+ [ANIME] Sugar Sugar Rune
-+ [ANIME] Sumomomo Momomo: Chijou Saikyou no Yome
-+ [ANIME] Super Amigos
-+ [ANIME] Super Campeoes Road To
-+ [ANIME] Super Choque
-+ [ANIME] Super Crooks
-+ [ANIME] Super Lovers
-+ [ANIME] Super Onze: Ares no Tenbin
-+ [ANIME] Supergatinhos
-+ [ANIME] Superstar
-+ [ANIME] Suzuka
-+ [ANIME] Sword Art Online
-+ [ANIME] TENGOKU-DAIMAKYO: ILUSÃO CELESTIAL
-+ [ANIME] THE GHOST IN THE SHELL
-+ [ANIME] THE NEW GATE
-+ [ANIME] THE iDOLM@STER SHINY COLORS
-+ [ANIME] TONIKAWA: Over The Moon For You
-+ [ANIME] TSUKIMICHI Moonlit Fantasy
-+ [ANIME] Tada-kun Wa Koi Wo Shinai
-+ [ANIME] Tadaima,Okaeri
-+ [ANIME] Takopi's
++ [
