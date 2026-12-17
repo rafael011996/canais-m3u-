@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "serie-336108",
+      "title": "Rauls",
+      "cleanTitle": "Rauls",
+      "type": "serie",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/m25iRuAwxnYTEBVdOH1h5c2V0gg.jpg",
+      "rating": "6.2",
+      "category": "Catálogo",
+      "url": "https://nixplay.lat/series/saimo-vods/221097/336108/1/1.mp4",
+      "watchedAt": 1797509393688
+    },
+    {
       "id": "filme-eusouorocky",
       "title": "Eu Sou o Rocky",
       "cleanTitle": "Eu Sou o Rocky",
@@ -271,17 +283,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8",
       "watchedAt": 1796870218037
-    },
-    {
-      "id": "ch_globoeptvsuldeminasopcao3",
-      "cleanTitle": "Globo EPTV Sul de Minas (Opção 3)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "http://offthesun.net:80/live/Q95xJg/7gkKXe/162812.m3u8",
-      "watchedAt": 1796870210082
     }
   ],
   "continueWatching": [
@@ -395,6 +396,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-17 08:09:55 (MS)",
+      "action": "assistiu",
+      "detail": "Rauls (serie)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-15 14:10:45 (MS)",
       "action": "progresso",
@@ -810,5 +817,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797358243456
+  "updatedAt": 1797509393689
 }
