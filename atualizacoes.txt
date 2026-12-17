@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 17/12/2026 às 10:43:22 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4999 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 17/12/2026 às 08:30:48 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4999 Séries | 0 Doramas | 1523 Animes
@@ -6502,25 +6515,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Sket Dance
 + [ANIME] Skip Beat
 + [ANIME] Skip and Loafer
-+ [ANIME] Slam Dunk
-+ [ANIME] Slayers
-+ [ANIME] Smile Precure
-+ [ANIME] Smoking Behind the Supermarket with You
-+ [ANIME] Snack Basue
-+ [ANIME] Snoopy e Sua Turma
-+ [ANIME] Snow White with the Red Hair
-+ [ANIME] So Ra No Wo To
-+ [ANIME] Sociedade da Virtude: A Série
-+ [ANIME] Solar Opposites
-+ [ANIME] Solo Camping for Two
-+ [ANIME] Sonic Boom
-+ [ANIME] Sonic Prime
-+ [ANIME] Sonic X
-+ [ANIME] Sora no Method
-+ [ANIME] Soredemo Machi Wa Mawatteiru
-+ [ANIME] Soul Eater
-+ [ANIME] Soul Eater Not!
-+ [ANIME] Soushin Shoujo Matoi
-+ [ANIME] South Park
-+ [ANIME] Space Dandy
-+ [
++ [ANIME] Slam D
