@@ -1,4 +1,33 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 18/12/2026 às 10:29:26 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 4999 Séries | 0 Doramas | 1523 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -17 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+- [CANAL] AGRO MAIS
+- [CANAL] Agro Canal
+- [CANAL] CANAL SONY
+- [CANAL] CNBC
+- [CANAL] Chef TV
+- [CANAL] Clubinho
+- [CANAL] Comedy Central
+- [CANAL] Desimpedidos
+- [CANAL] HTO Kids
+- [CANAL] HTO Nitro
+- [CANAL] Hallo Classic
+- [CANAL] Hallo Doc
+- [CANAL] Hallo Movies
+- [CANAL] Hallo Series
+- [CANAL] Kuriakos Cine
+- [CANAL] Kuriakos Kids
+- [CANAL] RedeTV Paraná
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 17/12/2026 às 10:43:22 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 476 Canais | 28067 Filmes | 4999 Séries | 0 Doramas | 1523 Animes
@@ -6488,31 +6517,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Shaman King
 + [ANIME] Shaman King Flowers
 + [ANIME] Shangri-La Frontier
-+ [ANIME] Shark Academy - Canções para crianças
-+ [ANIME] She Professed Herself Pupil of the Wise Man
-+ [ANIME] She-Ra e as Princesas do Poder
-+ [ANIME] Shigurui
-+ [ANIME] Shikkakumon no Saikyou Kenja
-+ [ANIME] Shin Ikki Tousen
-+ [ANIME] Shin Sakura Taisen the Animation
-+ [ANIME] Shine Post
-+ [ANIME] Shining Tears X Wind
-+ [ANIME] Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei
-+ [ANIME] Shinkon Gattai Godannar
-+ [ANIME] Shinmai Renkinjutsushi no Tenpo Keiei
-+ [ANIME] Shinobi no Ittoki
-+ [ANIME] Shinrei Tantei Yakumo
-+ [ANIME] Shoujo Kakumei Utena
-+ [ANIME] Shoujo-tachi wa Kouya wo Mezasu
-+ [ANIME] Shoukoku no Altair
-+ [ANIME] Shoumetsu Toshi
-+ [ANIME] Shounen Maid
-+ [ANIME] Show By Rock
-+ [ANIME] Shuffle!
-+ [ANIME] Shurato
-+ [ANIME] Silver Spoon
-+ [ANIME] Skeleton Knight in Another World
-+ [ANIME] Sket Dance
-+ [ANIME] Skip Beat
-+ [ANIME] Skip and Loafer
-+ [ANIME] Slam D
++ 
