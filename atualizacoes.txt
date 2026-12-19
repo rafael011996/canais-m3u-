@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 19/12/2026 às 09:40:49 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5140 Séries | 0 Doramas | 1479 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 19/12/2026 às 07:35:25 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5140 Séries | 0 Doramas | 1479 Animes
@@ -6467,18 +6480,4 @@ ADICIONADOS NOVOS:
 + [ANIME] O Chefinho: De Volta aos Negócios
 + [ANIME] O Curioso Mundo de James
 + [ANIME] O Desconhecido Mundo Animal
-+ [ANIME] O Futuro
-+ [ANIME] O Incidente de Darwin
-+ [ANIME] O Incrível Circo Digital / The Amazing Digital Circus
-+ [ANIME] O Incrível Mundo de Gumball
-+ [ANIME] O Livro de Amigos de Natsume
-+ [ANIME] O Marinheiro Popeye
-+ [ANIME] O Meu Pai é um Caçador de Recompensas!
-+ [ANIME] O Mundo Maravilhosamente Estranho de Gumball
-+ [ANIME] O Mundo Maravilhoso de Mickey Mouse
-+ [ANIME] O Mundo [Sem Filtro] de Any Malu
-+ [ANIME] O Mundo dos Centauros
-+ [ANIME] O Pequeno Scooby-Doo
-+ [ANIME] O Pequeno Urso
-+ [ANIME] O Príncipe Dragão
-+ [ANIME] O Sangue de Zeus
++
