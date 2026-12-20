@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 20/12/2026 às 09:53:18 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5140 Séries | 0 Doramas | 1479 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 19/12/2026 às 09:40:49 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5140 Séries | 0 Doramas | 1479 Animes
@@ -6461,23 +6474,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Ninja Slayer From Animation
 + [ANIME] Ninja Vs Gokudo
 + [ANIME] Ninjago: Ascensão dos Dragões
-+ [ANIME] Ninjago: Mestres do Spinjitzu
-+ [ANIME] No Game, No Life
-+ [ANIME] No.6
-+ [ANIME] Nobunagun
-+ [ANIME] Nodame Cantabile
-+ [ANIME] Nogizaka Haruka No Himitsu
-+ [ANIME] Non Non Biyori
-+ [ANIME] Noragami
-+ [ANIME] Nourin
-+ [ANIME] Nukitashi the Animation
-+ [ANIME] Nyaight of the Living Cat
-+ [ANIME] Nyanko Days
-+ [ANIME] Não Tem Dinheiro que Pague
-+ [ANIME] Nível Secreto
-+ [ANIME] O Berserker da Gula
-+ [ANIME] O Chefinho: De Volta ao Berço
-+ [ANIME] O Chefinho: De Volta aos Negócios
-+ [ANIME] O Curioso Mundo de James
-+ [ANIME] O Desconhecido Mundo Animal
-+
++ [ANIME] N
