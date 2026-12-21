@@ -300,13 +300,19 @@
       "episode": null,
       "epCode": "",
       "audioMode": "dub",
-      "currentTime": 5,
+      "currentTime": 11,
       "duration": 8942,
       "progressPct": 0,
-      "updatedAt": 1797855948305
+      "updatedAt": 1797855954816
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-21 08:25:56 (MS)",
+      "action": "progresso",
+      "detail": "Vingadores: Doutor Destino  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-21 08:25:50 (MS)",
       "action": "progresso",
@@ -746,5 +752,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797855948305
+  "updatedAt": 1797855954816
 }
