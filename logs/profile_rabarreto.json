@@ -8,6 +8,18 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "filme-vingadoresdoutordestino",
+      "title": "Vingadores: Doutor Destino",
+      "cleanTitle": "Vingadores: Doutor Destino",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
+      "rating": "6.7",
+      "category": "Catálogo",
+      "url": "https://nixplay.lat/movie/saimo-vods/221097/1003596.mp4",
+      "watchedAt": 1797855938511
+    },
+    {
       "id": "serie-336108",
       "title": "Rauls",
       "cleanTitle": "Rauls",
@@ -272,21 +284,16 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8",
       "watchedAt": 1796870244861
-    },
-    {
-      "id": "ch_globoeptvsuldeminasopcao2",
-      "cleanTitle": "Globo EPTV Sul de Minas (Opção 2)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/EPTV%20Sul%20de%20Minas%20TV/index.m3u8",
-      "watchedAt": 1796870218037
     }
   ],
   "continueWatching": [],
   "activityLog": [
+    {
+      "when": "2026-12-21 08:25:40 (MS)",
+      "action": "assistiu",
+      "detail": "Vingadores: Doutor Destino (filme)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-17 08:10:02 (MS)",
       "action": "assistiu",
@@ -714,5 +721,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797855879778
+  "updatedAt": 1797855938512
 }
