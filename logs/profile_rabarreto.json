@@ -287,78 +287,6 @@
   ],
   "continueWatching": [
     {
-      "id": "filme-eusouorocky",
-      "title": "Eu Sou o Rocky",
-      "cleanTitle": "Eu Sou o Rocky",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/798ggYI8xHBiya9evE9HimE79ib.jpg",
-      "rating": "8.3",
-      "category": "Catálogo",
-      "season": null,
-      "episode": null,
-      "epCode": "",
-      "audioMode": "dub",
-      "currentTime": 9,
-      "duration": 7120,
-      "progressPct": 0,
-      "updatedAt": 1797358243456
-    },
-    {
-      "id": "filme-jogosvorazesamanhecernacolheita",
-      "title": "Jogos Vorazes: Amanhecer na Colheita",
-      "cleanTitle": "Jogos Vorazes: Amanhecer na Colheita",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "rating": "7.6",
-      "category": "Catálogo",
-      "season": null,
-      "episode": null,
-      "epCode": "",
-      "audioMode": "dub",
-      "currentTime": 5,
-      "duration": 9031,
-      "progressPct": 0,
-      "updatedAt": 1797284786616
-    },
-    {
-      "id": "filme-emnomedeoutro",
-      "title": "Em Nome de Outro",
-      "cleanTitle": "Em Nome de Outro",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
-      "rating": "8.0",
-      "category": "Catálogo",
-      "season": null,
-      "episode": null,
-      "epCode": "",
-      "audioMode": "dub",
-      "currentTime": 11,
-      "duration": 7727,
-      "progressPct": 0,
-      "updatedAt": 1797277297733
-    },
-    {
-      "id": "filme-1400940",
-      "title": "Cara-de-Barro (2026)",
-      "cleanTitle": "Cara-de-Barro",
-      "type": "filme",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/dqvHs2YXks989ScXvsngbqAeBHX.jpg",
-      "rating": "7.7",
-      "category": "Terror",
-      "season": null,
-      "episode": null,
-      "epCode": "",
-      "audioMode": "dub",
-      "currentTime": 2876,
-      "duration": 6082,
-      "progressPct": 47,
-      "updatedAt": 1797083468865
-    },
-    {
       "id": "filme-39108",
       "title": "Dragon Ball Z O Ataque do Dragão (1995)",
       "cleanTitle": "Dragon Ball Z O Ataque do Dragão",
@@ -823,5 +751,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797509401123
+  "updatedAt": 1797855877153
 }
