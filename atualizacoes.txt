@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 21/12/2026 às 13:21:20 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5256 Séries | 0 Doramas | 1479 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 21/12/2026 às 10:25:40 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5256 Séries | 0 Doramas | 1479 Animes
@@ -6421,23 +6434,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Koukaku no Regios
 + [ANIME] Koutetsushin Jeeg
 + [ANIME] Krypto Salva o Dia!
-+ [ANIME] Kujima Why Sing When You Can Warble
-+ [ANIME] Kuma Miko
-+ [ANIME] Kung Fu Panda: Lendas do Dragão Guerreiro
-+ [ANIME] Kunoichi Tsubaki no Mune no Uchi
-+ [ANIME] Kunon the Sorcerer Can See
-+ [ANIME] Kure-nai
-+ [ANIME] Kurokami the Animation
-+ [ANIME] Kuroko's Basketball
-+ [ANIME] Kyoshiro to Towa no Sora
-+ [ANIME] Kyou Kara Maou!
-+ [ANIME] Kyoukai no Rinne
-+ [ANIME] Kyouryuu Shoujo Gauko
-+ [ANIME] Kyousou Giga
-+ [ANIME] LIAR GAME
-+ [ANIME] LOVE♥LOVE?
-+ [ANIME] Laid Back Camp
-+ [ANIME] Lamune
-+ [ANIME] Larva: Ilhados
-+ [ANIME] Lazarus
-+ [ANIME] Legend of Mana -The Teardrop Crystal-
++ [ANIME] Kujima Why Sing When You Can W
