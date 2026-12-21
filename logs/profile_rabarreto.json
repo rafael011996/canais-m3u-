@@ -8,6 +8,17 @@
   "searchHistory": [],
   "recentWatched": [
     {
+      "id": "ch-191",
+      "cleanTitle": "Globo TV Morena MS (Opção 1)",
+      "type": "canal",
+      "year": "Ao Vivo",
+      "poster": "http://jaetv.live/uploads/logo_69ff7f8261c482.74110206.png",
+      "rating": "7.5",
+      "category": "Catálogo",
+      "url": "https://live.lixe.net/hls/g3/TV%20MORENA%20CAMPO%20GRANDE%20TV/index.m3u8",
+      "watchedAt": 1797856011731
+    },
+    {
       "id": "filme-vingadoresdoutordestino",
       "title": "Vingadores: Doutor Destino",
       "cleanTitle": "Vingadores: Doutor Destino",
@@ -273,17 +284,6 @@
       "category": "Catálogo",
       "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20UHD%20TV/index.m3u8",
       "watchedAt": 1796870263471
-    },
-    {
-      "id": "ch_telecinepremiumopcao2",
-      "cleanTitle": "Telecine Premium (Opção 2)",
-      "type": "canal",
-      "year": "Ao Vivo",
-      "poster": "https://img.faz-o-eli.online/telecinepremium.png",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "url": "https://live.lixe.net/hls/g3/Telecine%20Premium%20HD%20TV/index.m3u8",
-      "watchedAt": 1796870244861
     }
   ],
   "continueWatching": [
@@ -307,6 +307,12 @@
     }
   ],
   "activityLog": [
+    {
+      "when": "2026-12-21 08:26:53 (MS)",
+      "action": "assistiu",
+      "detail": "Globo TV Morena MS (Opção 1) (canal)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-21 08:26:08 (MS)",
       "action": "busca",
@@ -764,5 +770,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797855975189
+  "updatedAt": 1797856011731
 }
