@@ -1,6 +1,6 @@
 Z Nation	2014	0	81
 Z: O Começo de Tudo	2015	0	10
-Z/X: Code Reunion		0	4
+Z/X: Code Reunion		0	12
 Zack & Cody: Gêmeos em Ação	2005	0	87
 Zack e Cody: Gêmeos a Bordo		0	86
 Zamanin Capilari - As Portas do Tempo		0	20
@@ -38,7 +38,7 @@ Zoo	2015	0	39
 Zootopia+	2022	0	6
 Zorra Total		0	322
 Zorro	1957	0	78
-Zorro	2024	0	10
+Zorro	2024	0	78
 Zou	2012	0	127
 Zouk a Bruxinha		0	13
 Zumbiverso	2023	0	15

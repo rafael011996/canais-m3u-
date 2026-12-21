@@ -67,7 +67,7 @@ Mágicas e Pegadinhas com Justin Willman	2024	0	6
 Magimoji Rurumo		0	12
 Magnatas do Crime	2024	0	16
 Magnolia Table: Receitas com Joanna Gaines	2021	0	43
-Magnum	2026	0	8
+Magnum	2026	0	18
 Magnum P.I.	2018	0	96
 Magoa - Yurek Cikmazi		0	28
 Magos: Contos da Arcadia	2020	0	10
@@ -118,7 +118,7 @@ Maldito Sonho de Conto de Fadas		1	10
 Malditos		1	7
 Maldivas		1	7
 Malevolent Spirits: Mononogatari		1	28
-Malhação	1995	1	277
+Malhação	1995	1	264
 Malhação	1999	1	277
 Malhação	2000	1	350
 Malhação	2002	1	322
@@ -255,7 +255,7 @@ Mary & George	2024	2	7
 Mary & Mike		2	6
 Masaba Masaba		2	6
 Masamune-kun no Revenge		2	24
-Masamune-kun's Revenge		2	12
+Masamune-kun's Revenge		2	24
 Máscaras de Oxigênio Não Cairão Automaticamente	2025	2	5
 Mascotes Extraordinários		2	6
 MASH		2	249
@@ -308,7 +308,7 @@ MaveriX		3	10
 Mawaru Penguindrum		3	24
 Max Verstappen: Anatomia de um Campeão		3	3
 Máxima		3	12
-Maxton Hall - O mundo entre nós	2024	3	16
+Maxton Hall - O mundo entre nós	2024	3	17
 May I Ask for One Final Thing		3	13
 Maya e os 3 Guerreiros	2021	3	9
 Mayans M.C.	2018	3	50
@@ -335,10 +335,10 @@ Me Salva Dessa!		3	4
 Me Tira Daqui	2021	3	12
 Mebius Dust	2026	3	12
 Mecânica em Família		3	8
+Mecha-Ude: Mechanical Arms		3	12
 Mechanical Marie		3	12
 Med Cezir Vidas Alheias		3	146
 Medabots	1999	3	129
-Medaka Box		3	23
 Medaka Kuroiwa is Impervious to My Charms		3	12
 Medalha de Honra		3	8
 Medalist	2025	3	22
@@ -424,6 +424,7 @@ Mercado Ilegal com Mariana van Zeller	2020	4	38
 Mercado - Piyasa		4	6
 Mercato	2024	4	8
 Mergulhando Em Seu Sorriso		4	31
+MERGULHO!!		4	1
 Mergulho - Dip		4	8
 Meritíssimo	2024	4	32
 Merlí. Sapere Aude	2019	4	8
@@ -497,7 +498,7 @@ Meu Nome é Earl		4	3
 Meu Nome é Farah	2023	4	130
 Meu Nome é Liberdade	2015	4	6
 Meu nome é Melek - Benim Adım Melek		4	50
-Meu Nome é Preta	2026	4	4
+Meu Nome é Preta	2026	5	4
 Meu nome e Zehra - Adı Zehra		5	14
 Meu Pai é Inventor		5	16
 Meu Pai e Outros Vexames	2021	5	8
@@ -548,6 +549,7 @@ Midnight Family		5	10
 Midnight Sun		5	8
 Midnight, Texas		5	19
 Mieruko-chan	2021	5	12
+Migi&Dali		5	13
 Migi to Dali		5	13
 Mikakunin De Shinkoukei		5	12
 Mike: Além de Tyson		5	8
@@ -596,8 +598,8 @@ Minha História de Amor com Yamada-kun Nível 999	2023	5	13
 Minha Juventude		5	12
 Minha Juventude - Ai de Mim - Gencligim Eyvah		5	17
 Minha Lady Jane	2024	5	8
-Minha Mae Ancara - Annem Ankara		5	15
-Minha Mãe com seu Pai	2025	5	20
+Minha Mae Ancara - Annem Ankara		6	15
+Minha Mãe com seu Pai	2025	6	20
 Minha Mãe Cozinha Melhor Que a Sua		6	10
 Minha Mana Apelona		6	12
 Minha Menina	2018	6	92
@@ -675,7 +677,7 @@ Mistérios Inexplorados com Danny Trejo	2024	6	8
 Mistérios no Alasca		6	8
 Mistérios Revelados: Edição Alienígena		6	6
 Mistérios Revelados: Enigmas Militares		6	6
-Mistérios sem Solução	2020	6	26
+Mistérios sem Solução	2020	6	32
 Mistérios Subterrâneos	2020	6	3
 Mistletoe Murders		6	6
 Mistress Kanan is Devilishly Easy		6	12
@@ -696,8 +698,8 @@ Mobile Suit Gundam Unicorn RE:0096		6	22
 Mobius		6	16
 Mocro Maffia		6	8
 Modernos de Meia Idade		6	10
-Mohi El Deen Ibn Arabi		6	30
-Molang		6	130
+Mohi El Deen Ibn Arabi		7	30
+Molang		7	130
 Molly McGee e o Fantasma		7	40
 Mom	2013	7	170
 Momentary Lily		7	14
@@ -757,9 +759,9 @@ Mordida de Amor		7	8
 More than a Married Couple, but Not Lovers		7	12
 Moria		7	8
 Moriarty the Patriot		7	24
-Moribito: O Guardião do Espírito		7	21
+Moribito: O Guardião do Espírito		7	26
 Morko e Mali		7	52
-Morphle	2019	7	68
+Morphle	2019	7	84
 Morphle e os Bichinhos Mágicos	2024	7	52
 Morra, Meu Amor		7	12
 Morrendo por Sexo	2025	7	8
@@ -789,7 +791,6 @@ MOURINHO		7	3
 Mouse		7	20
 Move		7	5
 Movidos a Diesel	2016	7	75
-Moyashimon		7	19
 Mr. Bean		7	14
 Mr. Bean A Série		7	14
 Mr. Bean: A Série Animada	2002	7	128
@@ -797,7 +798,7 @@ Mr. Corman	2021	7	10
 Mr Heart		7	9
 Mr. Iglesias		7	10
 Mr Inbetween		7	26
-Mr. Magoo	1960	7	59
+Mr. Magoo	1960	8	59
 Mr McMahon		8	6
 Mr. Mercedes		8	30
 Mr. Mikami's Classroom		8	10
@@ -875,7 +876,6 @@ Mushibugyo		8	26
 Mushikago no Cagaster		8	7
 Mushoku no Eiyuu Betsu ni Skill Nanka Iranakatta n da ga		8	12
 Mushoku Tensei: Jobless Reincarnation	2021	8	63
-Mushoku Tensei Jobless Reincarnation Dublado		8	27
 Music Box		8	1
 Music Girls		8	12
 Mussolini o Primeiro Facista		8	2
@@ -903,7 +903,7 @@ My Gift Lvl 9999 Unlimited Gacha		9	12
 My Gift Lvl 9999 Unlimited Gacha: Backstabbed in a Backwater Dungeon, I'm Out for Revenge!		9	2
 My Happy End		9	16
 My Hero Academia	2016	9	170
-My Hero Academia: Vigilantes	2025	9	39
+My Hero Academia: Vigilantes	2025	9	183
 My Heroic Husband		9	12
 My Home Hero		9	12
 My Lawyer Mr Jo		9	60
@@ -924,7 +924,7 @@ My New Boss is Goofy		9	12
 My Next Life as a Villainess: All Routes Lead to Doom!		9	19
 My Only Sunshine		9	16
 My Ribdiculous Reincarnation		9	11
-My Rival and Me		9	10
+My Rival and Me		9	11
 My Royal Nemesis	2026	9	14
 My Runway		9	6
 My Safe Zone		9	8
