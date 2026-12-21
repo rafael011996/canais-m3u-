@@ -285,44 +285,7 @@
       "watchedAt": 1796870218037
     }
   ],
-  "continueWatching": [
-    {
-      "id": "filme-39108",
-      "title": "Dragon Ball Z O Ataque do Dragão (1995)",
-      "cleanTitle": "Dragon Ball Z O Ataque do Dragão",
-      "type": "filme",
-      "year": "1995",
-      "poster": "https://image.tmdb.org/t/p/w342/3HKCZmoTK3gwYJAFBTvJETaaDFt.jpg",
-      "rating": "7.5",
-      "category": "Animação",
-      "season": null,
-      "episode": null,
-      "epCode": "",
-      "audioMode": "dub",
-      "currentTime": 594,
-      "duration": 3110,
-      "progressPct": 19,
-      "updatedAt": 1797078857041
-    },
-    {
-      "id": "serie-312359",
-      "title": "Dragon Ball Super Beerus Legendado",
-      "cleanTitle": "Dragon Ball Super Beerus Legendado",
-      "type": "serie",
-      "year": "2026",
-      "poster": "https://image.tmdb.org/t/p/w342/w5ai45092PIlV1Vbt7kswry2C03.jpg",
-      "rating": "7.5",
-      "category": "Catálogo",
-      "season": 1,
-      "episode": 1,
-      "epCode": "T01E01",
-      "audioMode": "dub",
-      "currentTime": 14,
-      "duration": 1397,
-      "progressPct": 1,
-      "updatedAt": 1797078798295
-    }
-  ],
+  "continueWatching": [],
   "activityLog": [
     {
       "when": "2026-12-17 08:10:02 (MS)",
@@ -751,5 +714,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797855877153
+  "updatedAt": 1797855879778
 }
