@@ -286,8 +286,33 @@
       "watchedAt": 1796870244861
     }
   ],
-  "continueWatching": [],
+  "continueWatching": [
+    {
+      "id": "filme-vingadoresdoutordestino",
+      "title": "Vingadores: Doutor Destino",
+      "cleanTitle": "Vingadores: Doutor Destino",
+      "type": "filme",
+      "year": "2026",
+      "poster": "https://image.tmdb.org/t/p/w342/j8ThEXgdGWYg1uWdSqygOSnlIA2.jpg",
+      "rating": "6.7",
+      "category": "Catálogo",
+      "season": null,
+      "episode": null,
+      "epCode": "",
+      "audioMode": "dub",
+      "currentTime": 5,
+      "duration": 8942,
+      "progressPct": 0,
+      "updatedAt": 1797855948305
+    }
+  ],
   "activityLog": [
+    {
+      "when": "2026-12-21 08:25:50 (MS)",
+      "action": "progresso",
+      "detail": "Vingadores: Doutor Destino  (0%)",
+      "device": "iPhone"
+    },
     {
       "when": "2026-12-21 08:25:40 (MS)",
       "action": "assistiu",
@@ -721,5 +746,5 @@
       "device": "iPhone"
     }
   ],
-  "updatedAt": 1797855938512
+  "updatedAt": 1797855948305
 }
