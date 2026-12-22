@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 22/12/2026 às 11:23:00 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5256 Séries | 0 Doramas | 1479 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 21/12/2026 às 13:21:20 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5256 Séries | 0 Doramas | 1479 Animes
@@ -6417,21 +6430,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Kipo e os Animonstros
 + [ANIME] Kiss Dum: Engage Planet
 + [ANIME] Kiss Him,Not Me
-+ [ANIME] Kiss x Sis
-+ [ANIME] Kobato.
-+ [ANIME] Kodomo No Jikan
-+ [ANIME] Koi Kaze
-+ [ANIME] Koi To Uso
-+ [ANIME] Koi wa Sekai Seifuku no Ato de
-+ [ANIME] Kokoro Connect
-+ [ANIME] Komi San Wa Comyushou Desu
-+ [ANIME] Komori-san Wa Kotowarenai!
-+ [ANIME] Kono Minikuku Mo Utsukushii Sekai
-+ [ANIME] Konosuba As Bencaos De Deus Neste Mundo Maravilhoso Dublado
-+ [ANIME] Kore wa Zombie Desu ka?
-+ [ANIME] Kotaro Vai Morar Sozinho
-+ [ANIME] Kotoura-san
-+ [ANIME] Koukaku no Regios
-+ [ANIME] Koutetsushin Jeeg
-+ [ANIME] Krypto Salva o Dia!
-+ [ANIME] Kujima Why Sing When You Can W
++ [ANIME] Kiss x Si
