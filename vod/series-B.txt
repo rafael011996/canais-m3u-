@@ -26,6 +26,7 @@ Bad Boy	2024	0	8
 Bad Boys e Bilionários: Índia		0	3
 Bad Buddy The Series		0	12
 Bad Genius The Series		0	12
+Bad Guys [209407]		0	12
 Bad Guys	2014	0	12
 Bad Monkey	2024	0	12
 Bad Prosecutor		0	12
@@ -51,6 +52,7 @@ Bakuman		0	75
 Bakumatsu		0	12
 Bakumatsu Kikansetsu Irohanihoheto		0	3
 Bakuretsu Hunters		0	26
+Bakuten!!		0	12
 Balacobaco		0	163
 Balaraw: A Ilha de Sangue		0	6
 Ballard: Crimes Sem Resposta	2025	0	10
@@ -96,8 +98,8 @@ Barbie: It Takes Two	2022	0	26
 Barbie: Life in the Dreamhouse	2012	0	12
 Barbie: Um Toque de Mágica	2023	0	26
 Barca de Palavras		0	10
-Barganha	2022	0	6
-Barra Brava		0	8
+Barganha	2022	1	6
+Barra Brava		1	8
 Barra Bravas		1	8
 Barrabrava		1	16
 Barracuda Queens	2023	1	12
@@ -196,8 +198,8 @@ Bela, a Feia	2009	1	334
 Bela, Recatada e do Lar	2016	1	103
 Bela Vida		1	11
 Belas Maldições	2019	1	13
-Beleza Fatal	2025	1	40
-Beleza Impiedosa	2022	1	12
+Beleza Fatal	2025	2	40
+Beleza Impiedosa	2022	2	12
 Beleza Interior		2	16
 Beleza Plástica		2	8
 Beleza Pura	2008	2	258
@@ -228,7 +230,7 @@ Ben 10: Omniverse	2012	2	80
 Ben 10: Supremacia Alienígena	2010	2	72
 Ben Bu Cihana Sığmazam		2	33
 Ben Hur		2	2
-Ben-Hur: A Série	2026	2	38
+Ben-Hur: A Série	2026	2	28
 Ben Leman		2	13
 Ben-To		2	12
 Benjaman Kyle: O Homem Sem Identidade	2026	2	4
@@ -296,8 +298,8 @@ Bikini Warriors		2	12
 Bilardo: O Doutor do Futebol		2	4
 Bill Russell: Lenda da NBA	2023	2	2
 Billions	2016	2	84
-Billy Joel: And So It Goes		2	2
-Billy the Kid	2022	2	24
+Billy Joel: And So It Goes		3	2
+Billy the Kid	2022	3	24
 Binbou Shimai Monogatari		3	10
 Binbougami Ga!		3	13
 Binchou-tan		3	3
@@ -355,7 +357,7 @@ Blanca		3	12
 BlazBlue Alter Memory		3	8
 Blaze and the Monster Machines		3	20
 Blaze e os Monster Machines		3	20
-Bleach	2004	3	1061
+Bleach	2004	3	1058
 Bleach: Thousand-Year Blood War	2025	3	50
 Blend S		3	8
 Blindspotting	2021	3	16
@@ -396,8 +398,8 @@ BMF (Black Mafia Family)		3	38
 BNA		3	9
 Boa Noite, Mundo		3	12
 Boa Sorte, Charlie!	2010	3	100
-Boardwalk Empire: O Império do Contrabando		3	56
-Boate Kiss: A Tragédia de Santa Maria	2023	3	5
+Boardwalk Empire: O Império do Contrabando		4	56
+Boate Kiss: A Tragédia de Santa Maria	2023	4	5
 Bob Burnquist: A Lenda do Skate	2024	4	4
 Bob Esponja Calça Quadrada	1999	4	475
 Bob, o Construtor		4	52
@@ -496,8 +498,8 @@ Break Point		4	11
 Breaking Bad	2008	4	62
 Breaking Bad A Química do Mal		4	62
 Breakthrough: Bem-Vindo ao Futuro		4	6
-Breathe		4	8
-Breathe: Pelas Sombras	2020	4	20
+Breathe		5	8
+Breathe: Pelas Sombras	2020	5	20
 Breeders	2020	5	30
 Breeze By The Sea		5	12
 Brega & Chique	1987	5	247
@@ -576,11 +578,13 @@ Butareba -The Story of a Man Turned into a Pig-		5	12
 Butlers X Battlers		5	12
 Buttobi!! CPU		5	2
 Buuu - Um chamado para a aventura		5	26
+Buy My Boss		5	3
 Buzzer BeateR		5	13
 By the Grace of the Gods		5	24
 Bye Bye, Earth	2024	5	30
 The Banished Court Magician Aims to Become the Strongest		5	12
 The Black Dagger Brotherhood (2025)		5	6
 The Blame		5	4
+The Boy and I Who Will Break Up in 100 Days (2026)		5	6
 The Boy That Never Was		5	4
 The Boys from Brazil: Rise of the Bolsonaros		5	3

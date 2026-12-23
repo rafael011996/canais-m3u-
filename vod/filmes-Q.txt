@@ -26,7 +26,7 @@ Quando a Morte Sussurra 2 (2024)	dub=18:1247019,22:309867,22:309866,26:309867,26
 Quando a Morte Sussurra (2023)	dub=18:1134433,22:309865,22:309864,26:309865,26:309864,24:309865,24:309864,32:51557,32:87228,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784241.mp4	leg=32:87228,20:261295,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792141.mp4
 Quando a Morte Sussurra 3 (2025)	dub=18:1410399,22:366328,22:366327,26:366328,26:366327,24:366328,24:366327,32:97343,32:97285,20:286178	leg=32:97285,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794395.mp4
 Quando a Sorte Acaba	dub=32:18939,32:87266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776557.mp4	leg=32:87266,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792172.mp4
-Quando A Verdade Veio A Tona Um Amor Ardente	dub=32:303364	leg=32:303364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799169.mp4
+Quando A Verdade Veio A Tona Um Amor Ardente	dub=32:303364
 Quando a Vida Acontece (2020)	dub=18:754800,22:87171,26:87171,24:87171,32:30861,20:65196,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779702.mp4
 Quando Anjos Cantam (2013)	dub=18:57210,22:31585,26:31585,24:31585,32:18941,20:287092,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776574.mp4
 Quando as Luzes se Apagam	dub=22:21827,26:21827,24:21827,32:51562,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784297.mp4
@@ -50,14 +50,15 @@ Quando Meus Gêmeos Encontraram Seu Pai	dub=32:303375	leg=32:303375,http://encon
 Quando Meus Pais Salvaram a Terra (1992)	dub=18:27295,22:133074,26:133074,24:133074,32:18946,20:287098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776632.mp4
 Quando Nasce o Amor (2023)	dub=18:1067821,20:282638
 Quando nos Conhecemos (2018)	dub=18:433310,22:20798,26:20798,24:20798,32:18950,20:287094,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776658.mp4
-Quando o Amor Acontece (1998)	dub=18:9715,22:111598,26:111598,24:111598,32:42713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782354.mp4,20:71656,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806559.mp4
+Quando o Amor Acontece	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806559.mp4
+Quando o Amor Acontece (1998)	dub=18:9715,22:111598,26:111598,24:111598,32:42713,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782354.mp4,20:71656
 Quando o Amor Acontece (2020)	dub=18:672852
 Quando O Amor Chega	dub=22:389633,26:389633,24:389633
 Quando o amor Chega Tarde Demais	dub=32:303153	leg=32:303153,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799073.mp4
-QUANDO O AMOR DE REPENTE ACONTECE (2020)	dub=32:301775	leg=32:301775,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797679.mp4
+QUANDO O AMOR DE REPENTE ACONTECE (2020)	dub=32:301775
 QUANDO O AMOR NAO BASTA	dub=32:302321	leg=32:302321,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798014.mp4
 Quando o Amor Não É Suficiente	dub=22:352421,26:352421,24:352421,32:30873,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779347.mp4
-QUANDO O AMOR SE FOI (2024)	dub=32:301774,32:302287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797649.mp4	leg=32:302287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798363.mp4
+QUANDO O AMOR SE FOI (2024)	dub=32:301774,32:302287,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797649.mp4
 QUANDO O AMOR SECOU	dub=32:302788	leg=32:302788,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798610.mp4
 Quando o Amor Surge da Dor	dub=20:280040
 QUANDO O AMOR VIRA TRAICAO	dub=32:301660,32:301742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797527.mp4	leg=32:301742,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797723.mp4
@@ -87,7 +88,7 @@ Quando Te Conheci	dub=18:301875
 QUANDO TE ENCONTREI	dub=22:389635,26:389635,24:389635,32:302319,32:302323	leg=32:302319,32:302323,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797946.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798082.mp4
 Quando Te Encontrei - Love In Time	dub=32:302932,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799101.mp4
 Quando Tudo Parece Perdido (2015)	dub=18:465032,20:6093
-Quando um Estranho Chama	dub=18:45964,18:10053,22:128591,26:128591,24:128591,32:51575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784414.mp4
+Quando um Estranho Chama	dub=18:45964,22:128591,26:128591,24:128591,32:51575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784414.mp4
 Quando um Homem Ama uma Mulher	dub=18:10449,22:128838,26:128838,24:128838,32:30898,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779537.mp4
 Quando Um Homem É Homem	dub=18:15263
 Quando Você Chegou (2018)	dub=18:375785,22:405853,22:405852,26:405853,26:405852,24:405853,24:405852,32:18960,20:287086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776737.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/3085000.mp4
@@ -107,7 +108,6 @@ Quarentena Pra Quem?	dub=18:861750
 Quarta Cadeira Matheus e Kauan Part Jorge e Mateus	dub=20:102132
 Quarta Série (2021)	dub=22:158971,22:158970,26:158971,26:158970,24:158971,24:158970,32:30914,32:87313,20:121147,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779648.mp4	leg=32:87313,20:158296,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792198.mp4
 Quarteto Amigo (2018)	dub=18:510334,22:392804,22:392803,26:392804,26:392803,24:392804,24:392803,32:18956,32:312559,20:287112	leg=32:312559,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800958.mp4
-Quarteto Fantástico	dub=18:166424
 Quarteto Fantastico 1	dub=22:20199,26:20199,24:20199,32:6703,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804103.mp4
 Quarteto Fantastico 2	dub=22:20200,26:20200,24:20200,32:6710,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804169.mp4
 Quarteto Fantástico (2005)	dub=18:9738,20:2082,20:2084
@@ -121,13 +121,14 @@ Quartos Vazios	dub=18:1525091,22:354166,22:354165,26:354166,26:354165,24:354166,
 Quartos Vazios 4K	dub=22:402541,22:366510,26:402541,26:366510,24:402541,24:366510,32:97484
 Quase 18	dub=22:20799,26:20799,24:20799,32:18965,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776773.mp4
 Quase Amigos	dub=18:436459,22:21138,26:21138,24:21138,32:30924,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779369.mp4
-QUASE AMOR	dub=32:302771,32:302318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798519.mp4	leg=32:302318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798408.mp4
+QUASE AMOR	dub=32:302771,32:302318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798519.mp4
 Quase Apaixonados (2024)	dub=18:1270003,22:343221,22:343220,26:343221,26:343220,24:343221,24:343220,32:42715,32:87360,20:272271	leg=32:87360,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792225.mp4
 Quase Casados	dub=18:588717
 Quase Deserto	dub=18:1540605,22:372421,22:372420,26:372421,26:372420,24:372421,24:372420,32:250950,32:254820,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795115.mp4	leg=32:250936,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795002.mp4
 Quase Deuses	dub=18:20544,22:97205,26:97205,24:97205,32:30911,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779622.mp4
 Quase Dois Irmãos	dub=18:49449,22:138857,26:138857,24:138857,32:30928,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779403.mp4
-Quase Famosos (2000)	dub=18:786,22:202005,22:202004,26:202005,26:202004,24:202005,24:202004,32:30919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779679.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806541.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806574.mp4
+Quase Famosos	dub=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806541.mp4	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2806574.mp4
+Quase Famosos (2000)	dub=18:786,22:202005,22:202004,26:202005,26:202004,24:202005,24:202004,32:30919,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779679.mp4
 Quase Famosos (2019)	dub=18:641004,32:18983,32:87318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776949.mp4,20:153195	leg=32:87318,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792252.mp4
 Quase Humanos A Revolução dos Macacos	dub=22:401525,22:401524,26:401525,26:401524,24:401525,24:401524	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802388.mp4
 Quase Igual aos Outros	dub=22:395294,22:395293,26:395294,26:395293,24:395294,24:395293,32:314436,32:314564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801116.mp4	leg=32:314564,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801545.mp4
@@ -175,7 +176,7 @@ Que Família é Essa? (2016)	dub=18:391700,22:92008,26:92008,24:92008,32:18997,2
 Que Haja Luz (2017)	dub=18:480881,22:105263,26:105263,24:105263,32:30954,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779596.mp4
 Que Haja Luz / A Luz Divina (2017)	dub=20:6038
 Que Horas Ela Volta? (2015)	dub=18:310569,22:129570,26:129570,24:129570,32:39152,20:74565,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781631.mp4
-Que Horas Eu Te Pego (2023)	dub=18:884605,22:381988,22:381987,26:381988,26:381987,24:381988,24:381987,32:58228,32:19002,20:155741	leg=32:301230,32:87364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797044.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792222.mp4
+Que Horas Eu Te Pego (2023)	dub=18:884605,22:381988,22:381987,26:381988,26:381987,24:381988,24:381987,32:58228,32:19002,20:155741	leg=32:87364,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792222.mp4
 Que Horas Eu Te Pego 4K	dub=22:208223,26:208223,24:208223,32:58228
 Que Léon (2018)	dub=18:567452,22:30557,26:30557,24:30557,32:42751,20:71659,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782129.mp4
 Que Mãe Sou Eu (2025)	dub=18:729713,20:287867
@@ -193,10 +194,11 @@ Quebra de Fidelidade	dub=22:380492,22:380491,26:380492,26:380491,24:380492,24:38
 Quebrando a Banca (2008)	dub=18:8065,22:120709,26:120709,24:120709,32:30959,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779626.mp4
 Quebrando as Regras 4 (2021)	dub=18:763025,22:160433,22:160431,26:160433,26:160431,24:160433,24:160431,32:6715,32:87376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804202.mp4	leg=32:87376,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792344.mp4
 Quebrando Correntes	dub=18:841575,22:185299,22:185298,26:185299,26:185298,24:185299,24:185298,32:30963,32:87404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779651.mp4	leg=32:87404,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791951.mp4
-Quebrando o Gelo	dub=18:15489,32:53261,32:302264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784840.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798216.mp4	leg=32:87371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792311.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798402.mp4
-Quebrando o Gelo (2022)	dub=18:1032412,22:365277,22:365276,26:365277,26:365276,24:365277,24:365276,32:301231	leg=32:301231,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797074.mp4,20:158295
+Quebrando o Gelo	dub=18:15489,32:53261,32:302264,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2784840.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798216.mp4	leg=32:87371,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792311.mp4
+Quebrando o Gelo (2022)	dub=18:1032412,22:365277,22:365276,26:365277,26:365276,24:365277,24:365276,32:301231	leg=20:158295
+Quebrando Regras	dub=32:30968,32:87382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779680.mp4	leg=32:87382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791920.mp4
 Quebrando Regras 2 (2011)	dub=18:70006,22:21140,26:21140,24:21140,32:30973,20:2086,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779711.mp4
-Quebrando Regras (2008)	dub=18:8456,22:325023,22:325022,26:325023,26:325022,24:325023,24:325022,32:30968,32:87382,20:261134	leg=32:87382,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2791920.mp4
+Quebrando Regras (2008)	dub=18:8456,22:325023,22:325022,26:325023,26:325022,24:325023,24:325022,20:261134
 Quebrando Regras (2025)	dub=18:1379520,20:262548
 Quebrando Regras 3	dub=22:21141,26:21141,24:21141,32:30982,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779772.mp4
 Quebrando Regras 3: Não Se Rendam (2016)	dub=18:391757,22:390202,22:390201,26:390202,26:390201,24:390202,24:390201,32:310662,32:310694,20:261135	leg=32:310694,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800523.mp4
@@ -214,7 +216,7 @@ Queen & Slim (2019)	leg=20:158298
 Queen - The Freddie Mercury Tribute Concert 10th Anniversary Documentary	dub=18:719202
 Queen Tut (2024)	dub=18:1020386,22:367463,22:367462,26:367463,26:367462,24:367463,24:367462,32:98609,32:98683,20:288321	leg=32:98683,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2794255.mp4
 Queenmaker: Criando uma It Girl	leg=18:1109714.mp4?lang=leg
-Queens	dub=18:647316,22:109145,26:109145,24:109145,32:19016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776697.mp4
+Queens	dub=22:109145,26:109145,24:109145,32:19016,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776697.mp4
 Queens Of The Stone Age: Glastonbury 2023	dub=22:200990,26:200990,24:200990
 Queer	dub=22:305585,26:305585,24:305585,32:87410	leg=32:87410,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792033.mp4
 Queima de Arquivo (1996)	dub=22:20202,26:20202,24:20202,32:6718,20:2087,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2804236.mp4
@@ -226,7 +228,7 @@ Queimando Tudo	dub=22:311149,22:311148,26:311149,26:311148,24:311149,24:311148,3
 QUEIMAR O AMOR AO ANOITECER	dub=32:302329	leg=32:302329,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798281.mp4
 Queime Depois de Ler	dub=18:4944,22:100944,26:100944,24:100944,32:19025,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776751.mp4
 QUEIME MEU AMOR	dub=32:302211	leg=32:302211,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797980.mp4
-QUEIME MINHA, GORDA	dub=32:301776	leg=32:301776,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797715.mp4
+QUEIME MINHA, GORDA	dub=32:301776
 Queime Todas Minhas Cartas (2022)	dub=22:358154,22:358153,26:358154,26:358153,24:358154,24:358153,32:1057,32:87420,20:279541,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795971.mp4	leg=32:87420,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792096.mp4
 Quem Acabou com o Montreal Expos (2025)	dub=18:1544623,22:349710,22:349709,26:349710,26:349709,24:349710,24:349709,32:87436,20:275550	leg=32:87436,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792157.mp4
 Quem Cantara as suas Cancoes	dub=18:438373,22:22078,26:22078,24:22078,32:30985,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779372.mp4
@@ -236,8 +238,9 @@ Quem Dispara Primeiro (1968)	dub=20:218859
 Quem é Essa	dub=18:1235913,22:347695,22:347694,26:347695,26:347694,24:347695,24:347694,32:19052,32:87500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776558.mp4	leg=32:87500,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792233.mp4
 Quem é JonBenet (2017)	dub=18:430826	leg=20:158299
 Quem é Martin Mull	dub=22:399923,26:399923,24:399923	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802076.mp4
-Quem é Morto Sempre Aparece (2005)	dub=18:9968,22:348841,22:348840,26:348841,26:348840,24:348841,24:348840,32:19027,32:87505
-Quem é Morto Sempre Aparece (2025)	dub=18:1434161,32:58239,32:19027,20:275357,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785968.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776576.mp4	leg=32:87505,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792262.mp4
+Quem é Morto Sempre Aparece	dub=32:58239,32:19027,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785968.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776576.mp4	leg=32:87505,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792262.mp4
+Quem é Morto Sempre Aparece (2005)	dub=18:9968,22:348841,22:348840,26:348841,26:348840,24:348841,24:348840
+Quem é Morto Sempre Aparece (2025)	dub=18:1434161,20:275357
 Quem é Morto Sempre Aparece 4K	dub=22:351556,26:351556,24:351556,32:58239
 QUEM E O PROTAGONISTA - APAGANDO VOCE DA MINHA MENTE	dub=32:301593	leg=32:301593,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797435.mp4
 Quem e Quem A Gêmea de Voz	dub=20:64794
@@ -245,7 +248,7 @@ Quem e Quem - As Gemeas de Voz Vol.2	dub=22:26884,26:26884,24:26884
 Quem é seu Pai? (2023)	dub=18:1163402,22:393530,22:393529,26:393530,26:393529,24:393530,24:393529,32:313109,32:313127,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800837.mp4	leg=32:313118,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801017.mp4
 Quem é você, Charlie Brown? (2021)	dub=18:836919,22:140789,22:140783,26:140789,26:140783,24:140789,24:140783
 Quem Encontra um Amigo, Encontra um Tesouro (1981)	dub=22:20802,26:20802,24:20802,20:218846
-Quem Está Aí (2022)	dub=18:986718,22:292425,22:292424,26:292425,26:292424,24:292425,24:292424,32:45813,32:87443,20:249680	leg=32:87443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792249.mp4
+Quem Está Aí (2022)	dub=22:292425,22:292424,26:292425,26:292424,24:292425,24:292424,32:45813,32:87443,20:249680,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782804.mp4	leg=32:87443,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792249.mp4
 Quem Está no Controle (2021)	dub=18:896713,22:266678,22:266677,26:266678,26:266677,24:266678,24:266677,32:45809,32:87441,20:239940	leg=32:87441,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792219.mp4
 Quem Está Rindo Agora (2020)	dub=18:749047,22:250706,22:250705,26:250706,26:250705,24:250706,24:250705,32:51607,32:87448,20:222648	leg=32:87448,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792278.mp4
 Quem Eu Mais Quero Conhecer	dub=18:1033910,22:347697,22:347696,26:347697,26:347696,24:347697,24:347696,32:30987,32:87453,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779533.mp4	leg=32:87453,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792310.mp4
@@ -278,7 +281,7 @@ Quem vai Ficar com Mary? (1998)	dub=18:544,22:21585,26:21585,24:21585,32:42733,2
 Quem Vai Ficar com Masha (2022)	dub=18:591662,22:270422,22:270421,26:270422,26:270421,24:270422,24:270421,32:6721,32:87484,20:242442	leg=32:87484,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792112.mp4
 Quem Vai Salvar o Natal 2 (2025)	dub=18:1196207,22:355575,22:355574,26:355575,26:355574,24:355575,24:355574,32:310514,32:1061,20:279977	leg=32:87488,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792145.mp4
 Quem Vai Salvar o Natal 2 4K	dub=22:389300,26:389300,24:389300,32:310514
-Quem Vê Cara (2024)	dub=18:1255017,22:293217,22:293216,26:293217,26:293216,24:293217,24:293216,32:19047,32:87491,20:249716	leg=32:87491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792176.mp4
+Quem Vê Cara (2024)	dub=22:293217,22:293216,26:293217,26:293216,24:293217,24:293216,32:19047,32:87491,20:249716,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776536.mp4	leg=32:87491,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792176.mp4
 Quem Vê Cara Não Vê Coração	dub=22:350946,22:350945,26:350946,26:350945,24:350946,24:350945,32:19043,32:87496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776932.mp4	leg=32:87496,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792207.mp4
 Quem Você Levaria para uma Ilha Deserta? (2019)	dub=18:586333,22:22079,26:22079,24:22079,32:19038,20:287114,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776905.mp4
 Quem Você Pensa que Sou (2019)	dub=18:544404,22:35967,26:35967,24:35967,32:31002,20:40792,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779642.mp4
@@ -290,7 +293,6 @@ Querendo ou Não	dub=22:401162,26:401162,24:401162	leg=http://encontreaquix.org:
 Queria Que Você fosse A Minha Esposa	dub=32:303363	leg=32:303363,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799134.mp4
 Queria Você Aqui (2025)	dub=18:842328,22:323962,22:323961,26:323962,26:323961,24:323962,24:323961,32:42728,32:87508,20:261978	leg=32:87508,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792291.mp4
 Querida	dub=32:58234,32:45823,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785936.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782863.mp4	leg=32:87522,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792009.mp4
-Querida (2025)	dub=32:301232	leg=32:301232,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797103.mp4
 Querida 4K	dub=32:58234
 Querida Alice (2022)	dub=18:850028,22:186771,22:186748,26:186771,26:186748,24:186771,24:186748	leg=20:158300
 Querida, Alice (2023)	dub=20:148823
@@ -298,21 +300,22 @@ Querida, Alice 4K	dub=22:186772,26:186772,24:186772
 Querida Elizabeth (2020)	dub=18:659551,22:265320,22:265319,26:265320,26:265319,24:265320,24:265319,32:19057,32:87517,20:238944	leg=32:87517,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792356.mp4
 Querida, Encolhi a Gente	dub=22:157976,26:157976,24:157976
 Querida Encolhi as Crianças (1989)	dub=18:9354,22:112419,22:112391,26:112419,26:112391,24:112419,24:112391,32:19061,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776631.mp4
-QUERIDA, ENCONTREI VOCE - BABY I FOUND YOU	dub=32:302355	leg=32:302355,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798510.mp4
+QUERIDA, ENCONTREI VOCE - BABY I FOUND YOU	dub=32:302355
 Querida, Estiquei o Bebê (1992)	dub=18:11158,20:242838
 Querida Estranha	dub=22:288591,26:288591,24:288591,32:87512	leg=32:87512,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792325.mp4
 Querida Léa (2021)	dub=18:833428,22:284559,22:284558,26:284559,26:284558,24:284559,24:284558,32:31007,32:87528,20:248149	leg=32:87528,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792074.mp4
 Querida Mamãe (2017)	dub=18:480636,22:22588,26:22588,24:22588,32:39165,20:283672,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781700.mp4
 Querida por Favor nao Case com ele	dub=32:303151	leg=32:303151,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799004.mp4
-QUERIDA QUELI SOU A HERDEIRA MAIS RICA	dub=32:302881	leg=32:302881,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798796.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799361.mp4
+QUERIDA QUELI SOU A HERDEIRA MAIS RICA	dub=32:302881
 Querida Zoe (2022)	dub=18:646473,22:204449,22:204448,26:204449,26:204448,24:204449,24:204448,32:31008,32:87529,20:154287	leg=32:87529,20:154766,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792041.mp4
 Queridinhas	dub=18:27458,22:308399,22:308398,26:308399,26:308398,24:308399,24:308398,32:19066,32:87539,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776656.mp4	leg=32:87539,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792138.mp4
 Querido	dub=32:19071,32:87544,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776686.mp4	leg=32:87544,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792169.mp4
-QUERIDO, APENAS DIGA SIM!	dub=32:302714	leg=32:302714,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798573.mp4
+QUERIDO, APENAS DIGA SIM!	dub=32:302714
 Querido David (2023)	dub=18:1059372,22:186770,22:186744,26:186770,26:186744,24:186770,24:186744,32:19075,32:87534,20:148824	leg=32:87534,20:158303,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792106.mp4
 Querido Evan Hansen (2021)	dub=18:567690,22:149602,22:149601,26:149602,26:149601,24:149602,24:149601,32:31014,32:87545,20:100790	leg=32:87545,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792199.mp4
 QUERIDO IRMAO SEU AMOR VEIO TARDE DEMAIS	dub=32:301477,32:302341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797665.mp4	leg=32:302341,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2798416.mp4
-Querido John (1964)	dub=18:22971,18:75653,22:21586,26:21586,24:21586,32:42738,20:1046,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782063.mp4
+Querido John	dub=32:42738,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2782063.mp4
+Querido John (1964)	dub=18:22971,22:21586,26:21586,24:21586,20:1046
 Querido John (2010)	dub=20:71658
 QUERIDO MARIDO VAMOS NOS DIVORCIAR	dub=32:301777	leg=32:301777,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797749.mp4
 Querido Menino	dub=18:451915,22:185259,22:185258,26:185259,26:185258,24:185259,24:185258,32:58244,32:31012,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2785997.mp4	leg=32:87562,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792327.mp4
@@ -334,9 +337,10 @@ Quero-te Tanto! (2019)	dub=18:611674,22:41857,26:41857,24:41857,32:19099,20:2871
 Quero Viver Ate O Fim	dub=32:303099	leg=32:303099,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799230.mp4
 Quero Você (2025)	dub=18:1300116,22:340270,22:340269,26:340270,26:340269,24:340270,24:340269,32:42747,32:87596,20:269638	leg=32:87596,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792108.mp4
 Questão de Escolha (2014)	dub=18:294866,22:128837,26:128837,24:128837,32:31024,20:6096,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779831.mp4
-Questão de Honra (1992)	dub=18:881,22:318566,22:318565,26:318566,26:318565,24:318566,24:318565,32:31018,32:87575,20:304564	leg=32:87575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792411.mp4
-Questão de Honra (2022)	dub=18:1291945,32:301233,20:246325	leg=32:301233,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2797129.mp4
-Questão de Sobrevivência (2022)	dub=18:1115980,22:373835,22:373834,26:373835,26:373834,24:373835,24:373834,32:250112,32:250098,20:292598	leg=32:250098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795105.mp4
+Questão de Honra	dub=32:31018,32:87575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2779779.mp4	leg=32:87575,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792411.mp4
+Questão de Honra (1992)	dub=18:881,22:318566,22:318565,26:318566,26:318565,24:318566,24:318565,20:304564
+Questão de Honra (2022)	dub=18:1291945,32:301233,20:246325
+Questão de Sobrevivência (2022)	dub=22:373835,22:373834,26:373835,26:373834,24:373835,24:373834,32:250112,32:250098,20:292598,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795167.mp4	leg=32:250098,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2795105.mp4
 Questao de Tempo (2013)	dub=18:122906,22:92677,26:92677,24:92677,32:19103,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2776566.mp4
 Questões de Família (2019)	dub=18:536331,22:289651,22:289650,26:289651,26:289650,24:289651,24:289650,32:31025,32:87579,20:249254	leg=32:87579,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2792436.mp4
 Quiero que me mantengan	dub=22:398368,26:398368,24:398368	leg=http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802227.mp4
@@ -344,7 +348,7 @@ Quincas Berro d'Água (2010)	dub=20:283700
 Quincas Berro Dagua	dub=22:101667,26:101667,24:101667,32:39170,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2781717.mp4
 Quíntuplos	dub=18:101514
 Quintuplos Nao Brinque com a Mamae	dub=32:303368	leg=32:303368,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2799314.mp4
-Quinze	dub=18:300464,22:395710,26:395710,24:395710,32:314632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801363.mp4
+Quinze	dub=22:395710,26:395710,24:395710,32:314632,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801363.mp4
 Quinze Dias (2026)	dub=18:1418582,22:393293,22:393292,26:393293,26:393292,24:393293,24:393292,32:313106,32:312569,20:305066	leg=32:312560,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2800997.mp4
 Quinze Dias 4K	dub=22:393450,26:393450,24:393450,32:313106
 Quinze Quase Dezesseis (2023)	dub=18:1169149,22:395334,26:395334,24:395334,32:314633,32:314673,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2801393.mp4,http://encontreaquix.org:80/movie/3llohwk4g9/kwf099q30o/2802028.mp4

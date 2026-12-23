@@ -1,4 +1,190 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 23/12/2026 às 09:13:22 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 454 Canais | 28067 Filmes | 5358 Séries | 0 Doramas | 1473 Animes
+RESUMO DA RODADA: +133 adicionado(s) | -42 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
++ [SÉRIE] 30-sai no Hoken Taiiku
++ [SÉRIE] 7Seeds
++ [SÉRIE] 8 em Istambul
++ [SÉRIE] A Canção de Apolo
++ [SÉRIE] A Criatura
++ [SÉRIE] A Herbivorous Dragon of 5,000 Years Gets Unfairly Villainized S2
++ [SÉRIE] A Rosa de Versalhes
++ [SÉRIE] A Terra dos Guerreiros
++ [SÉRIE] A.mar
++ [SÉRIE] AJIN: Demi-Human
++ [SÉRIE] Adachi and Shimamura
++ [SÉRIE] Africa Salaryman
++ [SÉRIE] Agatha Christie’s Great Detectives Poirot and Marple
++ [SÉRIE] Ai no Kusabi
++ [SÉRIE] Amar, Perder…
++ [SÉRIE] Angels of Death
++ [SÉRIE] Anti-Magic Academy: The 35th Test Platoon
++ [SÉRIE] Aposta de Outro Mundo
++ [SÉRIE] Are You Lost?
++ [SÉRIE] Attack on Titan: Junior High
++ [SÉRIE] Até a Lua
++ [SÉRIE] Ayane-chan High Kick! S2
++ [SÉRIE] Bakuen Campus Guardress
++ [SÉRIE] Bakuten!!
++ [SÉRIE] Ben 10 S5
++ [SÉRIE] Birdy the Mighty Decode S2
++ [SÉRIE] Bladedance of Elementalers
++ [SÉRIE] Buy My Boss
++ [SÉRIE] Caminhando sobre gelo fino
++ [SÉRIE] Cancoes da Noite
++ [SÉRIE] Cautious Hero: The Hero is Overpowered but Overly Cautious
++ [SÉRIE] Cerberus
++ [SÉRIE] Cinderella Girls GekijoU
++ [SÉRIE] Comic Party S4
++ [SÉRIE] Dennis,O Pimentinha (1993)
++ [SÉRIE] Didn’t I Say to Make My Abilities Average in the Next Life?!
++ [SÉRIE] Do You Love Your Mom and Her TwoHit MultiTarget Attacks
++ [SÉRIE] Doraemon S2
++ [SÉRIE] Earth Report
++ [SÉRIE] Elegant Yokai Apartment Life
++ [SÉRIE] GaReiZero
++ [SÉRIE] Generator Gawl S3
++ [SÉRIE] Getter Robo: Armageddon
++ [SÉRIE] Heaven's Lost Property
++ [SÉRIE] Higashi No Eden
++ [SÉRIE] Hungry Heart
++ [SÉRIE] If It’s for My Daughter, I’d Even Defeat a Demon Lord
++ [SÉRIE] Iludida
++ [SÉRIE] Irina: The Vampire Cosmonaut
++ [SÉRIE] Jaku Chara Tomozaki kun
++ [SÉRIE] Jogos do Destino
++ [SÉRIE] KNOT
++ [SÉRIE] Knights of Sidonia
++ [SÉRIE] March comes in like a lion
++ [SÉRIE] Meia-Noite no Hotel Pera Palace
++ [SÉRIE] Meikyuu Black Company
++ [SÉRIE] Mestres do Ar
++ [SÉRIE] Midori no Hibi S3
++ [SÉRIE] Miss Caretaker of Sunohara-sou
++ [SÉRIE] Mobile Suit Gundam 0083: Stardust Memory
++ [SÉRIE] My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World
++ [SÉRIE] My Senpai Is Annoying
++ [SÉRIE] Nani ka
++ [SÉRIE] Nick Cannon: Pai de 12
++ [SÉRIE] O Clube
++ [SÉRIE] O Infiltrado Perfeito
++ [SÉRIE] Olhar de Mulher
++ [SÉRIE] Orgulho e Paixão
++ [SÉRIE] Ousama Ranking Yuuki no Takarabako
++ [SÉRIE] Ponto Cego
++ [SÉRIE] Presente de Amor
++ [SÉRIE] Princess Sarah
++ [SÉRIE] Proximo
++ [SÉRIE] Que Chegue a Você: Kimi ni Todoke
++ [SÉRIE] Rascal Does Not Dream of Bunny Girl Senpai
++ [SÉRIE] Registro de Criaturas Fantasticas
++ [SÉRIE] Revue Starlight
++ [SÉRIE] Roupa Suja
++ [SÉRIE] SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist
++ [SÉRIE] SING \'YESTERDAY\' FOR ME
++ [SÉRIE] Samurai Warriors – Sengoku Musou
++ [SÉRIE] Say \'I love you.\'
++ [SÉRIE] Scar-red Rider XechS
++ [SÉRIE] Schwarzes Marken
++ [SÉRIE] Sete Sentidos da Re-União
++ [SÉRIE] Shin Chou Kyou Ryo: Condor Hero S3
++ [SÉRIE] Showa Genroku Rakugo Shinju
++ [SÉRIE] Sigo te Amando
++ [SÉRIE] Sirius the Jaeger
++ [SÉRIE] Sorcerous Stabber Orphen S4
++ [SÉRIE] Sra. Incógnita
++ [SÉRIE] Stella Jogakuin Koutouka C3
++ [SÉRIE] Sukeban Deka
++ [SÉRIE] Switch (OVA)
++ [SÉRIE] TEPPEN!!!!!!!!!!!!!!! Laughing ‘til You Cry
++ [SÉRIE] TERRAFORMARS S2
++ [SÉRIE] Taisho Otome Fairy Tale
++ [SÉRIE] Tamayomi
++ [SÉRIE] Tanaka-kun Is Always Listless
++ [SÉRIE] Tenchi em Tóquio
++ [SÉRIE] Tensai Ouji no Akaji Kokka Saisei Jutsu
++ [SÉRIE] The Gymnastics Samurai
++ [SÉRIE] The Killings at Parrish Station
++ [SÉRIE] The Testament of Sister New Devil
++ [SÉRIE] The iDOLM@STER Side M
++ [SÉRIE] Togainu No Chi
++ [SÉRIE] Tonari no Seki-kun
++ [SÉRIE] Toshokan Sensou
++ [SÉRIE] Trabalhar Mais Tarde, Beber Agora
++ [SÉRIE] UQ Holder!
++ [SÉRIE] Uchitama! Have you seen my Tama?
++ [SÉRIE] Um Lobo de Saias
++ [SÉRIE] Umineko: When They Cry
++ [SÉRIE] Uramichi Oniisan
++ [SÉRIE] Ushio e Tora
++ [SÉRIE] Uzaki-chan Wants to Hang Out!
++ [SÉRIE] Vinte e Cinco, Vinte e Um
++ [SÉRIE] WATATEN!: an Angel Flew Down to Me
++ [SÉRIE] WataMote
++ [SÉRIE] Winter Garden
++ [SÉRIE] Wo De Ni Tian Shen Qi
++ [SÉRIE] World Conquest Zvezda Plot
++ [SÉRIE] World Destruction
++ [SÉRIE] Wotakoi: O Amor é Difícil para Otaku
++ [SÉRIE] X
++ [SÉRIE] Yamada-kun and the Seven Witches
++ [SÉRIE] Yarichin☆Bitch-bu
++ [SÉRIE] Yokohama Kaidashi Kikou
++ [SÉRIE] Your lie in April
++ [SÉRIE] Yume Oukoku to Nemureru 100 Nin no Ouji-sama
++ [SÉRIE] Yuuna and the Haunted Hot Springs
++ [SÉRIE] s.CRY.ed
++ [SÉRIE] スーパーロボット大戦OG ～ディバイン・ウォーズ～
+
+REMOVIDOS:
+- [CANAL] A Fazenda 18 1
+- [CANAL] A Fazenda 18 2
+- [CANAL] A Fazenda 18 3
+- [CANAL] A Fazenda 18 4
+- [CANAL] A Fazenda 18 5
+- [SÉRIE] 8 em Istambul - Bir Baskadir
+- [SÉRIE] A Criatura - Yaratilan
+- [SÉRIE] A.mar Donde el Amor Teje sus Redes
+- [SÉRIE] Apollos Song
+- [SÉRIE] Aposta de Outro Mundo - Bir Ihtimal Daha Var
+- [SÉRIE] Ate a Lua
+- [SÉRIE] BackFlip
+- [SÉRIE] Caminhando Sobre Gelo Fino
+- [SÉRIE] Dennis, o Pimentinha
+- [SÉRIE] Do You Love Your Mom and Her Two-Hit Multi-Target Attacks?
+- [SÉRIE] Eden of the East
+- [SÉRIE] Ga-Rei Zero
+- [SÉRIE] Iludida - Sadakatsiz
+- [SÉRIE] Jogos do Destino - Baht Oyunu
+- [SÉRIE] Knot
+- [SÉRIE] Meia-Noite no Hotel Pera Palace - Pera Palas'ta Gece Yarisi
+- [SÉRIE] Ms Incognito
+- [SÉRIE] O Clube - The Club
+- [SÉRIE] Olhar de Mulher - Mirada de Mujer
+- [SÉRIE] Paixao - Pasion
+- [SÉRIE] Ponto Cego - Kör Nokta
+- [SÉRIE] Presente de Amor - Regalo de Amor
+- [SÉRIE] Proximo - Kimler Geldi Kimler Gecti
+- [SÉRIE] Roupa Suja - Kirli Sepeti -
+- [SÉRIE] Shinji: Double Shuffle
+- [SÉRIE] Sigo te Amando - Te Sigo Amando
+- [SÉRIE] The Air
+- [SÉRIE] The Land Of Warriors
+- [SÉRIE] To Lose - Ayrilik da Sevdaya Dahil
+- [SÉRIE] Vinte e Um
+- [SÉRIE] Work Later Drink Now
+- [ANIME] A Cozinha de Fermat
+- [ANIME] Buscando a Lua Cheia
+- [ANIME] My Love
+- [ANIME] Primavera Azul
+- [ANIME] Que Chegue a Você: Kimi ni Todoke
+- [ANIME] The Fire
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 22/12/2026 às 11:23:00 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 459 Canais | 28067 Filmes | 5256 Séries | 0 Doramas | 1479 Animes
@@ -6222,212 +6408,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Gasaraki
 + [ANIME] Gatchaman Crowds
 + [ANIME] Genei wo Kakeru Taiyou
-+ [ANIME] Genjitsu Shugi Yuusha no Oukoku Saikenki
-+ [ANIME] Genshiken
-+ [ANIME] Ghost Hound
-+ [ANIME] Ghost in the Shell SAC
-+ [ANIME] Ghost in the Shell: Stand Alone Complex
-+ [ANIME] Gintama
-+ [ANIME] Gintama Mr Ginpachis Zany Class
-+ [ANIME] Girlfriend Girlfriend
-+ [ANIME] Girlish Number
-+ [ANIME] Girls Bravo
-+ [ANIME] Girls und Panzer
-+ [ANIME] Girly Air Force
-+ [ANIME] Given
-+ [ANIME] Glasslip
-+ [ANIME] Gleipnir
-+ [ANIME] Go For It, Nakamura-kun!!
-+ [ANIME] Go! Go! Loser Ranger!
-+ [ANIME] Goblin Slayer
-+ [ANIME] God Eater
-+ [ANIME] Gods Game We Play
-+ [ANIME] Godzilla Singular Point
-+ [ANIME] Gokushufudou: Tatsu Imortal
-+ [ANIME] Golden Kamuy
-+ [ANIME] Goodbye, Lara
-+ [ANIME] Gosick
-+ [ANIME] Granblue Fantasy The Animation
-+ [ANIME] Gravity Falls: Um Verão de Mistérios
-+ [ANIME] Gray
-+ [ANIME] Great Pretender
-+ [ANIME] Green Green
-+ [ANIME] Grisaia Phantom Trigger
-+ [ANIME] Grow Up Show
-+ [ANIME] Gundam Build Fighters
-+ [ANIME] Gungrave
-+ [ANIME] Gurren Lagann
-+ [ANIME] Gárgulas
-+ [ANIME] HAIGAKURA
-+ [ANIME] HAIKYU!!
-+ [ANIME] HAKYU HOSHIN ENGI
-+ [ANIME] HIGH CARD
-+ [ANIME] HOTEL TASOKARE
-+ [ANIME] Hachigatsu no Cinderella Nine
-+ [ANIME] Hagure Yuusha no Aesthetica
-+ [ANIME] Haiyore Nyaruko san
-+ [ANIME] Hajime no Ippo
-+ [ANIME] Hakenshimasu!
-+ [ANIME] Hakkenden: Eight Dogs of the East
-+ [ANIME] Hakumei to Mikochi
-+ [ANIME] Hanabi-chan wa Okuregachi
-+ [ANIME] Hanako kun e os Misterios do Colegio Kamome
-+ [ANIME] Hanaori-san Still Wants to Fight in the Next Life
-+ [ANIME] Hanbun no Tsuki ga Noboru Sora
-+ [ANIME] Handa-kun
-+ [ANIME] Hands off Sawaranaide Kotesashi kun
-+ [ANIME] Harukana Receive
-+ [ANIME] Hataraku Maou-sama!
-+ [ANIME] Hatena☆Illusion
-+ [ANIME] Hayate No Gotoku
-+ [ANIME] He-Man e Os Defensores do Universo
-+ [ANIME] He-Man e os Mestres do Universo
-+ [ANIME] Headspace - Guia para Dormir Melhor
-+ [ANIME] Heaven's Lost Property
-+ [ANIME] Helck
-+ [ANIME] Hell Girl
-+ [ANIME] Hell's Paradise
-+ [ANIME] Hellsing
-+ [ANIME] Helluva Boss
-+ [ANIME] Hero Mask
-+ [ANIME] Heroine? Saint? No, I'm an All-Works Maid (And Proud of It)!
-+ [ANIME] Hibike Euphonium
-+ [ANIME] Hidan No Aria
-+ [ANIME] High School DxD
-+ [ANIME] High School of the Dead
-+ [ANIME] High Score
-+ [ANIME] Hiiro no Kakera
-+ [ANIME] Hikaru no Go
-+ [ANIME] Hikikomari Kyuuketsuki no Monmon
-+ [ANIME] Himegoto
-+ [ANIME] Histórias de Fantasmas
-+ [ANIME] Hitorijime My Hero
-+ [ANIME] Hokuto no Ken - Legends of the Dark King -
-+ [ANIME] Homem-Aranha: A Nova Série Animada
-+ [ANIME] Homem-Aranha: A Série Animada
-+ [ANIME] Homem-Pipa: Já É!
-+ [ANIME] Honey Lemon Soda
-+ [ANIME] Hoops
-+ [ANIME] Hora de Aventura com Fionna e Cake
-+ [ANIME] Hora de Aventura: Terras Distantes
-+ [ANIME] Hora do Recreio
-+ [ANIME] Horimiya
-+ [ANIME] Horimiya: Piece
-+ [ANIME] Hotel Assombrado
-+ [ANIME] Hotel Hazbin
-+ [ANIME] Housing Complex C
-+ [ANIME] How Not to Summon a Demon Lord
-+ [ANIME] Hyouka
-+ [ANIME] I Want to End This Love Game
-+ [ANIME] I Want to Love You Till Your Dying Day
-+ [ANIME] I Was Reincarnated as the 7th Prince so I Can Take My Time Perfecting My Magical Ability
-+ [ANIME] I'm Getting Married to a Girl I Hate in My Class
-+ [ANIME] I'm Quitting Heroing
-+ [ANIME] I'm the Evil Lord of an Intergalactic Empire!
-+ [ANIME] I've Been Killing Slimes For 300 Years And Maxed Out My Level
-+ [ANIME] INVENCÍVEL
-+ [ANIME] IS: Infinite Stratos
-+ [ANIME] IbiKona: Minha Madrasta e Suas Filhas Nada Malvadas
-+ [ANIME] Ice
-+ [ANIME] Ichigo 100%
-+ [ANIME] Ichigo Mashimaro
-+ [ANIME] Idol Jihen
-+ [ANIME] Idolls!
-+ [ANIME] Idoly Pride
-+ [ANIME] Ikoku Meiro no Croisée
-+ [ANIME] In Another World With My Smartphone
-+ [ANIME] In the Land of Leadale
-+ [ANIME] Inari,Konkon,Koi Iroha.
-+ [ANIME] Ingress The Animation
-+ [ANIME] Innocent Venus
-+ [ANIME] Inu to Hasami wa Tsukaiyou
-+ [ANIME] Inu x Boku SS
-+ [ANIME] InuYasha
-+ [ANIME] Invasor Zim
-+ [ANIME] Is the Order a Rabbit?
-+ [ANIME] Isekai Cheat Magician
-+ [ANIME] Isekai Kizoku ni Tensei suru
-+ [ANIME] Isekai Nonbiri Nouka
-+ [ANIME] Ishura
-+ [ANIME] Isshuukan Friends.
-+ [ANIME] Itazura na Kiss
-+ [ANIME] Iwájú
-+ [ANIME] Izetta: The Last Witch
-+ [ANIME] Izumo: Takeki Tsurugi no Senki
-+ [ANIME] I★Chu: Halfway Through the Idol
-+ [ANIME] Jaadugar: A Witch in Mongolia
-+ [ANIME] Jack of All Trades Party of None
-+ [ANIME] Jake Long: O Dragão Ocidental
-+ [ANIME] Jaku Chara Tomozaki kun
-+ [ANIME] Jane
-+ [ANIME] Jentry Chau contra O Submundo
-+ [ANIME] Jingai-san no Yome
-+ [ANIME] Jinki Extend
-+ [ANIME] Jinrui wa Suitai Shimashita
-+ [ANIME] Jinsei
-+ [ANIME] JoJo's Bizarre Adventure
-+ [ANIME] Johnny Bravo
-+ [ANIME] Jormungand
-+ [ANIME] Joshi Kausei
-+ [ANIME] Joshikousei no Mudazukai
-+ [ANIME] Joukamachi no Dandelion
-+ [ANIME] Journal with Witch
-+ [ANIME] Jovem Diaba
-+ [ANIME] Junji Ito: Histórias Macabras do Japão
-+ [ANIME] Junjo Romantica
-+ [ANIME] Jurassic World: Acampamento Jurássico
-+ [ANIME] Jurassic World: Teoria do Caos
-+ [ANIME] Just Because!
-+ [ANIME] Juuni Taisen
-+ [ANIME] K-ON!
-+ [ANIME] KAIJU GIRL CARAMELISE
-+ [ANIME] KAMITSUBAKI CITY UNDER CONSTRUCTION
-+ [ANIME] KILL BLUE
-+ [ANIME] KING OF PRISM -Shiny Seven Stars-
-+ [ANIME] KND: A Turma do Bairro
-+ [ANIME] KOKKOKU
-+ [ANIME] KONOSUBA -An Explosion on This Wonderful World!
-+ [ANIME] KOWLOON GENERIC ROMANCE
-+ [ANIME] Kageki Shojo!!
-+ [ANIME] Kaiba
-+ [ANIME] Kaibutsu Oujo
-+ [ANIME] Kaiji
-+ [ANIME] Kaiju No. 8
-+ [ANIME] Kakegurui
-+ [ANIME] Kakegurui Twin
-+ [ANIME] Kakumeiki Valvrave
-+ [ANIME] Kakushigoto
-+ [ANIME] Kakushite Makina san
-+ [ANIME] Kami Kuzu Idol
-+ [ANIME] KamiErabi GOD.app
-+ [ANIME] Kamisama Hajimemashita
-+ [ANIME] Kamisama no Memochou
-+ [ANIME] Kampfer
-+ [ANIME] Kanojo Okarishimasu
-+ [ANIME] Kanokon
-+ [ANIME] Kanon
-+ [ANIME] Karin
-+ [ANIME] Karneval
-+ [ANIME] Kashimashi: Girl Meets Girl
-+ [ANIME] Kawaii dake ja Nai Shikimori-san
-+ [ANIME] Kaze No Stigma
-+ [ANIME] Keep Your Hands Off Eizouken
-+ [ANIME] Keijo!!!!!!!!
-+ [ANIME] Kelp: o Unicórnio-do-Mar
-+ [ANIME] Kengan Ashura
-+ [ANIME] Kenka Banchou Otome: Girl Beats Boys
-+ [ANIME] Kid Cosmic
-+ [ANIME] Kidou Senshi Gundam AGE
-+ [ANIME] Kill Me Baby
-+ [ANIME] Kill la Kill
-+ [ANIME] Killing Bites
-+ [ANIME] Kim Possible
-+ [ANIME] Kimi Ga Aruji De Shitsuji Ga Ore De
-+ [ANIME] Kimi wa Houkago Insomnia
-+ [ANIME] KimiKiss Pure Rouge
-+ [ANIME] Kingdom
-+ [ANIME] Kino's Journey
-+ [ANIME] Kipo e os Animonstros
-+ [ANIME] Kiss Dum: Engage Planet
-+ [ANIME] Kiss Him,Not Me
-+ [ANIME] Kiss x Si
++ [A
