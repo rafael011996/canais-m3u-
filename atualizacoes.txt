@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 24/12/2026 às 11:12:01 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 454 Canais | 28067 Filmes | 5358 Séries | 0 Doramas | 1473 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 23/12/2026 às 11:18:57 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 454 Canais | 28067 Filmes | 5358 Séries | 0 Doramas | 1473 Animes
@@ -6387,21 +6400,4 @@ ADICIONADOS NOVOS:
 + [ANIME] Free!
 + [ANIME] Frieren e a Jornada para o Além
 + [ANIME] From Bureaucrat to Villainess: Dad's Been Reincarnated!
-+ [ANIME] From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage
-+ [ANIME] From The New World
-+ [ANIME] Fruits Basket
-+ [ANIME] Fudêncio e Seus Amigos
-+ [ANIME] Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!
-+ [ANIME] Fumetsu no Anata e
-+ [ANIME] Futakoi
-+ [ANIME] Futurama
-+ [ANIME] Fuuto Tantei
-+ [ANIME] GARO: HONOO NO KOKUIN
-+ [ANIME] GET JIRO
-+ [ANIME] GHOST CONCERT Missing Songs
-+ [ANIME] GJ-bu
-+ [ANIME] GNOSIA
-+ [ANIME] GRANBELM
-+ [ANIME] GaReiZero
-+ [ANIME] Gachiakuta
-+ [ANIME] Gaikotsu Shotenin Honda sa
++ [ANIME] Fro
