@@ -1,5 +1,3 @@
-A Life In Pieces	1990	0	65
-A Linha que nos Separa - Bizi Ayıran Çizgi		0	5
 A Livraria Sangrenta		0	10
 A Luta pela Glória - World Series 2024 (2025)		0	3
 L.A.s Finest		0	26
@@ -14,9 +12,9 @@ La Casa de Papel: Berlim	2023	0	8
 La Casa de Papel: Coreia	2022	0	12
 La divina gula		0	6
 La Femme Nikita		0	96
-La Garçonne: Dupla Identidade		0	6
+La Garçonne_ Dupla Identidade		0	6
 La Jauría		0	8
-Lá na Minha Terra	2026	0	34
+Lá na Minha Terra	2026	0	36
 La oficina		0	8
 La piloto		0	30
 La Révolution		0	8
@@ -41,10 +39,10 @@ Lágrimas de amor		0	111
 Lagrimas de uma Noiva - Bir Sevdadır		0	13
 Lagrimas do Paraiso - Cennet - Cennet'in Gozyaslari		0	36
 Laid Back Camp		0	38
-Lakers: Hora de Vencer		0	17
+Lakers Hora de Vencer		0	17
 LALIGA: Além do Campo	2024	0	8
 Lalola	2007	0	9
-Lambert vs. Lambert: Só por Cima de seu Cadáver		0	4
+Lambert vs_ Lambert_ Só por Cima de seu Cadáver		0	4
 Lampiao e Maria Bonita		0	8
 Lamune		0	12
 Lances da Vida	2003	0	187
@@ -54,9 +52,9 @@ Landscapers		0	4
 Lanterna Verde: A Série Animada	2011	0	26
 Lanternas	2026	0	8
 Lapis ReLiGHTs (2020)		0	12
-Lar, Sombrio Lar		0	6
+Lar Sombrio Lar		0	6
 Lara com Z	2011	0	14
-Largados e Pelados	2013	0	204
+Largados e Pelados	2013	0	205
 Largados e Pelados: A Competição	2023	0	29
 Largados e Pelados: A Tribo	2015	0	97
 Largados e Pelados: Apocalipse	2025	0	8
@@ -78,15 +76,14 @@ Larva: Ilhados	2018	0	26
 Larva Island		0	26
 Las Bravas F.C		0	16
 Las Bravas FC		0	16
-Last Chance U- Basketball		0	16
-Last Exile		0	12
+Last Chance U Basketball		0	16
 LAST HOPE		0	25
 Last Light		0	5
 Last Train to North America		0	9
 Last Week Tonight with John Oliver	2014	0	86
 Lastman		0	26
-Late Night Lockup	2023	0	2
-Late Night Lockup - Ronda Policial		0	6
+Late Night Lockup	2023	0	6
+Late Night Lockup Ronda Policial		0	6
 Latin Flow	2021	0	13
 Launchpad	2021	0	6
 Law e Order Crime Organizado		0	75
@@ -98,15 +95,15 @@ Law & Order: UK	2009	0	44
 Law School		0	16
 Lazarus	2025	0	13
 LazyTown		0	78
-LBX Girls (2021)		1	12
-Le chalet		1	6
-Leadale no Daichi nite		1	12
+LBX Girls (2021)		0	12
+Le chalet		0	6
+Leadale no Daichi nite		0	12
 Leandro e Leonardo		1	9
 Leanne	2025	1	26
-Leão: A Alcateia Marsh de Masai Mara		1	4
+Leão A Alcateia Marsh de Masai Mara		1	4
 Left-Hand Layup!		1	7
 Legacies		1	68
-Legacy: A Verdadeira História dos Lakers		1	10
+Legacy A Verdadeira História dos Lakers		1	10
 Legado Corrompido	2025	1	8
 Legado de Sangue	2024	1	40
 Legado Sombrio - Kötü Kan		1	6
@@ -117,7 +114,7 @@ Legend of Nine Tails Fox		1	37
 Legend of the Galactic Heroes: Die Neue These		1	52
 Legendary		1	19
 Legendary Twins		1	18
-Legevakta	2026	1	7
+Legevakta		1	7
 Legião	2017	1	27
 Legião dos Super Heróis		1	26
 Legion		1	27
@@ -130,10 +127,10 @@ LEGO ONE PIECE: A Série	2026	1	2
 LEGO Pixar: BrickToons	2024	1	5
 LEGO Star Wars All Stars		1	5
 Lei da Selva - A História do Jogo do Bicho		1	4
-Lei e Ordem		1	437
-Lei e Ordem Toronto: Intenção Criminal	2024	1	15
+Lei e Ordem		1	439
+Lei e Ordem Toronto: Intenção Criminal	2024	1	18
 Lei e Ordem UK		1	26
-Lei e Ordem Unidade de Vitimas Especiais		1	599
+Lei e Ordem Unidade de Vitimas Especiais		1	600
 Lei & Ordem	1990	1	531
 Lei & Ordem: Crimes Premeditados	2001	1	193
 Lei & Ordem: Reino Unido		1	24
@@ -151,7 +148,7 @@ Lendas da Marvel		1	46
 Lendas da Natureza		1	6
 Lendas do Amanhã		1	109
 Lenox Hill		1	9
-Léo Batista, A Voz Marcante		1	4
+Leo Batista A Voz Marcante		1	4
 Leoa	2021	1	20
 Leonardo		1	8
 Leonardo Da Vinci		1	8
@@ -159,7 +156,7 @@ Leopard Skin	2022	1	8
 Les Miserables		1	8
 Let Love	2023	1	16
 Let Me Check the Walkthrough First		1	12
-Let's End Our Friendship Now (2026)		1	5
+Let's End Our Friendship Now	2026	1	5
 Let's go KAIKIGUMI		1	12
 Let's Go Karaoke!		1	4
 Let's Play	2025	1	7
@@ -172,12 +169,13 @@ Leverage: Redemption		1	8
 Leviatã	2025	1	12
 Levius		1	12
 Lewis e Tolkien		1	3
-Lexa- Mostra Esse Poder		1	5
-Leyla: Sombras do Passado		1	127
+Lexa Mostra Esse Poder		1	5
+Leyla Sombras do Passado		1	127
 Leyla Vida Amor Justiça -Leyla Hayat Ask Adalet		1	40
 Leylifer		1	111
 Li'l Miss Vampire Can't Suck Right		1	11
 Lia	2018	1	10
+Liao Zhai	2026	1	13
 LIAR GAME		1	26
 Liar, Liar	2017	1	7
 Liar: Rede de Mentiras		1	12
@@ -192,30 +190,32 @@ Life Love on the Line		1	4
 Life on Mars		1	17
 Life With an Ordinary Guy Who Reincarnated Into a Total Fantasy Knockout		1	12
 Lifeline		1	8
-Liga da Justiça		1	91
-Liga da Justiça Sem Limites		1	39
-Liga do Fogão		1	16
+Liga da Justica		1	91
+Liga da Justiça Sem Limites		1	90
+Liga de Nobres	2023	1	29
+Liga do Fogão	2019	1	16
 Ligações Perigosas		1	8
 Ligadas por um Serial Killer	2026	1	2
 Ligados pelo Pecado		1	20
-Ligados Pelo Tempo		2	30
+Ligados Pelo Tempo		1	30
 Light & Magic		2	6
 Light of My Lion		2	11
 Light On Me		2	16
 Light Shop: Entre a Vida e a Morte	2024	2	8
 Like a Dragon: Yakuza	2024	2	6
-Like a Palette (2025)		2	8
+Like a Palette	2025	2	8
+Lil Kev		2	20
 Lil Miss Vampire Cant Suck Right		2	12
 Lilo e Stitch: A Série	2003	2	65
 Limbo	2022	2	10
-Lincoln Rhyme: A Caçada pelo Colecionador de Ossos		2	10
+Lincoln Rhyme A Caçada pelo Colecionador de Ossos		2	10
 Lincoln's Dilemma		2	4
 Linda de Morrer		2	8
 Linda Mentira		2	22
-Lindo Amor, Vida Maravilhosa		2	100
+Lindo Amor Vida Maravilhosa		2	100
 Line of Duty		2	36
 Line of Fire	2026	2	9
-Línguas da nossa língua		2	4
+Linguas da Nossa Lingua		2	4
 Linha de Combate		2	48
 Linha Direta	1990	2	20
 Linha do Dever		2	28
@@ -224,7 +224,7 @@ Link Click	2021	2	47
 Lino: Meu Pai É Fera		2	39
 Lioness	2023	2	24
 Lista Negra	2013	2	218
-Lista Negra: Redenção		2	8
+Lista Negra Redenção		2	8
 Little America	2020	2	8
 Little Angel	2022	2	33
 Little Birds		2	6
@@ -232,6 +232,7 @@ Little Busters!		2	26
 Little Voice	2020	2	9
 Little Witch Academia	2017	2	25
 Liv e Maddie		2	80
+Living the Dream		2	8
 Livre Para Voar	1984	2	258
 Lobo Adolescente	2011	2	100
 Lobo em Pele de Cordeiro		2	131
@@ -247,9 +248,9 @@ Locodol		2	15
 Locomotivas	1977	2	236
 Log Cabin Living		2	13
 Log Horizon		2	58
-Lois & Clark: As Novas Aventuras do Superman		2	87
+Lois & Clark As Novas Aventuras do Superman		2	87
 Loki	2021	2	12
-LOL: Se Rir, Já Era!		2	30
+LOL Se Rir Ja Era		2	30
 LoliRock		2	51
 Lolla: A História do Lollapalooza	2024	2	3
 Loner Life in Another World		2	12
@@ -258,7 +259,6 @@ Long Riders		2	12
 Long Story Short	2025	2	10
 Long Way Home		2	10
 Longe de Você		2	10
-Longe Demais [215874]		2	70
 Longe Demais	2022	2	90
 Longing for You		2	14
 Longmire: O Xerife	2012	2	63
@@ -267,6 +267,7 @@ Looking		2	18
 Lookism		2	8
 Looney Tunes Cartoons		2	81
 Loopy de Loop		2	48
+Loquinha		2	24
 Lord El-Melloi II's Case Files {Rail Zeppelin} Grace note		2	12
 Lord Marksman and Vanadis		2	13
 Lord of Mysteries	2025	2	30
@@ -277,7 +278,7 @@ Los Gringo Hunters	2025	2	12
 Los hilos del miedo		2	5
 Losers		2	8
 Losing Alice		2	8
-Losmen Bu Broto A Serie		2	8
+Losmen Bu Broto: A Série		2	8
 Lost	2004	2	120
 Lost Girl	2010	2	77
 Lost Song		2	12
@@ -297,7 +298,7 @@ Love		2	34
 Love 101		2	16
 LOVE: A História de Lisey	2021	2	8
 Love After World Domination		2	11
-Love Alarm		2	14
+Love Alarm		3	14
 Love All Play	2022	3	16
 Love Beyond Dreams	2026	3	7
 Love,Chunibyo & Other Delusions!		3	24
@@ -318,6 +319,7 @@ Love Mate		3	8
 Love Me		3	12
 Love O2O		3	30
 Love of Kill		3	12
+Love on Hire		3	9
 Love Sea		3	10
 Love Sea The Home for Lovers		3	4
 Love Senior		3	10
@@ -340,6 +342,7 @@ Lovely Little Farm		3	7
 Lover Merman		3	8
 Lovesick		3	16
 Lovestruck in the City		3	17
+Lu E Seus Amigos		3	26
 Lu & the Bally Bunch		3	26
 Lua Cheia - Dolunay		3	81
 Lua de Mel Mortal		3	4
@@ -353,10 +356,10 @@ Lucky Hank	2023	3	8
 Lucky Man		3	28
 Lucky Star		3	23
 Ludik		3	6
-Ludmilla: Rainha da Favela		3	6
+Ludmilla_ Rainha da Favela		3	6
 Ludwig		3	11
 Lugar de Mulher		3	4
-Luis Enrique: Você Não Sabe P**** Nenhuma		3	3
+Luis Enrique Voce Nao Sabe P.... Nenhuma		3	3
 Luke Cage		3	26
 Luluzinha	1995	3	78
 Luna Nera		3	6
@@ -364,37 +367,35 @@ Luna Park		3	6
 Lupi e Baduki		3	13
 Lupin	2021	3	33
 Lupin da Politica	2026	3	8
-Lupin III		3	38
+Lupin III		3	40
 Lupin the 3rd Part 6		3	25
 Lupin the Third: The Woman Called Fujiko Mine		3	13
 Lupin Zero (2022)		3	6
+Lust		3	1
 Luta pelo Amor		3	40
 Lutadores	2023	3	7
 Luther		3	20
 Luva De Pedreiro - O Rei da Jogada	2024	3	3
 Luz	2024	3	20
 Luz do Amanhecer		3	18
-Luz do Meu Leão		3	11
-Luz em Dias de Chuva		3	24
-Luz para a Noite (2026)		3	28
+Luz do Meu Leao		3	11
+Luz em Dias de Chuva	2026	3	24
+Luz para a Noite	2026	3	28
 Lv2 kara Cheat datta Motoyuusha Kouho no Mattari Isekai Life		3	4
 Lychee Light Club		3	8
 Lycoris Recoil	2022	3	13
 Lynch		3	22
 Lynley		3	4
-O Lamento de Outono		3	40
 O Legado - Emanet		3	803
 O Lendario Martin Scorsese		3	5
 O Lobo		3	49
 Os Leoes da Sicilia		3	8
-The Land Of Warriors		3	38
 The Last Dance		3	8
 The Last Journey of The Vikings		3	4
 The Legend of Anle		3	39
-The Legend of Rosy Clouds (2026)		3	41
 The Legend of Sky Lord 3D		3	24
 THE LEVELING OF SOLO LEVELING (2024)		3	2
 The Librarians: The Next Chapter (2025)		3	14
 The Listener		3	65
 The Long Shadow		3	7
-The Luminaries		3	6
+The Luminaries		4	6

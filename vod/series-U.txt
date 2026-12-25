@@ -48,7 +48,7 @@ Um Assassino Entre Amigos		0	6
 Um Assunto Privado	2022	0	8
 Um Beijo do Gordo		0	4
 Um Belo Dia		0	16
-Um Belo Dia para morrer		0	32
+Um Belo Dia para Morrer		0	32
 Um Bom Dia para Ser um Cachorro		0	14
 Um Bom Divórcio	2024	0	10
 Um Bom Garoto	2025	0	16
@@ -56,7 +56,7 @@ Um Bom Homem		0	14
 Um Caminho Para o Destino	2016	0	130
 Um Cãozinho Genial	2023	0	25
 Um Capitão		0	6
-um Cara Comum		0	14
+um Cara Comum		0	18
 Um Casamento Feliz		0	9
 Um Cavalheiro em Moscou	2024	0	8
 Um Choque de Amor	2026	0	10
@@ -78,7 +78,7 @@ Um Dia de Chef	2017	0	52
 Um Dia em Família com a Disney		0	30
 Um Dia Qualquer	2020	0	11
 Um Diabo na Familia O Caso de Ruby Franke		0	3
-Um Distrito do Além		0	6
+Um Distrito do Alem		0	6
 Um dos Garotos		0	4
 Um dos Nossos David Chase e a Familia Soprano		0	2
 Um Drink no Inferno		0	30
@@ -94,10 +94,11 @@ Um Inferno Para Voce		0	11
 Um Lar na Natureza		0	4
 Um Litro de Lagrimas - Bir Litre Gözyaşı		0	15
 Um Lobo como Eu		0	13
+Um Lobo de Saias		0	12
 Um Lugar ao Sol	2021	0	138
 Um Maluco na TV		0	138
 Um Maluco no Pedaço	1990	0	148
-Um Menino Muito Maluquinho		0	26
+Um Menino Muito Maluquinho		1	26
 Um Milagre	2019	1	197
 Um Milhão de Coisas	2018	1	87
 Um Milhao de Vezes Amor		1	10
@@ -105,7 +106,7 @@ Um Monstro Como Nunca se Viu	2019	1	6
 Um Mundo Diferente		1	144
 Um Natal Filipino	2026	1	4
 Um novo começo	2025	1	33
-Um Novo Corpo, Uma Nova Vida		1	3
+Um Novo Corpo Uma Nova Vida		1	3
 Um Ombro Para Chorar		1	7
 Um Passo de Cada Vez	2022	1	10
 Um Pedaco da Sua Mente	2020	1	12
@@ -115,44 +116,45 @@ Um Planeta Perfeito	2021	1	5
 Um Pouco de Luz do Sol		1	35
 Um Pouco Grande Demais	2018	1	13
 Um Rapaz Adequado		1	6
-Um Refúgio Para o Amor		1	124
-Um Romance Sem Igual		1	12
+Um Refúgio para o Amor		1	124
+Um Romance Sem Igual	2026	1	12
 Um Sonho até Você	2026	1	12
 Um Tanto Familiar	2025	1	8
 Um Toque de Vida	2007	1	22
 Um Trabalho do Inferno	2026	1	8
 Um Trem para o Apocalipse		1	10
 Um Trem para o Qatar	2022	1	8
-Um Trilhão de Dólares		1	6
+Um Trilhao de Dolares		1	6
 Um Vento Louco - Bir Deli Ruzgar		1	6
-Um Yakuza Genial: Tatsu Imortal		1	10
+Um Yakuza Genial Tatsu Imortal		1	10
 Uma Advogada Extraordinária		1	16
 Uma Armadilha Chamada Desejo		1	71
+Uma Babá Milionária		1	51
 Uma Bela Impostora		1	101
 Uma Casa de Familia		1	11
 Uma Casa na Pradaria	2026	1	8
 Uma Conspiração Sueca		1	6
 Uma Dose Diária de Sol	2023	1	12
 Uma Equipe Muito Especial		1	8
-Uma Escolha do Coração		1	76
+Uma Escolha do Coracao		1	76
 Uma Esposa em Miniatura	2026	1	10
 Uma Estrela Mais Radiante Que o Sol	2025	1	12
 Uma Família da Pesada	1999	1	464
 Uma Família Exemplar		1	10
 Uma Família Inusitada	2024	1	12
 Uma Família Perfeita	2025	1	8
-Uma Família Quase Perfeita		1	6
+Uma Familia Quase Perfeita		1	6
 Uma Fazenda de Flores	2021	1	4
 Uma Fortuna Qualquer		1	10
 Uma Historia de Amor - Bir Ask Hikayesi		1	85
-Uma Imensidão de Erros: O Caso de Jeffrey MacDonald		1	5
+Uma Imensidão de Erros O Caso de Jeffrey MacDonald		1	5
 Uma Loja Para Assassinos	2024	1	16
 Uma Mãe Perfeita		1	4
-Uma Maldição de Família		1	20
+Uma Maldicao de Familia		1	20
 Uma Mente Excepcional	2024	1	31
 Uma Morte em Vermelho		1	4
 Uma Mulher de Substância		1	3
-Uma Noite de Crime		1	20
+Uma Noite De Crime		1	20
 Uma Noite de Primavera	2019	1	16
 Uma Noite em Idaho Os Assassinatos na Faculdade		1	4
 Uma Nova Mulher	2022	1	24
@@ -162,8 +164,8 @@ Uma Nova Vida - Yeni Hayat		1	9
 Uma Odisséia Coreana	2017	1	20
 Uma Pitada de Magia		1	52
 Uma Pitada de Magia: Cidade Misteriosa		1	10
-Uma Questão de Química		1	8
-Uma Rosa com Amor		1	145
+Uma Questao de Quimica		1	8
+Uma Rosa Com Amor		1	145
 Uma Salva de Palmas	2024	1	6
 Uma Salva de Palmas - Kuvvetli Bir Alkis		1	6
 Uma semana para Amélia	2021	1	10
@@ -177,11 +179,11 @@ Umamusume: Cinderella Gray	2025	1	23
 Umamusume: Pretty Derby		1	39
 Umineko: When They Cry		1	26
 Umthetho		1	7
-Un buen divorcio		1	10
+Un Buen Divorcio		1	10
 Un Extraño Enemigo		1	14
 Un-Go		1	12
 Unbreakable Kimmy Schmidt		1	51
-Unbroken: Nada A Perder		1	6
+Unbroken Nada A Perder		1	6
 Uncle's Obsession with Cute Things		1	1
 Uncoupled		1	8
 Undead Girl Murder Farce		1	13
@@ -193,11 +195,11 @@ Under Salt Marsh		1	6
 Under The Dome		1	38
 Under The Gate		1	10
 Undercover High School		1	12
-Underdogs: Coadjuvantes Selvagens		1	5
+Underdogs Coadjuvantes Selvagens		1	5
 Underground - Uma História de Resistência		1	10
 Undone	2019	1	16
-Unfamiliar	2026	1	6
-Unforgettable	2011	1	61
+Unfamiliar	2026	2	6
+Unforgettable	2011	2	61
 União de Sangue		2	4
 Unicorn: Warriors Eternal	2023	2	10
 Unicórnio Implacável	2025	2	7
@@ -220,7 +222,7 @@ UnREAL		2	39
 UnREAL: Nos Bastidores de um Reality		2	39
 Unsolved		2	10
 Untold: A Namorada que não Existiu	2022	2	2
-Untold: Entre o Campo e o Crime		2	4
+Untold Entre o Campo e o Crime		2	4
 Upload		2	29
 Upload: Realidade Virtual	2020	2	25
 Upright		2	16
@@ -228,7 +230,7 @@ UQ Holder!		2	12
 Uramichi Oniisan		2	13
 Urara Meirochou		2	12
 Urasekai Picnic		2	12
-Urgente		2	49
+Urgente!		2	49
 Ursinhos Carinhosos e Seus Primos		2	6
 Ursinhos Carinhosos: Libere a Magia	2019	2	6
 Ursinhos em Curso		2	73
@@ -239,10 +241,9 @@ Usakame		2	12
 Use Sua Voz		2	3
 Ushinawareta Mirai Wo Motomete		2	12
 Ushio e Tora		2	26
-Uta No Prince-Sama		2	13
 Utawarerumono		2	47
 Utopia		2	8
-Uzak Sehir		2	57
-Uzaki-chan wa Asobitai!		2	25
+Uzak Sehir		2	61
+Uzaki-chan wa Asobitai		2	25
 Uzaki-chan Wants to Hang Out!		2	23
 Uzumaki		2	4

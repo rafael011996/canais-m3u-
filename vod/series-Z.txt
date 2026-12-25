@@ -2,7 +2,7 @@ Z Nation	2014	0	81
 Z: O Começo de Tudo	2015	0	10
 Z/X: Code Reunion		0	12
 Zack & Cody: Gêmeos em Ação	2005	0	87
-Zack e Cody: Gêmeos a Bordo		0	86
+Zack e Cody Gêmeos a Bordo		0	86
 Zamanin Capilari - As Portas do Tempo		0	20
 Zankyou no Terror		0	11
 Zashiki Warashi no Tatami chan		0	12
@@ -10,7 +10,7 @@ Zatch Bell!	2003	0	142
 ZatsuTabi -That's Journey-		0	12
 ZatsuTabi Thats Journey		0	12
 Zé Coleta		0	32
-Zé Colmeia		0	70
+Ze Colmeia		0	70
 Zeke e Luther	2009	0	73
 Zenki		0	51
 ZENSHU	2025	0	12
@@ -23,12 +23,13 @@ Zetman		0	11
 Zhan Zhao Adventures (2026)		0	3
 Zig e Sharko	2010	0	130
 Zillion		0	31
-Zmora	2026	0	6
+Zmora		0	6
 Zoe Bakes		0	35
 Zoe e Raven	2017	0	30
 Zoey 101		0	59
 Zoey e a Sua Fantástica Playlist		0	25
 Zoey e Sua Fantástica Playlist		0	25
+ZOMBIE LAND SAGA S2		0	20
 Zombie-Loan		0	13
 ZOMBIES: A Série Reanimada	2024	0	20
 ZOMBIES: O Mistério Monstruoso de Addison	2021	0	8
@@ -39,7 +40,6 @@ Zoo	2015	0	39
 Zootopia+	2022	0	6
 Zorra Total		0	322
 Zorro	1957	0	78
-Zorro	2024	0	10
 Zou	2012	0	127
 Zouk a Bruxinha		0	13
 Zumbiverso	2023	0	15

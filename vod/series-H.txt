@@ -1,6 +1,3 @@
-A Herança		0	120
-A Historia de Joana - La Historia De Juana		0	65
-A Horda Dourada		0	16
 H2O: Meninas Sereias	2006	0	78
 H2O: Meninas Sereias: Aventuras no Fundo do Mar		0	26
 Habeas Corpus	2026	0	8
@@ -8,6 +5,7 @@ Hache		0	8
 Hachigatsu no Cinderella Nine		0	11
 Hackers		0	21
 Hacks		0	47
+Hades Project Zeorymer		0	4
 Hagure Yuusha no Aesthetica		0	12
 Haha, You Clowns	2025	0	10
 Haibara e o Novo Jogo da Adolescencia (2026)		0	12
@@ -19,13 +17,13 @@ Haiyore Nyaruko san		0	12
 Haja Coração		0	176
 Hajime no Ippo	2000	0	129
 Hajime no Ippo: The Fighting!		0	127
-Hakenshimasu!		0	12
+Hakenshimasu		0	12
 Hakkenden: Eight Dogs of the East		0	13
 Hakozume: Kouban Joshi no Gyakushuu		0	13
 Hakumei to Mikochi		0	12
 Hakuoki Reimeiroku S4		0	40
 Hal and Harper		0	8
-Halef		0	25
+Halef		0	33
 Halloween of Car City		0	19
 Halo	2022	0	17
 HALSTON		0	5
@@ -45,9 +43,9 @@ Hanna		0	22
 Hannah Montana	2006	0	101
 Hannibal	2013	0	39
 Hanyou No Yashahime: Sengoku Otogizoushi		0	24
-﻿Happy End: Por Trás da Webcam		0	8
+Happy End_ Por Trás da Webcam		0	8
 Happy Ending Romance		0	8
-Happy Face: Um Serial Killer		0	8
+Happy Face Um Serial Killer		0	8
 Happy Merry Ending		0	8
 Happy Sugar Life		0	5
 Happy Tree Friends		0	13
@@ -67,13 +65,13 @@ Harper's Island: O Mistério da Ilha	2009	0	13
 Harrow	2018	0	30
 Harry e Meghan		0	6
 Harry e Meghan Escapando do Palacio		0	6
-Harry Potter: Bruxos da Confeitaria	2024	0	14
-Harry Potter: O Campeonato das Casas de Hogwarts		0	4
+Harry Potter: Bruxos da Confeitaria	2024	0	17
+Harry Potter_ O Campeonato das Casas de Hogwarts		0	4
 Harry Quer Casar	2026	0	8
 Harukana Receive		0	12
-Harutora-kun	2026	0	5
+Harutora-kun	2026	0	8
 Hataraku Maou-sama!		0	48
-Hate Me Love Me		0	5
+Hate Me Love Me	2026	0	5
 Hatena☆Illusion		0	12
 Haters Back Off	2016	0	16
 Hatfields & McCoys	2012	0	3
@@ -93,18 +91,18 @@ Headspace Meditação Guiada		0	8
 Healer Girl		0	11
 Heard It Through the Grapevine		0	30
 Heart Code		0	7
-Heart Hunt		0	1
+Heart Hunt	2026	0	2
 Heart Pairing		0	2
 Heartbeat		0	16
-Heartbreak High: Onde Tudo Acontece [12998]		0	16
 Heartbreak High: Onde Tudo Acontece	2022	0	24
-Heartland		1	278
-Heartstopper		1	24
-Heated Rivalry		1	6
+Heartland		0	278
+Heartstopper		0	24
+Heated Rivalry		0	6
 Heaven		1	6
 Heaven Official’s Blessing		1	24
 Heaven Officials Blessing		1	24
-Heaven's Lost Property		1	13
+Heaven's Lost Property		1	25
+Heaven’s Lost Property S2		1	26
 Hebe		1	10
 Hebe: Um Brinde à Vida	2022	1	4
 Heels	2021	1	16
@@ -128,7 +126,7 @@ Hello Ladies	2013	1	8
 Hells Paradise		1	25
 Hellsing		1	13
 Hellsing Ultimate		1	9
-Helluva Boss	2020	1	26
+Helluva Boss	2020	1	28
 Helstrom	2020	1	10
 Hemlock Grove	2013	1	33
 Henkyou de Slow Life suru Koto ni Shimashita		1	25
@@ -136,8 +134,8 @@ Henry Danger	2014	1	122
 Henry Monstrinho	2013	1	49
 Hensuki - Are you willing to fall in love with a pervert, as long as she’s a cutie?		1	12
 Herança em Jogo	2026	1	10
-Hercai	2019	1	12
-Hercai: Amor e Vingança		1	609
+Hercai	2019	1	315
+Hercai Amor e Vingança		1	609
 Hércules: A Lendária Jornada	1995	1	111
 Herdeiro O chamado das Raizes - Sucessor- Halef Koklerin Cagrisi		1	33
 Herdeiros da Noite	2019	1	26
@@ -156,14 +154,14 @@ Heroines Run the Show		1	12
 Heróis da Bíblia	2024	1	5
 Heróis da Selva		1	6
 Heróis de Plantão	2025	1	8
-Heróis dos Trilhos		1	4
-Heróis em Foco: Batalhão de Ações com Cães		1	9
+Herois dos Trilhos		1	4
+Herois em Foco Batalhao de Acoes com Caes		1	9
 Herois em Foco Batalhao de Acoes com Caes (BAC)		1	9
 Herois Eternos Homens dos Quais o Mundo Nao Era Digno		1	21
 Heróis por Dentro	2023	1	20
 Hetalia World Stars		1	12
 Hey A.J.!	2026	1	20
-Hey Arnold!		1	100
+Hey Arnold		1	100
 Hi Hi Puffy AmiYumi		1	39
 Hi Score Girl		1	14
 Hibike Euphonium		1	14
@@ -172,9 +170,8 @@ Hidan No Aria		1	12
 Hidan no Aria AA		1	12
 Hierarchy	2024	1	7
 Hierarquia		1	10
-Higashi No Eden		1	11
 HIGH CARD		1	37
-High: Confissões de uma Traficante		1	4
+High Confissões de uma Traficante		1	4
 High Fidelity		1	10
 High Guardian Spice (2021)		1	12
 High Maintenance		1	25
@@ -198,24 +195,24 @@ Hillsong: O Escândalo por Trás da Megaigreja	2022	1	4
 Himegoto		1	13
 Himouto! Umaru-chan		1	17
 Hina Logi: From Luck & Logic		1	12
-Hinomaru Sumo		2	24
-Hinomaruzumou		2	22
-Hip Hop Uncovered	2021	2	6
-Hipertensão		2	167
+Hinomaru Sumo		1	24
+Hinomaruzumou		1	22
+Hip Hop Uncovered	2021	1	6
+Hipertensao		2	167
 His Dark Materials		2	23
-His Dark Materials - Fronteiras do Universo		2	8
+His Dark Materials - Fronteiras do Universo		2	23
 História de Amor	1995	2	318
 História de Amor: John F. Kennedy Jr. e Carolyn Bessette	2026	2	9
 História de Amor: John F. Kennedy Jr. e Caronlyn Bessette		2	9
 Historia de Amor nos Anos	1970	2	29
 História de um Crime: Colmenares		2	8
-História: Direto ao Assunto		2	10
+Historia Direto Ao Assunto		2	10
 História do Comunismo	2024	2	6
 História do Fascismo	2025	2	3
 Historia Esportiva Americana		2	10
 Historia Secreta do Pop Brasileiro		2	8
-Histórias Arriscadas com Henry Winkler		2	8
-Histórias Assustadoras do Mickey		2	5
+Historias Arriscadas com Henry Winkler		2	8
+Historias Assustadoras do Mickey		2	5
 Histórias da Pequena Margo	2022	2	11
 Histórias da Quarentena		2	5
 Histórias de Animais	2023	2	5
@@ -223,13 +220,12 @@ Historias de Crimes em Taiwan		2	12
 Histórias de Fantasmas		2	1
 Histórias de Superação		2	6
 Histórias de Terror		2	8
-Histórias de Terror [33275]		2	8
 Histórias de Verão		2	19
 Histórias (Im)possíveis		2	2
 Histórias Maravilhosas	2020	2	5
 Histórias Misteriosas		2	22
 Histórias para Vestir		2	8
-Histórias Paranormais		2	8
+Historias Paranormais		2	8
 Histórias possíveis		2	2
 Histórias Quase Verdadeiras	2023	2	4
 Histórico Criminal	2024	2	16
@@ -237,8 +233,8 @@ Historietas Assombradas (Para Crianças Malcriadas)		2	40
 HIStory3-圈套	2019	2	10
 Hit Parade		2	8
 Hit & Run		2	9
-Hitler e o Nazismo: Começo, Meio e Fim		2	6
-Hitler: Imagens Nunca Vistas		2	4
+Hitler e o Nazismo Comeco Meio e Fim		2	6
+Hitler Imagens Nunca Vistas		2	4
 Hitlers Secret Sex Life		2	4
 Hitmakers	2025	2	6
 Hitori No Shita - The Outcast		2	94
@@ -252,6 +248,7 @@ Holding		2	4
 Holiday Secrets		2	3
 Holly Hobbie		2	30
 Hollywood		2	7
+Hollywood Arts		2	12
 Hollywood Arts (2026)	2026	2	12
 Holo, Meu Amor	2020	2	12
 Home Before Dark		2	20
@@ -262,10 +259,10 @@ Homeland		2	96
 Homeland - Segurança Nacional		2	96
 Homem-Aranha: A Nova Série Animada	2003	2	13
 Homem-Aranha: A Série Animada	1994	2	65
-Homem-Aranha: Ação Sem Limites		2	13
+Homem Aranha Acao Sem Limites		2	13
 Homem-Aranha da Marvel		2	64
 Homem Chorao		2	20
-Homem de Família		2	19
+Homem de Familia		2	19
 Homem de Ferro		2	26
 Homem de Ferro e seus Amigos Incríveis	2025	2	7
 Homem de Ferro: Série Animada		2	52
@@ -274,15 +271,15 @@ Homem em Chamas	2026	2	7
 Homem Formiga Curtas		2	6
 Homem Interior		2	4
 Homem-Pipa: Já É!	2024	2	10
-Homem x Abelha: A Batalha		2	9
+Homem X Abelha A Batalha		2	9
 Homem X Bebê	2025	2	4
 Homens?	2019	2	16
 Homens Apaixonados		2	40
 Homens com Missão	2015	2	44
 Homens da Lei: Bass Reeves	2023	2	8
 Homens da Montanha	2012	2	8
-Homens da Montanha: Franco Atirador		2	8
-Homens de Terno	2025	2	133
+Homens Da Montanha Franco Atirador		2	8
+Homens de Terno	2025	2	134
 Homens de Terno LA		2	13
 Homens de uma Certa Idade		2	10
 Homens de Verdade	2025	2	16
@@ -292,16 +289,15 @@ Homens Sem Lei	2025	2	5
 Homens Trabalhando	2012	2	10
 Hometown Cha-Cha-Cha	2021	2	16
 Hometown Romance	2026	2	8
-Homicídio [4464]		2	19
-Homicídio	2024	2	15
+Homicídio	2024	2	19
 Homicídio nos EUA: Gabby Petito	2025	2	3
 Homicídio nos EUA: Laci Peterson	2024	2	3
 Honey Lemon Soda		2	12
 Hong, A Infiltrada	2026	2	16
-Honor Thy Mother		3	14
-Honra dos Reis		3	8
-Honra e Amor		3	77
-Hooligan	2025	3	5
+Honor Thy Mother		2	14
+Honra dos Reis		2	8
+Honra e Amor		2	77
+Hooligan	2025	2	5
 Hoops	2020	3	10
 HOPE ON THE STREET	2024	3	6
 Hope Valley: 1874		3	8
@@ -318,17 +314,17 @@ Horimiya	2021	3	10
 Horimiya: Piece	2023	3	13
 Horimiya: The Missing Pieces	2023	3	13
 Horóscopo do Amor	2022	3	10
-HORROR COLLECTOR		3	10
+HORROR COLLECTOR		3	11
 Hoshizora – Ponte para o Céu Estrelado		3	12
 Hospital Marginal		3	11
 Hospital New Amsterdam		3	89
 Hospital Playlist	2020	3	24
 Hostage		3	5
 Hot Ones: Pimenta Extra		3	1
-Hot Wheels: A Batalha da Customização		3	10
+Hot Wheels A Batalha da Customizacao		3	10
 Hot Wheels Battle Force 5	2009	3	26
 Hot Wheels: Velocidade Máxima!	2024	3	20
-Hotéis: Estadias Personalizadas		3	10
+Hoteis Estadias Personalizadas		3	10
 Hotéis Incríveis		3	75
 Hotel Assombrado	2025	3	18
 Hotel Assombrado: A Última Mordida	2024	3	6
@@ -345,9 +341,9 @@ Hotelier		3	20
 Houdini		3	2
 House of Cards	2013	3	74
 House of Guinness	2025	3	8
-House of Hammer: Segredos de Família		3	3
+House of Hammer Segredos de Família		3	3
 House of Lies		3	58
-House of Lies Casa de Mentiras		3	58
+House of Lies – Casa de Mentiras		3	58
 House of Ninjas	2024	3	8
 House of the Owl	2024	3	7
 HouseBroken		3	30
@@ -368,15 +364,15 @@ Hudson e Rex		3	64
 Hudson & Rex	2019	3	49
 Hulk e os Agentes de S.M.A.S.H		3	52
 Hulk e os Agentes de SMASH		3	26
-Hulk Hogan: O Lutador		3	4
-Humanidade: A História de Todos Nós		3	12
+Hulk Hogan O Lutador		3	4
+Humanidade A Historia de Todos Nos		3	12
 Humanos Extraordinários		3	20
-Humor Negro- A Série		3	10
+Humor Negro A Série		3	10
 Hundred		3	8
 Hungry Heart		3	1
 Hunter x Hunter [45952]		3	220
 Hunter x Hunter	2011	3	266
-Hush (2020)		3	15
+Hush	2020	3	15
 Hyakusho Kizoku Aristocracia Rural		3	12
 Hyouka		3	22
 Hyperdrive		3	10
@@ -384,12 +380,10 @@ HYPNOSISMIC -Division Rap Battle- Rhyme Anima		3	26
 Hysteria!	2024	3	8
 O Hacker Adolescente Mais Procurado		3	4
 O Herdeiro: A Dinastia do Freestyle		3	4
-O Herdeiro - Veliaht		3	26
 O Homem Certo - O Cara Real - Esas Oglan		3	8
 O Homem de Lugar Nenhum		3	6
 O Homem Mais Procurado da Índia		3	4
 O Homem na Arena: Tom Brady		3	10
 O Hóspede Americano		3	4
-The Halcyon		3	8
 The Head		3	6
 The Hunt for Veerappan		3	4

@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-23T13:13:22.688513+00:00",
+  "data": "2026-12-25T13:11:11.953502+00:00",
   "servidores_testados": 6,
   "servidores_ativos": 1,
   "servidores_caidos": 5,
@@ -44,7 +44,7 @@
     {
       "servidor": "dbonline.tech-cdn.top:80 (ke-vin-0928392083)",
       "ativo": true,
-      "ms": 156,
+      "ms": 95,
       "status": "Active"
     }
   ]

@@ -1,10 +1,9 @@
-A Que Nao me Deixa - A Que no me Dejas		0	142
 A Queda: Deus, Avareza e o Culto de Gwen Shamblin		0	5
 O Quarterback da Cocaina Jogando para o Cartel		0	3
 O que Possuimos O Conceito de Propriedade ao Redor do Mundo		0	4
 O que um amante não faz - Seven Ne Yapmaz		0	11
 O Que Vem Depois do Amor		0	6
-Q: No Olho da Tempestade		0	6
+Q No Olho da Tempestade		0	6
 Quadra de Ouro	2025	0	6
 Quadro Negro - Kara Tahta		0	20
 Quality Assurance in Another World		0	13
@@ -17,7 +16,7 @@ Quando Ninguém Nos Vê	2025	0	8
 Quando Ninguem Ve		0	8
 Quando o Rei Perde - Kral Kaybederse		0	30
 Quando o Telefone Toca	2024	0	12
-Quando os Tubarões Atacam 360°		0	6
+Quando os Tubarões Atacam 360		0	6
 Quando Se Tem Mais Uma Chance		0	32
 Quando Toca o Sino	2007	0	106
 Quando Um Homem se Apaixona		0	20
@@ -27,7 +26,7 @@ Quantico	2015	0	57
 Quanto Mais Vida, Melhor!	2021	0	161
 Quanto Vale Esse Doce		0	10
 Quantum Leap: Contratempos	2022	0	31
-Quarentões em Crise		0	14
+Quarentoes em Crise		0	14
 Quarterback		0	22
 Quarteto Fantástico		0	26
 Quarto 2806: A Acusação		0	4
@@ -39,25 +38,26 @@ Quatro Historias de Desejo (Telugu) (2021)		0	4
 Quatro Historias de Pecado		0	4
 Quatro Mãos, Duas Sonatas	2026	0	12
 Quatro por Quatro		0	233
-Que a Deusa te Abençoe da Morte (2025)		0	13
+Que a Deusa te Abençoe da Morte	2025	0	13
 Que a Justiça Seja Feita		0	6
-Que Bicho te Mordeu?		0	12
+Que Bicho te Mordeu		0	12
+Que Chegue a Você Kimi ni Todoke		0	12
 Que Chegue a Você: Kimi ni Todoke	2009	0	42
-Que Chegue a Você: Kimi ni Todoke	2023	0	42
-Que Cilada!		0	12
+Que Chegue a Você: Kimi ni Todoke	2023	0	12
+Que Cilada		0	12
 Que Falta Você Me Faz	2025	0	5
-Que História é Essa, Porchat?		0	263
+Que História é Essa, Porchat?		0	264
 Que Legal, Scooby-Doo!	2015	0	52
 Que Mundo e Esse		0	45
 Que Mundo Maravilhoso		0	8
 Que Pobres Tao Ricos - Que Pobres Tan Ricos		0	167
 Que Rei Sou Eu?	1989	0	204
-Que Seja Doce		0	431
-Quebra-cabeça Criminal		0	16
+Que Seja Doce		0	434
+Quebra Cabeca Criminal		0	16
 Quebra-Cabeça Mortal	2026	0	2
 Quebra de Juramento	2026	0	3
 Queen Loretta		0	4
-Queen of Darkness (2025)		0	24
+Queen of Darkness	2025	0	24
 Queen of the Universe		0	6
 Queen's Blade		0	33
 Queen Sono		0	6
@@ -69,26 +69,27 @@ Queer As Folk	2000	0	73
 Queer Eye		0	65
 Queer Eye: Brasil	2022	0	6
 Queer for Fear: The History of Queer Horror		0	4
-Quem Ama Cuida	2026	0	183
+Quem Ama Cuida	2026	0	185
 Quem Casa Quer Casa		0	10
 Quem Contratou o Assassino	2025	0	6
-Quem é a Loba?		0	12
+Quem é a Loba		0	12
 Quem é Erin Carter	2023	0	7
 Quem é o assassino	2024	0	6
 Quem E Que Manda		0	24
 Quem e Sakamoto		0	13
+Quem é Você		0	159
 Quem é Você, Alaska	2019	0	8
 Quem Era Ela		0	4
 Quem Está a Teu Lado		0	10
-Quem Financiou Hitler?		0	4
+Quem Financiou Hitler		0	4
 Quem Matou Malcolm X	2019	0	6
-Quem Matou María Marta?		0	4
+Quem Matou María Marta		0	4
 Quem Matou Nossa Filha		0	4
 Quem Matou Otto Mueller? (2022)		0	8
-Quem Matou Sara?		0	25
+Quem Matou Sara		0	25
 Quem Somos Nós? Edição de Colecionado		0	25
 Quem Somos Nós Edição de Colecionador		0	25
-Quem Vai Comprar Minha Casa?		0	6
+Quem Vai Comprar Minha Casa		0	6
 Quem Vê Casa...	2024	0	8
 Quem Viu o Pavão Dançando na Floresta?		0	10
 Quer Brincar de Gracie Darling?	2025	0	6
@@ -97,7 +98,7 @@ Querida Mae - Canım Annem		0	24
 Querida Mamãe		0	5
 Querida Sa chan		0	12
 Querido Edward	2023	0	10
-Querido Hongrang	2025	0	11
+Querido Hongrang	2025	1	11
 Querido Inimigo		1	24
 Querido Irmão…		1	39
 Querido Passado - Sevgili Geçmiş		1	8
@@ -111,13 +112,13 @@ Questão de Tempo	2018	1	16
 Quilos Mortais		1	149
 Quilos Mortais: Adolescentes	2024	1	5
 Quilos Mortais Brasil	2024	1	12
-Quilos Mortais: Como Eles Estão Agora?		1	47
+Quilos Mortais Como Eles Estão Agora		1	47
 Quilos Mortais: Itália	2018	1	21
 Quilos Mortais México	2024	1	7
 QUINTUPLICOU	2022	1	6
-Quite the Girl		1	29
+Quite the Girl	2026	1	29
 Quiz		1	3
 Quiz: Quem Quer Ser um Milionário?		1	3
+Quiztopia		1	8
 The Queen Who Crowns		1	12
-The Queen Who Crowns Before Sunrise		1	2
 The Qwaser of Stigmata II		1	12

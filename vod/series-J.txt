@@ -14,17 +14,17 @@ James May: Nosso Homem no ...	2020	0	12
 James May Nosso Homem no Japao		0	15
 James May - O Mestre-Cuca!		0	7
 Jamestown		0	23
-Jamie Vs Britney: O Julgamento da Família Spears		0	2
+Jamie Vs Britney_ O Julgamento da Família Spears		0	2
 Jana Marcada para a Vida		0	6
 Jane	2023	0	15
-Jane a Virgem		0	100
+Jane A Virgem		0	100
 Jantar com Drags		0	10
 Japão de Norte a Sul		0	3
 Japao Submerso		0	10
 Jardim de Meteoros	2018	0	49
 Jardim Secreto	2024	0	18
 Jardinando Meu Caminho para a Supremacia		0	80
-Jared Fogle: O Monstro do Subway		0	3
+Jared Fogle O Monstro do Subway		0	3
 Jasmine		0	6
 Jay e Pamela	2025	0	8
 JAŸ-Z in 8		0	8
@@ -40,7 +40,7 @@ Jentry Chau contra O Submundo	2024	0	13
 Jericho		0	30
 Jerrod Carmichael Reality Show	2024	0	8
 Jerry Jones e seus Cowboys		0	8
-Jerry Springer: Brigas, Câmera, Ação		0	2
+Jerry Springer Brigas Camera Acao		0	2
 Jerusalém: Cidade de Fé e Guerra	2021	0	6
 Jessie	2011	0	101
 Jessie e Colombo		0	4
@@ -60,15 +60,15 @@ Jinrui wa Suitai Shimashita		0	12
 Jinsei		0	13
 Jiraiya: O Incrível Ninja	1988	0	50
 Jirisan	2021	0	16
-Jiva!		0	5
+Jiva		0	5
 JK		0	47
 JK Meshi!		0	25
 Jo		0	9
 Joan	2024	0	6
 Joan de Arcadia		0	45
 Joan of Arcadia		0	45
-João de Deus: Cura e Crime		0	4
-Joao Rock	2022	0	7
+João de Deus Cura e Crime		0	4
+Joao Rock		0	7
 Joao Sem Deus A Queda de Abadiania		0	3
 Joe Mazza: O Homem das Casas	2022	0	10
 Joe Pickett		0	20
@@ -83,14 +83,14 @@ Jogo Cruzado	2025	0	8
 Jogo da Lava	2020	0	20
 Jogo de Amor e Fantasia		0	32
 Jogo de Espiões		0	13
-Jogo de Espiões: Histórias da Guerra Fria		0	3
-Jogo do Namoro (2025)		0	12
+Jogo de Espioes Historias da Guerra Fria		0	3
+Jogo do Namoro	2025	0	12
 Jogo Mortal		0	38
-Jogos Copa do Mundo	2022	0	52
+Jogos Copa do Mundo		0	52
 Jogos do Destino	2021	0	58
 Jogos do Destino - Baht Oyunu		0	58
 Jogos do Destino - Kader Oyunlari - Games of Destiny		0	73
-Jogos Invictus: Veteranos no Topo		0	5
+Jogos Invictus Veteranos no Topo		0	5
 Jogos Sagrados		0	16
 John Adams		0	7
 John Carpenters Suburban Screams		0	6
@@ -102,7 +102,7 @@ Johnny vs. Amber		1	2
 Joia da Coroa		1	60
 Joia Rara	2013	1	172
 Joia Sagrada		1	4
-Joias Sobre Rodas: O Sonho		1	18
+Joias Sobre Rodas O Sonho		1	18
 Jojo Nove e Meia		1	23
 JoJo's Bizarre Adventure	2012	1	202
 JoJos Bizarre Adventure		1	190
@@ -118,13 +118,13 @@ Jornada Astral		1	12
 Jornada do Amor - Aziz Mahmud Hüdayi Aşkın Yolculuğu		1	20
 Jornada dos Passaros - Kuşlarla Yolculuk		1	30
 Jornada nas Estrelas	1966	1	80
-Jornada nas Estrelas: A Nova Missão		1	172
-Jornada nas Estrelas: Enterprise		1	97
-Jornada nas Estrelas: Picard		1	30
+Jornada nas Estrelas A Nova Missao		1	172
+Jornada nas Estrelas Enterprise		1	97
+Jornada nas Estrelas Picard		1	30
 Jornada nas Estrelas: Subalternos	2020	1	50
 Jornada nas Estrelas Voyager	1995	1	168
 José Comilão	2020	1	1
-José do Egito		1	38
+Jose do Egito		1	38
 Joshi Kausei		1	12
 Joshikousei no Mudazukai		1	12
 Josie e as Gatinhas no Espaço		1	16
@@ -163,13 +163,13 @@ Juntas & Separadas	2026	1	10
 Juramento de Honra - Seref Sozu		1	4
 Jurassic World: Acampamento Jurássico	2020	1	49
 Jurassic World: Teoria do Caos	2024	1	39
-Just a Little Game- Os Bastidores da LOUD		1	4
+Just a Little Game Os Bastidores da LOUD		1	4
 Just Because!		1	12
 Just Beyond	2021	1	8
 Just Beyond / A Escola do Além		1	8
 Justiça	2016	1	48
 Justica 2		1	28
-Justiça Criminal: Estados Unidos		1	6
+Justica Criminal Estados Unidos		1	6
 Justiça Implacável		1	26
 Justiça Jovem		1	98
 Justiça por Malik Oussekine	2022	1	4
@@ -185,12 +185,10 @@ Juvenile Justice	2022	1	10
 Juventude Masculina		1	10
 Jyu Oh Sei		1	11
 O Jardim Secreto - Gizli Bahce		1	6
-O Jeito Apropriado de Escrever Amor		1	1
 O Jogo		1	7
 O Jogo da Abelha Rainha		1	10
 O Jogo da Vida - Tozluyaka		1	18
 O Jogo da Vitima		1	16
 O Jogo de Viena (2026)		1	6
 O Juiz do Inferno		1	14
-O Justiceiro das Sombras		1	30
 The Jetty		1	4

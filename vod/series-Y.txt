@@ -1,24 +1,23 @@
-The Yakuza Boss’s Beloved (2025)		0	8
 The Yuzuki Familys Four Sons		0	12
-Y: O Último Homem		0	10
+Y O Último Homem		0	10
 Yabani	2023	0	213
-Yabani: Coração Selvagem	2023	0	120
+Yabani: Coração Selvagem	2023	0	125
 Yabba-Dabba Dinossauros		0	26
 Yagate Kimi Ni Naru		0	13
 Yago	2016	0	65
 YAIBA: Samurai Legend	2025	0	24
-Yakitori: Soldados do Desastre		0	6
+Yakitori Soldados do Desastre		0	6
 Yakunara Mug Cup mo (2021)		0	24
 Yakuza Fiancé: Raise wa Tanin ga Ii		0	12
 Yamada-kun and the Seven Witches		0	12
 Yami no Matsuei		0	13
 Yami To Boushi To Hon No Tabibito		0	13
-Yamishibai: Japanese Ghost Stories		0	204
+Yamishibai Japanese Ghost Stories		0	204
 Yandere Dark Elf: She Chased Me All the Way from Another World!		0	12
 Yano kuns Ordinary Days		0	12
 Yao Jing Zhong Zhi Shou Ce		0	14
 Yarali Kuslar	2019	0	9
-Yargı: Segredos de Família		0	172
+Yargı Segredos de Família		0	172
 Yargi Segredos de Familia		0	505
 Yarichin☆Bitch-bu		0	2
 Yasak Elma		0	174
@@ -36,13 +35,14 @@ Yin Yang Yo!	2006	0	49
 Yo Gabba Gabbalândia!	2024	0	10
 Yo Kai Watch		0	97
 YOHANE THE PARHELION -SUNSHINE in the MIRROR		0	13
-Yojouhan Shinwa Taikei		0	11
+Yokohama Kaidashi Kikou		0	6
 Yolanthe	2025	0	12
 YOLO		0	24
 Yona of the Dawn		0	27
 Yonder		0	6
 Yong Pal		0	18
 Yoroi Shinden Samurai Troopers		0	20
+Yoroi-Shinden Samurai Troopers		0	20
 Yoru no Kurage wa Oyogenai		0	12
 You and I Are Polar Opposites	2026	0	38
 You Are Mine		0	10
@@ -50,13 +50,13 @@ You are Ms. Servant	2024	0	12
 You Are Wanted		0	12
 You Can't Be in a Rom-Com with Your Childhood Friends!		0	12
 You Cant Be in a Rom Com with Your Childhood Friends		0	12
-You Have My Heart (2026)		0	22
+You Have My Heart	2026	0	22
 You Make Me Dance		0	8
 You Maniac	2026	0	9
 You Me Her		0	39
 You re the Best Lee Soon Shin		0	50
 You're the Worst	2014	0	62
-You Should Be The One To Come Kiss Me (2026)		0	1
+You Should Be The One To Come Kiss Me	2026	0	8
 Youkai Apartment no Yuuga na Nichijou		0	26
 Young David		0	5
 Young Famous e African		0	24
@@ -70,19 +70,18 @@ Younger: 40 é o Novo 20		0	72
 Your Dear Daddy	2026	0	8
 YOUR FORMA		0	13
 Your Honor		0	20
-Your lie in April		0	16
-Your Love So Invincible (2026)		0	4
+Your lie in April		0	22
+Your Love So Invincible	2026	0	4
 Your Pretty Face Is Going to Hell		0	42
-Your Sky: Hare Nochi Koi (2026)		0	9
+Your Sky Hare Nochi Koi	2026	0	9
 Your Summer,My Storm (2026)		0	10
 Youre Killing Me		0	6
 Youth	2026	0	8
 Youth Water Polo		0	12
-Yowamushi Pedal		0	112
 Yowayowa Sensei		0	12
 Yu-Gi-Oh!	2000	0	411
 Yu-Gi-Oh! Go Rush!!		0	149
-Yu-Gi-Oh! GX		0	180
+Yu Gi Oh GX		0	180
 Yu-Gi-Oh! Sevens	2020	0	92
 YU-NO: A Girl Who Chants Love at the Bound of This World		0	16
 Yu Yu Hakusho	2023	0	199
@@ -98,4 +97,4 @@ Yurikuma Arashi		0	11
 YuruYuri		0	24
 Yuuna and the Haunted Hot Springs		0	16
 Yuusha ni Narenakatta Ore wa Shibushibu Shuushoku wo Ketsui Shimashita		0	12
-Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau		1	13
+Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau		0	13

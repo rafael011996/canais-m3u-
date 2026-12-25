@@ -1,28 +1,27 @@
 A Sabedoria do Tempo, com Papa Francisco		0	4
-A Sombra do Passado - La Sombra del Pasado		0	138
-A Sonhadora - Passaro Madrugador - Erkenci Kus		0	161
 As Supermodelos		0	4
 O Sacerdote Impetuoso		0	40
 O Segredo Bem Guardado		0	8
 O Segredo do Comissario - Innocent - Masum		0	8
 Os Segredos da Igreja Hillsong		0	4
 Os Sentinelas		0	8
-Os Sete Cavaleiros do Reino Marronnier		0	9
-s.CRY.ed		0	23
+s.CRY.ed		0	26
 Sıla	2006	0	99
-S.M.A.S.H.! Acampamento de Super-Heróis		0	13
+S.M.A.S.H. Acampamento de Super herois		0	13
 S.W.A.T.		0	163
 S.W.A.T. Exiles		0	10
 S.W.A.T.: Força de Intervenção	2017	0	163
 S&X		0	7
+Sábado à Noite		0	7
 Sabadou com Virginia	2024	0	28
 Saber Marionette J		0	25
 Sabiiro no Armor Reimei		0	12
+Sabiiro no Armor: Reimei		0	12
 Sabikui Bisco		0	12
 Sabor Caseiro com Antoni Porowski		0	6
 Sabores da Fazenda com Molly	2018	0	78
 Sabores Extremos com Gordon Ramsay		0	29
-Sabores Extremos com Gordon Ramsay: Aventuras Extremas		0	3
+Sabores Extremos com Gordon Ramsay Aventuras Extremas		0	3
 Sabrina, a Aprendiz de Feiticeira	1996	0	164
 Sacred Seven		0	12
 Sacrifício		0	21
@@ -47,8 +46,8 @@ Saikyou Onmyouji no Isekai Tenseiki		0	13
 Saikyoushu no Nekomimi Shoujo to Deau		0	13
 Sailor Moon		0	200
 Sailor Moon Crystal		0	32
-Saindo do Armário com Colton Underwood		0	6
-Saint Love Survivors (2026)		0	12
+Saindo do Armario com Colton Underwood		0	6
+Saint Love Survivors	2026	0	12
 Saint☆Oniisan		0	2
 Saint-Pierre		0	20
 Saint X	2023	0	8
@@ -64,28 +63,28 @@ Sakura Quest		0	25
 Sakura Trick		0	12
 Sakurako-san no Ashimoto ni wa Shitai ga Umatteiru		0	12
 Sala de Aula dos Heróis	2023	0	12
-Sala de Emergência: Casos Bizarros		0	3
+Sala de Emergencia Casos Bizarros		0	3
 Saladin O Conquistador de Jerusale - Kudüs Fatihi Selahaddin Eyyubi		0	58
 Salário Mínimo	2026	0	14
 Salaryman’s Club		0	12
 Salem	2014	0	36
 Salish e Jordan Matter	2026	0	13
-Salish's 12 Games of Christmas	2026	0	4
+Salish's 12 Games of Christmas		0	4
 Sally: Fisiculturismo e Assassinato	2022	0	3
 Salomé		0	150
-Salsicha e Scooby Atrás das Pistas		0	26
+Salsicha e Scooby Atras das Pistas		0	26
 Salvador	2026	0	8
 Salvando Reformas com Jasmine Roth		0	24
 Salvation		0	26
 Salve Jorge	2012	0	260
-Salve Meu Restaurante!		0	10
+Salve Meu Restaurante		0	10
 Salve-se Quem Puder		0	114
 Sam e Cat	2013	0	53
-Sam e Colby: Investigadores Paranormais		0	15
+Sam e Colby Investigadores Paranormais		0	15
 Sam: Um Saxão		0	7
 Samantha		0	126
 Sammy's Children's Day		0	9
-Sammys Childrens Day (2026)		0	9
+Sammys Childrens Day	2026	0	9
 Sampa		0	4
 Samurai 7		0	26
 Samurai Champloo	2004	0	26
@@ -94,18 +93,19 @@ Samurai Girl Ran		0	12
 Samurai Girls		0	12
 Samurai Jack		0	62
 Samurai Warriors	1988	0	39
+Samurai Warriors – Sengoku Musou		0	12
 Samurai X	1996	0	161
 Sanctuary A Witchs Tale		0	13
 SAND LAND A SERIE		0	13
 SANDA	2025	0	12
 Sanditon	2019	1	20
-Sandman	2022	1	10
+Sandman	2022	1	22
 Sandman / The Sandman		1	22
 Sandokan	2025	1	8
 Sandokan - O Tigre da Malasia		1	8
 Sandy e Junior		1	174
 Sandy & Junior		1	150
-Sandy & Junior- A História		1	7
+Sandy _ Junior_ A História		1	7
 Sangue Azul	2010	1	293
 Sangue Bom	2013	1	221
 Sangue e Água	2020	1	25
@@ -136,7 +136,7 @@ Sasaki and Peeps	2024	1	17
 Sasameki Koto		1	13
 Sasayaku You ni Koi wo Utau		1	12
 Sassaricando	1987	1	270
-Saturdays: Pista de Patinação		1	14
+Saturdays_ Pista de Patinação		1	14
 Saudade de Voce		1	14
 Saúdem Todos o Rei Julien	2014	1	26
 Saving 80,000 Gold in Another World for My Retirement		1	12
@@ -145,25 +145,27 @@ Say \"I love you.\"		1	13
 Scandal		1	123
 Scandal Love	2026	1	10
 Scandal Os Bastidores do Poder		1	124
+Scar-red Rider XechS		1	12
 Scarlet Heart		1	35
 Scarlet Nexus		1	25
 Scarpetta: Médica Legista	2026	1	8
 Scenes from a Marriage		1	5
 Schitt's Creek		1	66
-Schmigadoon!		1	12
+Schmigadoon		1	12
 School Babysitters		1	12
 School Days		1	13
 School-Live!		1	12
 School of Chocolate		1	8
 School Rumble		1	49
 Schooled		1	34
-Schwarzes Marken		1	7
+Schwarzes Marken		1	12
 Science Fell in Love, So I Tried to Prove it		1	24
 Scissor Seven		1	40
+Scooby-Doo		1	42
 Scooby-Doo, Cadê Você	1969	1	39
 Scooby-Doo e Convidados	2019	1	52
 Scooby-Doo e Scooby-Loo	1979	1	144
-Scooby-Doo! Mistério S/A		1	52
+Scooby-Doo_ Mistério S_A		1	52
 Scooby-Doo! Mistério SA		1	52
 Scooped Up by an S-Rank Adventurer!		1	12
 Scorpion: Serviço de Inteligência	2014	1	94
@@ -172,7 +174,7 @@ Scrapped Princess		1	15
 Scream	2015	1	29
 Scream Queens		1	23
 Scripting Your Destiny	2021	1	10
-Scrubs	2026	1	30
+Scrubs		1	31
 Scum of the Brave		1	24
 SD Gundam World: Sangoku Souketsuden		1	7
 Se a Vida Te Der Tangerinas...	2025	1	16
@@ -189,15 +191,15 @@ Se o Destino Quiser	2023	1	40
 Se os homens Amam - Erkek Severse		1	26
 se Puder		1	7
 Se Sobreviver, Case	2020	1	80
-Se Vira com Pouco - A Batalha		1	6
+Se Vira Com Pouco A Batalha		1	6
 Se Voce Amar Demais - Se O Destino Quiser - Ya Cok Seversen		1	40
-SEAL Team		1	113
+Seal Team		1	113
 SEAL Team: Soldados de Elite	2017	1	115
 Sean Combs: O Acerto de Contas	2025	1	4
 Search Party		1	30
 Search WWW		1	16
-Sebeke		1	10
-SEC: Sábados de Futebol Americano Universitário	2025	1	7
+Sebeke		2	10
+SEC: Sábados de Futebol Americano Universitário	2025	2	7
 Second Chance		2	6
 Second Chance Romance		2	28
 Seconds		2	12
@@ -209,28 +211,29 @@ Secrets of the Silent Witch		2	14
 Section Zero		2	8
 Seculo Magnifico Kosem - Muhteşem Yüzyıl Kösem		2	60
 Sed de Venganza		2	25
-Sedução Mortal		2	8
-Seduced- Inside the NXIVM Cult		2	4
+Seducao Mortal		2	8
+Seduced Inside the NXIVM Cult		2	4
 See	2019	2	24
 See You in Another Life		2	4
 See You Tomorrow at the Food Court		2	6
 See Your Love		2	13
+Seeds of Scarlet Longing	2026	2	24
 Seeking Persephone		2	4
 Segredo da Harmonia		2	8
 Segredos Aconteceram na Ilha da Lichia		2	7
-Segredos Aéreos da Segunda Guerra Mundial		2	6
+Segredos Aereos da Segunda Guerra Mundial		2	6
 Segredos da Bruxinha Sabrina		2	26
 Segredos da NASA	2012	2	54
 Segredos da Playboy		2	20
 Segredos da Vida - Hayat Sirlari		2	11
 Segredos das Abelhas		2	2
 Segredos das Bases Nazistas		2	6
-Segredos das Múmias		2	4
+Segredos das Mumias		2	4
 Segredos de Família	2024	2	7
 Segredos de Guerra	2020	2	4
 Segredos do Arsenal de Espionagem		2	5
 Segredos do Fundo do Mar		2	49
-Segredos do Miss América		2	4
+Segredos do Miss America		2	4
 Segredos dos Elefantes		2	4
 Segredos dos Pinguins		2	3
 Segredos dos Polvos		2	3
@@ -241,19 +244,19 @@ Segredos que Mudaram o Mundo	2022	2	4
 Segredos Sordidos Dean Corll e John Wayne Gacy		2	2
 Seguidores		2	9
 Segunda Chamada		2	16
-Segunda Chance: Academia de Ginástica		2	10
+Segunda Chance Academia de Ginástica		2	10
 Segunda Chance no Amor		2	12
 Segunda Dama		2	9
-Segunda Guerra em Cores: Caminho para a Vitória		2	10
+Segunda Guerra em Cores Caminho para a Vitória		2	10
 Segunda Guerra Mundial - Com Tom Hanks	2026	2	20
 Segundas Intenções	2024	2	8
 Segundo Sol		2	210
-Segura a Onda		2	98
+Segura A Onda		2	99
 Segurança em Jogo	2018	2	6
-Segurança Nacional	2026	2	4
+Segurança Nacional	2026	2	5
 Segure meu Coração - Dayan Yuregim		2	13
 Seguro para Divorciados		2	12
-Seijo no Maryoku wa Bannou Desu		2	24
+Seijo no Maryoku wa Bannou Desu		2	36
 Seiken Gakuin no Makentsukai		2	12
 Seikimatsu Occult Gakuin		2	13
 Seikon no Qwaser		2	24
@@ -262,7 +265,7 @@ Seirei Gensouki Spirit Chronicles		2	23
 Seiren		2	12
 Seis irmaos Esquizofrenicos		2	4
 Seis Manos		2	8
-Seis Nações: Acesso Total		2	8
+Seis Nacoes Acesso Total		2	8
 Seis Não É Demais	2024	2	8
 Seis Punhos		2	8
 Seis Zeros	2023	2	8
@@ -276,14 +279,14 @@ Sekai de Ichiban Tsuyoku Naritai!		2	12
 Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru		2	12
 Sekaiichi Hatsukoi		2	23
 Sekirei		2	12
-Seleção Argentina: A Série - Rumo a Catar		2	6
-Seleção Artificial		2	4
-Seleção Final		2	8
+Seleção Argentina A Série - Rumo a Catar		2	6
+Selecao Artificial		2	4
+Selecao Final		2	8
 Selection Project		2	13
-Selena: A Série		2	9
+Selena A Série		2	9
 Selena + Chef		2	28
-Selena e Yolanda: Os Segredos Entre Elas		2	2
-Selena + Restaurante		2	6
+Selena e Yolanda Os Segredos Entre Elas		2	2
+Selena Restaurante		2	6
 Selenkay		2	8
 Self Portrait as a Coffee Pot		2	9
 Selling Tampa		2	8
@@ -295,16 +298,16 @@ Sem Atividade Italia		2	6
 Sem Bloqueio		2	5
 Sem Corte e Sem Censura		2	26
 Sem Dor Sem Ganho		2	7
-Sem Escapatória		2	7
-Sem Filtro	2023	2	10
-Sem Filtro: Flamengo	2019	2	7
+Sem Escapatoria		3	7
+Sem Filtro	2023	3	10
+Sem Filtro: Flamengo	2019	3	7
 Sem Folego - Nefes Nefese		3	10
 Sem Freios		3	8
 Sem lar		3	4
 Sem Limites		3	22
 Sem Limites com Chris Hemsworth	2022	3	6
 Sem Limites com Chris Hemsworth: Vivendo Melhor		3	5
-Sem Maturidade para Isso		3	24
+Sem Maturidade Para Isso		3	24
 Sem Medo da Verdade		3	81
 Sem Misericordia		3	8
 Sem Piedade	2025	3	7
@@ -326,7 +329,7 @@ Sengoku Night Blood		3	7
 Sengoku Otome: Momoiro Paradox		3	13
 Sengoku Youko		3	51
 Senhor Aguia da Neve		3	40
-Senhor Dos Céus		3	856
+Senhor dos Céus		3	857
 Senhora Camponesa - Hanım Köylü		3	13
 Senhora do Destino		3	316
 Senhora Secretária		3	120
@@ -346,7 +349,7 @@ Sense8		3	25
 Sentença	2022	3	6
 Sentenced to Be a Hero	2026	3	12
 Sentouin, Hakenshimasu!		3	11
-Senzo- Murder of a Soccer Star		3	5
+Senzo Murder of a Soccer Star		3	5
 Senzo: O Assassinato de um Craque		3	5
 Separacao		3	24
 Sequestro		3	15
@@ -358,10 +361,11 @@ Sera Que Era o Amor		3	10
 Seraph of the End		3	24
 Sereias	2025	3	5
 Serendipidade		3	40
-Sereno: O Panda Zen		3	39
+Sereno O Panda Zen		3	39
 Seria Cômico Se Não Fosse Trágico		3	32
 Serial Experiments Lain		3	3
 Série Saúde		3	9
+series		3	3
 Series TV Quack Pack O Pato Donald e Seus Sobrinhos		3	39
 SERVAMP		3	6
 Servant	2019	3	40
@@ -372,6 +376,7 @@ Sessão de Terapia	2012	3	220
 Sete Mundos, Um Planeta	2019	3	7
 Sete Pecados		3	208
 Sete Segundos		3	10
+Sete Sentidos da Re-União		3	12
 Sete Vidas	2015	3	106
 Seto no Hanayome		3	25
 Seton Academy: Join the Pack!		3	12
@@ -385,19 +390,19 @@ SEVENTEEN OUR CHAPTER		3	4
 Seveso: Veneno no Ar		3	3
 Sex and the City		3	94
 Sex Appeal		3	20
-Sex: Atração Secreta		3	6
+Sex Atracao Secreta		3	6
 Sex Education	2019	3	32
-Sex-Life		3	14
+Sex/Life		3	14
 Sexify		3	16
 SexLife		3	14
 Sexo a três		3	8
 Sexo e a Cidade		3	94
 Sexo, Sangue & Realeza		3	3
-Sexta Feira 13 Assassinatos Reais		3	6
-Sexy Beast	2024	3	8
-Shabake		3	13
-Shachou, Battle no Jikan Desu!		3	12
-Shades (2026)		3	6
+Sexta Feira 13 Assassinatos Reais		4	6
+Sexy Beast	2024	4	8
+Shabake		4	13
+Shachou, Battle no Jikan Desu!		4	12
+Shades	2026	4	6
 Shades of Blue: Segredos Policiais		4	36
 Shadow		4	8
 Shadow Love		4	38
@@ -406,14 +411,13 @@ Shadows House		4	25
 Shadows of the Ten Ninja (2026)		4	5
 Shadowverse		4	72
 Shadowverse Flame		4	122
-Shakespeare: Ascensão de um Gênio		4	3
+Shakespeare Ascensao de um Genio		4	3
 Shaking the Bar		4	10
 Shakugan No Shana		4	24
 Shaman King		4	52
 Shaman King Flowers	2024	4	13
 Shamanic Princess		4	6
-Shameless [1906]		4	138
-Shameless	2011	4	134
+Shameless	2011	4	140
 Shangri-La Frontier	2023	4	74
 Shantaram		4	12
 Shardlake	2024	4	4
@@ -440,17 +444,18 @@ Shijou Saikyou no Daimaou, Murabito A ni Tensei Suru		4	12
 Shiki		4	20
 Shikimori's Not Just a Cutie		4	5
 Shikkakumon no Saikyou Kenja		4	12
-SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist		4	11
+SHIMONETA: A Boring World Where the Concept of Dirty Jokes Doesn’t Exist		4	12
 SHIMONETA A Boring World Where the Concept of Dirty Jokes Doesnt Exist		4	12
+Shin Chou Kyou Ryo: Condor Hero S3		4	77
 Shin Ikki Tousen		4	3
 Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni Shimashita		4	25
 Shin Sakura Taisen the Animation		4	11
-Shine (2025)		4	8
+Shine	2025	4	8
 Shine or Go Crazy		4	24
 Shine Post		4	12
 Shining Tears X Wind		4	13
 Shining Vale		4	8
-Shinji: Double Shuffle		4	3
+Shinji Double Shuffle	2026	4	4
 Shinka no Mi Shiranai Uchi ni Kachigumi Jinsei		4	12
 Shinkon Gattai Godannar		4	11
 Shinmai Renkinjutsushi no Tenpo Keiei		4	12
@@ -478,26 +483,28 @@ Show da Virada		4	2
 Show do Elmo		4	29
 Show Do Milhao		4	33
 Show do Milhao PicPay		4	3
+Showa Genroku Rakugo Shinju		4	12
 Shting Stars		4	16
 Shuffle!		4	24
 Shugo Chara!		4	49
 Shurato	1989	4	38
+Shuumatsu Nani Shitemasu ka? Isogashii desu ka? Sukutte Moratte Ii desu ka?		4	12
 SHY	2023	4	36
 SI VIS The Sound of Heroes		4	24
 Siberia		4	12
-Side Hustle: Uma Tarefa Complicada		4	46
+Side Hustle Uma Tarefa Complicada		4	46
 Side Quest	2025	4	4
 Sierra Madre: Passagem Proibida	2024	4	9
 Sigmund e os Monstros Marinhos		4	7
 Signal		4	16
 Sigo te Amando		4	5
-Sigo te Amando - Te Sigo Amando		4	97
-Sila Prisioneira do Amor		4	397
-Silence		4	6
-Silêncio		4	6
-Silêncio Mortal		4	30
-Silencio na Classe		4	3
-Silêncio na Floresta		4	6
+Sigo te Amando - Te Sigo Amando		5	97
+Sila Prisioneira do Amor		5	397
+Silence		5	6
+Silêncio		5	6
+Silêncio Mortal		5	30
+Silencio na Classe		5	3
+Silêncio na Floresta		5	6
 Silent Truth		5	9
 Silicon Valley		5	53
 Silly Sundays	2023	5	78
@@ -506,10 +513,10 @@ Silver Spoon		5	21
 SilverHawks	1986	5	63
 Silvio Santos: Vale Mais do que Dinheiro!	2024	5	8
 Silvio Santos Vale Mais Que Dinheiro		5	8
-Simba: O Rei Leão		5	52
+Simba O Rei Leao		5	52
 Simon	2016	5	52
 Simon Cowell O Proximo Sucesso		5	6
-Simplemente Maria		5	127
+Simplemente María		5	127
 Simplesmente Alicia		5	19
 Sin City Tow		5	10
 Sin Nanatsu no Taizai		5	96
@@ -523,13 +530,13 @@ Sinistro - Gaddar		5	16
 Sinto Muito, Mãe		5	18
 Sintonia	2019	5	32
 Sipahi		5	8
-Sir Ranulph Fiennes: Volta à Natureza		5	2
+Sir Ranulph Fiennes Volta à Natureza		5	2
 Siren		5	36
 Siren: A Lenda das Sereias		5	36
-Sirius the Jaeger		5	9
+Sirius the Jaeger		5	12
 Sissi	2021	5	18
 Sister Boniface Mysteries		5	10
-Sitiados: México		5	8
+Sitiados Mexico		5	8
 Sítio do Pica-Pau Amarelo	1977	5	46
 Sítio do Picapau Amarelo	2001	5	718
 Six		5	18
@@ -548,7 +555,7 @@ SkyMed		5	35
 Slam Dunk		5	101
 Slasher	2016	5	37
 Slayers		5	26
-Sleepers: O Crime Nunca Dorme		5	6
+Sleepers O Crime Nunca Dorme		5	6
 Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita		5	14
 Slip		5	7
 Slow Horses	2022	5	36
@@ -556,7 +563,7 @@ Slow Loop		5	12
 Slugterrâneo	2012	5	53
 Small Axe		5	5
 Smallville: As Aventuras do Superboy	2001	5	240
-Smartless: Na Estrada		5	6
+Smartless_ Na Estrada		5	6
 Smile After Tears	2026	5	12
 Smile of the Arsnotoria the Animation		5	12
 Smile Precure		5	48
@@ -578,11 +585,12 @@ Só A Terra Permanece	2024	5	6
 So Acontece na Florida		5	12
 Só Eu e Ela	2023	5	14
 So Help Me Todd		5	30
+So I'm a Spider, So What?		5	24
 Só para Membros: Palm Beach	2025	5	8
 So Ra No Wo To		5	12
 Só Se For Por Amor		5	6
 só você se conectou a mim	2026	5	12
-SÓ VOCÊ: Uma Coleção de Curtas de Animação		5	8
+SÓ VOCÊ Uma Coleção de Curtas de Animação		5	8
 So What's Wrong with Getting Reborn as a Goblin? (2026)		5	1
 So You re Raising a Warrior		5	12
 Soaring Sky! Pretty Cure		5	47
@@ -590,23 +598,23 @@ Sob a Escuridão do Sol	2025	5	6
 Sob a Mesma Chuva - Ayni Yagmur Altinda		5	7
 Sob Nova Direção	2004	5	125
 Sob o Cair da Neve		5	24
-Sob O Mar		5	52
-Sob Pressão		5	57
-Sob Pressao Plantao COVID		5	2
-Sobe na Minha Moto		5	15
-Sobre Essa Pele	2024	5	22
-Sobre Juventude		5	8
-Sobre Nós Dois	2023	5	20
-Sobre Viver		5	6
+Sob O Mar		6	52
+Sob Pressão		6	57
+Sob Pressao Plantao COVID		6	2
+Sobe Na Minha Moto		6	15
+Sobre Essa Pele	2024	6	22
+Sobre Juventude		6	8
+Sobre Nós Dois	2023	6	20
+Sobre Viver		6	6
 Sobrepostas		6	13
 Sobreviva, se Puder		6	7
 Sobrevivência Extrema	2024	6	8
-Sobrevivendo a Amazônia		6	5
+Sobrevivendo a Amazonia		6	5
 Sobrevivendo a Escobar		6	60
 Sobrevivendo a Jeffrey Epstein	2020	6	4
 Sobrevivendo à Queda dos Black Hawks	2025	6	3
-Sobrevivendo ao Paraíso		6	9
-Sobrevivendo às Tentações		6	14
+Sobrevivendo ao Paraiso		6	9
+Sobrevivendo as Tentacoes		6	14
 Sobrevivendo em Grande Estilo		6	24
 Sobrevivente Primitivo com Hazen Audel		6	26
 Sobrevivente Primitivo: Os Andes	2022	6	6
@@ -641,7 +649,7 @@ Solteiros Nunca Mais	2025	6	20
 Soltos	2020	6	57
 Soltos em Floripa		6	16
 Som na Faixa		6	6
-Somali and the Forest Spirit		6	7
+Somali and the Forest Spirit		6	12
 Sombra e Ossos	2021	6	16
 Sombras da Guerra		6	8
 Sombras do Passado		6	88
@@ -661,7 +669,7 @@ Song of the Bandits		6	9
 Sonhadores		6	8
 Sonhando Com Um Maldito Conto De Fadas		6	10
 Sonhe Alto		6	16
-Sonho de Esref - Esref Ruya		6	47
+Sonho de Esref - Esref Ruya	2025	6	49
 Sonho Dos Anos Dourados	2026	6	42
 Sonho Meu	1993	6	294
 Sonho - Ruya - Dream		6	10
@@ -676,8 +684,9 @@ Sonny Boy		6	11
 Sono Bisque Doll wa Koi wo Suru		6	12
 Sons do Planeta	2024	6	12
 Sons Of Anarchy		6	92
-Sophie: Assassinato em West Cork		6	3
+Sophie Assassinato em West Cork		6	3
 Sora no Method		6	13
+Sorcerous Stabber Orphen S4		6	48
 Soredemo Machi Wa Mawatteiru		6	12
 Sorgu		6	18
 Sorria Para o seu Destino - Gülümse Kaderine		6	5
@@ -689,15 +698,15 @@ SOS Cobra	2014	6	12
 SOS Restaurante	2011	6	143
 Sou Corinthians		6	4
 Sou de Virgem		6	7
-Sou Luna	2016	6	220
-Sou Luna: De Volta à Pista	2026	6	12
-Sou Seu Fa. A Festa Continua		6	8
-Sou um Assassino: Em Liberdade		6	3
-Soukyuu no Fafner: Dead Aggressor		6	26
-Soul Eater	2008	6	51
-Soul Eater Not!		6	12
-Soul Land		6	265
-Soulmates		6	6
+Sou Luna	2016	7	220
+Sou Luna: De Volta à Pista	2026	7	12
+Sou Seu Fa. A Festa Continua		7	8
+Sou um Assassino Em Liberdade		7	3
+Soukyuu no Fafner: Dead Aggressor		7	26
+Soul Eater	2008	7	51
+Soul Eater Not!		7	12
+Soul Land		7	265
+Soulmates		7	6
 Sound! Euphonium		7	40
 Soundtrack #1		7	4
 Soundtrack #2		7	6
@@ -714,7 +723,7 @@ Space Dandy		7	13
 Space Force		7	17
 Space Ghost	1966	7	59
 Space Ghost de Costa a Costa		7	89
-Space Nova: Uma Família Espacial		7	26
+Space Nova_ Uma Família Espacial		7	26
 Spare Me Your Mercy		7	8
 SparkShorts		7	11
 Sparta	2018	7	8
@@ -731,7 +740,7 @@ Spectreman	1971	7	63
 Spectros		7	7
 Speed and Love		7	10
 Speed Grapher		7	24
-Speed Racer: Nova Geração		7	26
+Speed Racer Nova Geração		7	26
 Speed Racer: The Next Generation		7	22
 Spice and Wolf		7	26
 Spice and Wolf: MERCHANT MEETS THE WISE WOLF		7	25
@@ -761,7 +770,7 @@ Sr. Crocodilo	2025	7	13
 Sr e Sra Assassinato		7	4
 Sr. e Sra. Smith		7	8
 Sr. Errado	2020	7	43
-Sr. Meia-Noite: Cuidado com os Monstros		7	13
+Sr. Meia-Noite Cuidado com os Monstros		7	13
 Sr. Mercedes	2017	7	30
 Sr. Rainha	2020	7	20
 Sr. & Sra. Smith	2024	7	8
@@ -786,18 +795,18 @@ Star Search	2026	7	9
 Star Trek: Academia da Frota Estelar	2026	7	10
 Star Trek: Discovery	2017	7	65
 Star Trek: Prodigy	2021	7	38
-Star Trek: Strange New Worlds		7	40
+Star Trek Strange New Worlds		7	40
 Star vs. As Forças do Mal	2015	7	77
 Star Wars A Guerra dos Clones		7	133
-Star Wars: A Resistência	2018	7	38
-Star Wars- Andor		7	24
-Star Wars: Aventuras dos Jovens Jedi	2023	7	43
-Star Wars: Droids		7	13
-Star Wars: Ewoks	1985	7	26
-Star Wars: Histórias do Império		7	6
-Star Wars: Histórias do Submundo	2025	7	6
-Star Wars: Histórias dos Jedi	2022	7	6
-Star Wars: Lendas do Império	2024	7	6
+Star Wars: A Resistência	2018	8	38
+Star Wars_ Andor		8	24
+Star Wars: Aventuras dos Jovens Jedi	2023	8	43
+Star Wars: Droids		8	13
+Star Wars: Ewoks	1985	8	26
+Star Wars Historias do Imperio		8	6
+Star Wars: Histórias do Submundo	2025	8	6
+Star Wars: Histórias dos Jedi	2022	8	6
+Star Wars: Lendas do Império	2024	8	6
 Star Wars: Maul - Lorde das Sombras	2026	8	10
 Star Wars: Rebels	2014	8	73
 Star Wars: Skeleton Crew	2024	8	8
@@ -813,16 +822,18 @@ Stargate Universe		8	20
 Stargirl		8	39
 Starmyu		8	24
 Stars Align		8	12
-Stars and Vows: Anele & Buzza		8	4
+Stars and Vows Anele & Buzza		8	4
 Starstruck		8	18
 StartUp		8	30
+State of Siege		8	8
 State of Siege: 26/11	2020	8	8
-Station 19		8	43
+Station 19		8	82
 Stay With Me		8	24
 Steel Angel Kurumi	1999	8	36
 STEEL BALL RUN JoJos Bizarre Adventure		8	1
 Steins;Gate	2011	8	25
 Steins;Gate 0	2018	8	16
+Stella Jogakuin Koutouka C3		8	13
 Stella Models		8	10
 Step Up: High Water		8	20
 Sterling Point	2026	8	8
@@ -831,22 +842,20 @@ STEVE (martin) documentario em 2 partes		8	2
 Steven Universo		8	180
 Steven Universo: Futuro	2019	8	20
 Stick	2025	8	18
-STM: Seja Você Mesma		8	15
-Stop!! Hibari-kun!		8	21
+STM Seja Voce Mesma		8	15
 Stories da Mansão	2024	8	16
-StoryBots: Hora da Resposta		8	22
+StoryBots Hora da Resposta		8	22
 Strange Angel		8	10
 Stranger		8	32
 Stranger Things	2016	8	42
 Stranger Things: Histórias de 85	2026	8	18
 Strawberry Panic		8	12
 Street Fighter II: Victory,	1995	8	29
-Street Food: América Latina		8	9
-Street Food- Ásia		8	9
-Strike		8	23
+Street Food América Latina		8	9
+Street Food Ásia		8	9
+Strike		8	28
 Strike Back		8	80
 Strike the Blood		8	47
-Strike Witches		8	32
 Strip Law	2026	8	10
 Strobe Edge		8	12
 Strong Girl Nam soon		8	16
@@ -855,7 +864,7 @@ Stuart Não Consegue Salvar o Universo	2026	8	10
 Studio Apartment, Good Lighting, Angel Included		8	12
 Study Group		8	10
 StuGo: Acampamento de Verão	2025	8	20
-Stumptown: Investigadora Sem Limite		8	18
+Stumptown Investigadora Sem Limite		8	18
 Style Wars		8	2
 Styx		8	8
 SU da Vida Selvagem		8	6
@@ -865,40 +874,41 @@ Sua Esposa e a Canoa		8	4
 Sua Mãe Te Conhece	2026	8	8
 Sua Parte do Trato		8	8
 Suave Veneno	1999	8	251
-Subir o mais alto possível (2022)		8	126
+Subir o mais alto possível	2022	8	126
 Submarinos Perdidos da Segunda Guerra		8	3
 Submersa: O Desaparecimento de Kim Wall	2022	8	2
 Submersos		8	5
 Submundo das Gangues	2024	8	12
 Submundo do Crime		8	12
-Submundo - Yeralti -Underground		8	16
+Submundo - Yeralti -Underground	2026	8	16
 Subteran	2025	8	6
 Suburra Eterna		8	8
-Suburra: Sangue em Roma		8	24
+Suburra Sangue em Roma		8	24
 Succession	2018	8	39
 Sue Perkins: Tudo Dentro da Lei		8	3
 Sugar	2024	8	16
 Sugar Apple Fairy Tale		8	36
 Sugar Rush		8	20
-Sugar Rush- The Baking Point		8	11
+Sugar Rush The Baking Point		8	11
 Sugar Sugar Rune		8	51
 Suite Magnolia		8	8
 Suits		8	134
 Suits LA		8	13
+Sukeban Deka		8	2
 Sule Sua Historia - Sule Senin Hikayen		8	10
 Sullivans Crossing Um Lugar para Recomecar		8	30
 Sultão do meu Coração - Kalbimin Sultanı		8	11
-Summer Guys		8	10
-Summer Job		8	8
-Summer Memories		8	40
-Summer Pockets		8	26
-Summertime	2026	8	10
-Sumomomo Momomo: Chijou Saikyou no Yome		8	22
-Sunderland Até Morrer		8	17
-Sunny	2024	8	10
-Sunny entre Estrelas		8	47
-Sunset in Winter (2026)		8	12
-Sunset - Milha de Ouro	2019	9	90
+Summer Guys		9	10
+Summer Job		9	8
+Summer Memories		9	40
+Summer Pockets		9	26
+Summertime	2026	9	10
+Sumomomo Momomo: Chijou Saikyou no Yome		9	22
+Sunderland Até Morrer		9	17
+Sunny	2024	9	10
+Sunny entre Estrelas		9	47
+Sunset in Winter	2026	9	12
+Sunset - Milha de Ouro	2019	9	100
 Sunshine Girls		9	10
 Supa Strikas	2009	9	12
 Supa Strikas Rookie Season		9	12
@@ -907,6 +917,7 @@ Super Amigos	1973	9	16
 Super Campeões	1983	9	53
 Super Campeoes Road To	2002	9	52
 Super Campeões: Rumo ao Sonho	2001	9	52
+Super Campeões S2		9	66
 Super Choque	2000	9	52
 Super Crooks		9	13
 Super Cubo	2025	9	12
@@ -916,7 +927,7 @@ Super Equipe de Resgate Solbrain	1991	9	53
 Super Família		9	26
 Super Fofos Aventura na Cidade		9	13
 Super Gatinhos: Miauvilhosamente Recarregados	2024	9	20
-Super-Heroínas da Equipe 4		9	16
+Super Heroinas da Equipe 4		9	16
 Super Junior: The Last Man Standing		9	2
 Super Livro		9	39
 Super Loja		9	11
@@ -928,7 +939,7 @@ Super Onze	2008	9	237
 Super Onze: Ares no Tenbin	2018	9	62
 Super Patrulhas		9	40
 Super Psychic Policeman Chojo (2026)		9	8
-Super Pumped: A Guerra Pela Uber		9	7
+Super Pumped A Guerra Pela Uber		9	7
 Super Ricos na Coreia		9	6
 Super Street Garage		9	13
 Super Subbu	2026	9	7
@@ -942,7 +953,7 @@ Supergirl	2015	9	126
 Superliga: A Guerra pelo Futebol		9	4
 Supermachos	2025	9	6
 Supermães		9	83
-Superman: A Série Animada		9	54
+Superman A Série Animada		9	54
 Superman e Lois	2021	9	53
 Supermansion		9	46
 Supermax		9	12
@@ -968,16 +979,16 @@ Suspicion	2022	9	8
 Sustalı Ceylan		9	6
 Sutura	2024	9	8
 Sutura A Vida por um Fio		9	8
-Suzhal: Vórtice		9	8
+Suzhal Vortice		9	8
 Suzuka		9	24
-Suzumiya Haruhi-chan no Yuuutsu		9	15
 Swagger	2021	9	18
 Swat Kats: O Esquadrão Radical	1993	9	26
 Sweet Home	2020	9	26
 Sweet Tooth	2021	9	24
 Sweetness & Lightning		9	12
-Sweetpea	2024	9	10
+Sweetpea	2024	9	12
 Swimming with Sharks		9	6
+Switch (OVA)		9	2
 Sword Art Online	2012	9	96
 Sword of the Demon Hunter: Kijin Gentosho		9	24
 Sword Oratoria: Is it Wrong to Try to Pick Up Girls in a Dungeon? On the Side		9	12
@@ -985,12 +996,10 @@ SWORDGAI: The Animation	2018	9	24
 Synanon - Reabilitação e Culto	2024	9	4
 SYNDUALITY Noir		9	24
 Sztuka oszustwa (2026)		9	3
-The Science Club (2024)		9	10
 The Secret Lives of Mormon Wives: Orange County (2026)		9	8
 The Serial Killers Wife		9	4
-The Serpent		9	8
-The Servant Prince (2026)		9	7
-The Shivering Truth		9	13
-The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser (Provisional) (2026)		9	12
-The Strongest Tanks Labyrinth Raids A Tank with a Rare 9999 Resistance Skill Got Kicked from the Heros Party		9	12
-The Synanon Fix Did the Cure Become a Cult?		9	3
+The Serpent		10	8
+The Shivering Truth		10	13
+The Strongest Job is Apparently Not a Hero or a Sage but an Appraiser (Provisional) (2026)		10	12
+The Strongest Tanks Labyrinth Raids A Tank with a Rare 9999 Resistance Skill Got Kicked from the Heros Party		10	12
+The Synanon Fix Did the Cure Become a Cult?		10	3
