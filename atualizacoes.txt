@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 25/12/2026 às 11:18:48 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 1473 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 25/12/2026 às 09:11:12 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 1473 Animes
@@ -6347,23 +6360,4 @@ ADICIONADOS NOVOS:
 + [SÉRIE] A Fada do Levantamento de Peso, Kim Bok-Joo
 + [SÉRIE] A Fada e o Pastor
 + [SÉRIE] A Familia Addams
-+ [SÉRIE] A Família Baldwin
-+ [SÉRIE] A Família Drácula
-+ [SÉRIE] A Família Hathaway
-+ [SÉRIE] A Família Hunter
-+ [SÉRIE] A Família Irwin
-+ [SÉRIE] A Família Stallone
-+ [SÉRIE] A Família Urso
-+ [SÉRIE] A Família do Big John
-+ [SÉRIE] A Fantastica Fábrica da Sanidade
-+ [SÉRIE] A Favorita
-+ [SÉRIE] A Faxineira
-+ [SÉRIE] A Feia Mais Bela
-+ [SÉRIE] A Feiticeira
-+ [SÉRIE] A Filha de Deus Dalma Maradona
-+ [SÉRIE] A Filha do Embaixador
-+ [SÉRIE] A Flor Mais Bela
-+ [SÉRIE] A Floricultura da Nana
-+ [SÉRIE] A Formiga Atômica
-+ [SÉRIE] A Força Do Querer
-+ [SÉRIE] A 
++ [SÉRI
