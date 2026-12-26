@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 26/12/2026 às 10:31:15 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 1473 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 25/12/2026 às 11:18:48 (Campo Grande - MS)
 TIPO: Atualização Canais Ao Vivo
 TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 1473 Animes
@@ -6343,21 +6356,4 @@ ADICIONADOS NOVOS:
 + [SÉRIE] A Domadora do Marido
 + [SÉRIE] A Dona
 + [SÉRIE] A Dona da Bola
-+ [SÉRIE] A Elite: Rangers do Exército Americano
-+ [SÉRIE] A Entrega
-+ [SÉRIE] A Era do Gelo: Histórias do Scrat
-+ [SÉRIE] A Escada
-+ [SÉRIE] A Escola Amaldiçoada
-+ [SÉRIE] A Escola de Susto do Gasparzinho
-+ [SÉRIE] A Escolinha do Golias
-+ [SÉRIE] A Escrava Isaura
-+ [SÉRIE] A Escrava Sexual
-+ [SÉRIE] A Escuta
-+ [SÉRIE] A Esposa Silenciosa
-+ [SÉRIE] A Esposa do Meu Marido
-+ [SÉRIE] A Esposa do Meu Marido: Japão
-+ [SÉRIE] A Estrada para o Esplendor
-+ [SÉRIE] A Fada do Levantamento de Peso, Kim Bok-Joo
-+ [SÉRIE] A Fada e o Pastor
-+ [SÉRIE] A Familia Addams
-+ [SÉRI
++ [SÉRIE] A E
