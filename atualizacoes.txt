@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 27/12/2026 às 10:55:46 (Campo Grande - MS)
+TIPO: Atualização Canais Ao Vivo
+TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 1473 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 27/12/2026 às 08:46:25 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 1473 Animes
@@ -6330,23 +6343,4 @@ ADICIONADOS NOVOS:
 + [SÉRIE] A Catedral do Mar
 + [SÉRIE] A Caverna Encantada
 + [SÉRIE] A Caçada
-+ [SÉRIE] A Caçadora de Cobras
-+ [SÉRIE] A Caçadora de Pedófilos
-+ [SÉRIE] A Certain Dark Item
-+ [SÉRIE] A Chave para o Coração da Fênix
-+ [SÉRIE] A Cidade É Nossa
-+ [SÉRIE] A Clínica
-+ [SÉRIE] A Clínica do Dr. Coto
-+ [SÉRIE] A Comissária de Bordo
-+ [SÉRIE] A Comédia da Vida Privada
-+ [SÉRIE] A Confidente
-+ [SÉRIE] A Cor do Poder
-+ [SÉRIE] A Coroa Perfeita
-+ [SÉRIE] A Coroa Vazia
-+ [SÉRIE] A Corrida Maluca
-+ [SÉRIE] A Corrida das Vacinas
-+ [SÉRIE] A Cozinha do Jinny
-+ [SÉRIE] A Cozinheira de Castamar
-+ [SÉRIE] A Criatura - Yaratilan
-+ [SÉRIE] A Crise dos Três Poderes
-+ [
++ [SÉRIE] A Caçadora de
