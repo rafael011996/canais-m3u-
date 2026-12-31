@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 31/12/2026 às 09:58:42 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 0 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 29/12/2026 às 10:39:01 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 0 Animes
@@ -6462,27 +6475,4 @@ REMOVIDOS:
 - [SÉRIE] Toy Boy
 - [SÉRIE] Trabalhar Mais Tarde, Beber Agora
 - [SÉRIE] Trabalho
-- [SÉRIE] Trabalho Honesto
-- [SÉRIE] Trabalho Sujo
-- [SÉRIE] Traidores da Pátria
-- [SÉRIE] Traiçao e Redençao
-- [SÉRIE] Traição
-- [SÉRIE] Transatlântico
-- [SÉRIE] Transformers: A Centelha da Terra
-- [SÉRIE] Transformers: Prime
-- [SÉRIE] Transit
-- [SÉRIE] Tratamento de Choque
-- [SÉRIE] Travelers
-- [SÉRIE] Trem Infinito
-- [SÉRIE] Treme Treme
-- [SÉRIE] Tremembé
-- [SÉRIE] Trese
-- [SÉRIE] Treta
-- [SÉRIE] Treze Dias Longe do Sol
-- [SÉRIE] Tribe Nine
-- [SÉRIE] Tribos da Europa
-- [SÉRIE] Trickster: O Agente do Caos
-- [SÉRIE] Trinity
-- [SÉRIE] Trinity Seven
-- [SÉRIE] Trinta,Mas Dezessete
-- [SÉRIE
+- [
