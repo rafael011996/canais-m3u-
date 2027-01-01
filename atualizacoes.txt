@@ -1,4 +1,17 @@
 ========================================================================
+DATA DA ATUALIZAÇÃO: 01/01/2027 às 10:36:23 (Campo Grande - MS)
+TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
+TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 0 Animes
+RESUMO DA RODADA: +0 adicionado(s) | -0 removido(s)
+------------------------------------------------------------------------
+ADICIONADOS NOVOS:
+  (Nenhum item novo nesta execução)
+
+REMOVIDOS:
+  (Nenhum item removido nesta execução)
+========================================================================
+
+========================================================================
 DATA DA ATUALIZAÇÃO: 31/12/2026 às 09:58:42 (Campo Grande - MS)
 TIPO: Atualização Completa (Canais + Filmes + Séries + Doramas + Animes)
 TOTAIS ATUAIS: 453 Canais | 28067 Filmes | 0 Séries | 0 Doramas | 0 Animes
@@ -6453,26 +6466,4 @@ REMOVIDOS:
 - [SÉRIE] Todo o Amor dos Nossos Corações
 - [SÉRIE] Todo o Sangue
 - [SÉRIE] Todo va a estar bien
-- [SÉRIE] Todos os Tubarões do Mundo
-- [SÉRIE] Togainu No Chi
-- [SÉRIE] Tokyo 24-ku
-- [SÉRIE] Tokyo Babylon
-- [SÉRIE] Toma Lá, Dá Cá
-- [SÉRIE] Tomb Raider: A Lenda de Lara Croft
-- [SÉRIE] Tonari no Seki-kun
-- [SÉRIE] Tonari no Yokai-san
-- [SÉRIE] Too Old to Die Young
-- [SÉRIE] Toontorial
-- [SÉRIE] Toos: Um Sequestro Entre os Van der Valk
-- [SÉRIE] Top Model
-- [SÉRIE] Top Secret: OVNIS
-- [SÉRIE] Toque Seu Coração
-- [SÉRIE] Toradora!
-- [SÉRIE] Tordesilhas
-- [SÉRIE] Torre de Babel
-- [SÉRIE] Toshokan Sensou
-- [SÉRIE] Totalmente Demais
-- [SÉRIE] Toy Boy
-- [SÉRIE] Trabalhar Mais Tarde, Beber Agora
-- [SÉRIE] Trabalho
-- [
+- [SÉRIE] Todos os Tubarões do
